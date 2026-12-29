@@ -1,0 +1,596 @@
+[
+ {
+  "id": "event_093_001480",
+  "offset": 5248,
+  "max": 19,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ルゥ様、お話が…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_001518",
+  "offset": 5400,
+  "max": 51,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 5372,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,14]むっ！　私はルゥではなく#nルールですわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_00159C",
+  "offset": 5532,
+  "max": 75,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 5504,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]いえ…あの～マスターの服を#n手に持ったまま言われましても#n……",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_00166C",
+  "offset": 5740,
+  "max": 75,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 5712,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…チッ…現場を押さえられたの#nでは仕方ないですわね…で、#nなんなのです？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_001708",
+  "offset": 5896,
+  "max": 47,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 5868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ルゥ様…ミナトへ通うのを#nお控え頂けませんか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_0017BC",
+  "offset": 6076,
+  "max": 51,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 6048,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "またそういう話ですの？　#nこの前説明したでしょう？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_001840",
+  "offset": 6208,
+  "max": 71,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 6180,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "大半の区民が納得しているの#nですからあなた達も大人しく#n従いなさい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_0018D8",
+  "offset": 6360,
+  "max": 51,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 6332,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これ以上何か言うようでしたら#n…また折檻ですわよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_00195C",
+  "offset": 6492,
+  "max": 63,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 6464,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ちょ、あ、待って下さい。#nこの前の騒動とは訳が違う#nのです！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_0019EC",
+  "offset": 6636,
+  "max": 19,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 6608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…どう違いますの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_001A50",
+  "offset": 6736,
+  "max": 59,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 6708,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "申し上げ難いことなのですが…#nルゥ様がミナトのマスターに…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_001ADC",
+  "offset": 6876,
+  "max": 15,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 6848,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスターに？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_001B3C",
+  "offset": 6972,
+  "max": 35,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 6944,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "たぶらかされているという#n噂が…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_001BE4",
+  "offset": 7140,
+  "max": 83,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 7112,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]んな！？　私がミナトの#nマスターにメロメロで#n言いなりになっていると！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_001C88",
+  "offset": 7304,
+  "max": 47,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 7276,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,6]う、はい、大体そのような…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_001D3C",
+  "offset": 7484,
+  "max": 75,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 7456,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]折角変装していますのに、#nどうした事でしょう…！　#nぐぎぎぎぎ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_001DD8",
+  "offset": 7640,
+  "max": 23,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 7612,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]え、えーーと…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_001E74",
+  "offset": 7796,
+  "max": 91,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 7768,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,14]とりあえず！！　#nそんな噂を流してる者には#n猫鞭で百叩きの刑ですわ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_001F20",
+  "offset": 7968,
+  "max": 75,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 7940,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ではお聞かせ下さい。#nなぜ毎日のようにミナトへ#n行かれるのです？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_001FF0",
+  "offset": 8176,
+  "max": 7,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 8148,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "へ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_002048",
+  "offset": 8264,
+  "max": 51,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 8236,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "聞けばミナトの兵士と一緒に#n戦っておられるとか…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_0020CC",
+  "offset": 8396,
+  "max": 71,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 8368,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんな事をされては、先ほどの#nような噂が立つのも無理からぬ#nことかと…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_002164",
+  "offset": 8548,
+  "max": 55,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 8520,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]あと猫鞭は微妙にリアルなので#nおやめください",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_002220",
+  "offset": 8736,
+  "max": 43,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 8708,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]いや、あの、それは…#nえーーと…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_00229C",
+  "offset": 8860,
+  "max": 7,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 8832,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_002328",
+  "offset": 9000,
+  "max": 71,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 8972,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、共存！　共存ですわ！　#nミナトとシブヤは今、共存の#n関係なのです！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_0023C0",
+  "offset": 9152,
+  "max": 19,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 9124,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はぁ、共存…ですか",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_002424",
+  "offset": 9252,
+  "max": 63,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 9224,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ですから、ミナトが滅びでも#nしたらシブヤも困ります#nでしょう？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_0024B4",
+  "offset": 9396,
+  "max": 59,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 9368,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "だから私が力を貸している！！　#nと、そういうことでしたわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_002540",
+  "offset": 9536,
+  "max": 23,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 9508,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そういうことでした…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_0025DC",
+  "offset": 9692,
+  "max": 59,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 9664,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "だから力を貸しているのです！　#nどうです！　完璧ですわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_002668",
+  "offset": 9832,
+  "max": 23,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 9804,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええ…わ、解りました！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_0026D0",
+  "offset": 9936,
+  "max": 43,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 9908,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]よろしい！　#nでは行ってきますわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_093_00274C",
+  "offset": 10060,
+  "max": 39,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 10032,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]はい、いってらっしゃいませ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_093_002830",
+  "offset": 10288,
+  "max": 15,
+  "members": [
+   93
+  ],
+  "base": 32,
+  "ptr": 10260,
+  "op": 12,
+  "box": "log",
+  "jp": "ルール好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

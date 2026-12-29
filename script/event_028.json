@@ -1,0 +1,171 @@
+[
+ {
+  "id": "event_028_001480",
+  "offset": 5248,
+  "max": 71,
+  "members": [
+   28
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]や、やりましたっ！　#nこれでミナトタワーへの砲撃が#n止みます！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_028_00154C",
+  "offset": 5452,
+  "max": 31,
+  "members": [
+   28
+  ],
+  "base": 32,
+  "ptr": 5424,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]う、うん、そうね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_028_001630",
+  "offset": 5680,
+  "max": 11,
+  "members": [
+   28
+  ],
+  "base": 32,
+  "ptr": 5652,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_028_00168C",
+  "offset": 5772,
+  "max": 75,
+  "members": [
+   28
+  ],
+  "base": 32,
+  "ptr": 5744,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これで主だった勢力は全て#n制圧した事になるわね！　#nレッドランスの天下よ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_028_00175C",
+  "offset": 5980,
+  "max": 35,
+  "members": [
+   28
+  ],
+  "base": 32,
+  "ptr": 5952,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あらあら…これまでですか…#n残念",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_028_001838",
+  "offset": 6200,
+  "max": 71,
+  "members": [
+   28
+  ],
+  "base": 32,
+  "ptr": 6172,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あなたには聞きたい事が#n沢山あります。#nミナトまでお付き合い下さいね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_028_0018D0",
+  "offset": 6352,
+  "max": 31,
+  "members": [
+   28
+  ],
+  "base": 32,
+  "ptr": 6324,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "尋問ですか？　#n怖いですわぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_028_0019DC",
+  "offset": 6620,
+  "max": 27,
+  "members": [
+   28
+  ],
+  "base": 32,
+  "ptr": 6592,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,6]き、緊張感の無い…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_028_001A7C",
+  "offset": 6780,
+  "max": 55,
+  "members": [
+   28
+  ],
+  "base": 32,
+  "ptr": 6752,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]やっぱりこの人、#nセレナさんの予想通り…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_028_001B6C",
+  "offset": 7020,
+  "max": 7,
+  "members": [
+   28
+  ],
+  "base": 32,
+  "ptr": 6992,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "……",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ }
+]

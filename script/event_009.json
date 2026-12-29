@@ -1,0 +1,223 @@
+[
+ {
+  "id": "event_009_001480",
+  "offset": 5248,
+  "max": 11,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "リール！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_009_001510",
+  "offset": 5392,
+  "max": 11,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 5364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "レイア…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_009_00156C",
+  "offset": 5484,
+  "max": 27,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 5456,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "リール…覚悟してもらうわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_009_0015D8",
+  "offset": 5592,
+  "max": 35,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 5564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "覚悟？　#n覚悟ならとっくにしている",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_009_00164C",
+  "offset": 5708,
+  "max": 3,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 5680,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_009_0016A0",
+  "offset": 5792,
+  "max": 31,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 5764,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "この地を平和にする覚悟をな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_009_001710",
+  "offset": 5904,
+  "max": 35,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 5876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そういうのを戯言って#nいうのよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_009_0017B8",
+  "offset": 6072,
+  "max": 63,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 6044,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ブルーセイルから、#n私から逃げたお前が#nそれを言うか！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_009_00187C",
+  "offset": 6268,
+  "max": 23,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 6240,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,0]！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_009_0018E4",
+  "offset": 6372,
+  "max": 71,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 6344,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,14]叶える気もない理想は戯言で、#nそれを吐く者はいる",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_009_00197C",
+  "offset": 6524,
+  "max": 59,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 6496,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]だが、私は違うぞ！　#n私は己の理想の為に戦う！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_009_001A3C",
+  "offset": 6716,
+  "max": 55,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 6688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,14]理想の為だったら何をしても#n良いっていうの！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_009_001AC4",
+  "offset": 6852,
+  "max": 51,
+  "members": [
+   9
+  ],
+  "base": 32,
+  "ptr": 6824,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]もう逃げない！　#n私はあなたを止めるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ }
+]

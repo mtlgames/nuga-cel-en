@@ -1,0 +1,769 @@
+[
+ {
+  "id": "event_063_001458",
+  "offset": 5208,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 5180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_0014B4",
+  "offset": 5300,
+  "max": 23,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "封印は解かれました…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_00151C",
+  "offset": 5404,
+  "max": 75,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 5376,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いいですか、お前達…。#nマスターのお慈悲です。#n生かしておいてあげましょう",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_0015B8",
+  "offset": 5560,
+  "max": 55,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 5532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "全ての勢力の頂点に立った#nマスターがこの世の覇者です",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_001640",
+  "offset": 5696,
+  "max": 55,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 5668,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あなたたち人間はマスターの#n支配下のもとで生きるのです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_0016D4",
+  "offset": 5844,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 5816,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_001730",
+  "offset": 5936,
+  "max": 27,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 5908,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これが…真の平和なのです！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_00197C",
+  "offset": 6524,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 6496,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_0019D8",
+  "offset": 6616,
+  "max": 27,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 6588,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "長かったですわ…マスター",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_001A44",
+  "offset": 6724,
+  "max": 75,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 6696,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こうして直接触れて、温もりを#n感じながらお話が出来る日を#n幾度夢に見たか…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_001AE0",
+  "offset": 6880,
+  "max": 59,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 6852,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "もう、お傍を離れません。#nあの日…#nあなたが封印された日…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_001B6C",
+  "offset": 7020,
+  "max": 63,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 6992,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あの時ほどお傍を離れた我が#n身を呪った事はありません#nでした",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_001BFC",
+  "offset": 7164,
+  "max": 79,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 7136,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あんな思いを二度とせぬよう#nずっとこうしていましょうね…#nマスター…ザンビ様…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_001D04",
+  "offset": 7428,
+  "max": 23,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 7400,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,14]こらーーー！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_063_001D78",
+  "offset": 7544,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 7516,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_001DD4",
+  "offset": 7636,
+  "max": 31,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 7608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,0]うわわっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_001E44",
+  "offset": 7748,
+  "max": 87,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 7720,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,14]私だって凄く苦労したのに#nなんで一人だけイチャイチャ#nしてんのよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_063_001EF8",
+  "offset": 7928,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 7900,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_001F54",
+  "offset": 8020,
+  "max": 91,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 7992,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,14]何が苦労よ！　予定通りに#n行ったのはオオタ区ぐらいな#nものじゃない！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_002000",
+  "offset": 8192,
+  "max": 75,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 8164,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,14]それはあんたがしっかりと#n情報流さないからでしょ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_063_00209C",
+  "offset": 8348,
+  "max": 55,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 8320,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,14]人のせいにするんじゃ#nないわよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_002124",
+  "offset": 8484,
+  "max": 103,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 8456,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[0,14]あんたの悪事がイマイチ地味#nだから、ミナト区のやつらを#n誘導するのに苦労したのよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_0021DC",
+  "offset": 8668,
+  "max": 43,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 8640,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,14]言わせておけばーー！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_063_002258",
+  "offset": 8792,
+  "max": 63,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 8764,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,14]こっちのセリフよ！　#nこうなったら勝負よ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_00231C",
+  "offset": 8988,
+  "max": 71,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 8960,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]良いわ！　#nあんたとガチで殴りあうのも#nあの日の河原以来ね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_063_0023C0",
+  "offset": 9152,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 9124,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_00241C",
+  "offset": 9244,
+  "max": 79,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 9216,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふふん！　っと、そうだ！　#n殴り合いも良いけど…#nゲームで勝負ってのはどう？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_0024F0",
+  "offset": 9456,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 9428,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ゲーム？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_063_002558",
+  "offset": 9560,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 9532,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_0025B4",
+  "offset": 9652,
+  "max": 47,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 9624,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そう、トーキョーをお互い#n半分づつ支配するの",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_002668",
+  "offset": 9832,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 9804,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふむふむ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_063_0026C4",
+  "offset": 9924,
+  "max": 59,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 9896,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それで５００年でどれだけ#n人間の数を増やせるか#n競うのよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_002750",
+  "offset": 10064,
+  "max": 47,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 10036,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "もちろん健康状態その他も#nポイントになるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_002804",
+  "offset": 10244,
+  "max": 35,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 10216,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,2]おお！　なんだか面白そう！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_063_002884",
+  "offset": 10372,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 10344,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_0028E0",
+  "offset": 10464,
+  "max": 55,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 10436,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]でしょう？　#nでは、マスター見てて下さいね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_063_002C0C",
+  "offset": 11276,
+  "max": 11,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 11248,
+  "op": 209,
+  "box": "speaker",
+  "jp": "パレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_002C68",
+  "offset": 11368,
+  "max": 23,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 11340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "よーし、頑張るぞー！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_063_0030F0",
+  "offset": 12528,
+  "max": 3,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 12500,
+  "op": 209,
+  "box": "speaker",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_063_003144",
+  "offset": 12612,
+  "max": 103,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 12584,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クリアデータのセーブを行いますか？#n（クリアデータをロードする事で#n２週目をプレイする事ができます）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_063_003230",
+  "offset": 12848,
+  "max": 7,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 12796,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_003288",
+  "offset": 12936,
+  "max": 7,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 12884,
+  "op": 211,
+  "box": "choice",
+  "jp": "いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_0037B8",
+  "offset": 14264,
+  "max": 3,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 14236,
+  "op": 209,
+  "box": "speaker",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_063_00380C",
+  "offset": 14348,
+  "max": 91,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 14320,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クリアデータはセーブされませんが#n本当によろしいですか？#nよろしければタイトルに戻ります。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_063_0038EC",
+  "offset": 14572,
+  "max": 7,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 14520,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_063_003944",
+  "offset": 14660,
+  "max": 19,
+  "members": [
+   63
+  ],
+  "base": 32,
+  "ptr": 14608,
+  "op": 211,
+  "box": "choice",
+  "jp": "やっぱりセーブする",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

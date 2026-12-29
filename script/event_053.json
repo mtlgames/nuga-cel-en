@@ -1,0 +1,87 @@
+[
+ {
+  "id": "event_053_001480",
+  "offset": 5248,
+  "max": 27,
+  "members": [
+   53
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ザンビ軍が攻めて来ました！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_053_001554",
+  "offset": 5460,
+  "max": 27,
+  "members": [
+   53
+  ],
+  "base": 32,
+  "ptr": 5432,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ザンビ軍の猛威がここまで…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_053_0015F4",
+  "offset": 5620,
+  "max": 35,
+  "members": [
+   53
+  ],
+  "base": 32,
+  "ptr": 5592,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ここは絶対に死守して#nみせるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_053_001704",
+  "offset": 5892,
+  "max": 39,
+  "members": [
+   53
+  ],
+  "base": 32,
+  "ptr": 5864,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスターが帰ってくるまで#n守り通します",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_053_0017B0",
+  "offset": 6064,
+  "max": 19,
+  "members": [
+   53
+  ],
+  "base": 32,
+  "ptr": 6036,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うん！　負けない！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ }
+]

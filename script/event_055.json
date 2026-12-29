@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event_055_001480",
+  "offset": 5248,
+  "max": 47,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]また敵がきたよ！　#n敵多すぎだよ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_055_001534",
+  "offset": 5428,
+  "max": 63,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 5400,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]どうやら本気で私達を潰しに#nかかってきたようですね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_055_00162C",
+  "offset": 5676,
+  "max": 15,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 5648,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "返り討ちよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_055_001FDC",
+  "offset": 8156,
+  "max": 35,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 8128,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "敵も息切れしてきた#nようですね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_055_002084",
+  "offset": 8324,
+  "max": 19,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 8296,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん？　誰か来るよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_055_0021A0",
+  "offset": 8608,
+  "max": 15,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 8580,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はっ…はっ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_055_002234",
+  "offset": 8756,
+  "max": 43,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 8728,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]アン！　#nどうしたのその怪我！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_055_0022E4",
+  "offset": 8932,
+  "max": 47,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 8904,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]そんな事はいい！　#nマスターは！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_055_002398",
+  "offset": 9112,
+  "max": 31,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 9084,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それが…消息がわからなくて…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_055_002408",
+  "offset": 9224,
+  "max": 15,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 9196,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレットは！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_055_0024D0",
+  "offset": 9424,
+  "max": 19,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 9396,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレットもいないよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_055_002534",
+  "offset": 9524,
+  "max": 59,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 9496,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "しまった！　マスターと#nクレットを会わせては#nいけない！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_055_002628",
+  "offset": 9768,
+  "max": 23,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 9740,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "どういうことですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_055_0026C4",
+  "offset": 9924,
+  "max": 19,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 9896,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレットの正体は…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_055_002790",
+  "offset": 10128,
+  "max": 11,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 10100,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ルゥ様！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_055_002854",
+  "offset": 10324,
+  "max": 7,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 10296,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なに？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_055_0028AC",
+  "offset": 10412,
+  "max": 67,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 10384,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "目撃情報がありました！　#nマスターとムラサキ様は#nブンキョウ区の",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_055_002940",
+  "offset": 10560,
+  "max": 47,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 10532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ロストヴィレッジ方面に#n向かったとのことです！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_055_002A5C",
+  "offset": 10844,
+  "max": 67,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 10816,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ロストヴィレッジ…そうか…#nあそこが封印の地だったのか！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_055_002B24",
+  "offset": 11044,
+  "max": 23,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 11016,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]封印の地？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_055_002BC0",
+  "offset": 11200,
+  "max": 39,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 11172,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "説明は後だ！　#nとにかくそこへ行く！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_055_002C38",
+  "offset": 11320,
+  "max": 11,
+  "members": [
+   55
+  ],
+  "base": 32,
+  "ptr": 11292,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、うん…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ }
+]

@@ -1,0 +1,532 @@
+[
+ {
+  "id": "keyboard_37D314",
+  "offset": 3658516,
+  "max": 15,
+  "box": "variants",
+  "jp": "あぁアァ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D334",
+  "offset": 3658548,
+  "max": 15,
+  "box": "variants",
+  "jp": "いぃイィゐヰ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D354",
+  "offset": 3658580,
+  "max": 15,
+  "box": "variants",
+  "jp": "うぅウゥヴ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D374",
+  "offset": 3658612,
+  "max": 15,
+  "box": "variants",
+  "jp": "えぇエェゑヱ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D394",
+  "offset": 3658644,
+  "max": 15,
+  "box": "variants",
+  "jp": "おぉオォ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D3B4",
+  "offset": 3658676,
+  "max": 15,
+  "box": "variants",
+  "jp": "かがカガヵ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D3D4",
+  "offset": 3658708,
+  "max": 15,
+  "box": "variants",
+  "jp": "きぎキギ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D3F4",
+  "offset": 3658740,
+  "max": 15,
+  "box": "variants",
+  "jp": "くぐクグ々",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D414",
+  "offset": 3658772,
+  "max": 15,
+  "box": "variants",
+  "jp": "けげケゲヶ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D434",
+  "offset": 3658804,
+  "max": 15,
+  "box": "variants",
+  "jp": "こごコゴ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D454",
+  "offset": 3658836,
+  "max": 15,
+  "box": "variants",
+  "jp": "さざサザ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D474",
+  "offset": 3658868,
+  "max": 15,
+  "box": "variants",
+  "jp": "しじシジ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D494",
+  "offset": 3658900,
+  "max": 15,
+  "box": "variants",
+  "jp": "すずスズ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D4B4",
+  "offset": 3658932,
+  "max": 15,
+  "box": "variants",
+  "jp": "せぜセゼ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D4D4",
+  "offset": 3658964,
+  "max": 15,
+  "box": "variants",
+  "jp": "そぞソゾ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D4F4",
+  "offset": 3658996,
+  "max": 15,
+  "box": "variants",
+  "jp": "ただタダ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D514",
+  "offset": 3659028,
+  "max": 15,
+  "box": "variants",
+  "jp": "ちぢチヂ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D534",
+  "offset": 3659060,
+  "max": 15,
+  "box": "variants",
+  "jp": "つづっツヅッ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D554",
+  "offset": 3659092,
+  "max": 15,
+  "box": "variants",
+  "jp": "てでテデ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D574",
+  "offset": 3659124,
+  "max": 15,
+  "box": "variants",
+  "jp": "とどトド",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D594",
+  "offset": 3659156,
+  "max": 15,
+  "box": "variants",
+  "jp": "なナ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D5B4",
+  "offset": 3659188,
+  "max": 15,
+  "box": "variants",
+  "jp": "にニ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D5D4",
+  "offset": 3659220,
+  "max": 15,
+  "box": "variants",
+  "jp": "ぬヌ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D5F4",
+  "offset": 3659252,
+  "max": 15,
+  "box": "variants",
+  "jp": "ねネ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D614",
+  "offset": 3659284,
+  "max": 15,
+  "box": "variants",
+  "jp": "のノ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D634",
+  "offset": 3659316,
+  "max": 15,
+  "box": "variants",
+  "jp": "はばぱハバパ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D654",
+  "offset": 3659348,
+  "max": 15,
+  "box": "variants",
+  "jp": "ひびぴヒビピ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D674",
+  "offset": 3659380,
+  "max": 15,
+  "box": "variants",
+  "jp": "ふぶぷフブプ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D694",
+  "offset": 3659412,
+  "max": 15,
+  "box": "variants",
+  "jp": "へべぺヘベペ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D6B4",
+  "offset": 3659444,
+  "max": 15,
+  "box": "variants",
+  "jp": "ほぼぽホボポ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D6D4",
+  "offset": 3659476,
+  "max": 15,
+  "box": "variants",
+  "jp": "まマ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D6F4",
+  "offset": 3659508,
+  "max": 15,
+  "box": "variants",
+  "jp": "みミ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D714",
+  "offset": 3659540,
+  "max": 15,
+  "box": "variants",
+  "jp": "むム",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D734",
+  "offset": 3659572,
+  "max": 15,
+  "box": "variants",
+  "jp": "めメ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D754",
+  "offset": 3659604,
+  "max": 15,
+  "box": "variants",
+  "jp": "もモ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D774",
+  "offset": 3659636,
+  "max": 15,
+  "box": "variants",
+  "jp": "やゃヤャ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D794",
+  "offset": 3659668,
+  "max": 15,
+  "box": "variants",
+  "jp": "ゆゅユュ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D7B4",
+  "offset": 3659700,
+  "max": 15,
+  "box": "variants",
+  "jp": "よょヨョ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D7D4",
+  "offset": 3659732,
+  "max": 15,
+  "box": "variants",
+  "jp": "英字",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D7F4",
+  "offset": 3659764,
+  "max": 15,
+  "box": "variants",
+  "jp": "数字",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D814",
+  "offset": 3659796,
+  "max": 15,
+  "box": "variants",
+  "jp": "らラ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D834",
+  "offset": 3659828,
+  "max": 15,
+  "box": "variants",
+  "jp": "りリ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D854",
+  "offset": 3659860,
+  "max": 15,
+  "box": "variants",
+  "jp": "るル",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D874",
+  "offset": 3659892,
+  "max": 15,
+  "box": "variants",
+  "jp": "れレ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D894",
+  "offset": 3659924,
+  "max": 15,
+  "box": "variants",
+  "jp": "ろロ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D8B4",
+  "offset": 3659956,
+  "max": 15,
+  "box": "variants",
+  "jp": "わゎワヮ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D8D4",
+  "offset": 3659988,
+  "max": 15,
+  "box": "variants",
+  "jp": "をヲ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D8F4",
+  "offset": 3660020,
+  "max": 15,
+  "box": "variants",
+  "jp": "んン",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D914",
+  "offset": 3660052,
+  "max": 15,
+  "box": "variants",
+  "jp": "ー？！♯♭♪",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D934",
+  "offset": 3660084,
+  "max": 15,
+  "box": "variants",
+  "jp": "第二水準",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D950",
+  "offset": 3660112,
+  "max": 111,
+  "box": "grid",
+  "jp": "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよ英数らりるれろわをん記難",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37D9C0",
+  "offset": 3660224,
+  "max": 127,
+  "box": "grid",
+  "jp": "ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ．・’＠ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "keyboard_37DA40",
+  "offset": 3660352,
+  "max": 95,
+  "box": "grid",
+  "jp": "１２３４５６７８９０①②③④⑤⑥⑦⑧⑨⑩ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ壱弐参肆伍陸漆捌玖拾佰阡萬零",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

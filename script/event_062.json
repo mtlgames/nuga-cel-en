@@ -1,0 +1,1599 @@
+[
+ {
+  "id": "event_062_00143C",
+  "offset": 5180,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 5152,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_001498",
+  "offset": 5272,
+  "max": 71,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 5244,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ぎゃああああ！　#nやられたぁ～！　これで#nザンビ軍は・・・ぎゃあああ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_0015D0",
+  "offset": 5584,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 5556,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "やった！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_062_001660",
+  "offset": 5728,
+  "max": 23,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 5700,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ザンビをたおした～！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_062_00173C",
+  "offset": 5948,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 5920,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_001798",
+  "offset": 6040,
+  "max": 7,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 6012,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ククク",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_001824",
+  "offset": 6180,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 6152,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_062_001880",
+  "offset": 6272,
+  "max": 51,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 6244,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]あははははははは！！　#nな～んちゃって！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_00196C",
+  "offset": 6508,
+  "max": 15,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 6480,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]…！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_062_0019CC",
+  "offset": 6604,
+  "max": 39,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 6576,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]さすがだわ！　#nすばらしい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_001AAC",
+  "offset": 6828,
+  "max": 63,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 6800,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "負け惜しみですか？　#nしかしもうあなたに逃げ場は#nありませんよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_062_001B74",
+  "offset": 7028,
+  "max": 27,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 7000,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あら、別に逃げないわよ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_001BE0",
+  "offset": 7136,
+  "max": 67,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 7108,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ねぇ、あなた達、アタシを#n倒せばザンビ軍は滅びるとでも#n思った？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_001C74",
+  "offset": 7284,
+  "max": 43,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 7256,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私を倒しても、な～んにも#n解決しないわよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_001CF0",
+  "offset": 7408,
+  "max": 47,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 7380,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうですね…まだ解けてない#n問題があります…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_062_001D70",
+  "offset": 7536,
+  "max": 55,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 7508,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さすがねセレナ。#nじゃあ、レクチャーして#nあげるわ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_001E60",
+  "offset": 7776,
+  "max": 3,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 7748,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_001EB4",
+  "offset": 7860,
+  "max": 55,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 7832,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "第１問。#nザンビ軍はなぜ人々を#n戦わせたのでしょうか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_001FA4",
+  "offset": 8100,
+  "max": 47,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 8072,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "人々の憎悪などの負の#nエネルギーを集めるため…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_062_002024",
+  "offset": 8228,
+  "max": 15,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 8200,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "せいか～い！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_002084",
+  "offset": 8324,
+  "max": 87,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 8296,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "じゃあ第２問。#n『#Color[3]欠落たる異聞書#Color[0]』を人間に#n簡単に渡したのはなぜ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_002194",
+  "offset": 8596,
+  "max": 67,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 8568,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…力が手に入るという情報を#n流して、人間が争う動機を#n作るため？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_062_002290",
+  "offset": 8848,
+  "max": 71,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 8820,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それしか無いな。#n自分達の真意を悟られるとも#n考えて無かったのだろう",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_002328",
+  "offset": 9000,
+  "max": 39,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 8972,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あら、さすが賢いわね、#nお二人さん♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_0023A0",
+  "offset": 9120,
+  "max": 47,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 9092,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "じゃあ、第３問！　#n本物のザンビは誰でしょう！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_002488",
+  "offset": 9352,
+  "max": 43,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 9324,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "えっ！？　#nクレットはザンビじゃない！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_062_00256C",
+  "offset": 9580,
+  "max": 39,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 9552,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それじゃ、#nザンビっていったい…誰？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_062_00264C",
+  "offset": 9804,
+  "max": 19,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 9776,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うぅ…わかんない…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_062_002718",
+  "offset": 10008,
+  "max": 39,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 9980,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それらしき該当する人物は…#nまさか！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_062_002804",
+  "offset": 10244,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 10216,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_002860",
+  "offset": 10336,
+  "max": 7,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 10308,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふふん",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_0028EC",
+  "offset": 10476,
+  "max": 59,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 10448,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ザンビの正体…#nそれはレッドランス軍マスター#n#Swap[0]！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_002A4C",
+  "offset": 10828,
+  "max": 31,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 10800,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]まさか！　マスターが！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_062_002AF0",
+  "offset": 10992,
+  "max": 19,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 10964,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]そんな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_062_002BC8",
+  "offset": 11208,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 11180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_002C24",
+  "offset": 11300,
+  "max": 35,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 11272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "せいか～い！　#nあはははははは！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_002C98",
+  "offset": 11416,
+  "max": 39,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 11388,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "もう、私もザンビの影武者役#n疲れたわよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_002D44",
+  "offset": 11588,
+  "max": 3,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 11560,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_062_002D98",
+  "offset": 11672,
+  "max": 63,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 11644,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふふ、ミナト区の方針は#nあなた達のマスターによる、#n世界制覇…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_002E28",
+  "offset": 11816,
+  "max": 39,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 11788,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それはザンビ軍の世界って#nことなのよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_002EA0",
+  "offset": 11936,
+  "max": 39,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 11908,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今まで一生懸命戦ってくれて#nご苦労様♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_002FEC",
+  "offset": 12268,
+  "max": 35,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 12240,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]そんな…そんなことって！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_062_003094",
+  "offset": 12436,
+  "max": 75,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 12408,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]おちついてマヤ…。#nマスターはザンビであって#nザンビにあらず…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_003130",
+  "offset": 12592,
+  "max": 27,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 12564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうでしょう？　クレット…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_0031DC",
+  "offset": 12764,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 12736,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_003238",
+  "offset": 12856,
+  "max": 27,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 12828,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "フン！　お見通しってわけね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_00330C",
+  "offset": 13068,
+  "max": 27,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 13040,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "むにょ？　どういうこと？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_062_003414",
+  "offset": 13332,
+  "max": 71,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 13304,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今から遠い昔マスターの血族は#nある存在と共に魔王ザンビを#n封印した…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_0034AC",
+  "offset": 13484,
+  "max": 47,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 13456,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "魔科学の最高施術…#n『転移封印』をつかって…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_003560",
+  "offset": 13664,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 13636,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "転移封印？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_062_0035BC",
+  "offset": 13756,
+  "max": 83,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 13728,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そう、対象を一つの物ではなく#n一族の血、遺伝子、そういった#nモノの内に封印したのだ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_003660",
+  "offset": 13920,
+  "max": 63,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 13892,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そして封印を解くカギが#n『#Color[3]欠落たる異聞書#Color[0]』",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_0036F0",
+  "offset": 14064,
+  "max": 55,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 14036,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私は…そのことを知ったから#nレッドランスを離れたんだ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_003778",
+  "offset": 14200,
+  "max": 51,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 14172,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "独自で動いた方が情報を#n集めるのが楽だったからな",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_0037FC",
+  "offset": 14332,
+  "max": 43,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 14304,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "だからあなたは…#nザンビが復活しない為に…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_062_0038E0",
+  "offset": 14560,
+  "max": 63,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 14532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ということは、あんた、#nマスターがザンビだって#n知ってたの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_062_003970",
+  "offset": 14704,
+  "max": 35,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 14676,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いや…#nそこまでは解らなかった…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_003A8C",
+  "offset": 14988,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 14960,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_003AE8",
+  "offset": 15080,
+  "max": 39,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 15052,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あらあら、泣ける苦労話ね…#nふふふ♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_003B60",
+  "offset": 15200,
+  "max": 95,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 15172,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ところで最後の質問だけど…#n３つめの『#Color[3]欠落たる異聞書#Color[0]』は#n何かわかったの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_003C10",
+  "offset": 15376,
+  "max": 39,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 15348,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああ…３つ目のカギは…#nマスター自身だ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_003C94",
+  "offset": 15508,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 15480,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_003CF0",
+  "offset": 15600,
+  "max": 55,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 15572,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "にゃんだ…#nあっさり当てちゃって…#nつまらないコねぇ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_003DE0",
+  "offset": 15840,
+  "max": 51,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 15812,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん～…なんかややこしくて#nわかんなくなってきたよ～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_062_003ECC",
+  "offset": 16076,
+  "max": 75,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 16048,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "読み手は転移封印をされし者。#n読む本は『#Color[3]欠落たる異聞書#Color[0]』",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_003F68",
+  "offset": 16232,
+  "max": 55,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 16204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そして真実なる記述を映し#n出すのが、この魔光石の光…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_003FF0",
+  "offset": 16368,
+  "max": 43,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 16340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "この３つが揃ったとき、#n封印は解かれる…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_062_004078",
+  "offset": 16504,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 16476,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_0040D4",
+  "offset": 16596,
+  "max": 71,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 16568,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "負のエネルギーはこの地に#n満ち溢れ、完全なる復活の#n準備も成った！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_00416C",
+  "offset": 16748,
+  "max": 43,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 16720,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さぁマスター！　#n今こそ封印の解除を！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_004284",
+  "offset": 17028,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 17000,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_062_004314",
+  "offset": 17172,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 17144,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_062_00440C",
+  "offset": 17420,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 17392,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_062_00449C",
+  "offset": 17564,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 17536,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_062_004594",
+  "offset": 17812,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 17784,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_062_004624",
+  "offset": 17956,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 17928,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_062_00471C",
+  "offset": 18204,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 18152,
+  "op": 211,
+  "box": "choice",
+  "jp": "封印を解く",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_004778",
+  "offset": 18296,
+  "max": 15,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 18244,
+  "op": 211,
+  "box": "choice",
+  "jp": "封印を解かない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_00484C",
+  "offset": 18508,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 18480,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_0048A8",
+  "offset": 18600,
+  "max": 39,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 18572,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さすがマスター！　#nいえ、ザンビ様！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_004954",
+  "offset": 18772,
+  "max": 19,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 18744,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスターどうして！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_062_004AE4",
+  "offset": 19172,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 19144,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_062_004BF8",
+  "offset": 19448,
+  "max": 75,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 19420,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,14]お黙りなさい人間！　#nあなた達人間のしてきたこと#n…わかりますか！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_004CC8",
+  "offset": 19656,
+  "max": 15,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 19628,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_062_004D5C",
+  "offset": 19804,
+  "max": 47,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 19776,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,14]見なさい！　#nこの荒れ果てた世界を！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_004DDC",
+  "offset": 19932,
+  "max": 99,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 19904,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[0,14]人間どもの欲望がもたらした#n結果がこの戦争なの！　#n魔族が悪ではないのです！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_004E90",
+  "offset": 20112,
+  "max": 43,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 20084,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[0,14]この地の悪は…人間！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_062_004F40",
+  "offset": 20288,
+  "max": 31,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 20260,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]それでも…私たちは！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_062_005018",
+  "offset": 20504,
+  "max": 27,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 20476,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "く！　戦うしかないの！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_062_00547C",
+  "offset": 21628,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 21600,
+  "op": 12,
+  "box": "log",
+  "jp": "ザンビ離脱",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_062_005548",
+  "offset": 21832,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 21804,
+  "op": 12,
+  "box": "log",
+  "jp": "ザンビ離脱",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_062_005614",
+  "offset": 22036,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 22008,
+  "op": 12,
+  "box": "log",
+  "jp": "ザンビ離脱",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_062_0056E0",
+  "offset": 22240,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 22212,
+  "op": 12,
+  "box": "log",
+  "jp": "ザンビ離脱",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_062_0057AC",
+  "offset": 22444,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 22416,
+  "op": 12,
+  "box": "log",
+  "jp": "ザンビ離脱",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_062_005878",
+  "offset": 22648,
+  "max": 11,
+  "members": [
+   62
+  ],
+  "base": 32,
+  "ptr": 22620,
+  "op": 12,
+  "box": "log",
+  "jp": "ザンビ離脱",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

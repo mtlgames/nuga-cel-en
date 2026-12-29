@@ -1,0 +1,341 @@
+[
+ {
+  "id": "event_018_001480",
+  "offset": 5248,
+  "max": 35,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]ムラサキ、最近元気だよね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_018_001528",
+  "offset": 5416,
+  "max": 83,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 5388,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ええ、部屋にずっと居る事が#n多かったけど、最近はよく#n出かけてるみたいね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_018_001634",
+  "offset": 5684,
+  "max": 71,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 5656,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "良いことじゃないですか、#n本来のお仕事が疎かになっては#nこまりますけど",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_018_00170C",
+  "offset": 5900,
+  "max": 11,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 5872,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_018_001768",
+  "offset": 5992,
+  "max": 67,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 5964,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今、次の勢力を下調べ中で#n丁度暇だから良いんだけどね#nところで…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_018_0017FC",
+  "offset": 6140,
+  "max": 47,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 6112,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あの千代って子、#nどこのエリアに住んでるの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_018_0018E4",
+  "offset": 6372,
+  "max": 27,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 6344,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "お隣のチヨダ区らしいよー",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_018_001950",
+  "offset": 6480,
+  "max": 11,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 6452,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふーーん…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_018_001C1C",
+  "offset": 7196,
+  "max": 55,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 7168,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]それでピヨちゃんがレイアの#n花瓶割っちゃってね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_018_001CD8",
+  "offset": 7384,
+  "max": 55,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 7356,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,0]ええ！？　#nそれで、どうなったの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "千代"
+ },
+ {
+  "id": "event_018_001D60",
+  "offset": 7520,
+  "max": 83,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 7492,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]もう、ミナトタワー中を上に#n行ったり下に行ったり大騒ぎで#n追いかけっこ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_018_001E38",
+  "offset": 7736,
+  "max": 31,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 7708,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]ふふふっ！　可笑しい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "千代"
+ },
+ {
+  "id": "event_018_001EA8",
+  "offset": 7848,
+  "max": 31,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 7820,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,4]可笑しいよね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_018_001F18",
+  "offset": 7960,
+  "max": 39,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 7932,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]…ミナト区は皆仲が良いのね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "千代"
+ },
+ {
+  "id": "event_018_001F90",
+  "offset": 8080,
+  "max": 47,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 8052,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え？　ええ、みんな家族みたい#nで凄く楽しいわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_018_002044",
+  "offset": 8260,
+  "max": 51,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 8232,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんな区が世界を統一するなら#nそれが最高なのかな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "千代"
+ },
+ {
+  "id": "event_018_0020C8",
+  "offset": 8392,
+  "max": 19,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 8364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん？　どうしたの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_018_002160",
+  "offset": 8544,
+  "max": 39,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 8516,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ううん、なんでもない…#nなんでもないの",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "千代"
+ },
+ {
+  "id": "event_018_0021D8",
+  "offset": 8664,
+  "max": 31,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 8636,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私、もう行かなきゃ…またね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "千代"
+ },
+ {
+  "id": "event_018_002248",
+  "offset": 8776,
+  "max": 23,
+  "members": [
+   18
+  ],
+  "base": 32,
+  "ptr": 8748,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え？　うん、またね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "id": "event_113_001470",
+  "offset": 5232,
+  "max": 83,
+  "members": [
+   113
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]おお、いい所に来ましたわね#n今からそちらに行こうかと#n思ってたところですわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_113_001514",
+  "offset": 5396,
+  "max": 79,
+  "members": [
+   113
+  ],
+  "base": 32,
+  "ptr": 5368,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]これ、ピヨに返しておいて#nくださいます？　#n面白かったって伝えて…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_113_0015B4",
+  "offset": 5556,
+  "max": 67,
+  "members": [
+   113
+  ],
+  "base": 32,
+  "ptr": 5528,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんですの？　#n立ってるものは孫でも使えと#nいうではありませんか！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_113_001700",
+  "offset": 5888,
+  "max": 15,
+  "members": [
+   113
+  ],
+  "base": 32,
+  "ptr": 5860,
+  "op": 12,
+  "box": "log",
+  "jp": "ルール好感度+6",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

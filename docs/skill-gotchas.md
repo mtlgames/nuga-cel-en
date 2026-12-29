@@ -2,6 +2,8 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `pipeline.md` (Extract, tbl.py): two decimal digits inside a native control like `#I[12]` look like a hex byte escape. The local `GameTable` quotes the opening bracket for the encoder while retaining the original command in JSON.
+
 - `pipeline.md` (Identity build, PS2): mkps2iso 1.1.1 preserved the UDF name but expanded the original ISO9660 alias `SOUNDM~1.IRX` to `SOUNDMOD_HD.IRX`. Restore the short record and both directory lengths for a byte match (see `docs/re/disc.md`).
 - `translation.md` / `SKILL.md` (Step 0): with context-mode installed, a Bash result or whole-file Read above ~4 KB comes back as a stub; read files in line ranges and split shell output into small calls.
 - `emulator-qa.md` (emu.py `--selfcheck`): on this PS2 disc Start at frame 900 meets a black screen; the built-in retry with start, circle and cross then passes.

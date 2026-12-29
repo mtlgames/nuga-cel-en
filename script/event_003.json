@@ -1,0 +1,291 @@
+[
+ {
+  "id": "event_003_001480",
+  "offset": 5248,
+  "max": 67,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さて、どうしたものかしら。#n戦闘準備出来てると#n思ってたんだけど…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_003_001548",
+  "offset": 5448,
+  "max": 51,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 5420,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まずは、コスチュームの確保を#n優先するべきですね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_003_0015CC",
+  "offset": 5580,
+  "max": 63,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 5552,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "その後人員が不足するよう#nでしたら募集をするのが#n宜しいかと",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_003_0016C4",
+  "offset": 5828,
+  "max": 35,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 5800,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "コスチュームってことは#n赤槍だね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_003_0017A0",
+  "offset": 6048,
+  "max": 43,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 6020,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうそう。#n赤槍さんなら何でも#n揃うからね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_003_001884",
+  "offset": 6276,
+  "max": 35,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 6248,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ピヨちゃん昨日も#n行ってたよね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_003_001960",
+  "offset": 6496,
+  "max": 27,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 6468,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "またお菓子買ったんでしょ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_003_0019CC",
+  "offset": 6604,
+  "max": 31,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 6576,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ちゃんとジュースも買ったよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_003_001A3C",
+  "offset": 6716,
+  "max": 27,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 6688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いや、ちゃんとっていうか…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_003_001B10",
+  "offset": 6928,
+  "max": 43,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 6900,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんなに毎日お菓子食べると#n太っちゃうよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_003_001BC0",
+  "offset": 7104,
+  "max": 59,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 7076,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうよ、服は着まわすんだから#n体型変えるんじゃないわよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_003_001CB4",
+  "offset": 7348,
+  "max": 79,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 7320,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "わかってるよ～…あ！　今日は#nピヨコ饅頭Ｚの発売日だ！　#nちょっと行ってくる～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_003_001DBC",
+  "offset": 7612,
+  "max": 35,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 7584,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,14]ちょっとピヨ！　#nんもう！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_003_001E64",
+  "offset": 7780,
+  "max": 67,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 7752,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]あんなに毎日走り回ってるん#nだし、大丈夫ですよきっと…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_003_001EF8",
+  "offset": 7928,
+  "max": 63,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 7900,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "行き過ぎるところがあったら#nまた私が言いますから…#nケホケホ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_003_001F88",
+  "offset": 8072,
+  "max": 75,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 8044,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "う～ん…解ったわ、でも、#nムラサキ、あなたは逆にもっと#n食べないと駄目よ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_003_002024",
+  "offset": 8228,
+  "max": 15,
+  "members": [
+   3
+  ],
+  "base": 32,
+  "ptr": 8200,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい…ふふふ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ }
+]

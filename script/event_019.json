@@ -1,0 +1,678 @@
+[
+ {
+  "id": "event_019_001458",
+  "offset": 5208,
+  "max": 11,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 5180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_019_0014B4",
+  "offset": 5300,
+  "max": 43,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さて皆さん、長期休暇は#nいかがでしたか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_019_001530",
+  "offset": 5424,
+  "max": 43,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 5396,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "リフレッシュした所で#n次の作戦を伝えます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_019_0015AC",
+  "offset": 5548,
+  "max": 39,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 5520,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "偵察隊の報告をセレナと#n検討した結果",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_019_001624",
+  "offset": 5668,
+  "max": 51,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 5640,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "チヨダ区：オレンジネイル軍を#n攻めることにしました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_019_0016A8",
+  "offset": 5800,
+  "max": 63,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 5772,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ぶっちゃけ、有力勢力は#nチヨダとシンジュクしか#n残ってなくて",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_019_001738",
+  "offset": 5944,
+  "max": 39,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 5916,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "消去法で決めたってのも#nあるんだけどね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_019_0017E4",
+  "offset": 6116,
+  "max": 51,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 6088,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "オレンジネイル…ですか？　#nあまり噂を聞きませんね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_019_0018D0",
+  "offset": 6352,
+  "max": 19,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 6324,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そこが問題なのです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_019_001934",
+  "offset": 6452,
+  "max": 23,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 6424,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "どういうことですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_019_00199C",
+  "offset": 6556,
+  "max": 31,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 6528,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あまりにも情報がなさすぎます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_019_001A74",
+  "offset": 6772,
+  "max": 19,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 6744,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…確かに不気味ね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_019_001B40",
+  "offset": 6976,
+  "max": 39,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 6948,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "用心した方が良い#nということですね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_019_001C54",
+  "offset": 7252,
+  "max": 63,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 7224,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "出撃は今から２時間後です。#n各自戦闘準備を怠らない#nように…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_019_001CF0",
+  "offset": 7408,
+  "max": 7,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 7380,
+  "op": 209,
+  "box": "speaker",
+  "jp": "一同",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_019_001D48",
+  "offset": 7496,
+  "max": 7,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 7468,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "一同"
+ },
+ {
+  "id": "event_019_001FC4",
+  "offset": 8132,
+  "max": 27,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 8104,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "千代さんからのメールだ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_019_002070",
+  "offset": 8304,
+  "max": 7,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 8276,
+  "op": 209,
+  "box": "speaker",
+  "jp": "千代",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_019_0020C8",
+  "offset": 8392,
+  "max": 79,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 8364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ムラサキさん、こんにちは。#nあなたにお話したいことが#nあってメールを出しました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "千代"
+ },
+ {
+  "id": "event_019_0021D0",
+  "offset": 8656,
+  "max": 63,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 8628,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（#Kn[2,2]なんだろう？　また何か#n楽しいことがあったのかな？）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_019_002260",
+  "offset": 8800,
+  "max": 15,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 8772,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_019_00232C",
+  "offset": 9004,
+  "max": 15,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 8976,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,0]！！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_019_0023C0",
+  "offset": 9152,
+  "max": 27,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 9124,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]まさか…そんな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_019_00266C",
+  "offset": 9836,
+  "max": 39,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 9808,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ラミュウ様！　#nラミュウ・ベリアス様！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_019_002718",
+  "offset": 10008,
+  "max": 11,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 9980,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんだい？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_019_002774",
+  "offset": 10100,
+  "max": 35,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 10072,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスターの調整が#n完了いたしました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_019_0027E8",
+  "offset": 10216,
+  "max": 19,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 10188,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうか、ご苦労…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_019_002A88",
+  "offset": 10888,
+  "max": 27,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 10860,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター…お体の調子は？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_019_002B00",
+  "offset": 11008,
+  "max": 11,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 10980,
+  "op": 209,
+  "box": "speaker",
+  "jp": "マスター",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_019_002B5C",
+  "offset": 11100,
+  "max": 7,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 11072,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "良好…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マスター"
+ },
+ {
+  "id": "event_019_002BB4",
+  "offset": 11188,
+  "max": 75,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 11160,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ご報告があります。#nレッドランス軍がわが軍の領土#nに侵入してくるようです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_019_002C50",
+  "offset": 11344,
+  "max": 51,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 11316,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうか…。#nならば、我が軍の力を見せて#nやろう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マスター"
+ },
+ {
+  "id": "event_019_002CD4",
+  "offset": 11476,
+  "max": 7,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 11448,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_019_002D60",
+  "offset": 11616,
+  "max": 47,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 11588,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ククク…バケモノめ…#nその力…利用してやる…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_019_003038",
+  "offset": 12344,
+  "max": 51,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 12316,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（随分と上手く潜り込んだもの#nだな、ラミュウ…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_019_0030BC",
+  "offset": 12476,
+  "max": 43,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 12448,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（オレンジネイルは魔科学を#n研究していた）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_019_003138",
+  "offset": 12600,
+  "max": 67,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 12572,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（これにラミュウが加わり、#nこの戦いで真の姿を現すこと#nだろう…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_019_0031CC",
+  "offset": 12748,
+  "max": 39,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 12720,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（果たして偶然が生んだ産物#nなのか…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_019_003244",
+  "offset": 12868,
+  "max": 47,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 12840,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（それとも未知なる#nエボリューションなのか…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_019_0032C4",
+  "offset": 12996,
+  "max": 23,
+  "members": [
+   19
+  ],
+  "base": 32,
+  "ptr": 12968,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "彼女に連絡しておくか",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ }
+]

@@ -1,0 +1,1571 @@
+[
+ {
+  "id": "event_037_0012E8",
+  "offset": 4840,
+  "max": 23,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 4812,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター危ないっ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_001654",
+  "offset": 5716,
+  "max": 39,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 5688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あらら…ウェル、#n派手にやったわねぇ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_037_0016CC",
+  "offset": 5836,
+  "max": 55,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 5808,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これでレッドランス軍も全滅…#nか。あっけないものね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_037_001794",
+  "offset": 6036,
+  "max": 7,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 6008,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ザンビ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_0017EC",
+  "offset": 6124,
+  "max": 15,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 6096,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "パレットよ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ザンビ"
+ },
+ {
+  "id": "event_037_001880",
+  "offset": 6272,
+  "max": 19,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 6244,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ザ、ザンビ様！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_037_001918",
+  "offset": 6424,
+  "max": 75,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 6396,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "人間の最大勢力も滅んだ…。#nこれからは魔族のカオス#nカルチャーの新時代だ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ザンビ"
+ },
+ {
+  "id": "event_037_0019B4",
+  "offset": 6580,
+  "max": 59,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 6552,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "全軍に告げよ！　これから#n人間界を、我が力で#n屈服させる！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ザンビ"
+ },
+ {
+  "id": "event_037_001A40",
+  "offset": 6720,
+  "max": 27,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 6692,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "攻めて攻めて攻めまくれ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ザンビ"
+ },
+ {
+  "id": "event_037_001AB8",
+  "offset": 6840,
+  "max": 7,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 6812,
+  "op": 209,
+  "box": "speaker",
+  "jp": "一同",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_001B10",
+  "offset": 6928,
+  "max": 43,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 6900,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "おお！！　#nザンビ！　ザンビ！　ザンビ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "一同"
+ },
+ {
+  "id": "event_037_001DE4",
+  "offset": 7652,
+  "max": 7,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 7624,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_037_001E70",
+  "offset": 7792,
+  "max": 19,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 7764,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "目が覚めたようね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_037_001F08",
+  "offset": 7944,
+  "max": 51,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 7916,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ルゥ…ちゃん…、っ！！　#nこ、ここは！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_037_001F8C",
+  "offset": 8076,
+  "max": 51,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 8048,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ここはシブヤ区の本拠地だった#nところよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_037_002078",
+  "offset": 8312,
+  "max": 39,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 8284,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うう…#nどうやら私達はあの尋問の後…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_037_002158",
+  "offset": 8536,
+  "max": 3,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 8508,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_037_002214",
+  "offset": 8724,
+  "max": 19,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 8696,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ほえ？　ココは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_037_0022E0",
+  "offset": 8928,
+  "max": 55,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 8900,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ウェルの自爆でレッドランス軍#n本拠地は崩壊しましたわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_037_0023D0",
+  "offset": 9168,
+  "max": 27,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 9140,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…マスターと…レイアは？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_037_002470",
+  "offset": 9328,
+  "max": 59,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 9300,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それがどこにも…#n私達とは別の場所に飛ばされた#nようですわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_037_002530",
+  "offset": 9520,
+  "max": 11,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 9492,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんな…！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_037_0025F4",
+  "offset": 9716,
+  "max": 31,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 9688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]クレットもいない…！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_037_002664",
+  "offset": 9828,
+  "max": 75,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 9800,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]クレットは最近本拠地で姿を#n見なかったから無事だと思う#nけど…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_037_002768",
+  "offset": 10088,
+  "max": 27,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 10060,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "落ち着いてください皆さん",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "千代"
+ },
+ {
+  "id": "event_037_00283C",
+  "offset": 10300,
+  "max": 19,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 10272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]千代さん！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_037_0028A0",
+  "offset": 10400,
+  "max": 79,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 10372,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]レッドランスの兵士さんたちが#nマスター達の消息を必死に#n探しています",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "千代"
+ },
+ {
+  "id": "event_037_0029DC",
+  "offset": 10716,
+  "max": 39,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 10688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "だから今はお前達の身体の#n治療が先だ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_037_002A88",
+  "offset": 10888,
+  "max": 15,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 10860,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "リールさん…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_037_002AE8",
+  "offset": 10984,
+  "max": 47,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 10956,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "治療に専念するんだ。#nザンビ軍との決戦の為に",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_037_002B68",
+  "offset": 11112,
+  "max": 3,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 11084,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_037_002BBC",
+  "offset": 11196,
+  "max": 47,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 11168,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター、レイア、クレット…#n無事でいてね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_037_002E94",
+  "offset": 11924,
+  "max": 7,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 11896,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_002F20",
+  "offset": 12064,
+  "max": 59,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 12036,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "！？　マスター！　大丈夫！？　#n目を開けて！　マスター！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_002FE0",
+  "offset": 12256,
+  "max": 15,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 12204,
+  "op": 211,
+  "box": "choice",
+  "jp": "寝たふりをする",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_003040",
+  "offset": 12352,
+  "max": 7,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 12300,
+  "op": 211,
+  "box": "choice",
+  "jp": "起きる",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_003134",
+  "offset": 12596,
+  "max": 71,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 12568,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え、ええっ…！？　#nちょっとねぇ！　マスター！　#n起きて！　起きてよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_00325C",
+  "offset": 12892,
+  "max": 47,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 12864,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああ、良かった…#nマスターが無事で…私…っ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_003310",
+  "offset": 13072,
+  "max": 71,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 13044,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,10]は、早くマスターが起きない#nから大声出して疲れちゃった#nわよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_0033A8",
+  "offset": 13224,
+  "max": 47,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 13196,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]何ですぐに起きないの！　#nもうっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_003428",
+  "offset": 13352,
+  "max": 43,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 13324,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "……それで…#nどこか痛かったりとか…する？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_0034D8",
+  "offset": 13528,
+  "max": 7,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 13476,
+  "op": 211,
+  "box": "choice",
+  "jp": "ある",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_003530",
+  "offset": 13616,
+  "max": 7,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 13564,
+  "op": 211,
+  "box": "choice",
+  "jp": "大丈夫",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_003624",
+  "offset": 13860,
+  "max": 83,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 13832,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,0]ホントに！？　#nあ、大丈夫！　大丈夫よ？　#nセレナさんに色々教わったから",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_0036FC",
+  "offset": 14076,
+  "max": 47,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 14048,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]ああ…ええとケガしたところを#n見せて",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_00377C",
+  "offset": 14204,
+  "max": 3,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 14176,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_0037D0",
+  "offset": 14288,
+  "max": 75,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 14260,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ…じ、じっとしてなさいよ。#nここを…こうして…こうで…#nよし出来たわよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_00386C",
+  "offset": 14444,
+  "max": 47,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 14416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これでとりあえずは動ける#nようになったわね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_00397C",
+  "offset": 14716,
+  "max": 59,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 14688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そ、そう！　#nまあ、ミナトの連中はみんな#n頑丈だものね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_003A08",
+  "offset": 14856,
+  "max": 51,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 14828,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "自爆に巻き込まれたぐらい#n何だってのよ！　#nはは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_003A8C",
+  "offset": 14988,
+  "max": 11,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 14960,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "よかった…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_003B1C",
+  "offset": 15132,
+  "max": 47,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 15104,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私達、ウェルの自爆で、#n吹っ飛ばされたみたいね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_003B9C",
+  "offset": 15260,
+  "max": 79,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 15232,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ここってどこかしら…？　#n他のみんなは見当たらないし#nバラバラになったのかな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_003C3C",
+  "offset": 15420,
+  "max": 75,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 15392,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "心配だけど…みんなきっと#nケロッとしてるわよね？　#nうん、きっとそうよ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_003CD8",
+  "offset": 15576,
+  "max": 3,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 15548,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_003D48",
+  "offset": 15688,
+  "max": 75,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 15660,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "よし！　ここで待ってても#n助けがくるか解らないわ！　#n人里を探しましょ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004008",
+  "offset": 16392,
+  "max": 51,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 16364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ねぇ、マスター…いつも大勢の#n兵士に守られてるから",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_00408C",
+  "offset": 16524,
+  "max": 35,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 16496,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "この状況にビビってたり#nしない？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004134",
+  "offset": 16692,
+  "max": 11,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 16640,
+  "op": 211,
+  "box": "choice",
+  "jp": "ビビってる",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_004190",
+  "offset": 16784,
+  "max": 7,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 16732,
+  "op": 211,
+  "box": "choice",
+  "jp": "大丈夫",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_004284",
+  "offset": 17028,
+  "max": 67,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 17000,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ははっ！　大丈夫よ！　#nミナトのエースの私が#nついてるんだから！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004318",
+  "offset": 17176,
+  "max": 23,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 17148,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ザンビ軍の一人や二人…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_0043B4",
+  "offset": 17332,
+  "max": 3,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 17304,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004498",
+  "offset": 17560,
+  "max": 71,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 17532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "本当にぃ～？　#n強がってるんじゃないの？　#n実はガクガクブルブルとか！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004530",
+  "offset": 17712,
+  "max": 63,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 17684,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "もし、そうでも私には話て#nくれても大丈夫よ？　#n別に…ほら…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_0045C0",
+  "offset": 17856,
+  "max": 31,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 17828,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "馬鹿にしたりとか、しないし…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004664",
+  "offset": 18020,
+  "max": 3,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 17992,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_0046B8",
+  "offset": 18104,
+  "max": 15,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 18076,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ねぇ、手を…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_00474C",
+  "offset": 18252,
+  "max": 23,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 18224,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "な、なんでも無いっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004804",
+  "offset": 18436,
+  "max": 71,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 18408,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ねぇ…ちょっと話していい？　#n駄目って言っても勝手に#n話すけどね…ふふ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_00489C",
+  "offset": 18588,
+  "max": 39,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 18560,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私、元々ミナトの人間じゃない#nでしょ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004914",
+  "offset": 18708,
+  "max": 55,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 18680,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "レッドランスに入った時、#n実は結構気にしてたんだぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_00499C",
+  "offset": 18844,
+  "max": 63,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 18816,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "リールの事もあったしちょっと#n弱ってた時期だったのも#nあってね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004A2C",
+  "offset": 18988,
+  "max": 67,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 18960,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "やっていけるのかな？　#nとか、また逃げちゃうんじゃ#nないかって…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004AF4",
+  "offset": 19188,
+  "max": 19,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 19160,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ウジウジしてたっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004B58",
+  "offset": 19288,
+  "max": 39,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 19260,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "でもね、#n全然心配する必要なかったの",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004BD0",
+  "offset": 19408,
+  "max": 71,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 19380,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マヤは良い子だし、#nピヨはバカだし、セレナさんは#nしっかりしてるし…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004C68",
+  "offset": 19560,
+  "max": 47,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 19532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ムラサキはね？　ああ見えて#n凄く人を見てるの",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004CE8",
+  "offset": 19688,
+  "max": 83,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 19660,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私が落ち込んでたりすると#n『どうしたんですか？』って、#nすぐに近くに来てくれて…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004D8C",
+  "offset": 19852,
+  "max": 67,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 19824,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "で、あの子の方が具合悪く#nなって私が看病する事に#nなったりしてね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004E20",
+  "offset": 20000,
+  "max": 7,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 19972,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "へへ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004E78",
+  "offset": 20088,
+  "max": 39,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 20060,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "みんな、大丈夫かな…#n大丈夫だよね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_004F24",
+  "offset": 20260,
+  "max": 7,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 20208,
+  "op": 211,
+  "box": "choice",
+  "jp": "大丈夫",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_004F7C",
+  "offset": 20348,
+  "max": 11,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 20296,
+  "op": 211,
+  "box": "choice",
+  "jp": "わからない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_005040",
+  "offset": 20544,
+  "max": 55,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 20516,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そ、そうよね！　ピヨとか#n絶対にうわービックリした！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_0050C8",
+  "offset": 20680,
+  "max": 35,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 20652,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "で、済ませてるわよ！　#nふふふっ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_005200",
+  "offset": 20992,
+  "max": 51,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 20964,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,14]な、なんでそんな事言うのよ！　#nもうっ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_005284",
+  "offset": 21124,
+  "max": 63,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 21096,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]（絶対そんな事無いから！　#nさ、早く合流しましょ！）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_005370",
+  "offset": 21360,
+  "max": 11,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 21332,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_0053CC",
+  "offset": 21452,
+  "max": 19,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 21424,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]マスター！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_037_005464",
+  "offset": 21604,
+  "max": 51,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 21576,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]クレット！　無事だったの！　#n良かった…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_037_0054F4",
+  "offset": 21748,
+  "max": 11,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 21720,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_037_005550",
+  "offset": 21840,
+  "max": 27,
+  "members": [
+   37
+  ],
+  "base": 32,
+  "ptr": 21812,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター、よかった無事で…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ }
+]

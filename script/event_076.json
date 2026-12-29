@@ -1,0 +1,711 @@
+[
+ {
+  "id": "event_076_001480",
+  "offset": 5248,
+  "max": 59,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "えーと…これとこれ…#nあ、そうそうバターも#n切れてたのよね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_001518",
+  "offset": 5400,
+  "max": 7,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 5372,
+  "op": 209,
+  "box": "speaker",
+  "jp": "店員",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_076_001570",
+  "offset": 5488,
+  "max": 47,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 5460,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、レイアさん、いつも#nありがとうございます～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_076_0015F0",
+  "offset": 5616,
+  "max": 83,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 5588,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今、日頃のご愛顧にお応えして#n１０Ｇお買い上げのお客様を#n対象に福引券を配ってます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_076_001694",
+  "offset": 5780,
+  "max": 23,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 5752,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "へぇ、そうだったの…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_0016FC",
+  "offset": 5884,
+  "max": 55,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 5856,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええ、すでにピヨさん達にも#n沢山福引して頂いています～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_076_001784",
+  "offset": 6020,
+  "max": 47,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 5992,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ご愛顧に応えてとか#nいっちゃって…良い商売ね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_001804",
+  "offset": 6148,
+  "max": 35,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 6120,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふふふふふ、#nこちらも商売ですから",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_076_001878",
+  "offset": 6264,
+  "max": 63,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 6236,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まあ、普通に今買う分でも#n福引できるけどねっと…#nこれで全部よ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_001908",
+  "offset": 6408,
+  "max": 23,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 6380,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ちっ、意外と手強い…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_076_001970",
+  "offset": 6512,
+  "max": 15,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 6484,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん？　なによ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_0019D0",
+  "offset": 6608,
+  "max": 63,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 6580,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いえ、なんでもありません…#nではこの箱の中からクジを#nどうぞ～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_076_001A94",
+  "offset": 6804,
+  "max": 35,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 6776,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい、よっと…ん？　#n金色のクジ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_001B08",
+  "offset": 6920,
+  "max": 7,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 6892,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "お…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_076_001B60",
+  "offset": 7008,
+  "max": 7,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 6980,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "お？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_001BD4",
+  "offset": 7124,
+  "max": 11,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 7096,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "大当たり～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_076_001C64",
+  "offset": 7268,
+  "max": 11,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 7240,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええッ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_001EFC",
+  "offset": 7932,
+  "max": 59,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 7904,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ミナトドリームランドの#nペアチケットか…#nど、どうしよう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_001FBC",
+  "offset": 8124,
+  "max": 51,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 8096,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ペア…わ、私とマスター？　#nな、な～んて…はは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_002040",
+  "offset": 8256,
+  "max": 59,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 8228,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（綺麗なイルミネーションだね#nでも…君の方が綺麗だよ…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_0020CC",
+  "offset": 8396,
+  "max": 31,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 8368,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ってな～に考えてんのよ、私！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_002170",
+  "offset": 8560,
+  "max": 23,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 8532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あー…うー…よ、よし！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_0023B8",
+  "offset": 9144,
+  "max": 7,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 9116,
+  "op": 209,
+  "box": "speaker",
+  "jp": "レイア",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_076_00242C",
+  "offset": 9260,
+  "max": 19,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 9232,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター入りますね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_0024E0",
+  "offset": 9440,
+  "max": 47,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 9412,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,11]あ、あの…マスター…#nええっと、その…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_002560",
+  "offset": 9568,
+  "max": 35,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 9540,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]今週の日曜日って暇…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_002608",
+  "offset": 9736,
+  "max": 11,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 9684,
+  "op": 211,
+  "box": "choice",
+  "jp": "すごく暇",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_076_002664",
+  "offset": 9828,
+  "max": 11,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 9776,
+  "op": 211,
+  "box": "choice",
+  "jp": "暇じゃ無い",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_076_00275C",
+  "offset": 10076,
+  "max": 35,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 10048,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ほ、ほんと！？　#n……………んんっ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_002860",
+  "offset": 10336,
+  "max": 71,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 10308,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そ、そう、だったらいいの！　#n大した用があった訳じゃ#n無いし！　はは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_0028F8",
+  "offset": 10488,
+  "max": 15,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 10460,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "じゃあ、また…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_0029DC",
+  "offset": 10716,
+  "max": 83,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 10688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,11]じ、実はさっき赤槍で#n福引したんだけど…遊園地の#nチケットが当たっちゃって",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_002A80",
+  "offset": 10880,
+  "max": 103,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 10852,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]#Kn[2,11]別に欲しく無かったんだけど#nほら…勿体無いじゃない！？　#nだから、その…えっと…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_002B38",
+  "offset": 11064,
+  "max": 35,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 11036,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]マスターが良かったら…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_002C48",
+  "offset": 11336,
+  "max": 83,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 11308,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]マスター、あそ、ぼ…？　#nおお！？　それは！　#nミナドリのチケットーー！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_076_002D20",
+  "offset": 11552,
+  "max": 27,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 11524,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,0]ッ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_002D8C",
+  "offset": 11660,
+  "max": 95,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 11632,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,2]レイアちゃん当てたの！？　#nすごーい！　ピヨ何回やっても#n出なかったんだよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_076_002E70",
+  "offset": 11888,
+  "max": 107,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 11860,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,11]う、う…あ、あげるわよ！　#n別に要らなかったから、どう#nしようかと思ってたとこだし！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_002F60",
+  "offset": 12128,
+  "max": 35,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 12100,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,0]え？　いいの！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_076_002FD4",
+  "offset": 12244,
+  "max": 31,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 12216,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]え、ええ、じゃあね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_00329C",
+  "offset": 12956,
+  "max": 39,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 12928,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（もう！！　#nなにやってるのよ私！！）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_076_00334C",
+  "offset": 13132,
+  "max": 15,
+  "members": [
+   76
+  ],
+  "base": 32,
+  "ptr": 13104,
+  "op": 12,
+  "box": "log",
+  "jp": "レイア好感度+3",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

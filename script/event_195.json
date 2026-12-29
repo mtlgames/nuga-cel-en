@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_195_001470",
+  "offset": 5232,
+  "max": 35,
+  "members": [
+   195
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい時間切れー！#n爆破しちゃって～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_195_0014F0",
+  "offset": 5360,
+  "max": 7,
+  "members": [
+   195
+  ],
+  "base": 32,
+  "ptr": 5332,
+  "op": 209,
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_195_001548",
+  "offset": 5448,
+  "max": 7,
+  "members": [
+   195
+  ],
+  "base": 32,
+  "ptr": 5420,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "？？？"
+ }
+]

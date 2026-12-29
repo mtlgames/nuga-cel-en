@@ -1,0 +1,342 @@
+[
+ {
+  "id": "event_021_001480",
+  "offset": 5248,
+  "max": 63,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ウェルディー様、以上が#nレッドランス軍に関する報告で#nあります",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_021_001544",
+  "offset": 5444,
+  "max": 35,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 5416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そう…。#nさがってよろしいですわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_021_0015B8",
+  "offset": 5560,
+  "max": 7,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 5532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はっ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_021_001678",
+  "offset": 5752,
+  "max": 63,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 5724,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "チヨダが落ちた今、#n明日にでもレッドランスが#n攻めてくるかもね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_021_001708",
+  "offset": 5896,
+  "max": 39,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 5868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "パレットさん、#n心配してくださるの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_021_001780",
+  "offset": 6016,
+  "max": 39,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 5988,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "別にアタシは心配なんてして#nないわよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_021_0017F8",
+  "offset": 6136,
+  "max": 71,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 6108,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "このまま何もしないとあなたの#nエリアも時間の問題かなぁ～#nと思ってね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_021_001890",
+  "offset": 6288,
+  "max": 35,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 6260,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうですわね、それは困り#nましたわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_021_001904",
+  "offset": 6404,
+  "max": 27,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 6376,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そこで相談なんだけどさ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_021_0019A4",
+  "offset": 6564,
+  "max": 15,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 6536,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんでしょう？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_021_001A04",
+  "offset": 6660,
+  "max": 35,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 6632,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "耳かして！　#n実はもにょもにょ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_021_001AAC",
+  "offset": 6828,
+  "max": 15,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 6800,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]な！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_021_001B0C",
+  "offset": 6924,
+  "max": 51,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 6896,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]もにょもにょとしか言ってない#nですわ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_021_001BC4",
+  "offset": 7108,
+  "max": 39,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 7080,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,14]キィー！　空気読めよコイツ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_021_001C3C",
+  "offset": 7228,
+  "max": 31,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 7200,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[1,14]だから！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_021_001CE0",
+  "offset": 7392,
+  "max": 55,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 7364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]なるほど…ふむふむ…#nそれはいい考えですわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_021_001D68",
+  "offset": 7528,
+  "max": 71,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 7500,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ところで、常々思っていたの#nですが、どうしてこんな#n回りくどいことを？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_021_001E34",
+  "offset": 7732,
+  "max": 47,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 7704,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "すぐに決着をつけたら#nつまらない…それだけよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_021_001EB4",
+  "offset": 7860,
+  "max": 27,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 7832,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そういうものなのかしらねぇ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_021_001F20",
+  "offset": 7968,
+  "max": 15,
+  "members": [
+   21
+  ],
+  "base": 32,
+  "ptr": 7940,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そういうものよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ }
+]

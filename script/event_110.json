@@ -1,0 +1,69 @@
+[
+ {
+  "id": "event_110_001470",
+  "offset": 5232,
+  "max": 75,
+  "members": [
+   110
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]マスター、様子を見に来て#n頂けたんですね。#nありがとうございます…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_110_001540",
+  "offset": 5440,
+  "max": 71,
+  "members": [
+   110
+  ],
+  "base": 32,
+  "ptr": 5412,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]大丈夫です、全然調子が良くて#nその…コホコホ！　#nあ、その…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_110_00160C",
+  "offset": 5644,
+  "max": 19,
+  "members": [
+   110
+  ],
+  "base": 32,
+  "ptr": 5616,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ほ、本当ですよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_110_001728",
+  "offset": 5928,
+  "max": 19,
+  "members": [
+   110
+  ],
+  "base": 32,
+  "ptr": 5900,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

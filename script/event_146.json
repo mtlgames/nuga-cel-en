@@ -1,0 +1,40 @@
+[
+ {
+  "id": "event_146_001604",
+  "offset": 5636,
+  "max": 47,
+  "members": [
+   146,
+   147,
+   148
+  ],
+  "base": 32,
+  "ptr": 5608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]きゃっ！？　#nな、なに？！#Kn[0,9999]",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_146_00170C",
+  "offset": 5900,
+  "max": 43,
+  "members": [
+   146,
+   147,
+   148
+  ],
+  "base": 32,
+  "ptr": 5872,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "トラップにより服耐久度が#n減少しました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ }
+]

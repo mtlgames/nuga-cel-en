@@ -1,0 +1,36 @@
+[
+ {
+  "id": "event_027_001544",
+  "offset": 5444,
+  "max": 35,
+  "members": [
+   27
+  ],
+  "base": 32,
+  "ptr": 5416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]も、もうダメ！　崩れる！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_027_0015EC",
+  "offset": 5612,
+  "max": 51,
+  "members": [
+   27
+  ],
+  "base": 32,
+  "ptr": 5584,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ああぁぁぁ！！！　#nミナトタワーがっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ }
+]

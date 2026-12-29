@@ -1,0 +1,418 @@
+[
+ {
+  "id": "event_065_001458",
+  "offset": 5208,
+  "max": 11,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 5180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_065_0014B4",
+  "offset": 5300,
+  "max": 47,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]にゃ！？　#nど、どういうことですか！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_065_001568",
+  "offset": 5480,
+  "max": 79,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 5452,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]どういうこともないです！　#nこれがマスターの出した答え#nですから！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_065_001614",
+  "offset": 5652,
+  "max": 11,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 5624,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_065_001670",
+  "offset": 5744,
+  "max": 63,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 5716,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "むぐぐぐ！　#nこうなったら！　私が目を#n覚まさせてあげます！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_065_001FF4",
+  "offset": 8180,
+  "max": 11,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 8152,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_065_002050",
+  "offset": 8272,
+  "max": 15,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 8244,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "きゃああああ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_065_002118",
+  "offset": 8472,
+  "max": 23,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 8444,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これで…ザンビ軍は…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_065_0021E8",
+  "offset": 8680,
+  "max": 31,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 8652,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]こ、こいつはやべー！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_065_00228C",
+  "offset": 8844,
+  "max": 39,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 8816,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]む！？　#nぺたんこ星人発見！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_065_002338",
+  "offset": 9016,
+  "max": 35,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 8988,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]ひゃああ！？　見つかった！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_065_0023AC",
+  "offset": 9132,
+  "max": 39,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 9104,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]相手になるわよぺたんこ星人！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_065_002474",
+  "offset": 9332,
+  "max": 23,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 9304,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "か、かんべんして～！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_065_00257C",
+  "offset": 9596,
+  "max": 59,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 9568,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "後は、組織力を失った#nザンビ軍の残党を倒すだけ#nですね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_065_002670",
+  "offset": 9840,
+  "max": 27,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 9812,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "もうすぐ…本当の平和が…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_065_002744",
+  "offset": 10052,
+  "max": 47,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 10024,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さあ、マスター！　#nミナト区に帰りましょう！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_065_00282C",
+  "offset": 10284,
+  "max": 55,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 10256,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうです！　#nまずは壊れたミナトタワーを#n直さないと！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_065_00291C",
+  "offset": 10524,
+  "max": 63,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 10496,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "本拠地だし、間違ってないん#nだけど…凄く私情が入ってる#nような",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_065_002A14",
+  "offset": 10772,
+  "max": 19,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 10744,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さあ、レッツゴー！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_065_002B24",
+  "offset": 11044,
+  "max": 7,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 11016,
+  "op": 12,
+  "box": "log",
+  "jp": "ﾏﾔｴﾝﾄﾞ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_065_002D4C",
+  "offset": 11596,
+  "max": 7,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 11568,
+  "op": 12,
+  "box": "log",
+  "jp": "ﾚｲｱｴﾝﾄﾞ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_065_002F74",
+  "offset": 12148,
+  "max": 7,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 12120,
+  "op": 12,
+  "box": "log",
+  "jp": "ﾋﾟﾖｴﾝﾄﾞ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_065_00319C",
+  "offset": 12700,
+  "max": 7,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 12672,
+  "op": 12,
+  "box": "log",
+  "jp": "ｾﾚﾅｴﾝﾄﾞ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_065_0033C4",
+  "offset": 13252,
+  "max": 11,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 13224,
+  "op": 12,
+  "box": "log",
+  "jp": "ﾑﾗｻｷｴﾝﾄﾞ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_065_0035F0",
+  "offset": 13808,
+  "max": 7,
+  "members": [
+   65
+  ],
+  "base": 32,
+  "ptr": 13780,
+  "op": 12,
+  "box": "log",
+  "jp": "ﾙｰﾙｴﾝﾄﾞ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "event_208_0014F8",
+  "offset": 5368,
+  "max": 23,
+  "members": [
+   208
+  ],
+  "base": 32,
+  "ptr": 5340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "おお？！　この槍は？！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_208_001594",
+  "offset": 5524,
+  "max": 63,
+  "members": [
+   208
+  ],
+  "base": 32,
+  "ptr": 5496,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "怒りんぼのレイアちゃんにぴったり！#n持って行ってあ～げよっと♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_208_001650",
+  "offset": 5712,
+  "max": 55,
+  "members": [
+   208
+  ],
+  "base": 32,
+  "ptr": 5684,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]火炎槍#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_208_0019D0",
+  "offset": 6608,
+  "max": 39,
+  "members": [
+   208
+  ],
+  "base": 32,
+  "ptr": 6580,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "えーっと…確かここら辺に…#nあった！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_208_001A48",
+  "offset": 6728,
+  "max": 27,
+  "members": [
+   208
+  ],
+  "base": 32,
+  "ptr": 6700,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…うん、まだ使えそうね。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_208_001AE0",
+  "offset": 6880,
+  "max": 55,
+  "members": [
+   208
+  ],
+  "base": 32,
+  "ptr": 6852,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]火炎槍#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,831 @@
+[
+ {
+  "id": "event_086_001480",
+  "offset": 5248,
+  "max": 31,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "セレナさん、最近元気ないね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_086_001524",
+  "offset": 5412,
+  "max": 75,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 5384,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "しばらくは仕方ないかもね。#n姉同然と思ってた人とあんな#n形で別れたんじゃ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_086_001628",
+  "offset": 5672,
+  "max": 75,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 5644,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………トシマはマスターが#n居なくなってしまったので#n対応が大変だそうです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_086_0016C4",
+  "offset": 5828,
+  "max": 15,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 5800,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "心配ですね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_086_001960",
+  "offset": 6496,
+  "max": 71,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 6468,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…はい、代理区長の方に#nその件はお任せします、ええ。#nはい、それでは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_001A48",
+  "offset": 6728,
+  "max": 7,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 6700,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_001B24",
+  "offset": 6948,
+  "max": 47,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 6920,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]お疲れ様～。#nこれ食べて元気だして！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_086_001BD8",
+  "offset": 7128,
+  "max": 47,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 7100,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]あら、ピヨコ饅頭？　#nありがとう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_001C58",
+  "offset": 7256,
+  "max": 35,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 7228,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん？　#nセレナちゃんなんか顔色が…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_086_001D50",
+  "offset": 7504,
+  "max": 35,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 7476,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うわわッ！？　#nセレナちゃん！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_086_001FE8",
+  "offset": 8168,
+  "max": 23,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 8140,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…ん…私、どうして？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_002084",
+  "offset": 8324,
+  "max": 59,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 8296,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ピヨちゃんと話してて#n倒れたんです。#n覚えていませんか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_086_002144",
+  "offset": 8516,
+  "max": 43,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 8488,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああ、そうでしたか…#n急に気が遠くなって…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_0021C0",
+  "offset": 8640,
+  "max": 79,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 8612,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "最近働きすぎでしたから…#n暫く休んでいて下さい。#nその間は私がなんとかします",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_086_002260",
+  "offset": 8800,
+  "max": 19,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 8772,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そういう訳には…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_0022F8",
+  "offset": 8952,
+  "max": 67,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 8924,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いいから休んでてください！　#nじゃあマスター、後をお願い#nしますね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_086_002460",
+  "offset": 9312,
+  "max": 55,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 9284,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ご迷惑をお掛けして本当に#n申し訳ありません、マスター",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_0024E8",
+  "offset": 9448,
+  "max": 7,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 9420,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_002540",
+  "offset": 9536,
+  "max": 67,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 9508,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こうしていると昔を思い出し#nます…トシマでお姉さまに#nよく看病を…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_0025D4",
+  "offset": 9684,
+  "max": 7,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 9656,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_00262C",
+  "offset": 9772,
+  "max": 51,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 9744,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター…私はミナトに来た#nことを後悔していません",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_0026B0",
+  "offset": 9904,
+  "max": 71,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 9876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ここで過ごす時間が長くなれば#nなるほど、ここに来て良かった#nと感じます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_002748",
+  "offset": 10056,
+  "max": 71,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 10028,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "でも…時々これしかやり方が#n無かったんだろうか、と考えて#nしまうんです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_0027E0",
+  "offset": 10208,
+  "max": 63,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 10180,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、駄目ですね…体が弱ると#nどうしても弱気になってしまい#nます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_002870",
+  "offset": 10352,
+  "max": 71,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 10324,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "少し休めばよくなると思います#nので、マスターもお仕事に#n戻って下さい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_00293C",
+  "offset": 10556,
+  "max": 11,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 10504,
+  "op": 211,
+  "box": "choice",
+  "jp": "仕事に戻る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_086_002998",
+  "offset": 10648,
+  "max": 15,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 10596,
+  "op": 211,
+  "box": "choice",
+  "jp": "もう少しいる",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_086_002A94",
+  "offset": 10900,
+  "max": 55,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 10872,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "お時間を裂いて頂きありがとう#nございましたマスター…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_002C18",
+  "offset": 11288,
+  "max": 79,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 11260,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "でも、マスター、それでは…#nふふ…そういえば言い出したら#n聞かない方でしたね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_002CEC",
+  "offset": 11500,
+  "max": 83,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 11472,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "では…少し甘えさせて下さい…#n寝ている間、手を握っていて#nもらってもいいですか…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_086_002DC8",
+  "offset": 11720,
+  "max": 15,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 11692,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナ好感度+2",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_086_003050",
+  "offset": 12368,
+  "max": 15,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 12340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "もぐもぐもぐ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_086_003118",
+  "offset": 12568,
+  "max": 55,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 12540,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふう、セレナさんの仕事代わり#nにやってみると大変ねぇ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_086_0031D4",
+  "offset": 12756,
+  "max": 15,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 12728,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうですね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_086_00329C",
+  "offset": 12956,
+  "max": 31,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 12928,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]もぐもぐもぐもぐもぐ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_086_003340",
+  "offset": 13120,
+  "max": 59,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 13092,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ちょっとピヨさっきから何#nモグモグやってんの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_086_0033CC",
+  "offset": 13260,
+  "max": 71,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 13232,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]んん？　#nピヨコ饅頭の新味～さっき#nセレナちゃんにもあげたんだ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_086_003464",
+  "offset": 13412,
+  "max": 51,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 13384,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ふ～ん…#n私も一ついい？　#n疲れちゃった",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_086_003550",
+  "offset": 13648,
+  "max": 19,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 13620,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私も欲しいです…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_086_0035B4",
+  "offset": 13748,
+  "max": 35,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 13720,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いいよー疲れたならこの味#nだよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_086_003690",
+  "offset": 13968,
+  "max": 31,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 13940,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うん、ありがと…うぐふぅッ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_086_003784",
+  "offset": 14212,
+  "max": 19,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 14184,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]レイア！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_086_00381C",
+  "offset": 14364,
+  "max": 19,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 14336,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]…！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_086_0038D0",
+  "offset": 14544,
+  "max": 23,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 14516,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ムラサキ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_086_00396C",
+  "offset": 14700,
+  "max": 47,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 14672,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,0]う、うわわッ！　#n大変だ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_086_003A20",
+  "offset": 14880,
+  "max": 55,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 14852,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]……ピヨちゃん、その#nピヨコ饅頭って何味？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_086_003ADC",
+  "offset": 15068,
+  "max": 35,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 15040,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,2]チョコドリアントマト風味！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_086_003B84",
+  "offset": 15236,
+  "max": 19,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 15208,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]………！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_086_003C70",
+  "offset": 15472,
+  "max": 15,
+  "members": [
+   86
+  ],
+  "base": 32,
+  "ptr": 15444,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナ好感度+3",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

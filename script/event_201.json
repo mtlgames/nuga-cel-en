@@ -1,0 +1,586 @@
+[
+ {
+  "id": "event_201_001458",
+  "offset": 5208,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 5180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ルゥ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_0014CC",
+  "offset": 5324,
+  "max": 43,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 5296,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そおぉおおおれ！　#n一億光年ホームランッ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001554",
+  "offset": 5460,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 5432,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_0015AC",
+  "offset": 5548,
+  "max": 55,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 5520,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うわあっ！？　#nルゥちゃん飛ばし過ぎだよ！　#nも～～…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_201_0016A8",
+  "offset": 5800,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 5772,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ルゥ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_001700",
+  "offset": 5888,
+  "max": 39,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 5860,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふう、これで暫くは二人っきり#nですわ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001784",
+  "offset": 6020,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 5992,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ルゥ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_0017DC",
+  "offset": 6108,
+  "max": 71,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 6080,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あの子、悪気は無いんで#nしょうけど、愛し合う二人が#n出かけようって時に",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001874",
+  "offset": 6260,
+  "max": 55,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 6232,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "どこいくの～？　#nピヨも連れてってー！　#nですものね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001908",
+  "offset": 6408,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 6380,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ルゥ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_001998",
+  "offset": 6552,
+  "max": 55,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 6524,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まったく、少しは空気って#nものを読んで欲しいですわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001A20",
+  "offset": 6688,
+  "max": 43,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 6660,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今度あなたからも言ってやって#n下さいな？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001A9C",
+  "offset": 6812,
+  "max": 11,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 6784,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "でも…ふふ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001AF8",
+  "offset": 6904,
+  "max": 51,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 6876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]子供でも出来たらあんな感じ#nなのかしらね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001B7C",
+  "offset": 7036,
+  "max": 83,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 7008,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]それの予行練習とでも思えば…#nピヨの相手をするのも悪くない#n気がしますわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001C20",
+  "offset": 7200,
+  "max": 35,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 7172,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ねぇ、あなた？　#n子供は何人に…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001CF0",
+  "offset": 7408,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 7380,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_001D48",
+  "offset": 7496,
+  "max": 71,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 7468,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]見つけてきたよっ！　#n必殺！　下水道！　#nスプラッシュボール！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_201_001DEC",
+  "offset": 7660,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 7632,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ルゥ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_001E60",
+  "offset": 7776,
+  "max": 39,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 7748,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ぬがっ！？　#nこ、ここ…この",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_001ED8",
+  "offset": 7896,
+  "max": 35,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 7868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]あははっ！　変なお顔～！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_201_001F58",
+  "offset": 8024,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 7996,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ルゥ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_001FB0",
+  "offset": 8112,
+  "max": 35,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 8084,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]あなた…前言撤回ですわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_00205C",
+  "offset": 8284,
+  "max": 35,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 8256,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,14]ピヨ！　決着をつけますわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_0020D0",
+  "offset": 8400,
+  "max": 59,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 8372,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,4]おお！　ルゥちゃん！　#n望むところだよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_201_002168",
+  "offset": 8552,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 8524,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ルゥ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_0021C0",
+  "offset": 8640,
+  "max": 55,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 8612,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,14]でぇええぇぇい！　#n魔球１．７！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_002254",
+  "offset": 8788,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 8760,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_0022AC",
+  "offset": 8876,
+  "max": 87,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 8848,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,0]うわぁ！？　ルゥちゃん！？　#nバッターがボール投げちゃ#n駄目だよ～！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_201_002354",
+  "offset": 9044,
+  "max": 99,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 9016,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,14]バット構えてないバッターの#n顔面にボール投げた人間の#n声なんて聞こえませんわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_002408",
+  "offset": 9224,
+  "max": 47,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 9196,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[0,14]もう一発っ！　#nふんぬっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_0024A4",
+  "offset": 9380,
+  "max": 79,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 9352,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,4]わわ！　なにこれ！　#n新しい遊び！？　#nよーし、負けないよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_201_002544",
+  "offset": 9540,
+  "max": 31,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 9512,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]うりゃああああ～！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_201_0027BC",
+  "offset": 10172,
+  "max": 7,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 10144,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_201_002814",
+  "offset": 10260,
+  "max": 19,
+  "members": [
+   201
+  ],
+  "base": 32,
+  "ptr": 10232,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "おりゃああああ～！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ }
+]

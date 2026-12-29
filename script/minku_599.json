@@ -1,0 +1,98 @@
+[
+ {
+  "id": "minku_599_0011F0",
+  "offset": 4592,
+  "max": 11,
+  "members": [
+   599
+  ],
+  "base": 768,
+  "ptr": 4564,
+  "op": 249,
+  "box": "narration",
+  "jp": "語ろうか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_599_001280",
+  "offset": 4736,
+  "max": 7,
+  "members": [
+   599
+  ],
+  "base": 768,
+  "ptr": 4684,
+  "op": 211,
+  "box": "choice",
+  "jp": "見る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_599_0012D8",
+  "offset": 4824,
+  "max": 7,
+  "members": [
+   599
+  ],
+  "base": 768,
+  "ptr": 4772,
+  "op": 211,
+  "box": "choice",
+  "jp": "見ない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_599_0013E0",
+  "offset": 5088,
+  "max": 43,
+  "members": [
+   599
+  ],
+  "base": 768,
+  "ptr": 5060,
+  "op": 249,
+  "box": "narration",
+  "jp": "ご～にょごにょごにょご～にょ#nごにょ？！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_599_001444",
+  "offset": 5188,
+  "max": 31,
+  "members": [
+   599
+  ],
+  "base": 768,
+  "ptr": 5160,
+  "op": 249,
+  "box": "narration",
+  "jp": "ご～にょごにょごにょご～にょ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_599_00149C",
+  "offset": 5276,
+  "max": 35,
+  "members": [
+   599
+  ],
+  "base": 768,
+  "ptr": 5248,
+  "op": 249,
+  "box": "narration",
+  "jp": "といった感じで　合成できますＹＯ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

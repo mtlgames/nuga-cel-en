@@ -1,0 +1,359 @@
+[
+ {
+  "id": "event_024_001480",
+  "offset": 5248,
+  "max": 11,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ううん…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_024_001510",
+  "offset": 5392,
+  "max": 35,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 5364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "どうしたんですか？　#nセレナさん",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_024_001584",
+  "offset": 5508,
+  "max": 75,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 5480,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああ、皆さん…実はちょっと#nシンジュクのマスターについて#n考えていました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_024_001620",
+  "offset": 5664,
+  "max": 35,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 5636,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああ、#nあのボケボケーっとした人ね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_024_0016FC",
+  "offset": 5884,
+  "max": 43,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 5856,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "面白い人だよね！　#nピヨ友達になりたいな！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_024_0017E0",
+  "offset": 6112,
+  "max": 79,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 6084,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ちょっとピヨ！　相手は裏で#n他勢力を操っていたシンジュク#nのマスターなのよ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_024_0018E8",
+  "offset": 6376,
+  "max": 27,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 6348,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そう、問題はそれなのです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_024_0019BC",
+  "offset": 6588,
+  "max": 7,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 6560,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_024_001A14",
+  "offset": 6676,
+  "max": 43,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 6648,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あの方が、かつてオオタ区に#n裏から介入し、",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_024_001A90",
+  "offset": 6800,
+  "max": 59,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 6772,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "邪法の技術を提供、研究をして#nいた人だとは到底思えません",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_024_001B84",
+  "offset": 7044,
+  "max": 11,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 7016,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "た、確かに",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_024_001C48",
+  "offset": 7240,
+  "max": 23,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 7212,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "言われてみればそうね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_024_001CB0",
+  "offset": 7344,
+  "max": 83,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 7316,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "パレットさんが本拠地を攻め#nられているにも関わらず姿を#n見せないのも気になります",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_024_001D88",
+  "offset": 7560,
+  "max": 71,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 7532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それは残りの異聞書を探しに#n出ていて、近くに居なかったん#nじゃない？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_024_001E20",
+  "offset": 7712,
+  "max": 87,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 7684,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "お忘れですか？　リールさんが#nシンジュクは異聞書に興味は#n無い、と言っておられたのを",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_024_001EFC",
+  "offset": 7932,
+  "max": 31,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 7904,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]あ！？　た、確かに…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_024_001F6C",
+  "offset": 8044,
+  "max": 83,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 8016,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]そう、そもそも今回異聞書を#n奪いに来た事のつじつまが#n合わないのです…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_024_002078",
+  "offset": 8312,
+  "max": 23,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 8284,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うー、難しい話だぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_024_002148",
+  "offset": 8520,
+  "max": 55,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 8492,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ピヨしっかり！　そこまで#n複雑な話ではありませんわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_024_00226C",
+  "offset": 8812,
+  "max": 27,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 8784,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "セレナさん、つまりそれは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_024_00230C",
+  "offset": 8972,
+  "max": 35,
+  "members": [
+   24
+  ],
+  "base": 32,
+  "ptr": 8944,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そう、おそらく…#n黒幕は別に居る…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ }
+]

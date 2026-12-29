@@ -38,7 +38,7 @@ All formats below are **uncompressed** (verified across all 11 `.UNI` archives â
   - `0x00..0x1F`: `"STCM2L <build timestamp>\0"`
   - `0x20`: `u32 export_table_off`, `0x24`: `u32 export_count`
   - `0x50`: `"GLOBAL_DATA\0"` section
-  - `0xC0`: `"CODE_START_\0"` marker (12 bytes); bytecode runs from `CODE_START_ + 12` to `"EXPORT_DATA\0"` marker.
+  - Find the `"CODE_START_\0"` marker (12 bytes) after variable-length global data. Bytecode runs from `CODE_START_ + 12` to the `"EXPORT_DATA\0"` marker.
   - Each bytecode instruction:
     - `u32 is_call` (`0` = engine opcode, `1` = local script call to byte offset `op`)
     - `u32 op` (opcode id or call target byte offset)
@@ -48,7 +48,7 @@ All formats below are **uncompressed** (verified across all 11 `.UNI` archives â
     - Inline data blocks inside `[pos + 16 + param_count * 12, pos + instr_size)`:
       - String block header (16 bytes): `(u32 dtype=0, u32 dword_len, u32 flag=1, u32 byte_len)` followed by `byte_len` bytes (`dword_len * 4`, NUL-padded Shift-JIS/ASCII).
       - Referenced by a parameter whose `p0` equals the file-relative byte offset of the 16-byte block header.
-  - After `"EXPORT_DATA\0"` (12 bytes) at `export_table_off`: `export_count` records of `0x28` bytes: `(u32 type, char name[32], u32 code_addr)`.
+  - After `"EXPORT_DATA\0"` (12 bytes) at `export_table_off`, each of the `export_count` records is `0x28` bytes, `(u32 type, char name[32], u32 addr)`. Type 0 addresses an instruction, type 1 addresses global data. Some VM arithmetic opcodes reserve 12 zero bytes ahead of inline blocks. Type 0 inline blocks also hold signed integers, including `-1` after some debug options.
   - **Relocation note:** Appending relocated/expanded string blocks between the last instruction and `EXPORT_DATA` (updating `p0` and `export_table_off`, leaving every instruction at its original offset) preserves all `is_call` and branch target offsets. Verify branch opcodes before moving any instruction itself.
 
 ## `SDL ` fixed-record table (`02_SD.UNI`, 20 entries)

@@ -1,0 +1,429 @@
+[
+ {
+  "id": "event_039_001458",
+  "offset": 5208,
+  "max": 11,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 5180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_039_0014B4",
+  "offset": 5300,
+  "max": 79,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ここにいては危険にゃ！　#nたしかこの森の奥には、#nロストヴィレッジがあったはず",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_039_001554",
+  "offset": 5460,
+  "max": 31,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 5432,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ひとまずそこで姿を隠すにゃ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_039_0015F8",
+  "offset": 5624,
+  "max": 51,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 5596,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ロストヴィレッジって#n前セレナさんが言ってた…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_039_00167C",
+  "offset": 5756,
+  "max": 47,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 5728,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "大昔に滅んじゃってそのままに#nなっている村よ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_039_0016FC",
+  "offset": 5884,
+  "max": 71,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 5856,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "人からも魔族からも見向きも#nされてないから隠れるのに#n都合が良いわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_039_0017C8",
+  "offset": 6088,
+  "max": 47,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 6060,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "わかった！　#nじゃあマスター！　#n急ぐわよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_039_001854",
+  "offset": 6228,
+  "max": 11,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 6200,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_039_0018B0",
+  "offset": 6320,
+  "max": 31,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 6292,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]！　レイア！　敵よ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_039_001954",
+  "offset": 6484,
+  "max": 27,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 6456,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]くっザンビ軍！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_039_001A6C",
+  "offset": 6764,
+  "max": 19,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 6736,
+  "op": 12,
+  "box": "log",
+  "jp": "マヤが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_001AEC",
+  "offset": 6892,
+  "max": 23,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 6864,
+  "op": 12,
+  "box": "log",
+  "jp": "レイアが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_001B70",
+  "offset": 7024,
+  "max": 19,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 6996,
+  "op": 12,
+  "box": "log",
+  "jp": "ピヨが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_001BF0",
+  "offset": 7152,
+  "max": 23,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 7124,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_001C74",
+  "offset": 7284,
+  "max": 23,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 7256,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_001CF8",
+  "offset": 7416,
+  "max": 23,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 7388,
+  "op": 12,
+  "box": "log",
+  "jp": "ルールが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_0024C0",
+  "offset": 9408,
+  "max": 19,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 9380,
+  "op": 12,
+  "box": "log",
+  "jp": "マヤが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_002540",
+  "offset": 9536,
+  "max": 19,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 9508,
+  "op": 12,
+  "box": "log",
+  "jp": "レイアが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_0025C0",
+  "offset": 9664,
+  "max": 19,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 9636,
+  "op": 12,
+  "box": "log",
+  "jp": "ピヨが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_002640",
+  "offset": 9792,
+  "max": 19,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 9764,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_0026C0",
+  "offset": 9920,
+  "max": 23,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 9892,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_002744",
+  "offset": 10052,
+  "max": 19,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 10024,
+  "op": 12,
+  "box": "log",
+  "jp": "ルールが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_039_002998",
+  "offset": 10648,
+  "max": 7,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 10620,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_039_0029FC",
+  "offset": 10748,
+  "max": 11,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 10720,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_039_002A58",
+  "offset": 10840,
+  "max": 43,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 10812,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]レイア！　#n怪我は大丈夫かにゃ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_039_002AD4",
+  "offset": 10964,
+  "max": 67,
+  "members": [
+   39
+  ],
+  "base": 32,
+  "ptr": 10936,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]うん、大丈夫よ！　#nロストヴィレッジまで急ぎ#nましょう！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ }
+]

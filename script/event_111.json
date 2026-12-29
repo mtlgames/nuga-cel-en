@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_111_001470",
+  "offset": 5232,
+  "max": 51,
+  "members": [
+   111
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あら、ミナトのマスター。#nいらっしゃい歓迎しますわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_111_0014F4",
+  "offset": 5364,
+  "max": 43,
+  "members": [
+   111
+  ],
+  "base": 32,
+  "ptr": 5336,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それでは私が焼いたスコーン#nでも召し上がれ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_111_001628",
+  "offset": 5672,
+  "max": 15,
+  "members": [
+   111
+  ],
+  "base": 32,
+  "ptr": 5644,
+  "op": 12,
+  "box": "log",
+  "jp": "ルール好感度+6",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

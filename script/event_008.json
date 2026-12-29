@@ -1,0 +1,733 @@
+[
+ {
+  "id": "event_008_001480",
+  "offset": 5248,
+  "max": 71,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（細胞の活性化によって運動#n限度を２０％向上することは#n可能になった）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_001518",
+  "offset": 5400,
+  "max": 59,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 5372,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（一時的なものだが、やはり#n邪法は魔医学に適応できる…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_0015A4",
+  "offset": 5540,
+  "max": 47,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 5512,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（平和の為にもこの技術…#n進めていかねば…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_0016C0",
+  "offset": 5824,
+  "max": 43,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 5796,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "リール様、パレット様が#nお見えになりました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_008_00173C",
+  "offset": 5948,
+  "max": 7,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 5920,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "通せ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_001794",
+  "offset": 6036,
+  "max": 7,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 6008,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はっ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_008_001854",
+  "offset": 6228,
+  "max": 55,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 6200,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]お久しぶりね、リール様、#nご機嫌うるわしゅう～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_0018DC",
+  "offset": 6364,
+  "max": 71,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 6336,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]相変わらず勉強熱心ね！　#nどう？#n私達の提供した邪の力は…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_001974",
+  "offset": 6516,
+  "max": 35,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 6488,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "すこぶる良い調子だ…。#n役に立つ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_0019E8",
+  "offset": 6632,
+  "max": 71,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 6604,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]まぁよかった！　#nリール様がそんなに喜んで#nくださるなんて！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_001A80",
+  "offset": 6784,
+  "max": 59,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 6756,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]さすが魔医学の第一人者、#n飲み込みが早いですわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_001B0C",
+  "offset": 6924,
+  "max": 39,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 6896,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "見え透いた世辞はやめろ。#n何のようだ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_001B84",
+  "offset": 7044,
+  "max": 59,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 7016,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まぁー冷たいわネェ。#nそんな言い方しなくても#nいいじゃない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_001C10",
+  "offset": 7184,
+  "max": 31,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 7156,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私はお前達と違って#n暇ではない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_001C80",
+  "offset": 7296,
+  "max": 43,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 7268,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "つまらない用事なら帰れ。#n実験のジャマだ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_001CFC",
+  "offset": 7420,
+  "max": 31,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 7392,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふふん…あのお方からご命令よ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_001D6C",
+  "offset": 7532,
+  "max": 11,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 7504,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_001DC8",
+  "offset": 7624,
+  "max": 43,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 7596,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]レッドランス軍を必ずつぶせ…#nと",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_001E78",
+  "offset": 7800,
+  "max": 55,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 7772,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,14]言われなくとも！　#n平和のために、私は戦う！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_001F00",
+  "offset": 7936,
+  "max": 39,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 7908,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,4]まぁ、勇ましいこと♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_001F78",
+  "offset": 8056,
+  "max": 71,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 8028,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]パレット…#n私がお前達の命令を聞く理由…#nわかっているな？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_002010",
+  "offset": 8208,
+  "max": 35,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 8180,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]はいはい、わかってますよ♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_002084",
+  "offset": 8324,
+  "max": 23,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 8296,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ならいい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_0020EC",
+  "offset": 8428,
+  "max": 83,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 8400,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]おお怖！　そんな目で#n見ないでよもう～ちゃんと#n約束のモノはあげるから♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_002190",
+  "offset": 8592,
+  "max": 15,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 8564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_0021F0",
+  "offset": 8688,
+  "max": 35,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 8660,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "じゃ、任務はちゃんと#nはたしてね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_008_0022E8",
+  "offset": 8936,
+  "max": 27,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 8908,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,14]悪の根源どもが！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_002354",
+  "offset": 9044,
+  "max": 63,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 9016,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]お前達のその技術を#n盗み終えた時が#nお前達の最後だ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_0023E4",
+  "offset": 9188,
+  "max": 35,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 9160,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そしてあの書物の#n謎を解いたとき…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_00248C",
+  "offset": 9356,
+  "max": 55,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 9328,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]ん？　なんだきさまは！　#nいつの間にここへ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_008_002548",
+  "offset": 9544,
+  "max": 27,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 9516,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]誰だ！　貴様！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_00261C",
+  "offset": 9756,
+  "max": 59,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 9728,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私はアングレット。#n心配しないで、あなたの敵じゃ#nないわ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_008_0026A8",
+  "offset": 9896,
+  "max": 19,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 9868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "少しお話しない？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_008_002740",
+  "offset": 10048,
+  "max": 75,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 10020,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いきなり現われて敵じゃないと#n言われても…信用するのは#n無理だと思うが…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_0027DC",
+  "offset": 10204,
+  "max": 31,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 10176,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうね…あなたの言う通りだわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_008_00284C",
+  "offset": 10316,
+  "max": 67,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 10288,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "だが、わざわざココまで来た#nというのは余程重要な用が#nあるのだろう",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_0028E0",
+  "offset": 10464,
+  "max": 75,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 10436,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "話は聞いてやる。#n無論内容によってはそれなりの#n対応を取らせてもらうが…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_00297C",
+  "offset": 10620,
+  "max": 63,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 10592,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "平和主義と言ってる割には、#nずいぶんと好戦的なのね#nあなた…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_008_002A40",
+  "offset": 10816,
+  "max": 11,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 10788,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,14]…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_002A9C",
+  "offset": 10908,
+  "max": 75,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 10880,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]おお怖い…#n『#Color[3]欠落たる異聞書#Color[0]』についての#n話よ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_008_002B6C",
+  "offset": 11116,
+  "max": 15,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 11088,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ },
+ {
+  "id": "event_008_002C00",
+  "offset": 11264,
+  "max": 39,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 11236,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]フフ、興味をもったようね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_008_002CAC",
+  "offset": 11436,
+  "max": 23,
+  "members": [
+   8
+  ],
+  "base": 32,
+  "ptr": 11408,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "聞かせてもらおうか…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "リール"
+ }
+]

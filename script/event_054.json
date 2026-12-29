@@ -1,0 +1,429 @@
+[
+ {
+  "id": "event_054_001458",
+  "offset": 5208,
+  "max": 11,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 5180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_054_0014B4",
+  "offset": 5300,
+  "max": 79,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ここにいては危険にゃ！　#nたしかこの森の奥には、#nロストヴィレッジがあったはず",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_054_001554",
+  "offset": 5460,
+  "max": 31,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 5432,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ひとまずそこで姿を隠すにゃ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_054_0015F8",
+  "offset": 5624,
+  "max": 27,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 5596,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ロストヴィレッジって確か…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_054_001664",
+  "offset": 5732,
+  "max": 47,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 5704,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "大昔に滅んじゃって#nそのままになっている村よ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_054_0016E4",
+  "offset": 5860,
+  "max": 71,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 5832,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "人からも魔族からも#n見向きもされてないから#n隠れるのに都合が良いわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_054_00177C",
+  "offset": 6012,
+  "max": 55,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 5984,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なるほど…わかりました。#nでは、マスター行きましょう",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_054_001810",
+  "offset": 6160,
+  "max": 11,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 6132,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_054_00186C",
+  "offset": 6252,
+  "max": 27,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 6224,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ムラサキ！敵よ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_054_00190C",
+  "offset": 6412,
+  "max": 35,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 6384,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]うっ！？…やってみる！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_054_001A2C",
+  "offset": 6700,
+  "max": 19,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 6672,
+  "op": 12,
+  "box": "log",
+  "jp": "マヤが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_001AAC",
+  "offset": 6828,
+  "max": 23,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 6800,
+  "op": 12,
+  "box": "log",
+  "jp": "レイアが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_001B30",
+  "offset": 6960,
+  "max": 19,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 6932,
+  "op": 12,
+  "box": "log",
+  "jp": "ピヨが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_001BB0",
+  "offset": 7088,
+  "max": 23,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 7060,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_001C34",
+  "offset": 7220,
+  "max": 23,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 7192,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_001CB8",
+  "offset": 7352,
+  "max": 23,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 7324,
+  "op": 12,
+  "box": "log",
+  "jp": "ルールが加入されたよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_002480",
+  "offset": 9344,
+  "max": 19,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 9316,
+  "op": 12,
+  "box": "log",
+  "jp": "マヤが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_002500",
+  "offset": 9472,
+  "max": 19,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 9444,
+  "op": 12,
+  "box": "log",
+  "jp": "レイアが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_002580",
+  "offset": 9600,
+  "max": 19,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 9572,
+  "op": 12,
+  "box": "log",
+  "jp": "ピヨが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_002600",
+  "offset": 9728,
+  "max": 19,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 9700,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_002680",
+  "offset": 9856,
+  "max": 23,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 9828,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_002704",
+  "offset": 9988,
+  "max": 19,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 9960,
+  "op": 12,
+  "box": "log",
+  "jp": "ルールが離脱したよ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_054_002990",
+  "offset": 10640,
+  "max": 15,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 10612,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "う…はぁ、はぁ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_054_0029FC",
+  "offset": 10748,
+  "max": 11,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 10720,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_054_002A58",
+  "offset": 10840,
+  "max": 47,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 10812,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ムラサキ！　#n怪我は大丈夫かにゃ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_054_002B0C",
+  "offset": 11020,
+  "max": 67,
+  "members": [
+   54
+  ],
+  "base": 32,
+  "ptr": 10992,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]はい、大丈夫です…#nロストヴィレッジまで#n急ぎましょう！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ }
+]

@@ -1,0 +1,528 @@
+[
+ {
+  "id": "event_092_001480",
+  "offset": 5248,
+  "max": 75,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ひぃ…はぁ…ひぃ…はあぁ#nや、やっぱり…体力勝負では…#n敵いませんわね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_092_001550",
+  "offset": 5456,
+  "max": 67,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 5428,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,2]ルゥちゃん、どうしたのー？　#n今はルゥちゃんが鬼だよ～？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_092_001618",
+  "offset": 5656,
+  "max": 79,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 5628,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,14]だーーかーーらーー！　#n私はルールですわ！　#nはぁ…はぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_092_0016EC",
+  "offset": 5868,
+  "max": 55,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 5840,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]もう…疲れたなら休む～？　#nルールちゃん？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_092_0017A8",
+  "offset": 6056,
+  "max": 39,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 6028,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええ…ちょっと休ませて…#nひぃ…はぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_092_001854",
+  "offset": 6228,
+  "max": 43,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 6200,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]あいあい～…#nもぐもぐ…うまうま",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_092_0018D0",
+  "offset": 6352,
+  "max": 55,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 6324,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]その体力は一体どこから…#nひぃ…はぁ…ふぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_092_001958",
+  "offset": 6488,
+  "max": 67,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 6460,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]へへ～ピヨ、レイアちゃんから#n脳筋って言われてるからね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_092_0019EC",
+  "offset": 6636,
+  "max": 35,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 6608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]それ、誉めてませんわよ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_092_001A94",
+  "offset": 6804,
+  "max": 23,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 6776,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あれ？　マヤちゃんだ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_092_001B30",
+  "offset": 6960,
+  "max": 51,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 6932,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なにやら慌てているみたい…#nあ、こっちに来ますわね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_092_001C1C",
+  "offset": 7196,
+  "max": 59,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 7168,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いたいた！　はぁ、はぁ、はぁ、#nル、ルールさん大変なの！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_092_001CDC",
+  "offset": 7388,
+  "max": 31,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 7360,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]ど、どうしたんですの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_092_001D80",
+  "offset": 7552,
+  "max": 63,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 7524,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]シブヤ区の兵士さん達が…#n暴動を起しかけてるって！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_092_001E44",
+  "offset": 7748,
+  "max": 23,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 7720,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "な、なんですって！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_092_002120",
+  "offset": 8480,
+  "max": 19,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 8452,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "シブヤ区の独立を！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_092_0021B8",
+  "offset": 8632,
+  "max": 11,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 8604,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "独立を！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_092_002298",
+  "offset": 8856,
+  "max": 91,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 8828,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,14]こらーーー！　あなた達！　#n纏まっているところに変な#n波風立てるんじゃありません！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_092_002344",
+  "offset": 9028,
+  "max": 19,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 9000,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ルゥ様！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_092_0023A8",
+  "offset": 9128,
+  "max": 67,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 9100,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私達のシブヤは占領された#n訳でも、降伏した訳でも#nありませんわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_092_00243C",
+  "offset": 9276,
+  "max": 47,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 9248,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "以前にお話したでしょう！？　#nつまりですわね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_092_002558",
+  "offset": 9560,
+  "max": 67,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 9532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "へぇ…いつもはアレな感じ#nだけど、ああしてると#nマスターっぽいわね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_092_002620",
+  "offset": 9760,
+  "max": 27,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 9732,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "レイア、ちょっと言いすぎよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_092_0026C0",
+  "offset": 9920,
+  "max": 63,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 9892,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんなこと言って…マヤも#n同じような事考えてるん#nじゃないの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_092_002784",
+  "offset": 10116,
+  "max": 19,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 10088,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え？　は、はは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_092_002850",
+  "offset": 10320,
+  "max": 79,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 10292,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "オン、オフを使い分けるのも#n良いマスターの条件なのです。#nその点ルゥさんは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_092_0029C0",
+  "offset": 10688,
+  "max": 83,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 10660,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "だーーーーー！　なんで#nそんな物分りが悪いんですの！　#nもうみんな表に出なさい！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_092_002B00",
+  "offset": 11008,
+  "max": 31,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 10980,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いつものルゥちゃんに戻った…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_092_002BA4",
+  "offset": 11172,
+  "max": 79,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 11144,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まだまだのようですね…#n私達が直接出て行くと拙いので#n陰からフォローしましょう",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_092_002CAC",
+  "offset": 11436,
+  "max": 11,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 11408,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…ですね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_092_002D74",
+  "offset": 11636,
+  "max": 15,
+  "members": [
+   92
+  ],
+  "base": 32,
+  "ptr": 11608,
+  "op": 12,
+  "box": "log",
+  "jp": "ルール好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_103_001470",
+  "offset": 5232,
+  "max": 79,
+  "members": [
+   103
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,2]おお、丁度良かった！　#n今からマスターの部屋に#n行こうと思ってたんだ～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_103_001510",
+  "offset": 5392,
+  "max": 79,
+  "members": [
+   103
+  ],
+  "base": 32,
+  "ptr": 5364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]ピヨコ饅頭一緒に食べよ～？　#nこの味、美味しいんだぁ…#nはい、どうぞ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_103_001668",
+  "offset": 5736,
+  "max": 15,
+  "members": [
+   103
+  ],
+  "base": 32,
+  "ptr": 5708,
+  "op": 12,
+  "box": "log",
+  "jp": "ピヨ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

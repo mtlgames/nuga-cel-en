@@ -1,0 +1,36 @@
+[
+ {
+  "id": "event_149_001604",
+  "offset": 5636,
+  "max": 47,
+  "members": [
+   149
+  ],
+  "base": 32,
+  "ptr": 5608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]きゃっ！？　#nな、なに？！#Kn[0,9999]",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_149_00170C",
+  "offset": 5900,
+  "max": 39,
+  "members": [
+   149
+  ],
+  "base": 32,
+  "ptr": 5872,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "トラップによりＨＰが#n減少しました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ }
+]

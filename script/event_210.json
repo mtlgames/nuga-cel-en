@@ -1,0 +1,322 @@
+[
+ {
+  "id": "event_210_0014F8",
+  "offset": 5368,
+  "max": 43,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 5340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これは…私には使えないタイプの#n杖ですね。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_210_0015A8",
+  "offset": 5544,
+  "max": 55,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 5516,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ムラサキなら使えると思いますので#n拾っておきましょう。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_210_00165C",
+  "offset": 5724,
+  "max": 55,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 5696,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]祝い杖#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_210_001A44",
+  "offset": 6724,
+  "max": 43,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 6696,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これは…私には使えないタイプの#n杖ですね。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_210_001AF4",
+  "offset": 6900,
+  "max": 55,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 6872,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ムラサキなら使えると思いますので#n拾っておきましょう。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_210_001BA8",
+  "offset": 7080,
+  "max": 55,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 7052,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]祝い杖#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_210_001F28",
+  "offset": 7976,
+  "max": 15,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 7948,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "すごいですねー",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_210_001FBC",
+  "offset": 8124,
+  "max": 63,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 8096,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ちょっとムラサキ。#nちゃんと前向いて歩かないと#n危ないわよ。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_210_002080",
+  "offset": 8320,
+  "max": 31,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 8292,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "もう…そこまでドジじゃないよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_210_002124",
+  "offset": 8484,
+  "max": 11,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 8456,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "っきゃ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_210_0022C8",
+  "offset": 8904,
+  "max": 31,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 8876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ちょっ！？#n大丈夫ムラサキ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_210_00236C",
+  "offset": 9068,
+  "max": 27,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 9040,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "へ、平気…慣れてるから…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_210_00240C",
+  "offset": 9228,
+  "max": 31,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 9200,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そういう問題じゃないでしょ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_210_0024B0",
+  "offset": 9392,
+  "max": 27,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 9364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…あれ？#nこれなんだろう？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_210_002550",
+  "offset": 9552,
+  "max": 55,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 9524,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "どれどれ？#n…あー、これ今のあなたに#nぴったりだわ。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_210_0025D8",
+  "offset": 9688,
+  "max": 27,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 9660,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え？#nど、どういうこと？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_210_002644",
+  "offset": 9796,
+  "max": 55,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 9768,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はいはい。#n判らないならいいから#n先に進みましょう。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_210_0026CC",
+  "offset": 9932,
+  "max": 27,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 9904,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ちょ、ちょっとレイア？！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_210_0027CC",
+  "offset": 10188,
+  "max": 55,
+  "members": [
+   210
+  ],
+  "base": 32,
+  "ptr": 10160,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]祝い杖#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

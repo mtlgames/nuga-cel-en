@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_098_001470",
+  "offset": 5232,
+  "max": 51,
+  "members": [
+   98
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ！　今、会いたいなって#n思ってたところでした。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_098_0014F4",
+  "offset": 5364,
+  "max": 59,
+  "members": [
+   98
+  ],
+  "base": 32,
+  "ptr": 5336,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんだか、通じ合ってる#nみたいで嬉しいです…#nマスター…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_098_001638",
+  "offset": 5688,
+  "max": 15,
+  "members": [
+   98
+  ],
+  "base": 32,
+  "ptr": 5660,
+  "op": 12,
+  "box": "log",
+  "jp": "マヤ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

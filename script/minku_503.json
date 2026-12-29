@@ -1,0 +1,146 @@
+[
+ {
+  "id": "minku_503_001204",
+  "offset": 4612,
+  "max": 35,
+  "members": [
+   503
+  ],
+  "base": 768,
+  "ptr": 4584,
+  "op": 12,
+  "box": "log",
+  "jp": "★スクリプト：ワールドマップパート",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_503_00141C",
+  "offset": 5148,
+  "max": 23,
+  "members": [
+   503
+  ],
+  "base": 768,
+  "ptr": 5120,
+  "op": 12,
+  "box": "log",
+  "jp": "[09]0[09] メインメニュー継続",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_503_0014F0",
+  "offset": 5360,
+  "max": 23,
+  "members": [
+   503
+  ],
+  "base": 768,
+  "ptr": 5332,
+  "op": 12,
+  "box": "log",
+  "jp": "ばっくはーカウント↓",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_503_0016D0",
+  "offset": 5840,
+  "max": 15,
+  "members": [
+   503
+  ],
+  "base": 768,
+  "ptr": 5812,
+  "op": 12,
+  "box": "log",
+  "jp": "[09][09]6[09] ニート終了",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_503_001784",
+  "offset": 6020,
+  "max": 27,
+  "members": [
+   503
+  ],
+  "base": 768,
+  "ptr": 5992,
+  "op": 12,
+  "box": "log",
+  "jp": "[09][09][09]1[09] メインメニュー終了",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_503_001844",
+  "offset": 6212,
+  "max": 19,
+  "members": [
+   503
+  ],
+  "base": 768,
+  "ptr": 6184,
+  "op": 12,
+  "box": "log",
+  "jp": "[09][09]2[09] イベント発生",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_503_0018FC",
+  "offset": 6396,
+  "max": 15,
+  "members": [
+   503
+  ],
+  "base": 768,
+  "ptr": 6368,
+  "op": 12,
+  "box": "log",
+  "jp": "[09][09]3[09] 戦闘発生",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_503_0019D8",
+  "offset": 6616,
+  "max": 23,
+  "members": [
+   503
+  ],
+  "base": 768,
+  "ptr": 6588,
+  "op": 12,
+  "box": "log",
+  "jp": "[09][09]4[09] ダンジョン探索発生",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_503_001A7C",
+  "offset": 6780,
+  "max": 11,
+  "members": [
+   503
+  ],
+  "base": 768,
+  "ptr": 6752,
+  "op": 12,
+  "box": "log",
+  "jp": "5 ロード",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,1024 @@
+[
+ {
+  "id": "event_089_0014B8",
+  "offset": 5304,
+  "max": 11,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 5276,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うぎゅ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_001738",
+  "offset": 5944,
+  "max": 11,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 5916,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あうっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0019B8",
+  "offset": 6584,
+  "max": 11,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 6556,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ひぃあっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_001C38",
+  "offset": 7224,
+  "max": 11,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 7196,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "わぷっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_001E9C",
+  "offset": 7836,
+  "max": 43,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 7808,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター、ムラサキの事で#nお話があります…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_089_001F18",
+  "offset": 7960,
+  "max": 55,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 7932,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ご存知かもしれませんが、#n最近、ムラサキがよく転びます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_089_001FA0",
+  "offset": 8096,
+  "max": 67,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 8068,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ただのドジなのかと思って#nいたのですが、医療班から#n気になる話が…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_089_002034",
+  "offset": 8244,
+  "max": 55,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 8216,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ムラサキは持病があるとの#nことですが、それが悪化し…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_089_0020BC",
+  "offset": 8380,
+  "max": 43,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 8352,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "目が見えなくなりつつあるの#nではないか、と",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_089_002138",
+  "offset": 8504,
+  "max": 83,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 8476,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "神経に影響が出るとの事で…#n手足も思うように動かなく#nなっている可能性もあるとか",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_089_0021DC",
+  "offset": 8668,
+  "max": 71,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 8640,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私から精密検査を受けるように#n説得したのですが、聞き入れて#nもらえず…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_089_002274",
+  "offset": 8820,
+  "max": 75,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 8792,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "どうかマスターからも言って#n頂けないでしょうか？　#nもしかしたら命にも…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_089_002344",
+  "offset": 9028,
+  "max": 11,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 8976,
+  "op": 211,
+  "box": "choice",
+  "jp": "説得する",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_089_0023A0",
+  "offset": 9120,
+  "max": 7,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 9068,
+  "op": 211,
+  "box": "choice",
+  "jp": "断る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_089_002494",
+  "offset": 9364,
+  "max": 55,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 9336,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ありがとうございます。どうか#n宜しくお願いしますね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_089_002520",
+  "offset": 9504,
+  "max": 15,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 9476,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナ好感度+2",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_089_002610",
+  "offset": 9744,
+  "max": 39,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 9716,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そう、ですか…#n解りました、失礼します",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_089_0026A0",
+  "offset": 9888,
+  "max": 15,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 9860,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナ好感度-5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_089_0028FC",
+  "offset": 10492,
+  "max": 11,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 10464,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ムラサキ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_089_002974",
+  "offset": 10612,
+  "max": 15,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 10584,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい、どうぞ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_002BC4",
+  "offset": 11204,
+  "max": 35,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 11176,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター？　#nどうしたんですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_002C6C",
+  "offset": 11372,
+  "max": 23,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 11320,
+  "op": 211,
+  "box": "choice",
+  "jp": "検査を受けるように言う",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_089_002CD4",
+  "offset": 11476,
+  "max": 15,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 11424,
+  "op": 211,
+  "box": "choice",
+  "jp": "大丈夫か聞く",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_089_002DD0",
+  "offset": 11728,
+  "max": 43,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 11700,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、はい…セレナさんにも#n言われました…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_002E80",
+  "offset": 11904,
+  "max": 75,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 11876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,0]マスター、みんな誤解#nしてるんです！　確かに#n私は病気がちですが",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_002F1C",
+  "offset": 12060,
+  "max": 83,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 12032,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]そんな命にかかわるような#n病気にはかかっていません#nただの風邪ですよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_002FC0",
+  "offset": 12224,
+  "max": 31,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 12196,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "大丈夫！　#n大丈夫なんです！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0030C0",
+  "offset": 12480,
+  "max": 35,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 12452,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、はい…#nご心配かけてすみません",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_003134",
+  "offset": 12596,
+  "max": 67,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 12568,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "みんなにも心配をかけて#nしまってますよね？　#n本当にごめんなさい",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0031C8",
+  "offset": 12744,
+  "max": 59,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 12716,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私、最近風邪をひいちゃって#nますけど…#nすぐに治りますから",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0032A4",
+  "offset": 12964,
+  "max": 51,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 12936,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今も大事をとって大人しくして#nますし…ケホケホッ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_00335C",
+  "offset": 13148,
+  "max": 35,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 13120,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、本当に…#n本当に大丈夫ですから",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_003404",
+  "offset": 13316,
+  "max": 19,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 13264,
+  "op": 211,
+  "box": "choice",
+  "jp": "おでこで熱を計る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_089_003468",
+  "offset": 13416,
+  "max": 23,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 13364,
+  "op": 211,
+  "box": "choice",
+  "jp": "食べる物を作ってくる",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_089_0035A4",
+  "offset": 13732,
+  "max": 67,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 13704,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,10]あ、あの触れられるの…#n少し恥ずかしいです、#nマスター…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_003638",
+  "offset": 13880,
+  "max": 79,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 13852,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]それに…あの…あんまり長く#n触れられていると、#n熱くなっちゃ…う…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0036D8",
+  "offset": 14040,
+  "max": 11,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 14012,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふうぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0037FC",
+  "offset": 14332,
+  "max": 43,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 14304,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そ、そんな、悪いですよ#nマスター？　あのっ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_003AB8",
+  "offset": 15032,
+  "max": 31,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 15004,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "おかえりなさい…あ、本当に…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_003B44",
+  "offset": 15172,
+  "max": 51,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 15144,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "凄い…マスター凄いですね、#nお料理もできるなんて",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_003BFC",
+  "offset": 15356,
+  "max": 19,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 15304,
+  "op": 211,
+  "box": "choice",
+  "jp": "食べさせてあげる",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_089_003C60",
+  "offset": 15456,
+  "max": 15,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 15404,
+  "op": 211,
+  "box": "choice",
+  "jp": "冷ましてから…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_089_003D2C",
+  "offset": 15660,
+  "max": 19,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 15632,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキ好感度+2",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_089_003D90",
+  "offset": 15760,
+  "max": 47,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 15732,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,0]ええ！？　そ、そんな…#nど、あ、あの…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_003E44",
+  "offset": 15940,
+  "max": 27,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 15912,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]あ、あーーんっ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_003EB0",
+  "offset": 16048,
+  "max": 51,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 16020,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "お、美味しいです。#nでも…それ以上に恥ずかしい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_003F34",
+  "offset": 16180,
+  "max": 55,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 16152,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "も、もういいです！　本当に#n自分で食べられますから！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_00401C",
+  "offset": 16412,
+  "max": 19,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 16384,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキ好感度+3",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_089_004080",
+  "offset": 16512,
+  "max": 75,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 16484,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,0]え…ええ～～！？　#nあ、あのあのっ！？　#n流石に恥ずかし過ぎます！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_004150",
+  "offset": 16720,
+  "max": 79,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 16692,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]それに、こんなところ#nレイア達に見られたら、#nあ、え？　あ、あ～～ん",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0041F0",
+  "offset": 16880,
+  "max": 27,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 16852,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はぁぁ～………恥ずかしい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_00425C",
+  "offset": 16988,
+  "max": 71,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 16960,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,10]あ！　もういいです！　#nもういいです！　#n一人で食べれます！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0042F4",
+  "offset": 17140,
+  "max": 19,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 17112,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]ふう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0043A8",
+  "offset": 17320,
+  "max": 51,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 17292,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…あの、気を使って頂いて#nありがとうございました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_00442C",
+  "offset": 17452,
+  "max": 47,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 17424,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "みんな、よくしてくれて…#n私は本当に幸せです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0044AC",
+  "offset": 17580,
+  "max": 67,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 17552,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今はちょっと調子が悪いです#nけど…マスターが看病して#nくれたんです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_004574",
+  "offset": 17780,
+  "max": 35,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 17752,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]きっとすぐに良くなります！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_0045E8",
+  "offset": 17896,
+  "max": 55,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 17868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]それでは、今日はありがとう#nございました…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_004888",
+  "offset": 18568,
+  "max": 11,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 18540,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ムラサキ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_089_0048E4",
+  "offset": 18660,
+  "max": 19,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 18632,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ゲホゲホッ…うぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_089_004980",
+  "offset": 18816,
+  "max": 19,
+  "members": [
+   89
+  ],
+  "base": 32,
+  "ptr": 18788,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキ好感度+3",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

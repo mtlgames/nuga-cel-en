@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_097_001470",
+  "offset": 5232,
+  "max": 23,
+  "members": [
+   97
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "お疲れ様ですマスター",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_097_0014D8",
+  "offset": 5336,
+  "max": 51,
+  "members": [
+   97
+  ],
+  "base": 32,
+  "ptr": 5308,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今日は面白い事が#nあったんですよ。#nピヨちゃんが…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_097_001614",
+  "offset": 5652,
+  "max": 15,
+  "members": [
+   97
+  ],
+  "base": 32,
+  "ptr": 5624,
+  "op": 12,
+  "box": "log",
+  "jp": "マヤ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

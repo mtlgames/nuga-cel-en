@@ -1,0 +1,85 @@
+[
+ {
+  "id": "event_206_0014F8",
+  "offset": 5368,
+  "max": 75,
+  "members": [
+   206
+  ],
+  "base": 32,
+  "ptr": 5340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これは…剣かしら？#nマヤが使えそうですので念のため#n持って行きましょう。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_206_0015C0",
+  "offset": 5568,
+  "max": 63,
+  "members": [
+   206
+  ],
+  "base": 32,
+  "ptr": 5540,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]ビリビリソード#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_206_001948",
+  "offset": 6472,
+  "max": 59,
+  "members": [
+   206
+  ],
+  "base": 32,
+  "ptr": 6444,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あっ！？#nこれ、こんな所にあったんだ…#nすっかり忘れてた。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_206_001A08",
+  "offset": 6664,
+  "max": 51,
+  "members": [
+   206
+  ],
+  "base": 32,
+  "ptr": 6636,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター。#n今度からはこの武器も#n使えますからね。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_206_001AB8",
+  "offset": 6840,
+  "max": 63,
+  "members": [
+   206
+  ],
+  "base": 32,
+  "ptr": 6812,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]ビリビリソード#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

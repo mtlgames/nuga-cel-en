@@ -1,0 +1,762 @@
+[
+ {
+  "id": "event_015_001480",
+  "offset": 5248,
+  "max": 23,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "おはようございま～す",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_001550",
+  "offset": 5456,
+  "max": 7,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 5428,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あれ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_015_0015DC",
+  "offset": 5596,
+  "max": 7,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 5568,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_015_00169C",
+  "offset": 5788,
+  "max": 7,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 5760,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…え？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_015_00175C",
+  "offset": 5980,
+  "max": 43,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 5952,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ルゥさん…その格好は#nどうしたんですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_015_001840",
+  "offset": 6208,
+  "max": 79,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 6180,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、そっか。セレナちゃんは#nルゥちゃん見てなかったよね！　#n実はトシマ区でね～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_015_001948",
+  "offset": 6472,
+  "max": 39,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 6444,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "だーーー！　#n私はルゥではありません！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_0019C0",
+  "offset": 6592,
+  "max": 47,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 6564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "魔法少女！　#nミューテル・ルール！　#nですわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_001ADC",
+  "offset": 6876,
+  "max": 43,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 6848,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,6]せめて口調を変えれば#nいいのに…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_015_001B8C",
+  "offset": 7052,
+  "max": 51,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 7024,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ちょっとは変えようとしてた#nみたいだよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_015_001C78",
+  "offset": 7288,
+  "max": 35,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 7260,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "名前が同じ『ル』で#n始まるのもね～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_015_001D54",
+  "offset": 7508,
+  "max": 15,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 7480,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ガーーーー！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_001E1C",
+  "offset": 7708,
+  "max": 39,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 7680,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…で、ルールさんは何をしに#nここに？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_015_001EC8",
+  "offset": 7880,
+  "max": 19,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 7852,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そ、そうですわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_001F2C",
+  "offset": 7980,
+  "max": 75,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 7952,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これからも手を貸して#n差し上げてもよろしいかと#n思いましてね！　どうです？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_002064",
+  "offset": 8292,
+  "max": 27,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 8264,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんでわざわざ変装して…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_015_002104",
+  "offset": 8452,
+  "max": 71,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 8424,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスターのコスチュームの方が#n強いんだからそっちで来れば#nいいのに…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_015_002204",
+  "offset": 8708,
+  "max": 35,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 8680,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "素直に言うのは照れくさいの#nでは？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_015_0022AC",
+  "offset": 8876,
+  "max": 15,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 8848,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ギギギギッ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_0023A8",
+  "offset": 9128,
+  "max": 55,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 9100,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ルゥ…ルールさんをメンバーに#n加えても良いでしょうか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_015_002464",
+  "offset": 9316,
+  "max": 7,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 9264,
+  "op": 211,
+  "box": "choice",
+  "jp": "いい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_015_0024BC",
+  "offset": 9404,
+  "max": 7,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 9352,
+  "op": 211,
+  "box": "choice",
+  "jp": "ダメ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_015_0025B0",
+  "offset": 9648,
+  "max": 27,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 9620,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい、ありがとうございます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_015_0026B8",
+  "offset": 9912,
+  "max": 71,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 9884,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ルールさん、先日は仲間が#nお世話になったようで#nありがとうございました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_015_002784",
+  "offset": 10116,
+  "max": 59,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 10088,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,6]え！？　あ、ああ…どうって事#nありませんでしたわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_002810",
+  "offset": 10256,
+  "max": 75,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 10228,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]これからもお力を貸して頂ける#nとの事で、非常に心強く#n思います",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_015_0028AC",
+  "offset": 10412,
+  "max": 31,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 10384,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "どうか宜しくお願いしますね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_015_002950",
+  "offset": 10576,
+  "max": 59,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 10548,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え…ええ！　解りましたわ！　#nそこまで言われては断れません",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_0029DC",
+  "offset": 10716,
+  "max": 27,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 10688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "手を貸して差し上げますわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_002AD8",
+  "offset": 10968,
+  "max": 47,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 10940,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスターそんな事言わずに#nお願いします、ね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_015_002BB0",
+  "offset": 11184,
+  "max": 15,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 11156,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナ好感度-1",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_015_002C28",
+  "offset": 11304,
+  "max": 15,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 11276,
+  "op": 12,
+  "box": "log",
+  "jp": "ルール好感度-1",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_015_002D0C",
+  "offset": 11532,
+  "max": 35,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 11504,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]わーい！　宜しくね！　ル",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_015_002DB4",
+  "offset": 11700,
+  "max": 27,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 11672,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,14]ム！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_002E54",
+  "offset": 11860,
+  "max": 27,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 11832,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ルールちゃん…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_015_002EF4",
+  "offset": 12020,
+  "max": 19,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 11992,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええ、宜しくね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_015_002FF4",
+  "offset": 12276,
+  "max": 11,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 12248,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "やれやれ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_015_003084",
+  "offset": 12420,
+  "max": 19,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 12392,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "微笑ましいですね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_015_003150",
+  "offset": 12624,
+  "max": 55,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 12596,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレットが居ない時に#n決めちゃって良かったん#nですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_015_0031D8",
+  "offset": 12760,
+  "max": 63,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 12732,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まあ、良いんじゃない？　#nマスターも良いって#n言ってるんだし",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_015_00329C",
+  "offset": 12956,
+  "max": 15,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 12928,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうですか…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_015_0032FC",
+  "offset": 13052,
+  "max": 71,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 13024,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレット…最近ふらっと#n居なくなりますけど、#nどうしたんでしょうね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_015_0033C8",
+  "offset": 13256,
+  "max": 51,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 13228,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さあ？　ガードの甘い魚屋でも#n見つけたんじゃない？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_015_00344C",
+  "offset": 13388,
+  "max": 11,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 13360,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "は、はぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_015_003508",
+  "offset": 13576,
+  "max": 27,
+  "members": [
+   15
+  ],
+  "base": 32,
+  "ptr": 13548,
+  "op": 12,
+  "box": "log",
+  "jp": "ルールがパーティーに加入",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "event_017_001480",
+  "offset": 5248,
+  "max": 27,
+  "members": [
+   17
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、千代さんからのメール…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_017_0014F8",
+  "offset": 5368,
+  "max": 7,
+  "members": [
+   17
+  ],
+  "base": 32,
+  "ptr": 5340,
+  "op": 209,
+  "box": "speaker",
+  "jp": "千代",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_017_001550",
+  "offset": 5456,
+  "max": 55,
+  "members": [
+   17
+  ],
+  "base": 32,
+  "ptr": 5428,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "近くまで来ましたので一緒に#nお買い物でも如何ですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "千代"
+ },
+ {
+  "id": "event_017_0015D8",
+  "offset": 5592,
+  "max": 43,
+  "members": [
+   17
+  ],
+  "base": 32,
+  "ptr": 5564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]わあぁ…#nええ、良いですよ、っと",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_017_001654",
+  "offset": 5716,
+  "max": 51,
+  "members": [
+   17
+  ],
+  "base": 32,
+  "ptr": 5688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]出かけるってクレットに言って#nこよう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ }
+]

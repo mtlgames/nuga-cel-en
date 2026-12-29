@@ -1,0 +1,69 @@
+[
+ {
+  "id": "event_112_001470",
+  "offset": 5232,
+  "max": 71,
+  "members": [
+   112
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,0]ぬあッ！　こ、これは…#n噂をすれば蜂が刺すという#nやつですわね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_112_00153C",
+  "offset": 5436,
+  "max": 67,
+  "members": [
+   112
+  ],
+  "base": 32,
+  "ptr": 5408,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]実は…丁度あなたの話をメイド#n達としていたところですの",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_112_0015D0",
+  "offset": 5584,
+  "max": 67,
+  "members": [
+   112
+  ],
+  "base": 32,
+  "ptr": 5556,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "どんな話をしていたか#n知りたい？　…ふふん#nひ・み・つ・ですわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_112_00171C",
+  "offset": 5916,
+  "max": 15,
+  "members": [
+   112
+  ],
+  "base": 32,
+  "ptr": 5888,
+  "op": 12,
+  "box": "log",
+  "jp": "ルール好感度+6",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

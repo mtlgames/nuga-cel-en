@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_096_001470",
+  "offset": 5232,
+  "max": 59,
+  "members": [
+   96
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]あ、マスター会いに来て#nくれたんですねうれしいです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_096_0014FC",
+  "offset": 5372,
+  "max": 75,
+  "members": [
+   96
+  ],
+  "base": 32,
+  "ptr": 5344,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]お茶でもいかがですか？　#nどうぞ、お掛けになって#nお待ち下さい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_096_001650",
+  "offset": 5712,
+  "max": 15,
+  "members": [
+   96
+  ],
+  "base": 32,
+  "ptr": 5684,
+  "op": 12,
+  "box": "log",
+  "jp": "マヤ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "id": "event_101_001470",
+  "offset": 5232,
+  "max": 35,
+  "members": [
+   101
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,0]わわッ！？　マスター！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_101_001518",
+  "offset": 5400,
+  "max": 59,
+  "members": [
+   101
+  ],
+  "base": 32,
+  "ptr": 5372,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]私凄いかも…占いやってたら#n待ち人すぐ来るって…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_101_0015A4",
+  "offset": 5540,
+  "max": 59,
+  "members": [
+   101
+  ],
+  "base": 32,
+  "ptr": 5512,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、いや、なんでもない！　#nささ！　お菓子でも食べる！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_101_0016E8",
+  "offset": 5864,
+  "max": 15,
+  "members": [
+   101
+  ],
+  "base": 32,
+  "ptr": 5836,
+  "op": 12,
+  "box": "log",
+  "jp": "レイア好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

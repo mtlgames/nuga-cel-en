@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_102_001470",
+  "offset": 5232,
+  "max": 63,
+  "members": [
+   102
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,2]あっマスターいらっしゃい～！　#n遊びにきたんだよね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_102_001500",
+  "offset": 5376,
+  "max": 79,
+  "members": [
+   102
+  ],
+  "base": 32,
+  "ptr": 5348,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]じゃあ、かくれんぼしよ！　#nマスターが鬼ね？　#nよーい、スタート！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_102_001658",
+  "offset": 5720,
+  "max": 15,
+  "members": [
+   102
+  ],
+  "base": 32,
+  "ptr": 5692,
+  "op": 12,
+  "box": "log",
+  "jp": "ピヨ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "id": "event_058_001480",
+  "offset": 5248,
+  "max": 27,
+  "members": [
+   58
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ザンビ軍が攻めて来ました！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "兵士"
+ },
+ {
+  "id": "event_058_001554",
+  "offset": 5460,
+  "max": 27,
+  "members": [
+   58
+  ],
+  "base": 32,
+  "ptr": 5432,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ザンビ軍の猛威がここまで…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_058_0015F4",
+  "offset": 5620,
+  "max": 35,
+  "members": [
+   58
+  ],
+  "base": 32,
+  "ptr": 5592,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ここは絶対に死守して#nみせるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_058_001704",
+  "offset": 5892,
+  "max": 43,
+  "members": [
+   58
+  ],
+  "base": 32,
+  "ptr": 5864,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私達は負けるわけには#nいかないのですから！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_058_0017B4",
+  "offset": 6068,
+  "max": 19,
+  "members": [
+   58
+  ],
+  "base": 32,
+  "ptr": 6040,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うん！　負けない！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ }
+]

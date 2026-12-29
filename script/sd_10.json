@@ -1,0 +1,110 @@
+[
+ {
+  "id": "sd_10_000100",
+  "offset": 256,
+  "max": 31,
+  "record": 0,
+  "field": 0,
+  "box": "OriginDungeonPreset_name",
+  "jp": "ダミー",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "sd_10_0001E8",
+  "offset": 488,
+  "max": 31,
+  "record": 1,
+  "field": 0,
+  "box": "OriginDungeonPreset_name",
+  "jp": "ミナトタワー物置",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "sd_10_0002D0",
+  "offset": 720,
+  "max": 31,
+  "record": 2,
+  "field": 0,
+  "box": "OriginDungeonPreset_name",
+  "jp": "セントラル街",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "sd_10_0003B8",
+  "offset": 952,
+  "max": 31,
+  "record": 3,
+  "field": 0,
+  "box": "OriginDungeonPreset_name",
+  "jp": "太陽ビル地下街",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "sd_10_0004A0",
+  "offset": 1184,
+  "max": 31,
+  "record": 4,
+  "field": 0,
+  "box": "OriginDungeonPreset_name",
+  "jp": "大風車地下壕",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "sd_10_000588",
+  "offset": 1416,
+  "max": 31,
+  "record": 5,
+  "field": 0,
+  "box": "OriginDungeonPreset_name",
+  "jp": "王族用シェルター",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "sd_10_000670",
+  "offset": 1648,
+  "max": 31,
+  "record": 6,
+  "field": 0,
+  "box": "OriginDungeonPreset_name",
+  "jp": "大いなる金座",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "sd_10_000758",
+  "offset": 1880,
+  "max": 31,
+  "record": 7,
+  "field": 0,
+  "box": "OriginDungeonPreset_name",
+  "jp": "シンジュク駅",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "sd_10_000840",
+  "offset": 2112,
+  "max": 31,
+  "record": 8,
+  "field": 0,
+  "box": "OriginDungeonPreset_name",
+  "jp": "太古の迷宮",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

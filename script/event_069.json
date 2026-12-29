@@ -1,0 +1,568 @@
+[
+ {
+  "id": "event_069_001458",
+  "offset": 5208,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 5180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "セレナ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_069_0014B0",
+  "offset": 5296,
+  "max": 43,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 5268,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "早いものですね…#nあれから半年も経って…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_00152C",
+  "offset": 5420,
+  "max": 51,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 5392,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "世情は概ね問題無し、#n復興も進んでタワーも元通り",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_0015BC",
+  "offset": 5564,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 5536,
+  "op": 209,
+  "box": "speaker",
+  "jp": "セレナ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_069_001614",
+  "offset": 5652,
+  "max": 39,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 5624,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんだか、気が抜けてしまい#nました…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_00168C",
+  "offset": 5772,
+  "max": 59,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 5744,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、駄目ですよね#n統一国家ミナトの王妃が#nこんな事言っては",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001718",
+  "offset": 5912,
+  "max": 59,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 5884,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "でも、私に寄り添う幸せを教え#nたのはあなたなんですから…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_0017A4",
+  "offset": 6052,
+  "max": 63,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 6024,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "その責任はとって下さいね？　#nふふ…#nさあ、胸を貸してください",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001834",
+  "offset": 6196,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 6168,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "……",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_0018CC",
+  "offset": 6348,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 6320,
+  "op": 209,
+  "box": "speaker",
+  "jp": "セレナ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_069_001924",
+  "offset": 6436,
+  "max": 27,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 6408,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うふ…暖かくて良い匂い…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001990",
+  "offset": 6544,
+  "max": 27,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 6516,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ずっとこうしていたいです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_0019FC",
+  "offset": 6652,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 6624,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "んん…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001A54",
+  "offset": 6740,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 6712,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001AAC",
+  "offset": 6828,
+  "max": 19,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 6800,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…はい、おしまい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001B1C",
+  "offset": 6940,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 6912,
+  "op": 209,
+  "box": "speaker",
+  "jp": "セレナ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_069_001B74",
+  "offset": 7028,
+  "max": 71,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 7000,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さて、午後からの予定は#n商業区の視察と新興企業#n連盟の方との会談です",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001C0C",
+  "offset": 7180,
+  "max": 75,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 7152,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "その後、シブヤ自治区の#nルゥさんの会食に招かれて#nいますので夕食はそちらで",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001CA8",
+  "offset": 7336,
+  "max": 79,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 7308,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それが終わり次第、オオタ区で#n建造予定の大型風力発電#nシステムの予算会議です",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001D48",
+  "offset": 7496,
+  "max": 35,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 7468,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "以上が本日の予定となって#nおります",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001DC8",
+  "offset": 7624,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 7596,
+  "op": 209,
+  "box": "speaker",
+  "jp": "セレナ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_069_001E20",
+  "offset": 7712,
+  "max": 15,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 7684,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、そうそう",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001E80",
+  "offset": 7808,
+  "max": 43,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 7780,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "会議の後、私とらぶらぶする#nのもお忘れなく",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_001EFC",
+  "offset": 7932,
+  "max": 27,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 7904,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "では、行きましょう。ふふ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_00213C",
+  "offset": 8508,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 8480,
+  "op": 209,
+  "box": "speaker",
+  "jp": "セレナ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_069_002194",
+  "offset": 8596,
+  "max": 47,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 8568,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "お姉さま…私は今幸せです。#n見守っていて下さい",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_069_002634",
+  "offset": 9780,
+  "max": 3,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 9752,
+  "op": 209,
+  "box": "speaker",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_069_002688",
+  "offset": 9864,
+  "max": 103,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 9836,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クリアデータのセーブを行いますか？#n（クリアデータをロードする事で#n２週目をプレイする事ができます）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_069_002774",
+  "offset": 10100,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 10048,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_069_0027CC",
+  "offset": 10188,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 10136,
+  "op": 211,
+  "box": "choice",
+  "jp": "いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_069_002CFC",
+  "offset": 11516,
+  "max": 3,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 11488,
+  "op": 209,
+  "box": "speaker",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_069_002D50",
+  "offset": 11600,
+  "max": 91,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 11572,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クリアデータはセーブされませんが#n本当によろしいですか？#nよろしければタイトルに戻ります。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_069_002E30",
+  "offset": 11824,
+  "max": 7,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 11772,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_069_002E88",
+  "offset": 11912,
+  "max": 19,
+  "members": [
+   69
+  ],
+  "base": 32,
+  "ptr": 11860,
+  "op": 211,
+  "box": "choice",
+  "jp": "やっぱりセーブする",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

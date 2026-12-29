@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_107_001470",
+  "offset": 5232,
+  "max": 67,
+  "members": [
+   107
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスターお疲れではない#nですか？　マッサージでも#n致しましょうか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_107_001504",
+  "offset": 5380,
+  "max": 79,
+  "members": [
+   107
+  ],
+  "base": 32,
+  "ptr": 5352,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こう見えても、マッサージ、#n整体が得意なんですよ♪#nどうぞ、横になって下さい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_107_00165C",
+  "offset": 5724,
+  "max": 15,
+  "members": [
+   107
+  ],
+  "base": 32,
+  "ptr": 5696,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

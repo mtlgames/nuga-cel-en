@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_105_001470",
+  "offset": 5232,
+  "max": 75,
+  "members": [
+   105
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あら、マスター。#nわざわざお越し頂かなくても#n御用ならば呼んで頂ければ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_105_00150C",
+  "offset": 5388,
+  "max": 63,
+  "members": [
+   105
+  ],
+  "base": 32,
+  "ptr": 5360,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…それとも、二人っきりが#nお望みでしたでしょうか？　#nふふ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_105_001654",
+  "offset": 5716,
+  "max": 15,
+  "members": [
+   105
+  ],
+  "base": 32,
+  "ptr": 5688,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

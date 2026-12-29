@@ -1,0 +1,237 @@
+[
+ {
+  "id": "event_025_001500",
+  "offset": 5376,
+  "max": 11,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 5348,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_025_001578",
+  "offset": 5496,
+  "max": 31,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 5468,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]にゃ！　にゃにごと！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_025_00161C",
+  "offset": 5660,
+  "max": 51,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 5632,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ミナトタワーがこんなに揺れる#nなんて！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_025_00173C",
+  "offset": 5948,
+  "max": 75,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 5920,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]た、大変です！　#nパープルメイス本部・トチョウ#nからの砲撃です！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_025_00180C",
+  "offset": 6156,
+  "max": 23,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 6128,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ほ、砲撃！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_025_001910",
+  "offset": 6416,
+  "max": 47,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 6388,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ますます邪法っぽくなくなって#nきましたわね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_025_0019C4",
+  "offset": 6596,
+  "max": 11,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 6568,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "被害は！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_025_001A88",
+  "offset": 6792,
+  "max": 67,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 6764,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "砲撃はミナトタワー支柱に#n命中した為市街への被害は#nありませんが",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_025_001B1C",
+  "offset": 6940,
+  "max": 67,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 6912,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "市民の動揺が見られます。#nこのままではタワーも#nいつまで持つか…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_025_001BF0",
+  "offset": 7152,
+  "max": 11,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 7124,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_025_001C4C",
+  "offset": 7244,
+  "max": 75,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 7216,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こ、これはマズイわね！　早く#nパープルメイスを倒さないと#n家が無くなるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_025_001D1C",
+  "offset": 7452,
+  "max": 55,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 7424,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター！　#nシンジュク制圧を最優先で#n行いましょう！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_025_001E0C",
+  "offset": 7692,
+  "max": 47,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 7664,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "わ、私たちのミナトタワーを#n守りましょう！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_025_001EF8",
+  "offset": 7928,
+  "max": 51,
+  "members": [
+   25
+  ],
+  "base": 32,
+  "ptr": 7900,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]シンジュク軍の砲撃で支配力が１減りました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

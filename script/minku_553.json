@@ -1,0 +1,66 @@
+[
+ {
+  "id": "minku_553_029D04",
+  "offset": 171268,
+  "max": 31,
+  "members": [
+   553
+  ],
+  "base": 2432,
+  "ptr": 171240,
+  "op": 12,
+  "box": "log",
+  "jp": "★スクリプト：ゲームオーバー",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_553_029F78",
+  "offset": 171896,
+  "max": 15,
+  "members": [
+   553
+  ],
+  "base": 2432,
+  "ptr": 171784,
+  "op": 197,
+  "box": "texture",
+  "jp": "gameover01_b",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_553_02A058",
+  "offset": 172120,
+  "max": 11,
+  "members": [
+   553
+  ],
+  "base": 2432,
+  "ptr": 172008,
+  "op": 197,
+  "box": "texture",
+  "jp": "gameover02",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_553_02A8E8",
+  "offset": 174312,
+  "max": 15,
+  "members": [
+   553
+  ],
+  "base": 2432,
+  "ptr": 174200,
+  "op": 197,
+  "box": "texture",
+  "jp": "gameover01_c",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,2606 @@
+[
+ {
+  "id": "event_002_001458",
+  "offset": 5208,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 5180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0014B4",
+  "offset": 5300,
+  "max": 71,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "基礎の基礎の訓練をしたけど、#n実戦となるとやっぱりまだまだ#n不安ね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_001558",
+  "offset": 5464,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 5436,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0015B4",
+  "offset": 5556,
+  "max": 79,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 5528,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター、彼女達に稽古を#nつけてやって来ますね。#nチュートリアルってやつです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_001888",
+  "offset": 6280,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 6252,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0018E4",
+  "offset": 6372,
+  "max": 59,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 6344,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "と、いう訳でこれからあなた達#nに戦闘のイロハを教えるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_0019A4",
+  "offset": 6564,
+  "max": 19,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 6536,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい、お願いします",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_002_001A08",
+  "offset": 6664,
+  "max": 23,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 6636,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "最後にサーを付けんか！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_001A7C",
+  "offset": 6780,
+  "max": 7,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 6752,
+  "op": 209,
+  "box": "speaker",
+  "jp": "一同",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_001AD4",
+  "offset": 6868,
+  "max": 23,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 6840,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "サー、イエッサー！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "一同"
+ },
+ {
+  "id": "event_002_001B70",
+  "offset": 7024,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 6996,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい、サー",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_002_001BCC",
+  "offset": 7116,
+  "max": 23,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 7088,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "宜しい、では始めるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_002BB0",
+  "offset": 11184,
+  "max": 23,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 11156,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]勝ちました！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_002_002C4C",
+  "offset": 11340,
+  "max": 23,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 11312,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]やったー！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_002_002D1C",
+  "offset": 11548,
+  "max": 27,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 11520,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まあ、ざっとこんなものね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_002_002DC8",
+  "offset": 11720,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 11692,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_002E24",
+  "offset": 11812,
+  "max": 51,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 11784,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]ニャニャニャ！？　#nあたしが負けるなんて！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_002EB4",
+  "offset": 11956,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 11928,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_002F10",
+  "offset": 12048,
+  "max": 51,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 12020,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]あ、有り得ないわ！　#n…まさか２周目？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_002F94",
+  "offset": 12180,
+  "max": 67,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 12152,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そっちがその気ならこっちも#n本気出すわよ。#n後で覚えてらっしゃい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_003090",
+  "offset": 12432,
+  "max": 47,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 12404,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレットさん？　#n何をブツブツ言ってるんです？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_002_00311C",
+  "offset": 12572,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 12544,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_003178",
+  "offset": 12664,
+  "max": 47,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 12636,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ニャ！？　#nなんでもないわよ？　#nうふふふぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_003260",
+  "offset": 12896,
+  "max": 15,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 12868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんだか怖い…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_002_003B30",
+  "offset": 15152,
+  "max": 19,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 15124,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ま、負けちゃった…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_002_003BC8",
+  "offset": 15304,
+  "max": 27,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 15276,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "えらく…強いわねこのネコ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_002_003C9C",
+  "offset": 15516,
+  "max": 23,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 15488,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "勝てる気がしません…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_002_003D44",
+  "offset": 15684,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 15656,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_003DA0",
+  "offset": 15776,
+  "max": 67,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 15748,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まだまだねぇ、あなた達。#nコスチュームを装備しても#nその程度なの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_003EB8",
+  "offset": 16056,
+  "max": 47,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 16028,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "でも…このコスチューム#nそんなに強くないよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_002_003F44",
+  "offset": 16196,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 16168,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_003FA0",
+  "offset": 16288,
+  "max": 27,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 16260,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]なにいってるの！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_004018",
+  "offset": 16408,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 16380,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_004074",
+  "offset": 16500,
+  "max": 75,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 16472,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]最高級の素材を使って、#n職人が丹精込めて作った#n特注品なのよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_004178",
+  "offset": 16760,
+  "max": 39,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 16732,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんな宣伝文句に騙された、#nとか？　",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_002_004258",
+  "offset": 16984,
+  "max": 55,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 16956,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "よくある手ですね…#n５点セットでさらにお得に！　#nとか",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_002_004348",
+  "offset": 17224,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 17196,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレット…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_002_0043E4",
+  "offset": 17380,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 17352,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_004440",
+  "offset": 17472,
+  "max": 67,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 17444,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ああ！　#n何よそのやっちゃったね、#nでも気にしてないよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_0044D4",
+  "offset": 17620,
+  "max": 27,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 17592,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]みたいな目は！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_0045A8",
+  "offset": 17832,
+  "max": 27,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 17804,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ちなみにおいくらでした？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_002_004620",
+  "offset": 17952,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 17924,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_00467C",
+  "offset": 18044,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 18016,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_004740",
+  "offset": 18240,
+  "max": 15,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 18212,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレット～？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_002_0047A0",
+  "offset": 18336,
+  "max": 15,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 18308,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "１００００Ｇ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_004868",
+  "offset": 18536,
+  "max": 23,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 18508,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…５着で、ですよね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_002_0048D0",
+  "offset": 18640,
+  "max": 15,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 18612,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_004998",
+  "offset": 18840,
+  "max": 15,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 18812,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレット…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_002_004A30",
+  "offset": 18992,
+  "max": 15,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 18964,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "い、１着で…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_004AF8",
+  "offset": 19192,
+  "max": 35,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 19164,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "たかッ！！　#nどこの王族の服よ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_002_004BD4",
+  "offset": 19412,
+  "max": 43,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 19384,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ど、どうしよう…#nもったいなくて着れないよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_002_004CB8",
+  "offset": 19640,
+  "max": 47,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 19612,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ムラサキちゃん、#n１００００Ｇってどれぐらい？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_002_004DA0",
+  "offset": 19872,
+  "max": 47,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 19844,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ピヨコ饅頭を１０年間食べ続け#nられるぐらい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_002_004E54",
+  "offset": 20052,
+  "max": 39,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 20024,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええッ！？　#nピヨコ饅頭の方がいい～！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_002_004F78",
+  "offset": 20344,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 20316,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_004FF0",
+  "offset": 20464,
+  "max": 31,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 20436,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,14]うるさい、うるさ～い！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_005060",
+  "offset": 20576,
+  "max": 87,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 20548,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]素材は良いもの使ってるん#nだから、きっと強くなるわよ！　#n文句いわずにこの…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_00513C",
+  "offset": 20796,
+  "max": 71,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 20768,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレットさん、#nこのコスチュームの代金は#nどこから持ってきたんですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_002_0051E0",
+  "offset": 20960,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 20932,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_00523C",
+  "offset": 21052,
+  "max": 27,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 21024,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それは勿論レッドランスの",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_0052A8",
+  "offset": 21160,
+  "max": 7,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 21132,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_002_00530C",
+  "offset": 21260,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 21232,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_005368",
+  "offset": 21352,
+  "max": 15,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 21324,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こ、国庫から…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_0053C8",
+  "offset": 21448,
+  "max": 55,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 21420,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "来るべき戦いに備えて倹約に#n倹約を重ねてきた区の予算が",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_002_005450",
+  "offset": 21584,
+  "max": 75,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 21556,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "泥棒にでも入られたかと#n思うほど、ごっそり減ったのは#nこういう訳でしたか…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_002_0054F8",
+  "offset": 21752,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 21724,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_005554",
+  "offset": 21844,
+  "max": 55,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 21816,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "た、たた戦うには良い#nコスチュームが必要#nじゃない！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_0055DC",
+  "offset": 21980,
+  "max": 27,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 21952,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "だ、だから気を利かせて！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_005648",
+  "offset": 22088,
+  "max": 39,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 22060,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレットさん、良い仕事を#n紹介しますわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_002_0056C0",
+  "offset": 22208,
+  "max": 71,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 22180,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレットさんは毛並みが#n申し分ないので良い仕事が#nできると思いますよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_002_005764",
+  "offset": 22372,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 22344,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0057C0",
+  "offset": 22464,
+  "max": 51,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 22436,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "な、何？　その手は？　#nちょ、ま、にゃーーーー！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_0058E0",
+  "offset": 22752,
+  "max": 23,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 22724,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…止めないんですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_002_00597C",
+  "offset": 22908,
+  "max": 59,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 22880,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "良い薬よ。#n確かに良い生地っぽいけど#n１００００Ｇは無いわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_002_005AA4",
+  "offset": 23204,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 23176,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "お饅頭…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_002_005B34",
+  "offset": 23348,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 23320,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ケホケホ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_002_005B9C",
+  "offset": 23452,
+  "max": 11,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 23424,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_005BF8",
+  "offset": 23544,
+  "max": 23,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 23516,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ニャーーーーーー！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_002_006148",
+  "offset": 24904,
+  "max": 31,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 24876,
+  "op": 12,
+  "box": "log",
+  "jp": "編成画面でのチュートリアル開始",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0061E4",
+  "offset": 25060,
+  "max": 59,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 25032,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]割と長くなるから#n#X[-20]面倒なら説明を飛ばせるわよ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_006258",
+  "offset": 25176,
+  "max": 59,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 25148,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]だけど、あたし、同じこと#n#X[-20]話すの嫌いだから",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0062CC",
+  "offset": 25292,
+  "max": 51,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 25264,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]後から見たくなっても#n#X[-20]知らないわよ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_006384",
+  "offset": 25476,
+  "max": 7,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 25424,
+  "op": 211,
+  "box": "choice",
+  "jp": "見る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0063DC",
+  "offset": 25564,
+  "max": 7,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 25512,
+  "op": 211,
+  "box": "choice",
+  "jp": "見ない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_006534",
+  "offset": 25908,
+  "max": 31,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 25880,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]まず、戦闘前の編成から！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_00658C",
+  "offset": 25996,
+  "max": 51,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 25968,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]戦闘には最大３人まで#n#X[-20]参加できるわ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0065F8",
+  "offset": 26104,
+  "max": 71,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 26076,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]上の列から順に#n#X[-20]１人目、２人目、３人目#n#X[-20]と並ぶの",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_006A44",
+  "offset": 27204,
+  "max": 67,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 27176,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]だから上の列に３人固まったりだとか#n#X[-20]はできないわよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_006C38",
+  "offset": 27704,
+  "max": 31,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 27676,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]左端が敵に一番近い前列",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_006E08",
+  "offset": 28168,
+  "max": 19,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 28140,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]真ん中が中列",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_006FCC",
+  "offset": 28620,
+  "max": 19,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 28592,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]右端が後列ね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007018",
+  "offset": 28696,
+  "max": 47,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 28668,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]では、マヤを一番上の前列に配置してみて",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007108",
+  "offset": 28936,
+  "max": 51,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 28908,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]今回はマヤを一番上の前列に配置して下さい。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0071FC",
+  "offset": 29180,
+  "max": 55,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 29152,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]じゃあ、次はレイアを真ん中の中列に配置してみて",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0072F4",
+  "offset": 29428,
+  "max": 51,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 29400,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]今回はレイアを真ん中の中列に配置して下さい。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0073E8",
+  "offset": 29672,
+  "max": 55,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 29644,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]最後はムラサキを一番下の後列に配置してちょうだい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0074E0",
+  "offset": 29920,
+  "max": 55,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 29892,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]今回はムラサキを一番下の後列に配置して下さい。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0075D8",
+  "offset": 30168,
+  "max": 39,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 30140,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]さて、攻撃範囲の説明に移るわよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007660",
+  "offset": 30304,
+  "max": 55,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 30276,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ここが選んだ子の攻撃範囲を#n#X[-20]現してるわ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0077AC",
+  "offset": 30636,
+  "max": 91,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 30608,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]近は前列に居て目の前の敵#n#X[-20]しか攻撃できないわ！#n#X[-20]ちょっと使い難いわね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007840",
+  "offset": 30784,
+  "max": 83,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 30756,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]でも、この距離の武器は#n#X[-20]戦闘スキルに攻撃力が#n#X[-20]高いものが多いの",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0078CC",
+  "offset": 30924,
+  "max": 51,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 30896,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]今のメンバーの中では#n#X[-20]マヤがそうね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007A14",
+  "offset": 31252,
+  "max": 75,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 31224,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]中は中距離攻撃！#n#X[-20]１マス離れた敵にも#n#X[-20]攻撃できるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007A98",
+  "offset": 31384,
+  "max": 83,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 31356,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]中列に置いて近距離攻撃#n#X[-20]の届かないところから#n#X[-20]攻撃してもよし",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007B24",
+  "offset": 31524,
+  "max": 87,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 31496,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]前列に置いて中列の#n#X[-20]敵を狙ってもいいわ！#n#X[-20]レイア、ピヨがこれね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007C90",
+  "offset": 31888,
+  "max": 91,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 31860,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]遠は遠距離攻撃！#n#X[-20]自分の配置に関係なく#n#X[-20]どこに居る敵にも攻撃できるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007D24",
+  "offset": 32036,
+  "max": 91,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 32008,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]凄く使いやすいけど#n#X[-20]戦闘スキルの威力は低めね#n#X[-20]セレナ、ムラサキがこれよ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007DB8",
+  "offset": 32184,
+  "max": 107,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 32156,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]さて、長くなっちゃったわね。#n#X[-20]今回はあたしがちゃっちゃと#n#X[-20]選んじゃうから次行きましょう",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_007FA0",
+  "offset": 32672,
+  "max": 31,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 32644,
+  "op": 12,
+  "box": "log",
+  "jp": "戦闘画面でのチュートリアル開始",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0080A8",
+  "offset": 32936,
+  "max": 59,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 32908,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]さあ、遠慮はいらないわ。#n#X[-20]かかってきなさい！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_00811C",
+  "offset": 33052,
+  "max": 67,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 33024,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]とまぁ、自由にやってもいいんだけど、#n#X[-20]説明しなきゃね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008198",
+  "offset": 33176,
+  "max": 27,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 33148,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]軽く説明しておくわ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0081EC",
+  "offset": 33260,
+  "max": 19,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 33232,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]まずは体力！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008314",
+  "offset": 33556,
+  "max": 103,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 33528,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]これが０になると戦闘不能よ。#n#X[-20]戦闘中に復活できるような#n#X[-20]アイテムも魔法も無いから",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0083B4",
+  "offset": 33716,
+  "max": 39,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 33688,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]０にならないように気をつけてね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008414",
+  "offset": 33812,
+  "max": 83,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 33784,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ちなみに戦闘が終わっても#n#X[-20]全快したりしないわよ？#n#X[-20]注意してね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0084A0",
+  "offset": 33952,
+  "max": 63,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 33924,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]あ、今回は特別に回復してあげるから#n#X[-20]心配しないで",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0085F4",
+  "offset": 34292,
+  "max": 19,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 34264,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]次は疲労度！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008640",
+  "offset": 34368,
+  "max": 51,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 34340,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]基本的に戦闘スキルや必殺技を使うと溜まるの",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0086AC",
+  "offset": 34476,
+  "max": 91,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 34448,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]疲労度に余裕が無いと、#n#X[-20]いざという時に大技が撃てないから#n#X[-20]気をつけてね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008740",
+  "offset": 34624,
+  "max": 59,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 34596,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]これも戦闘が終わっても#n#X[-20]全快したりしないわ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0087B4",
+  "offset": 34740,
+  "max": 75,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 34712,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]基本的に体力と疲労度は#n#X[-20]一日毎にある程度#n#X[-20]回復するから",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008838",
+  "offset": 34872,
+  "max": 31,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 34844,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]無理をさせなければ大丈夫",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008890",
+  "offset": 34960,
+  "max": 39,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 34932,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]さて、じゃあ基本の「たたかう」！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0088F0",
+  "offset": 35056,
+  "max": 67,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 35028,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]自分の持ってる武器で#n#X[-20]攻撃範囲の敵を攻撃できるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008A48",
+  "offset": 35400,
+  "max": 39,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 35372,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]じゃあ、実際にやってみるわね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008BAC",
+  "offset": 35756,
+  "max": 87,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 35728,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ここにどれだけダメージを#n#X[-20]与えることができるか、と#n#X[-20]命中率が出るわ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008C3C",
+  "offset": 35900,
+  "max": 31,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 35872,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]攻撃する前に確かめてね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008DD8",
+  "offset": 36312,
+  "max": 87,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 36284,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]それと、ここの数字が戦闘時の行動できる#n#X[-20]順番を表しているから注意してね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008EA8",
+  "offset": 36520,
+  "max": 55,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 36492,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]さて、そろそろウンザリ#n#X[-20]してきたかしら？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008F18",
+  "offset": 36632,
+  "max": 43,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 36604,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]最後に大事な事を#n#X[-20]話すわね！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_008F7C",
+  "offset": 36732,
+  "max": 15,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 36704,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ここ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0090A0",
+  "offset": 37024,
+  "max": 63,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 36996,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]あなた達は着てる服の力で#n#X[-20]凄い力を得てるんだけど",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009118",
+  "offset": 37144,
+  "max": 63,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 37116,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]それの耐久度を表しているのが#n#X[-20]このアイコンよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009190",
+  "offset": 37264,
+  "max": 119,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 37236,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]攻撃を受ける毎に赤くなっていって、#n#X[-20]真っ赤になると脱げてしまうの！#n#X[-20]特に弱点を突かれると致命的ね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009240",
+  "offset": 37440,
+  "max": 79,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 37412,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]そうなると装備が無いあなた達は#n#X[-20]凄く弱くなっちゃって大ピンチ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0092C8",
+  "offset": 37576,
+  "max": 119,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 37548,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]でも敵にも同じことが言えるから#n#X[-20]こっちの服を壊されないように、#n#X[-20]相手の服を壊す！　これが鉄則よ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009378",
+  "offset": 37752,
+  "max": 107,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 37724,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]まあ、壊れそうになったら戦闘コマンドの『着替え』で#n#X[-20]先に違う服に着替えておくのもいいわね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_00941C",
+  "offset": 37916,
+  "max": 63,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 37888,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]さらに、#n#X[-20]このアイコンには重要な役目があるの！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009494",
+  "offset": 38036,
+  "max": 35,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 38008,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]それはコスチュームパワー！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0094F0",
+  "offset": 38128,
+  "max": 27,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 38100,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]一般兵は撃てないけど",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009544",
+  "offset": 38212,
+  "max": 139,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 38184,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]あなた達はコスチューム（服）の力を溜め、開放することで#n#X[-20]#Scale[1.5]#Color[1]必殺技#Scale[1.0]#Color[0]を使う事ができるの！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009608",
+  "offset": 38408,
+  "max": 59,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 38380,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]凄く強いんだけど、#n#X[-20]パワーの溜め方が特殊なの",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_00967C",
+  "offset": 38524,
+  "max": 91,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 38496,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ターン毎に自動で溜まっていくんだけど、#n#X[-20]壊れかけた服の方が早く溜まるらしいわ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009710",
+  "offset": 38672,
+  "max": 79,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 38644,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]必殺技が撃てるようになったら凄い勢いで光るから、#n#X[-20]それで察してね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009798",
+  "offset": 38808,
+  "max": 75,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 38780,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]勿論それ以外にも必要な疲労度が残っていないと#n#X[-20]撃てないわよ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_00981C",
+  "offset": 38940,
+  "max": 27,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 38912,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]あと…なんていうか",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009870",
+  "offset": 39024,
+  "max": 95,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 38996,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]訓練が足りなかったのか、あなた達は必殺技を撃つと#n#X[-20]普通とは違った感じになるみたい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009908",
+  "offset": 39176,
+  "max": 47,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 39148,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]まあ、それは撃ってみてのお楽しみってね！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_0099B0",
+  "offset": 39344,
+  "max": 79,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 39316,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]あ、ごめん、もう一つ大事な事があったわ！#n#X[-20]「戦闘結果」についてよ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009B14",
+  "offset": 39700,
+  "max": 75,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 39672,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]まず、この時計マークの数字は#n#X[-20]制限ターン数を示しているの。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009B98",
+  "offset": 39832,
+  "max": 95,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 39804,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]イベント戦闘と迷宮内の戦闘は無制限だけど、#n#X[-20]通常は戦闘が終わるターン数が出てるの",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009C30",
+  "offset": 39984,
+  "max": 87,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 39956,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]これが０になると戦闘終了！#n#X[-20]それまでの戦闘内容で戦闘結果が表示されるわ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009D00",
+  "offset": 40192,
+  "max": 75,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 40164,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]戦闘結果には#n#X[-20]圧勝、勝利、引き分け、敗北、惨敗の５種類あるの",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009D84",
+  "offset": 40324,
+  "max": 91,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 40296,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]圧勝、勝利ならその区の支配力が私達の勢力に傾いて、#n#X[-20]敗北、惨敗ならその逆よ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009E18",
+  "offset": 40472,
+  "max": 87,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 40444,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]より大きく勝った方が支配力を大きく得る事ができるから#n#X[-20]狙うなら圧勝ね！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009EA8",
+  "offset": 40616,
+  "max": 99,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 40588,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]勝利を重ねてその区の支配力を完全に掌握すれば、#n#X[-20]その区を完全掌握ってことになるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009F44",
+  "offset": 40772,
+  "max": 87,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 40744,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]途中からノってきちゃって話しすぎたわね…#n#X[-20]そろそろ普通に戦いましょうか！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_002_009FD4",
+  "offset": 40916,
+  "max": 39,
+  "members": [
+   2
+  ],
+  "base": 32,
+  "ptr": 40888,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]さあ！#n#X[-20]始めるわよ！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,756 @@
+[
+ {
+  "id": "event_072_001480",
+  "offset": 5248,
+  "max": 35,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、マスター。#nおはようございます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_0014F4",
+  "offset": 5364,
+  "max": 11,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 5336,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あふうぅ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_001550",
+  "offset": 5456,
+  "max": 19,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 5428,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、ごめんなさい",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_0015B4",
+  "offset": 5556,
+  "max": 55,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 5528,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスターは昨日の夜中に目が#n覚めたりしませんでした？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_001670",
+  "offset": 5744,
+  "max": 7,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 5692,
+  "op": 211,
+  "box": "choice",
+  "jp": "覚めた",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_072_0016C8",
+  "offset": 5832,
+  "max": 15,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 5780,
+  "op": 211,
+  "box": "choice",
+  "jp": "気づかなかった",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_072_0017C4",
+  "offset": 6084,
+  "max": 79,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 6056,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,6]ああ、やっぱり…#n昨日ピヨちゃんとレイアが#n新発売のゲームをやってて",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_001864",
+  "offset": 6244,
+  "max": 31,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 6216,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]大騒ぎだったんですよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_001964",
+  "offset": 6500,
+  "max": 87,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 6472,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]ふふ、それは良かったです。#n昨日はピヨちゃんとレイアが#n大騒ぎしてたんですよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_001A0C",
+  "offset": 6668,
+  "max": 43,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 6640,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]私は目が覚めちゃって…#nあふぅ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_001AD8",
+  "offset": 6872,
+  "max": 79,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 6844,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それで、その時ピヨちゃんが#n割っちゃった花瓶を買いに#n赤槍に行くんですけど…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_001BAC",
+  "offset": 7084,
+  "max": 23,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 7056,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、その…い、一緒に",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_001C48",
+  "offset": 7240,
+  "max": 15,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 7188,
+  "op": 211,
+  "box": "choice",
+  "jp": "一緒に行くよ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_072_001CA8",
+  "offset": 7336,
+  "max": 19,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 7284,
+  "op": 211,
+  "box": "choice",
+  "jp": "ピヨに行かせれば？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_072_001DA8",
+  "offset": 7592,
+  "max": 87,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 7564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]あ、ありがとうございます！　#n一人で行くのも寂しいなぁって#n思ってたんです！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_001E50",
+  "offset": 7760,
+  "max": 35,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 7732,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]さあ、早速行きましょう",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_001F88",
+  "offset": 8072,
+  "max": 79,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 8044,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]ふふふ、今ピヨちゃんは#nセレナさんとレイアに#n叱られてるところなんです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002028",
+  "offset": 8232,
+  "max": 79,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 8204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]その間、ずっとバケツじゃ#nお花が可愛そうだから買って#n来ようと思って",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_0020FC",
+  "offset": 8444,
+  "max": 47,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 8416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "だから、一緒にその…#nお買い物に行きませんか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_0021B0",
+  "offset": 8624,
+  "max": 7,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 8572,
+  "op": 211,
+  "box": "choice",
+  "jp": "行く",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_072_002208",
+  "offset": 8712,
+  "max": 11,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 8660,
+  "op": 211,
+  "box": "choice",
+  "jp": "行かない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_072_00235C",
+  "offset": 9052,
+  "max": 47,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 9024,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そ、そうですか…#nじゃあ、一人で行ってきます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002638",
+  "offset": 9784,
+  "max": 71,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 9756,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]ああ、晴れてて良かった！　#nいいお天気だと気持ち良い#nですね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_0026D0",
+  "offset": 9936,
+  "max": 63,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 9908,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]あ、ふふ…まずお天気の#n話なんて我ながら普通ですよね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002794",
+  "offset": 10132,
+  "max": 11,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 10080,
+  "op": 211,
+  "box": "choice",
+  "jp": "普通だね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_072_0027F0",
+  "offset": 10224,
+  "max": 15,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 10172,
+  "op": 211,
+  "box": "choice",
+  "jp": "そうでもない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_072_0028EC",
+  "offset": 10476,
+  "max": 27,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 10448,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…もう、気にしてるのに～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_00298C",
+  "offset": 10636,
+  "max": 59,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 10608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、ごめんなさい。#nマスターに対して気安く#n言い過ぎました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002AA8",
+  "offset": 10920,
+  "max": 75,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 10892,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ありがとうございます。#nでも、よくレイア達から#n普通って言われてるんです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002B44",
+  "offset": 11076,
+  "max": 75,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 11048,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、レイア達には悪気は#n無いんだと思うんです！　#n私もそうだと思いますし！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002BE0",
+  "offset": 11232,
+  "max": 67,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 11204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "でも、なんとかしなきゃとも#n思ってて…じゃないと…#nマスターの…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002CA8",
+  "offset": 11432,
+  "max": 47,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 11404,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あッ…な、なんでもない！#nなんでもないです！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002D78",
+  "offset": 11640,
+  "max": 39,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 11612,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こうしてお買い物に行くの#n久しぶり…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002DF0",
+  "offset": 11760,
+  "max": 83,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 11732,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あなたがマスターになってから#n色々あって、昔みたいに二人で#n居る事が少なくなって",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002EC8",
+  "offset": 11976,
+  "max": 7,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 11948,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "その…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002F20",
+  "offset": 12064,
+  "max": 11,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 12036,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "寂しかっ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_002FF0",
+  "offset": 12272,
+  "max": 11,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 12244,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_072_00304C",
+  "offset": 12364,
+  "max": 31,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 12336,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あら？　#nどうしたの二人して？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_072_0030F0",
+  "offset": 12528,
+  "max": 15,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 12500,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_003184",
+  "offset": 12676,
+  "max": 39,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 12648,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[0,11]な、なんでもない！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_0031FC",
+  "offset": 12796,
+  "max": 55,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 12768,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]私、花瓶買ってくるから！　#nじゃ、じゃあね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_072_0032C4",
+  "offset": 12996,
+  "max": 11,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 12968,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_072_003320",
+  "offset": 13088,
+  "max": 31,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 13060,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]な、なんなの・・・？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_072_003390",
+  "offset": 13200,
+  "max": 31,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 13172,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]あ、ご、ゴメン…ね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_072_003438",
+  "offset": 13368,
+  "max": 15,
+  "members": [
+   72
+  ],
+  "base": 32,
+  "ptr": 13340,
+  "op": 12,
+  "box": "log",
+  "jp": "マヤ好感度+3",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

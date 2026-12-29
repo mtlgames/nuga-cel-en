@@ -1,0 +1,1016 @@
+[
+ {
+  "id": "event_074_001480",
+  "offset": 5248,
+  "max": 27,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "よし！　お料理をします！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_001520",
+  "offset": 5408,
+  "max": 47,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 5380,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]おお！　突然どうしたの#nマヤちゃん？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_0015A0",
+  "offset": 5536,
+  "max": 75,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 5508,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]やっぱり手料理っていうのは#nポイントが凄く高いらしいん#nです！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_001670",
+  "offset": 5744,
+  "max": 63,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 5716,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん？　なになに…#n『貴女の隠し味で彼も#nイチコロ』…なにこれ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_001734",
+  "offset": 5940,
+  "max": 43,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 5912,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]わわっ！　#nピヨちゃん見ちゃ駄目！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_0017E4",
+  "offset": 6116,
+  "max": 87,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 6088,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]え！？　ああ、うん、#nよく判んないから見ないけど…#nマヤちゃんご飯作るの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_0018C0",
+  "offset": 6336,
+  "max": 43,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 6308,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うん、腕によりをかけて#n凄いのを作るわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_00193C",
+  "offset": 6460,
+  "max": 31,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 6432,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これでイチコロ…か、#nふふふ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_001BE8",
+  "offset": 7144,
+  "max": 35,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 7116,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これとこれと…#nあ、これもだった！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_001C68",
+  "offset": 7272,
+  "max": 7,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 7244,
+  "op": 209,
+  "box": "speaker",
+  "jp": "店員",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_074_001CC0",
+  "offset": 7360,
+  "max": 51,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 7332,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今日は随分と買い込む#nじゃない。#n何かのお祝い？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_074_001D78",
+  "offset": 7544,
+  "max": 27,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 7516,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え？　う、うんそんな感じ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_001DE4",
+  "offset": 7652,
+  "max": 59,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 7624,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なるほどね、それじゃあいつも#nご贔屓にして貰ってるお礼に…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_074_001E70",
+  "offset": 7792,
+  "max": 27,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 7764,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こいつをオマケしちゃう！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_074_001F10",
+  "offset": 7952,
+  "max": 47,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 7924,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]な、なにこれ…#n人の形をしたお野菜？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_001F90",
+  "offset": 8080,
+  "max": 75,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 8052,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ふふん、これは#nマンドラゴラっていってね。#n惚れ薬の材料なのよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_074_002060",
+  "offset": 8288,
+  "max": 23,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 8260,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]惚れ薬ッ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_0020C8",
+  "offset": 8392,
+  "max": 79,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 8364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]そそ、まあ効果は眉唾だけど、#n試してみたかったり…#nするんじゃない？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_074_002168",
+  "offset": 8552,
+  "max": 39,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 8524,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]ええっ！？　そ、そんなこと…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_0021E0",
+  "offset": 8672,
+  "max": 75,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 8644,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ふっふっふっ…まあ、そんなに#n高いものでもないから#n取っといてよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "店員"
+ },
+ {
+  "id": "event_074_0022B0",
+  "offset": 8880,
+  "max": 11,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 8852,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "う、うん…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_002564",
+  "offset": 9572,
+  "max": 47,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 9544,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,11]うう…どうしよう…#n入れちゃおうかな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_0025E4",
+  "offset": 9700,
+  "max": 75,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 9672,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]でも…惚れ薬の力で、なんて#n卑怯だよね…？　#nや、やっぱり、やめ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_00271C",
+  "offset": 10012,
+  "max": 31,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 9984,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]マヤちゃんできた～！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_0027C0",
+  "offset": 10176,
+  "max": 35,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 10148,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,0]う、わわわっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_002850",
+  "offset": 10320,
+  "max": 27,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 10292,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[0,0]あっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_0028BC",
+  "offset": 10428,
+  "max": 67,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 10400,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,4]ん～良い匂い～…#nもうこれは完成だよね？　#nね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_002984",
+  "offset": 10628,
+  "max": 31,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 10600,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,11]う、うん…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_0029F4",
+  "offset": 10740,
+  "max": 55,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 10712,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,4]じゃあマスター呼んで#nこなくちゃ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_002A7C",
+  "offset": 10876,
+  "max": 47,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 10848,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,11]そ、そうね、呼んでくる…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_002AFC",
+  "offset": 11004,
+  "max": 19,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 10976,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]は～い",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_002BB0",
+  "offset": 11184,
+  "max": 67,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 11156,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "んん～美味しそう…#nふっふっふ、これは味見…#n味見なんだよね～♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_002E4C",
+  "offset": 11852,
+  "max": 71,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 11824,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]マスター？　今日のお昼は#n少し豪華な料理を作って#nみたんです。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_002EE4",
+  "offset": 12004,
+  "max": 55,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 11976,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]もう出来ていますから#n会議室で食べましょう？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_003174",
+  "offset": 12660,
+  "max": 51,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 12632,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あの…今日はマスターへの#n思いを込めて作りました！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_0031F8",
+  "offset": 12792,
+  "max": 43,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 12764,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "じっくりと味わって食べて#n頂けると、その…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_0034D0",
+  "offset": 13520,
+  "max": 43,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 13492,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ピヨ！　ピヨ！！　#nしっかりしなさい！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_074_003580",
+  "offset": 13696,
+  "max": 55,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 13668,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ピヨちゃん！　#n聞こえますか！？　#n私が必ず助けます！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_074_003670",
+  "offset": 13936,
+  "max": 67,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 13908,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "見せてもらおうかッ！！　#n新型のコスチュームの性能と#nやらをッ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_003704",
+  "offset": 14084,
+  "max": 67,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 14056,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "一度胃を洗浄しなくちゃ#n駄目ね！　レイア！　#nバケツとホースを！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_074_003800",
+  "offset": 14336,
+  "max": 7,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 14308,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_074_0038DC",
+  "offset": 14556,
+  "max": 27,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 14528,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]！！　心停止です！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_074_00397C",
+  "offset": 14716,
+  "max": 67,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 14688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ッ！！　#nカウンターショックを使うわ！　#nみんな離れて！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_074_003AAC",
+  "offset": 15020,
+  "max": 19,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 14992,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "１！　２！　３！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_074_003B2C",
+  "offset": 15148,
+  "max": 59,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 15120,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ッぐあぅ！！　#nこんな石ころピヨが押し返して#nやるッ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_003C54",
+  "offset": 15444,
+  "max": 27,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 15416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]こ、これは一体…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_003CCC",
+  "offset": 15564,
+  "max": 11,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 15536,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_074_003D28",
+  "offset": 15656,
+  "max": 83,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 15628,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]幻覚作用のあるものでも#n食べたんじゃない？　#nモグモグ…これ美味しいわね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_074_003E00",
+  "offset": 15872,
+  "max": 35,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 15844,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]食べたって…#nま、まさか…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_003E80",
+  "offset": 16000,
+  "max": 11,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 15972,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_074_003EDC",
+  "offset": 16092,
+  "max": 31,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 16064,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]…？　どうしたの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_074_003F80",
+  "offset": 16256,
+  "max": 31,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 16228,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "い、いえ…#nこれ捨ててきます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_003FFC",
+  "offset": 16380,
+  "max": 11,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 16352,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_074_004058",
+  "offset": 16472,
+  "max": 55,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 16444,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ええ！？　勿体無いわよ！　#n要らないなら頂戴？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_074_004114",
+  "offset": 16660,
+  "max": 55,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 16632,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,0]え！？　#nクレットは何とも無いの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_0041A8",
+  "offset": 16808,
+  "max": 11,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 16780,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_074_004204",
+  "offset": 16900,
+  "max": 31,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 16872,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]…？　ええ、別に？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_074_004274",
+  "offset": 17012,
+  "max": 7,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 16984,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_074_004368",
+  "offset": 17256,
+  "max": 63,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 17228,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ボウヤッ！！　#n賢しいッ！！！　#n落ちろッ！！！！　ですぅ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_074_004430",
+  "offset": 17456,
+  "max": 15,
+  "members": [
+   74
+  ],
+  "base": 32,
+  "ptr": 17428,
+  "op": 12,
+  "box": "log",
+  "jp": "マヤ好感度+3",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

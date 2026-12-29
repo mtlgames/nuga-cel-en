@@ -1,0 +1,652 @@
+[
+ {
+  "id": "event_070_00143C",
+  "offset": 5180,
+  "max": 11,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 5152,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ムラサキ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_070_001498",
+  "offset": 5272,
+  "max": 15,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 5244,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんだろう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_0014F8",
+  "offset": 5368,
+  "max": 35,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 5340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふわふわしてる…#n体が無いみたい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_00156C",
+  "offset": 5484,
+  "max": 27,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 5456,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "暖かくて…#n苦しくなくて…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_0015D8",
+  "offset": 5592,
+  "max": 35,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 5564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "天国って…#nこんな感じなのかな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_00164C",
+  "offset": 5708,
+  "max": 23,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 5680,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ずっとここに居たいな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_0016B4",
+  "offset": 5812,
+  "max": 7,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 5784,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_00170C",
+  "offset": 5900,
+  "max": 7,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 5872,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_00197C",
+  "offset": 6524,
+  "max": 11,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 6496,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ムラサキ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_070_0019D8",
+  "offset": 6616,
+  "max": 11,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 6588,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふえ…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_001A34",
+  "offset": 6708,
+  "max": 35,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 6680,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、マスター…？　#n私、眠って…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_001AA8",
+  "offset": 6824,
+  "max": 11,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 6796,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あれ…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_001B04",
+  "offset": 6916,
+  "max": 31,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 6888,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんで私…マスターとこんな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_001B80",
+  "offset": 7040,
+  "max": 11,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 7012,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ムラサキ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_070_001BDC",
+  "offset": 7132,
+  "max": 19,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 7104,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,0]あっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_001C4C",
+  "offset": 7244,
+  "max": 11,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 7216,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ムラサキ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_070_001CA8",
+  "offset": 7336,
+  "max": 39,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 7308,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]ああ！　ご、ごめんなさい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_001D20",
+  "offset": 7456,
+  "max": 55,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 7428,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "と、途中で寝ちゃって！？　#nあ、あの！　すぐ退きまっ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_001DB4",
+  "offset": 7604,
+  "max": 11,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 7576,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ムラサキ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_070_001E10",
+  "offset": 7696,
+  "max": 15,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 7668,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うひゃぁっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_001ED8",
+  "offset": 7896,
+  "max": 11,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 7868,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ムラサキ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_070_001F34",
+  "offset": 7988,
+  "max": 55,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 7960,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ！？　#nあ、ありがとうございます…#n支えて頂いて…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_001FBC",
+  "offset": 8124,
+  "max": 3,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 8096,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_002010",
+  "offset": 8208,
+  "max": 7,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 8180,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "その…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_002068",
+  "offset": 8296,
+  "max": 47,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 8268,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスターのお傍が凄く…#n心地よくて…つ、つい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_0020E8",
+  "offset": 8424,
+  "max": 19,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 8396,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "次は頑張ります！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_00214C",
+  "offset": 8524,
+  "max": 15,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 8496,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "えっと…あの…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_0021AC",
+  "offset": 8620,
+  "max": 11,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 8592,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "い、今！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_002208",
+  "offset": 8712,
+  "max": 35,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 8684,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今…#nちょっとだけ頑張ってみます！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_002450",
+  "offset": 9296,
+  "max": 11,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 9268,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ムラサキ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_070_0024AC",
+  "offset": 9388,
+  "max": 23,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 9360,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さ、さあ！　どうぞ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_070_002934",
+  "offset": 10548,
+  "max": 3,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 10520,
+  "op": 209,
+  "box": "speaker",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_070_002988",
+  "offset": 10632,
+  "max": 103,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 10604,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クリアデータのセーブを行いますか？#n（クリアデータをロードする事で#n２週目をプレイする事ができます）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_070_002A74",
+  "offset": 10868,
+  "max": 7,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 10816,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_070_002ACC",
+  "offset": 10956,
+  "max": 7,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 10904,
+  "op": 211,
+  "box": "choice",
+  "jp": "いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_070_002FFC",
+  "offset": 12284,
+  "max": 3,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 12256,
+  "op": 209,
+  "box": "speaker",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_070_003050",
+  "offset": 12368,
+  "max": 91,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 12340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クリアデータはセーブされませんが#n本当によろしいですか？#nよろしければタイトルに戻ります。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_070_003130",
+  "offset": 12592,
+  "max": 7,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 12540,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_070_003188",
+  "offset": 12680,
+  "max": 19,
+  "members": [
+   70
+  ],
+  "base": 32,
+  "ptr": 12628,
+  "op": 211,
+  "box": "choice",
+  "jp": "やっぱりセーブする",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

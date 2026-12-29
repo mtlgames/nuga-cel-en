@@ -1,0 +1,273 @@
+[
+ {
+  "id": "event_030_001480",
+  "offset": 5248,
+  "max": 79,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ここに絶対なにかあるはず…。#n『#Color[3]欠落たる異聞書#Color[0]』の秘密が…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_030_001520",
+  "offset": 5408,
+  "max": 11,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 5380,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あった！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_030_00157C",
+  "offset": 5500,
+  "max": 3,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 5472,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_030_001604",
+  "offset": 5636,
+  "max": 39,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 5608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]！？　ま、まさか…そんな！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_030_0016B0",
+  "offset": 5808,
+  "max": 43,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 5780,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]早くこのことを知らせ#nなくては…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_030_001760",
+  "offset": 5984,
+  "max": 19,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 5956,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうは行かない…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_030_0017F8",
+  "offset": 6136,
+  "max": 43,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 6108,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]お前は…#nラミュウ・ベリアス！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_030_001874",
+  "offset": 6260,
+  "max": 51,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 6232,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]アン…あんたには#n色々世話になったねぇ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_030_00192C",
+  "offset": 6444,
+  "max": 47,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 6416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "残念だがあんたには#nここで死んでもらうよ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_030_0019AC",
+  "offset": 6572,
+  "max": 63,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 6544,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ラミュウ…#nなぜこんな所に！？　#nなぜジャマをする！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_030_001A3C",
+  "offset": 6716,
+  "max": 47,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 6688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]フッ、ジャマ？　#n　あははははは！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_030_001AF0",
+  "offset": 6896,
+  "max": 67,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 6868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうだよ！　#nアンタはジャマなんだよ！　#nザンビ軍にとってはな！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_030_001B84",
+  "offset": 7044,
+  "max": 47,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 7016,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ザンビ軍だとッ！？　#nお前、まさか！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_030_001C10",
+  "offset": 7184,
+  "max": 11,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 7156,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ラミュウ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_030_001C6C",
+  "offset": 7276,
+  "max": 99,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 7248,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]は、はははは！　この力！　#n比類なき力！　これでセレナを#n繋ぎ止められる！　ははぁッ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ラミュウ"
+ },
+ {
+  "id": "event_030_001D54",
+  "offset": 7508,
+  "max": 27,
+  "members": [
+   30
+  ],
+  "base": 32,
+  "ptr": 7480,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "くっ！　なんてことっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ }
+]

@@ -14,9 +14,9 @@ All player-visible text lives in **four** uncompressed locations (100% of `.UNI`
 ### 1. `UNION/05_EVENT.UNI` (Dialogue, speakers, choices, event narration)
 - **verified** (100% `STCM2L` parse across all 213 entries; 0 uncovered kana runs):
   - 213 entries (152 unique `CLC2`/`STCM2L` blobs; **61 exact-duplicate entries**, e.g. groups `114..119`, `120..125`, `126..130`, etc. — every copy must be updated on insert).
-  - **6,413 Japanese inline strings** (3,763 unique) across `STCM2L` opcodes:
+  - **6,265 nonempty Japanese inline strings** (3,760 distinct texts) plus 16 empty name tags. The phase 4 instruction walk supersedes the earlier 6,413 estimate.
     - `0xCD` (4,691): dialogue box lines
-    - `0xD1` (1,025): speaker name tags
+    - `0xD1` (1,025 nonempty + 16 empty): speaker name tags
     - `0xD3` (235): choice options
     - `0xF9` (148): floating / narration / tutorial lines
     - `0x0C` (166): debug log strings (`ムラサキ好感度-3`, etc. — verify in phase 5 whether never displayed)
@@ -25,9 +25,10 @@ All player-visible text lives in **four** uncompressed locations (100% of `.UNI`
 
 ### 2. `UNION/01_MINKU.UNI` (System/map `STCM2L` scripts + leftover debug menu)
 - **verified** (100% `STCM2L` parse across all 18 `CL3L` entries):
-  - **81 Japanese inline strings** (56 unique):
-    - `id=1` (`main.DAT`, 36 strings, op `0xB9`/`0xBC`): **Leftover developer debug menu!** Options include `ゲームスタート`, `スクリプト起動` (script launcher), `イベント立ちえチェック` (standing CG viewer), `選んでバトル` (battle select), `いきなりワーるドマップ` (world map warp), `編成する※服自動追加されます` (formation with all costumes), `ロード`, time-of-day (`朝`/`昼`/`夜`). **High-value target for Phase 2 debug tool!**
-    - `id=10`/`11`/`500..553`/`599`: 5 in-game map/event `0xF9` messages (`ミナトの支配力が１減少！`), 4 `0xD1` speakers (`？？？？？`), 2 `0xD3` choices (`見る`), plus `0x0C` debug prints (`★スクリプト：一日のはじまり`, `★スクリプト：ゲームオーバー`).
+  - **83 inline strings** including 65 non-ASCII strings (55 distinct texts).
+    - `id=1` (`main.DAT`) contains 29 debug options (`0xB9`), 13 labels (`0xBC`) and 4 speaker tags (`0xD1`). Options include `ゲームスタート`, `スクリプト起動`, `イベント立ちえチェック` and `いきなりワーるドマップ`. Each of six `戻る` options has a second, signed integer block.
+    - `id=502` and `599` contain 5 map/event messages (`0xF9`). Both choices (`0xD3`) are in `599`. There are 18 debug prints (`0x0C`) in scripts 502–505 and 548–553.
+    - `id=9` and `553` use 12 texture keys (`0xC5`), including `火` and `★`. Preserve those identifiers.
 
 ### 3. `UNION/02_SD.UNI` (Database tables `SDL ` + tooltips `TLL000`)
 - **verified** (ELF descriptor table `0x0029E250` + byte-span scan of all 21 entries):
@@ -56,13 +57,32 @@ All player-visible text lives in **four** uncompressed locations (100% of `.UNI`
 ### 4. `SLPM_551.93` (ELF `.rodata` UI, system, battle, memory card, and name-entry strings)
 - **verified** (scan of `0x003824C0..0x003934FF` and `0x0037D950..0x0037DA9C`):
   - **~358 Shift-JIS strings** in `0x003824C0..0x003934FF` (includes memory-card messages, shop/synthesis/dungeon/battle prompts, `はい`/`いいえ`, sort labels, plus internal debug error strings like `MEM_Entry` / `スクリプトエラーだぞ` to mark non-player/data).
-  - Also 1 isolated string `"なし"` at `0x0029C790` (verify callers during extraction).
-  - **Pointer formats (verified):** Referenced both by MIPS `lui`/`addiu` pairs in `.text` (`0x00100000..0x00274900`) and by 32-bit pointer tables in `.data` (128 data-section pointer hits). Relocating long strings to `PH[1]` (`0x01985000+`) only requires patching those `lui/addiu` pairs and `.data` pointers.
+  - The isolated `なし` at `0x0029C790` has 11 references in the memory manager. At `0x18CD00` the caller loads it alongside the `MEM_Entry` diagnostic at `0x38C670`.
+  - **Pointer formats (verified):** The 359 literals have 201 direct pointer sites and 345 MIPS instruction pairs. Some pairs span a matching `sq`/`lq` stack spill (e.g. `0x1DFA54..0x1DFA60`). No reference found by these patterns points inside a literal. Exclude the font bitmap, which contains two false hits for `0x38F000`. Verify relocation and signed low halves in the marker build.
   - **Name-entry character tables (verified):**
+    - `0x0037D310`: 50 records of 32 bytes, each with a 16-byte variants/selector field at +4, including `英字`, `数字`, `第二水準`.
     - `0x0037D950`: Hiragana grid + mode labels `英数`, `記`, `難`
     - `0x0037D9C0`: Full-width Latin grid `ａ..ｚ`, `．・’＠`, `Ａ..Ｚ` (both lowercase and uppercase already exist!)
     - `0x0037DA40`: Full-width digits `１..０`, circled numbers, Roman numerals, formal kanji numerals.
   - Note: `04_MODEL.UNI`, `06_TAKA.UNI`, `07_FUZZY.UNI`, `11EFFECT.UNI` have **no** player-facing Shift-JIS strings (prior scan hits in `01_MINKU`/`06_TAKA`/`07_FUZZY` were 8bpp `ART2` pixel noise).
+
+## Extraction and coverage
+
+`python -X utf8 tools/extract.py` creates missing UTF-8 JSON banks and the canonical CP932 table. It preserves existing files. Use `python -X utf8 tools/extract.py --check` to verify the original ISO hash, decode and re-encode each field with padding, and compare the source text and locations to the committed banks. The translation field defaults to `en` and can be selected with `--lang`.
+
+| Bank | Rows | Location |
+|---|---:|---|
+| `event_NNN` | 6,203 | 152 distinct scripts. Apply each row to **every** ID in `members`, covering 6,281 physical slots. |
+| `minku_NNN` | 83 | Same STCM2L format. For both script groups, add `base` to `offset` or `ptr` for member-relative positions. The word at `ptr` contains `offset - 16` relative to the script. |
+| `sd_NN` | 2,291 | Member-relative offsets. 1,912 fixed fields have zero-based `record` and `field` byte offset. The 379 tooltip rows give the pointer word location in `ptr`. |
+| `elf` | 359 | EE virtual addresses. Each `ptr` entry holds one pointer address or two instruction addresses in high/low order. |
+| `keyboard` | 53 | EE addresses. Treat input variants and grids as engine data. Test selector labels and both Latin cases separately in phase 5. |
+
+IDs use the source bank and original hexadecimal payload address. `max` counts bytes before the required NUL in the original slot. For ELF literals only the observed string and terminator are claimed. Measure rendered widths separately. Dialogue `speaker` is a linear hint from slot 0, 1 or 2. Opcode `0xCE` selects an OriginChara record or clears with 9999, `0xD1` supplies a label and `0xCD` selects the speaking slot. Branches and runtime names may change the actual speaker.
+
+The 456 `data` rows preserve empty fields, zero placeholders, control-only tooltips, keyboard data, resource keys and diagnostic strings. Review the classification against marker shots if any of these appear to players. The 8,533 `todo` rows include punctuation, ASCII labels and debug menu options. The table escapes tab and newline bytes as `[09]` and `[0A]`. Use `GameTable` to keep decimal arguments such as `#Color[12]` literal.
+
+The check walks all 297 STCM2L files including duplicates, verifies inline references and export targets, and rejects uncovered kana runs in code, SDL records and ELF literals. Global model and sprite data contain Japanese animation names such as `泣きループ` in MINKU 553. The separate phase 4 scan of all 11 UNI archives found NUL-terminated OriginChara names of at least two characters only in EVENT and SD. Coverage here excludes text rendered into graphics or movies and strings assembled at runtime. Check those against the graphics survey and marker build.
 
 ## Control codes
 

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "event_154_001604",
+  "offset": 5636,
+  "max": 47,
+  "members": [
+   154,
+   155,
+   156,
+   157
+  ],
+  "base": 32,
+  "ptr": 5608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]わっ！？　#nびっくりしたー#Kn[0,9999]",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_154_00170C",
+  "offset": 5900,
+  "max": 39,
+  "members": [
+   154,
+   155,
+   156,
+   157
+  ],
+  "base": 32,
+  "ptr": 5872,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "トラップにより疲労度が#n増加えました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ }
+]

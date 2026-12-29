@@ -1,0 +1,102 @@
+[
+ {
+  "id": "event_207_0014F8",
+  "offset": 5368,
+  "max": 95,
+  "members": [
+   207
+  ],
+  "base": 32,
+  "ptr": 5340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "このひよこのついた凶器は…#n…まあ確実にあの子の武器よね？#n仕方ない、持って行ってあげましょう",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_207_0015D4",
+  "offset": 5588,
+  "max": 55,
+  "members": [
+   207
+  ],
+  "base": 32,
+  "ptr": 5560,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]まさかり#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_207_001954",
+  "offset": 6484,
+  "max": 7,
+  "members": [
+   207
+  ],
+  "base": 32,
+  "ptr": 6456,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_207_0019E0",
+  "offset": 6624,
+  "max": 55,
+  "members": [
+   207
+  ],
+  "base": 32,
+  "ptr": 6596,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あっ！？　これピヨのだ！！#nなんでここにあるんだろう？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_207_001A9C",
+  "offset": 6812,
+  "max": 31,
+  "members": [
+   207
+  ],
+  "base": 32,
+  "ptr": 6784,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まっいっか！#nもって帰ろう♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_207_001B38",
+  "offset": 6968,
+  "max": 55,
+  "members": [
+   207
+  ],
+  "base": 32,
+  "ptr": 6940,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]まさかり#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

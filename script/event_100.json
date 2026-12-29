@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_100_001470",
+  "offset": 5232,
+  "max": 43,
+  "members": [
+   100
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いらっしゃい、マスター。#n丁度よかったわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_100_0014EC",
+  "offset": 5356,
+  "max": 51,
+  "members": [
+   100
+  ],
+  "base": 32,
+  "ptr": 5328,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ムラサキがさっき変なこと#n言っててね！　#nなんと…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_100_001628",
+  "offset": 5672,
+  "max": 15,
+  "members": [
+   100
+  ],
+  "base": 32,
+  "ptr": 5644,
+  "op": 12,
+  "box": "log",
+  "jp": "レイア好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

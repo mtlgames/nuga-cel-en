@@ -1,0 +1,664 @@
+[
+ {
+  "id": "event_082_001480",
+  "offset": 5248,
+  "max": 19,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん～…ここだッ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_00154C",
+  "offset": 5452,
+  "max": 35,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 5424,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "戦車…地雷。#nルゥさんの勝ちです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_001628",
+  "offset": 5672,
+  "max": 67,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 5644,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]甘いですわ！　#nその位置に地雷を置くのは#n定石でしてよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_082_0016F0",
+  "offset": 5872,
+  "max": 27,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 5844,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]うう…負けたぁ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_0017F8",
+  "offset": 6136,
+  "max": 51,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 6108,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（定石…かな？　凄く適当に#n置いてあったような…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_001918",
+  "offset": 6424,
+  "max": 67,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 6396,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]さて、では約束通りミナトの#nマスターを一日借りますわよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_082_0019E0",
+  "offset": 6624,
+  "max": 23,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 6596,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]うぅうぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_001AE4",
+  "offset": 6884,
+  "max": 47,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 6856,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（勝手にこんな約束して良かった#nのかなぁ…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_001BCC",
+  "offset": 7116,
+  "max": 55,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 7088,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "では、ごきげんようですわ！　#nお買い物～お買い物～♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_082_001CD8",
+  "offset": 7384,
+  "max": 75,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 7356,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…なんで、ルゥちゃんは#nマスターを貸して！　なんて#nいきなり言ったんだろ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_001DA8",
+  "offset": 7592,
+  "max": 51,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 7564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうですね…マスターが#n好きなのかもしれませんよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_001E60",
+  "offset": 7776,
+  "max": 55,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 7748,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]ええッ！？　す、好きって#nル、ルゥちゃんが？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_001EE8",
+  "offset": 7912,
+  "max": 87,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 7884,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]予想ですけどね…好きな人と#n買い物に行くからあんなに#nニコニコしてたのでは？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_001F90",
+  "offset": 8080,
+  "max": 47,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 8052,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]そ、そうだったんだ…#nルゥちゃんが…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_002010",
+  "offset": 8208,
+  "max": 71,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 8180,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]少し前までは攻めた、#n攻められたでギスギスして#nましたけど…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_0020A8",
+  "offset": 8360,
+  "max": 67,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 8332,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今は物資のやりとりも上手く#nいって、良い関係になってる#nようですし",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_002170",
+  "offset": 8560,
+  "max": 11,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 8532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "う、うん…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_0021CC",
+  "offset": 8652,
+  "max": 63,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 8624,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "昔から領地合併には領主の#n婚姻が一番と言われています#nからね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_002290",
+  "offset": 8848,
+  "max": 43,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 8820,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]こ、婚姻…？　#nって、けっこん！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_00230C",
+  "offset": 8972,
+  "max": 47,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 8944,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ですから、自然な…え？　#nは、はい",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_00238C",
+  "offset": 9100,
+  "max": 39,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 9072,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]あ、あわわ…ど、どうしよう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_002404",
+  "offset": 9220,
+  "max": 51,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 9192,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]どうしようって…#nピヨちゃん、もしかして",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_002488",
+  "offset": 9352,
+  "max": 51,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 9324,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]マスターもルゥちゃんが#nす、好きなのかな？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_00250C",
+  "offset": 9484,
+  "max": 39,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 9456,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]さあ、どうでしょう…#nでも…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_0025B8",
+  "offset": 9656,
+  "max": 7,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 9628,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "でも？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_002610",
+  "offset": 9744,
+  "max": 79,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 9716,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ルゥさんスマートで綺麗だし、#n性格も明るくてハキハキしてる#nから魅力的ですよね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_0026E4",
+  "offset": 9956,
+  "max": 15,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 9928,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "み、魅力的…！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_002778",
+  "offset": 10104,
+  "max": 55,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 10076,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええ、でも大丈夫ですよ？　#nピヨちゃんだって…あれ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_002834",
+  "offset": 10292,
+  "max": 11,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 10264,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "決めた！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_0028C4",
+  "offset": 10436,
+  "max": 19,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 10408,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]きゃっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_002928",
+  "offset": 10536,
+  "max": 55,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 10508,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ピヨ綺麗になる！　#nルゥちゃんに負けない！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_0029E4",
+  "offset": 10724,
+  "max": 39,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 10696,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え、ええ、それは良い#nことだと思います",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_002A90",
+  "offset": 10896,
+  "max": 63,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 10868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "凍った肉をペシペシ叩いたり#nペンキの刷毛で捌きの練習#nしたり",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_002B20",
+  "offset": 11040,
+  "max": 23,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 11012,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,6]え？　えっ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_002B88",
+  "offset": 11144,
+  "max": 71,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 11116,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]３０分吸い続けて３０分吐き#n続ける呼吸法をマスター#nするよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_082_002C20",
+  "offset": 11296,
+  "max": 51,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 11268,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ピヨちゃん、ギリギリな上に#n意味がわからないわ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_082_002EE0",
+  "offset": 12000,
+  "max": 51,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 11972,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふう、やっぱり男手があると#n沢山買い込めますわねぇ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_082_002F64",
+  "offset": 12132,
+  "max": 63,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 12104,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "また買出しをする時はミナト区の#nマスターに頼む事にしましょ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルゥ"
+ },
+ {
+  "id": "event_082_00302C",
+  "offset": 12332,
+  "max": 15,
+  "members": [
+   82
+  ],
+  "base": 32,
+  "ptr": 12304,
+  "op": 12,
+  "box": "log",
+  "jp": "ピヨ好感度+3",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,642 @@
+[
+ {
+  "id": "event_031_0014B4",
+  "offset": 5300,
+  "max": 71,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さて、尋問だ！　#nウェルちゃんガタガタ震えて#n命乞いする準備はＯＫ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_031_0015E8",
+  "offset": 5608,
+  "max": 15,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 5580,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ピ、ピヨ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_031_00167C",
+  "offset": 5756,
+  "max": 71,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 5728,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああ、昨日変な漫画読んでると#n思ったら…思いっきり影響#nされてますわね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_031_00177C",
+  "offset": 6012,
+  "max": 19,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 5984,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "根が単純だからね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_031_001848",
+  "offset": 6216,
+  "max": 43,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 6188,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "みなさん昨日はご迷惑を#nお掛けしました…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_031_00192C",
+  "offset": 6444,
+  "max": 23,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 6416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "やっと正気に戻ったのね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_031_0019C8",
+  "offset": 6600,
+  "max": 23,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 6572,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "しょ、正気ってそんな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_031_001B00",
+  "offset": 6912,
+  "max": 35,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 6884,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さて、ウェルさん。#nお話の続きです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_031_001BA8",
+  "offset": 7080,
+  "max": 15,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 7052,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,8]うう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_031_001C08",
+  "offset": 7176,
+  "max": 91,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 7148,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]あなたは魔法の心得が無い#nようですが、邪法の研究は#nどなたがされていたのですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_031_001CB4",
+  "offset": 7348,
+  "max": 19,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 7320,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,8]うううぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_031_001D18",
+  "offset": 7448,
+  "max": 87,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 7420,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]オオタ区のリールさんから#nシンジュクは異聞書に興味は#n無いと聞いていますが",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_031_001DC0",
+  "offset": 7616,
+  "max": 79,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 7588,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こちらの本拠地に奇襲をかける#nなんて、大胆な方法で奪って#n行ったのは何故です？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_031_001E60",
+  "offset": 7776,
+  "max": 23,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 7748,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,10]ううううぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_031_001EC8",
+  "offset": 7880,
+  "max": 47,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 7852,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]実は大体見当はついている#nのです…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_031_001F48",
+  "offset": 8008,
+  "max": 47,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 7980,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "黒幕は魔族たちの軍勢、#nザンビ軍…違いますか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_031_001FFC",
+  "offset": 8188,
+  "max": 11,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 8160,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ううっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_031_0020C0",
+  "offset": 8384,
+  "max": 15,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 8356,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ま、魔族！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_031_002188",
+  "offset": 8584,
+  "max": 51,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 8556,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええ、アンさんは少し前から#n感づいていたようです…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_031_00220C",
+  "offset": 8716,
+  "max": 47,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 8688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "彼女の予想はシンジュク＝#nザンビ軍でしたが…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_031_0022C0",
+  "offset": 8896,
+  "max": 63,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 8868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,10]うううううぅ…だめ、このまま#nでは喋ってしまいます…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_031_002384",
+  "offset": 9092,
+  "max": 15,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 9064,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_031_00244C",
+  "offset": 9292,
+  "max": 35,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 9264,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]いいじゃん、喋っちゃえ～♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_031_002510",
+  "offset": 9488,
+  "max": 39,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 9460,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]こうなったら…最後の手段です",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_031_0025F0",
+  "offset": 9712,
+  "max": 7,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 9684,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_031_0026CC",
+  "offset": 9932,
+  "max": 35,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 9904,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]この人、…全身が機械！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_031_002778",
+  "offset": 10104,
+  "max": 35,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 10076,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]自爆、します。#n１０…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_031_002854",
+  "offset": 10324,
+  "max": 11,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 10296,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_031_002918",
+  "offset": 10520,
+  "max": 23,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 10492,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]う、嘘ッ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_031_002980",
+  "offset": 10624,
+  "max": 79,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 10596,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]９…８…時空振動爆弾ですので#n防御不可能です。喋ってる間に#n３…２",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_031_002A88",
+  "offset": 10888,
+  "max": 19,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 10860,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]にげっ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_031_002B20",
+  "offset": 11040,
+  "max": 35,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 11012,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]０、ザンビ様バンザ～イ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_031_002C94",
+  "offset": 11412,
+  "max": 7,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 11384,
+  "op": 12,
+  "box": "log",
+  "jp": "ﾏﾔﾙｰﾄ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_031_002EBC",
+  "offset": 11964,
+  "max": 7,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 11936,
+  "op": 12,
+  "box": "log",
+  "jp": "ﾚｲｱﾙｰﾄ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_031_0030E4",
+  "offset": 12516,
+  "max": 7,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 12488,
+  "op": 12,
+  "box": "log",
+  "jp": "ﾋﾟﾖﾙｰﾄ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_031_00330C",
+  "offset": 13068,
+  "max": 7,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 13040,
+  "op": 12,
+  "box": "log",
+  "jp": "ｾﾚﾅﾙｰﾄ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_031_003534",
+  "offset": 13620,
+  "max": 7,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 13592,
+  "op": 12,
+  "box": "log",
+  "jp": "ﾑﾗｻｷﾙｰﾄ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_031_00375C",
+  "offset": 14172,
+  "max": 7,
+  "members": [
+   31
+  ],
+  "base": 32,
+  "ptr": 14144,
+  "op": 12,
+  "box": "log",
+  "jp": "ﾙｰﾙﾙｰﾄ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

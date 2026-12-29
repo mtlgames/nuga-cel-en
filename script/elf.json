@@ -1,0 +1,6293 @@
+[
+ {
+  "id": "elf_29C790",
+  "offset": 2738064,
+  "max": 4,
+  "ptr": [
+   [
+    1625340,
+    1625344
+   ],
+   [
+    1625724,
+    1625728
+   ],
+   [
+    1625904,
+    1625908
+   ],
+   [
+    1626208,
+    1626212
+   ],
+   [
+    1626252,
+    1626256
+   ],
+   [
+    1626328,
+    1626332
+   ],
+   [
+    1626808,
+    1626812
+   ],
+   [
+    1627832,
+    1627836
+   ],
+   [
+    1628704,
+    1628708
+   ],
+   [
+    1628996,
+    1629000
+   ],
+   [
+    1629204,
+    1629208
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "なし",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3824D0",
+  "offset": 3679440,
+  "max": 43,
+  "ptr": [
+   [
+    1208812,
+    1208816
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "IOPRP280.IMG Disc 読み込み失敗 リロード･･･[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_382520",
+  "offset": 3679520,
+  "max": 42,
+  "ptr": [
+   [
+    1208936,
+    1208940
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "SIO2MAN.IRX Disc 読み込み失敗 リロード･･･[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_382580",
+  "offset": 3679616,
+  "max": 43,
+  "ptr": [
+   [
+    1209404,
+    1209408
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "CRI_ADXI.IRX Disc 読み込み失敗 リロード･･･[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_382710",
+  "offset": 3680016,
+  "max": 35,
+  "ptr": [
+   [
+    1210216,
+    1210220
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "スクリプトエラーだぞ ﾌｧｲﾙ番号%dだな",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_382740",
+  "offset": 3680064,
+  "max": 24,
+  "ptr": [
+   [
+    1210356,
+    1210360
+   ],
+   [
+    1211996,
+    1212000
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "スクリプトの起動に失敗！",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_382DE0",
+  "offset": 3681760,
+  "max": 31,
+  "ptr": [
+   [
+    1237688,
+    1237692
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "メモリーカードを初期化します!![0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_382E20",
+  "offset": 3681824,
+  "max": 18,
+  "ptr": [
+   [
+    1239400,
+    1239404
+   ]
+  ],
+  "box": "save_title",
+  "jp": "ＮＵＧＡーＣＥＬ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_382EB0",
+  "offset": 3681968,
+  "max": 18,
+  "ptr": [
+   [
+    1240356,
+    1240360
+   ]
+  ],
+  "box": "save_title",
+  "jp": "ＮＵＧＡーＣＥＬ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_382EC8",
+  "offset": 3681992,
+  "max": 14,
+  "ptr": [
+   [
+    1240764,
+    1240768
+   ]
+  ],
+  "box": "save_title",
+  "jp": "ヴァラのわーる",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_382FA0",
+  "offset": 3682208,
+  "max": 26,
+  "ptr": [
+   [
+    2584224
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "起動時の初期化なので無視！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_382FC0",
+  "offset": 3682240,
+  "max": 34,
+  "ptr": [
+   [
+    2584228
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "セーブする場所を選択してください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_382FF0",
+  "offset": 3682288,
+  "max": 36,
+  "ptr": [
+   [
+    2584232
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "ロードするデータを選択してください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383020",
+  "offset": 3682336,
+  "max": 40,
+  "ptr": [
+   [
+    2584236
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "コンバートするデータを選択してください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383050",
+  "offset": 3682384,
+  "max": 112,
+  "ptr": [
+   [
+    2584240
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "初期化中です。メモリーカード（ＰＳ２）を抜いたり#nコントローラを抜き差ししたり#n電源を切ったりしないでください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3830D0",
+  "offset": 3682512,
+  "max": 112,
+  "ptr": [
+   [
+    2584244
+   ],
+   [
+    2584248
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "セーブ中です。メモリーカード（ＰＳ２）を抜いたり#nコントローラを抜き差ししたり#n電源を切ったりしないでください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383150",
+  "offset": 3682640,
+  "max": 112,
+  "ptr": [
+   [
+    2584252
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "ロード中です。メモリーカード（ＰＳ２）を抜いたり#nコントローラを抜き差ししたり#n電源を切ったりしないでください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3831D0",
+  "offset": 3682768,
+  "max": 110,
+  "ptr": [
+   [
+    2584256
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "削除中です。メモリーカード（ＰＳ２）を抜いたり#nコントローラを抜き差ししたり#n電源を切ったりしないでください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383240",
+  "offset": 3682880,
+  "max": 22,
+  "ptr": [
+   [
+    2584264
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "初期化に失敗しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383260",
+  "offset": 3682912,
+  "max": 146,
+  "ptr": [
+   [
+    2584268
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）に空き容量がないため#n新規データを作成することができません。#n新規データを作成するには１３１ＫＢ以上の空き容量が必要です。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383300",
+  "offset": 3683072,
+  "max": 146,
+  "ptr": [
+   [
+    2584272
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）の空き容量不足のため#n新規データを作成することができません。#n新規データを作成するには１３１ＫＢ以上の空き容量が必要です。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3833A0",
+  "offset": 3683232,
+  "max": 92,
+  "ptr": [
+   [
+    2584432
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）が初期化されていません。#nメモリーカード（ＰＳ２）を初期化しますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383400",
+  "offset": 3683328,
+  "max": 16,
+  "ptr": [
+   [
+    2584436
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "セーブしますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383420",
+  "offset": 3683360,
+  "max": 22,
+  "ptr": [
+   [
+    2584440
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "上書きセーブしますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383440",
+  "offset": 3683392,
+  "max": 16,
+  "ptr": [
+   [
+    2584444
+   ],
+   [
+    3749012
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "ロードしますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383460",
+  "offset": 3683424,
+  "max": 34,
+  "ptr": [
+   [
+    2584448
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "クリアデータです。ロードしますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383490",
+  "offset": 3683472,
+  "max": 30,
+  "ptr": [
+   [
+    2584452
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "破損データです。削除しますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3834B0",
+  "offset": 3683504,
+  "max": 32,
+  "ptr": [
+   [
+    2584456
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "データを削除してよろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3834E0",
+  "offset": 3683552,
+  "max": 36,
+  "ptr": [
+   [
+    2584460
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "コンバートするために読み込みますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383510",
+  "offset": 3683600,
+  "max": 40,
+  "ptr": [
+   [
+    2584464
+   ],
+   [
+    2584500
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "セーブしないで戻ります。よろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383540",
+  "offset": 3683648,
+  "max": 40,
+  "ptr": [
+   [
+    2584468
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "ロードしないで戻ります。よろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383570",
+  "offset": 3683696,
+  "max": 44,
+  "ptr": [
+   [
+    2584472
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "コンバートしないで戻ります。よろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3835A0",
+  "offset": 3683744,
+  "max": 60,
+  "ptr": [
+   [
+    2584476
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "このゲームのセーブデータは存在しません。#nロードできません。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3835E0",
+  "offset": 3683808,
+  "max": 146,
+  "ptr": [
+   [
+    2584480
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）に空き容量がありません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nこのままではセーブできませんが宜しいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383680",
+  "offset": 3683968,
+  "max": 146,
+  "ptr": [
+   [
+    2584484
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）の空き容量がたりません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nこのままではセーブできませんが宜しいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383720",
+  "offset": 3684128,
+  "max": 142,
+  "ptr": [
+   [
+    2584488
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）に空き容量がありません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nセーブしないで戻りますがよろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3837B0",
+  "offset": 3684272,
+  "max": 142,
+  "ptr": [
+   [
+    2584492
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）の空き容量がたりません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nセーブしないで戻りますがよろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383840",
+  "offset": 3684416,
+  "max": 30,
+  "ptr": [
+   [
+    2584496
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "不明なエラーが発生しています。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383860",
+  "offset": 3684448,
+  "max": 64,
+  "ptr": [
+   [
+    3749008
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "上書きセーブしますか？#n※DELETEを選択するとデータを削除します。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3838B0",
+  "offset": 3684528,
+  "max": 60,
+  "ptr": [
+   [
+    2585472
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）が抜かれたため初期化に失敗しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3838F0",
+  "offset": 3684592,
+  "max": 96,
+  "ptr": [
+   [
+    2585476
+   ],
+   [
+    2585480
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）が抜かれたためセーブに失敗しました。#nデータが破損した可能性があります！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383960",
+  "offset": 3684704,
+  "max": 60,
+  "ptr": [
+   [
+    2585484
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）が抜かれたためロードに失敗しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3839A0",
+  "offset": 3684768,
+  "max": 94,
+  "ptr": [
+   [
+    2585488
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）が抜かれたため削除に失敗しました。#nデータが破損した可能性があります！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383A00",
+  "offset": 3684864,
+  "max": 20,
+  "ptr": [
+   [
+    2585492
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "セーブ完了しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383A20",
+  "offset": 3684896,
+  "max": 20,
+  "ptr": [
+   [
+    2585496
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "ロード完了しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383A40",
+  "offset": 3684928,
+  "max": 20,
+  "ptr": [
+   [
+    2585500
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "初期化完了しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383A60",
+  "offset": 3684960,
+  "max": 18,
+  "ptr": [
+   [
+    2585504
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "削除完了しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383A80",
+  "offset": 3684992,
+  "max": 156,
+  "ptr": [
+   [
+    2585952
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）がスロット１に差さっていません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nこのままではセーブができませんが宜しいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383B20",
+  "offset": 3685152,
+  "max": 142,
+  "ptr": [
+   [
+    2585956
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）がスロット１に差さっていません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nこのままではセーブができません。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383BB0",
+  "offset": 3685296,
+  "max": 56,
+  "ptr": [
+   [
+    2585960
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "メモリーカード（ＰＳ２）がスロット１に差さっていません。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383C60",
+  "offset": 3685472,
+  "max": 54,
+  "ptr": [
+   [
+    1252128,
+    1252132
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "#Speed[0]#Color[10]#Scale[0.8]新規データを作成します。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383CA0",
+  "offset": 3685536,
+  "max": 53,
+  "ptr": [
+   [
+    1252212,
+    1252216
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "#Speed[0]#Color[1]#Scale[0.8]データに異常があります。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383CD8",
+  "offset": 3685592,
+  "max": 4,
+  "ptr": [
+   [
+    1252260,
+    1252264
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "%s年",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383CE0",
+  "offset": 3685600,
+  "max": 4,
+  "ptr": [
+   [
+    1252304,
+    1252308
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "%s月",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383CE8",
+  "offset": 3685608,
+  "max": 4,
+  "ptr": [
+   [
+    1252348,
+    1252352
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "%s日",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_383CF0",
+  "offset": 3685616,
+  "max": 56,
+  "ptr": [
+   [
+    1252372,
+    1252376
+   ]
+  ],
+  "box": "memory_card",
+  "jp": "#Speed[0]#Color[0]#Scale[0.8]%s%s#n#nゲーム内時間 %s%s%s",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C320",
+  "offset": 3719968,
+  "max": 36,
+  "ptr": [
+   [
+    1612104,
+    1612108
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "iuEntryGroup [%d][%s] ADXF_Open失敗[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C350",
+  "offset": 3720016,
+  "max": 64,
+  "ptr": [
+   [
+    1613628,
+    1613632
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "iuRequestAccess 失敗！ %dファイルを超えるリクエストがありました[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C3A0",
+  "offset": 3720096,
+  "max": 43,
+  "ptr": [
+   [
+    1614440,
+    1614444
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "UniRequestAccessRun [%d][%d] ADXF_Open失敗[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C3D0",
+  "offset": 3720144,
+  "max": 56,
+  "ptr": [
+   [
+    1614608,
+    1614612
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "UniRequestAccessRun ADXF_Seek失敗 UniId[%d] FileId[%d] [0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C410",
+  "offset": 3720208,
+  "max": 58,
+  "ptr": [
+   [
+    1614720,
+    1614724
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "UniRequestAccessRun ADXF_ReadNw失敗 UniId[%d] FileId[%d] [0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C450",
+  "offset": 3720272,
+  "max": 56,
+  "ptr": [
+   [
+    1615112,
+    1615116
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "UniRequestAccessRun Callback 失敗 UniId[%d] FileId[%d] [0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C490",
+  "offset": 3720336,
+  "max": 34,
+  "ptr": [
+   [
+    1615656,
+    1615660
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "CRI_MovieReady [%s] ADXF_Open失敗[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C4C0",
+  "offset": 3720384,
+  "max": 34,
+  "ptr": [
+   [
+    1615756,
+    1615760
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "CRI_MovieReady [%s] ADXF_Seek失敗[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C4F0",
+  "offset": 3720432,
+  "max": 36,
+  "ptr": [
+   [
+    1615844,
+    1615848
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "CRI_MovieReady [%s] ADXF_ReadNw失敗[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C520",
+  "offset": 3720480,
+  "max": 50,
+  "ptr": [
+   [
+    1615960,
+    1615964
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "CRI_MovieReady [%s] ADXF_GetStat失敗 再チャレンジ[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C558",
+  "offset": 3720536,
+  "max": 12,
+  "ptr": [
+   [
+    1616228,
+    1616232
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "%s 再生不可[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C590",
+  "offset": 3720592,
+  "max": 46,
+  "ptr": [
+   [
+    1617748,
+    1617752
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "CRI_PlayMovie [%s] mwPlyCreateSofdec 失敗！！[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C5E0",
+  "offset": 3720672,
+  "max": 64,
+  "ptr": [
+   [
+    1620708,
+    1620712
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "ファイルキャッシュ {ﾊﾞｯﾌｧｻｲｽﾞ = %d ,ﾌｧｲﾙﾈｰﾑ長 %d,最大ﾌｧｲﾙ数 %d}[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C670",
+  "offset": 3720816,
+  "max": 86,
+  "ptr": [
+   [
+    1625348,
+    1625352
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "#Color[1]MEM_Entry(%s)に失敗しました。#nちょっと引数おかしいから 勘弁してくり#Color[9]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C6D0",
+  "offset": 3720912,
+  "max": 77,
+  "ptr": [
+   [
+    1625732,
+    1625736
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "#Color[1]MEM_Entry(%s)に失敗しました。#n登録最大数を増やしてください#Color[9]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C720",
+  "offset": 3720992,
+  "max": 70,
+  "ptr": [
+   [
+    1625912,
+    1625916
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "#Color[1]MEM_Destroy(%d)に失敗しました。#n未使用のメモリIDですColor[0]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C770",
+  "offset": 3721072,
+  "max": 64,
+  "ptr": [
+   [
+    1626216,
+    1626220
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "#Color[1]MEM_Malloc(%s)に失敗しました。#nサイズが０です#Color[9]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C7C0",
+  "offset": 3721152,
+  "max": 82,
+  "ptr": [
+   [
+    1626260,
+    1626264
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "#Color[1]MEM_Malloc(%s)に失敗しました。#nメモリ登録されていないID(%d)です#Color[9]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C820",
+  "offset": 3721248,
+  "max": 80,
+  "ptr": [
+   [
+    1626336,
+    1626340
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "#Color[1]MEM_Malloc(%s)に失敗しました。#nすでに登録されている名前でした#Color[9]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C890",
+  "offset": 3721360,
+  "max": 78,
+  "ptr": [
+   [
+    1626816,
+    1626820
+   ],
+   [
+    1627844,
+    1627848
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "#Color[1]MEM_Malloc(%s)に失敗しました。#n要求サイズ(%d)が大きすぎです#Color[9]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C8E0",
+  "offset": 3721440,
+  "max": 73,
+  "ptr": [
+   [
+    1628712,
+    1628716
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "#Color[1]MEM_Free_Group(%s)に失敗しました。#n未使用のメモリIDですColor[0]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C930",
+  "offset": 3721520,
+  "max": 84,
+  "ptr": [
+   [
+    1629004,
+    1629008
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "#Color[1]MEM_GetData_IDに失敗しました。#n空きIDがないです。増やしてください#Color[9]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38C990",
+  "offset": 3721616,
+  "max": 75,
+  "ptr": [
+   [
+    1629212,
+    1629216
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "#Color[1]MEM_GetData_Name(%s)に失敗しました。#n未使用のメモリIDですColor[0]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38CCB0",
+  "offset": 3722416,
+  "max": 56,
+  "ptr": [
+   [
+    1670920,
+    1670924
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "RA_DatMalloc メモリ確保失敗 Uni[%d]Id[%d]MallocName[%s][0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38CD80",
+  "offset": 3722624,
+  "max": 43,
+  "ptr": [
+   [
+    1682864,
+    1682868
+   ],
+   [
+    1683248,
+    1683252
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "MGP2GetPivotPos err そんなポイントにゃぁい!",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38CDC0",
+  "offset": 3722688,
+  "max": 43,
+  "ptr": [
+   [
+    1687212,
+    1687216
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "Aniファイルにないアニメ番号を発行されました",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38CE10",
+  "offset": 3722768,
+  "max": 25,
+  "ptr": [
+   [
+    1689516,
+    1689520
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "DrawAniGroup NoﾃｸｽﾁｬId %s",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38CE30",
+  "offset": 3722800,
+  "max": 23,
+  "ptr": [
+   [
+    1689660,
+    1689664
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "DrawAniGroup Noﾃｸｽﾁｬ %s",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38CE90",
+  "offset": 3722896,
+  "max": 42,
+  "ptr": [
+   [
+    1697956,
+    1697960
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "GetLocalPivotMatrix ｴﾗｰ ﾓｰｼｮﾝsetしてない! ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38CEC0",
+  "offset": 3722944,
+  "max": 32,
+  "ptr": [
+   [
+    1705560,
+    1705564
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "StartingPoint ベクトル指定エラー",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38CEF0",
+  "offset": 3722992,
+  "max": 21,
+  "ptr": [
+   [
+    1705864,
+    1705868
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "ClearMotRet 範囲外ｴﾗｰ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38CF80",
+  "offset": 3723136,
+  "max": 35,
+  "ptr": [
+   [
+    1736180,
+    1736184
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "SpM_Safety　が呼び出されてもうた！[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D070",
+  "offset": 3723376,
+  "max": 44,
+  "ptr": [
+   [
+    1793320,
+    1793324
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "SetSearchAfterimage(AddTSBがｾｯﾄされてません)",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D0A0",
+  "offset": 3723424,
+  "max": 32,
+  "ptr": [
+   [
+    1793388,
+    1793392
+   ],
+   [
+    1793720,
+    1793724
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "SetSearchAfterimage(ﾋﾟﾎﾟｯﾄ1ない)",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D0D0",
+  "offset": 3723472,
+  "max": 32,
+  "ptr": [
+   [
+    1793456,
+    1793460
+   ],
+   [
+    1793824,
+    1793828
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "SetSearchAfterimage(ﾋﾟﾎﾟｯﾄ2ない)",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D100",
+  "offset": 3723520,
+  "max": 43,
+  "ptr": [
+   [
+    1793616,
+    1793620
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "SetSearchAfterimage(ﾓｰｼｮﾝがｾｯﾄされてません)",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D130",
+  "offset": 3723568,
+  "max": 43,
+  "ptr": [
+   [
+    1793852,
+    1793856
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "SetSearchAfterimage(ｵﾌﾞｼﾞｪ番号がおかしい？)",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D1C0",
+  "offset": 3723712,
+  "max": 108,
+  "ptr": [
+   [
+    1804656,
+    1804660
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "VAAS_EntryGroup_TexSpace ＶＲＡＭの空き容量が足りませんでした [0A]Group[%d]TexName[%s]Byte[%d]FreeVramByte[%d][0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D230",
+  "offset": 3723824,
+  "max": 63,
+  "ptr": [
+   [
+    1808216,
+    1808220
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "VAAS_PurifyVram 作業用空きVRAMが足りません#nﾃﾞﾌﾗｸﾞを中止します[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D270",
+  "offset": 3723888,
+  "max": 39,
+  "ptr": [
+   [
+    1811388,
+    1811392
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "ConnectionMGP2 ART2 がニャい ID %d <%s>",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D600",
+  "offset": 3724800,
+  "max": 28,
+  "ptr": [
+   [
+    1839340,
+    1839344
+   ],
+   [
+    1847748,
+    1847752
+   ]
+  ],
+  "box": "ui",
+  "jp": "%sに、#n　%sを奪われました！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D620",
+  "offset": 3724832,
+  "max": 12,
+  "ptr": [
+   [
+    1839716,
+    1839720
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s制圧完了！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D6E0",
+  "offset": 3725024,
+  "max": 30,
+  "ptr": [
+   [
+    1847040,
+    1847044
+   ]
+  ],
+  "box": "ui",
+  "jp": "%sが#n%sに攻め込んできました！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D740",
+  "offset": 3725120,
+  "max": 16,
+  "ptr": [
+   [
+    1848844,
+    1848848
+   ],
+   [
+    1850392,
+    1850396
+   ]
+  ],
+  "box": "ui",
+  "jp": "領地収入　%sＧ#n",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D760",
+  "offset": 3725152,
+  "max": 16,
+  "ptr": [
+   [
+    1848928,
+    1848932
+   ],
+   [
+    1850492,
+    1850496
+   ]
+  ],
+  "box": "ui",
+  "jp": "施設収支　%sＧ#n",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D780",
+  "offset": 3725184,
+  "max": 18,
+  "ptr": [
+   [
+    1849008,
+    1849012
+   ],
+   [
+    1850708,
+    1850712
+   ]
+  ],
+  "box": "ui",
+  "jp": "資金　　　　%sＧ#n",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38D8C0",
+  "offset": 3725504,
+  "max": 293,
+  "ptr": [
+   [
+    1864696,
+    1864700
+   ]
+  ],
+  "box": "ui",
+  "jp": "テレビの表示モードを選択してください。#n#n#n#nプログレッシブモードを使用するためには、#nプログレッシブ（５２５Ｐ）表示に対応したテレビと#n”ＰｌａｙＳｔａｔｉｏｎ ２”専用コンポーネントＡＶケーブルが#n必要になります。#n画面が正しく表示されない場合、１０秒後にこの画面が#nもう一度表示されます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DA20",
+  "offset": 3725856,
+  "max": 16,
+  "ptr": [
+   [
+    1864844,
+    1864848
+   ]
+  ],
+  "box": "ui",
+  "jp": "標準の表示モード",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DA40",
+  "offset": 3725888,
+  "max": 20,
+  "ptr": [
+   [
+    1864876,
+    1864880
+   ]
+  ],
+  "box": "ui",
+  "jp": "プログレッシブモード",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DA60",
+  "offset": 3725920,
+  "max": 69,
+  "ptr": [
+   [
+    1865264,
+    1865268
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Style[1]プログレッシブモードに変更しました。#nゲームを開始しますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DAC8",
+  "offset": 3726024,
+  "max": 4,
+  "ptr": [
+   [
+    1865412,
+    1865416
+   ]
+  ],
+  "box": "ui",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DAD0",
+  "offset": 3726032,
+  "max": 6,
+  "ptr": [
+   [
+    1865444,
+    1865448
+   ]
+  ],
+  "box": "ui",
+  "jp": "いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DBF0",
+  "offset": 3726320,
+  "max": 34,
+  "ptr": [
+   [
+    1881464,
+    1881468
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "顔絵の位置に変な値が入力された！！",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DC40",
+  "offset": 3726400,
+  "max": 34,
+  "ptr": [
+   [
+    1885560,
+    1885564
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "STCM2_SlgEventStart メモリ確保失敗",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DD90",
+  "offset": 3726736,
+  "max": 34,
+  "ptr": [
+   [
+    1890224,
+    1890228
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "ＢＧファイルがない！ ファイル＝%d ",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DE70",
+  "offset": 3726960,
+  "max": 2,
+  "ptr": [
+   [
+    2746096
+   ]
+  ],
+  "box": "ui",
+  "jp": "０",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DE78",
+  "offset": 3726968,
+  "max": 2,
+  "ptr": [
+   [
+    2746100
+   ]
+  ],
+  "box": "ui",
+  "jp": "１",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DE80",
+  "offset": 3726976,
+  "max": 2,
+  "ptr": [
+   [
+    2746104
+   ]
+  ],
+  "box": "ui",
+  "jp": "２",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DE88",
+  "offset": 3726984,
+  "max": 2,
+  "ptr": [
+   [
+    2746108
+   ]
+  ],
+  "box": "ui",
+  "jp": "３",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DE90",
+  "offset": 3726992,
+  "max": 2,
+  "ptr": [
+   [
+    2746112
+   ]
+  ],
+  "box": "ui",
+  "jp": "４",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DE98",
+  "offset": 3727000,
+  "max": 2,
+  "ptr": [
+   [
+    2746116
+   ]
+  ],
+  "box": "ui",
+  "jp": "５",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DEA0",
+  "offset": 3727008,
+  "max": 2,
+  "ptr": [
+   [
+    2746120
+   ]
+  ],
+  "box": "ui",
+  "jp": "６",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DEA8",
+  "offset": 3727016,
+  "max": 2,
+  "ptr": [
+   [
+    2746124
+   ]
+  ],
+  "box": "ui",
+  "jp": "７",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DEB0",
+  "offset": 3727024,
+  "max": 2,
+  "ptr": [
+   [
+    2746128
+   ]
+  ],
+  "box": "ui",
+  "jp": "８",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DEB8",
+  "offset": 3727032,
+  "max": 2,
+  "ptr": [
+   [
+    2746132
+   ]
+  ],
+  "box": "ui",
+  "jp": "９",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DEC0",
+  "offset": 3727040,
+  "max": 2,
+  "ptr": [
+   [
+    2746136
+   ],
+   [
+    1902712,
+    1902716
+   ]
+  ],
+  "box": "ui",
+  "jp": "＋",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DEC8",
+  "offset": 3727048,
+  "max": 2,
+  "ptr": [
+   [
+    2746140
+   ],
+   [
+    1902792,
+    1902796
+   ]
+  ],
+  "box": "ui",
+  "jp": "－",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38DED0",
+  "offset": 3727056,
+  "max": 2,
+  "ptr": [
+   [
+    2746144
+   ],
+   [
+    1902748,
+    1902752
+   ],
+   [
+    1902868,
+    1902872
+   ]
+  ],
+  "box": "ui",
+  "jp": "　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E130",
+  "offset": 3727664,
+  "max": 4,
+  "ptr": [
+   [
+    2749836
+   ]
+  ],
+  "box": "texture",
+  "jp": "埼玉",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E5E0",
+  "offset": 3728864,
+  "max": 8,
+  "ptr": [
+   [
+    1963724,
+    1963728
+   ],
+   [
+    1963968,
+    1963972
+   ]
+  ],
+  "box": "ui",
+  "jp": "%sの%s　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E5F0",
+  "offset": 3728880,
+  "max": 14,
+  "ptr": [
+   [
+    1964628,
+    1964640
+   ],
+   [
+    1964916,
+    1964920
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s体力が%s回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E600",
+  "offset": 3728896,
+  "max": 14,
+  "ptr": [
+   [
+    1965160,
+    1965164
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s疲労が%s回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E610",
+  "offset": 3728912,
+  "max": 10,
+  "ptr": [
+   [
+    1965252,
+    1965256
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s%sＧ取得",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E620",
+  "offset": 3728928,
+  "max": 10,
+  "ptr": [
+   [
+    1965328,
+    1965332
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s%sＧ出費",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E630",
+  "offset": 3728944,
+  "max": 20,
+  "ptr": [
+   [
+    1965580,
+    1965584
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s%sの支配力が%s回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E650",
+  "offset": 3728976,
+  "max": 28,
+  "ptr": [
+   [
+    1965856,
+    1965860
+   ]
+  ],
+  "box": "ui",
+  "jp": "%sコスチュームの耐久値が回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E670",
+  "offset": 3729008,
+  "max": 20,
+  "ptr": [
+   [
+    1966016,
+    1966020
+   ],
+   [
+    1966904,
+    1966908
+   ]
+  ],
+  "box": "ui",
+  "jp": "%sを買ってしまった！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E690",
+  "offset": 3729040,
+  "max": 16,
+  "ptr": [
+   [
+    1966084,
+    1966096
+   ],
+   [
+    1966968,
+    1966972
+   ]
+  ],
+  "box": "ui",
+  "jp": "%sを手に入れた。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E6B0",
+  "offset": 3729072,
+  "max": 22,
+  "ptr": [
+   [
+    1966136,
+    1966140
+   ],
+   [
+    1966184,
+    1966188
+   ],
+   [
+    1967060,
+    1967064
+   ]
+  ],
+  "box": "ui",
+  "jp": "何も見当たらなかった。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E6D0",
+  "offset": 3729104,
+  "max": 44,
+  "ptr": [
+   [
+    1966384,
+    1966388
+   ]
+  ],
+  "box": "ui",
+  "jp": "トラップにかかりました。#nＨＰが%s減りました",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E700",
+  "offset": 3729152,
+  "max": 44,
+  "ptr": [
+   [
+    1966560,
+    1966564
+   ]
+  ],
+  "box": "ui",
+  "jp": "服を引っ掛けました。#n服耐久度が%s減りました",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E730",
+  "offset": 3729200,
+  "max": 42,
+  "ptr": [
+   [
+    1966764,
+    1966768
+   ]
+  ],
+  "box": "ui",
+  "jp": "虫が降ってきた！！#n疲労度が%s溜まりました",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E7C0",
+  "offset": 3729344,
+  "max": 34,
+  "ptr": [
+   [
+    1975064,
+    1975068
+   ]
+  ],
+  "box": "ui",
+  "jp": "メンバーの体力が少し回復しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E7F0",
+  "offset": 3729392,
+  "max": 30,
+  "ptr": [
+   [
+    1975120,
+    1975124
+   ]
+  ],
+  "box": "ui",
+  "jp": "メンバーの体力が回復しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E810",
+  "offset": 3729424,
+  "max": 36,
+  "ptr": [
+   [
+    1975144,
+    1975148
+   ]
+  ],
+  "box": "ui",
+  "jp": "メンバーの体力が大量に回復しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E840",
+  "offset": 3729472,
+  "max": 34,
+  "ptr": [
+   [
+    1975548,
+    1975552
+   ]
+  ],
+  "box": "ui",
+  "jp": "メンバーの疲労が少し回復しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E870",
+  "offset": 3729520,
+  "max": 30,
+  "ptr": [
+   [
+    1975592,
+    1975596
+   ]
+  ],
+  "box": "ui",
+  "jp": "メンバーの疲労が回復しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E890",
+  "offset": 3729552,
+  "max": 36,
+  "ptr": [
+   [
+    1975616,
+    1975620
+   ]
+  ],
+  "box": "ui",
+  "jp": "メンバーの疲労が大量に回復しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E8C0",
+  "offset": 3729600,
+  "max": 42,
+  "ptr": [
+   [
+    1975840,
+    1975844
+   ]
+  ],
+  "box": "ui",
+  "jp": "コスチュームの耐久値がかなり回復しました！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E8F0",
+  "offset": 3729648,
+  "max": 40,
+  "ptr": [
+   [
+    1975864,
+    1975868
+   ]
+  ],
+  "box": "ui",
+  "jp": "コスチュームの耐久値が少し回復しました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E920",
+  "offset": 3729696,
+  "max": 4,
+  "ptr": [
+   [
+    1976144,
+    1976148
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E9C8",
+  "offset": 3729864,
+  "max": 4,
+  "ptr": [
+   [
+    1987820,
+    1987824
+   ],
+   [
+    1988292,
+    1988296
+   ],
+   [
+    2025644,
+    2025648
+   ]
+  ],
+  "box": "ui",
+  "jp": "購入",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E9D0",
+  "offset": 3729872,
+  "max": 10,
+  "ptr": [
+   [
+    1987828,
+    1987832
+   ],
+   [
+    1988040,
+    1988044
+   ],
+   [
+    1988300,
+    1988304
+   ],
+   [
+    1988524,
+    1988528
+   ],
+   [
+    2025652,
+    2025656
+   ]
+  ],
+  "box": "ui",
+  "jp": "キャンセル",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38E9E0",
+  "offset": 3729888,
+  "max": 4,
+  "ptr": [
+   [
+    1988032,
+    1988036
+   ],
+   [
+    1988516,
+    1988520
+   ]
+  ],
+  "box": "ui",
+  "jp": "売却",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EA90",
+  "offset": 3730064,
+  "max": 58,
+  "ptr": [
+   [
+    1993664,
+    1993668
+   ],
+   [
+    1993948,
+    1993952
+   ],
+   [
+    2006392,
+    2006396
+   ],
+   [
+    2006672,
+    2006676
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]#Style[3]#Scale[0.8]#Width[0.95]#Pos[%d,%d]－－－",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EB08",
+  "offset": 3730184,
+  "max": 4,
+  "ptr": [
+   [
+    1994644,
+    1994648
+   ]
+  ],
+  "box": "ui",
+  "jp": "繕う",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EB10",
+  "offset": 3730192,
+  "max": 8,
+  "ptr": [
+   [
+    1994656,
+    1994660
+   ]
+  ],
+  "box": "ui",
+  "jp": "やめとく",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EBC0",
+  "offset": 3730368,
+  "max": 16,
+  "ptr": [
+   [
+    1998224,
+    1998228
+   ]
+  ],
+  "box": "ui",
+  "jp": "－－－－－－－－",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EBE0",
+  "offset": 3730400,
+  "max": 24,
+  "ptr": [
+   [
+    1998648,
+    1998652
+   ]
+  ],
+  "box": "ui",
+  "jp": "レシピが開放されてません",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EC00",
+  "offset": 3730432,
+  "max": 16,
+  "ptr": [
+   [
+    1998820,
+    1998824
+   ]
+  ],
+  "box": "ui",
+  "jp": "？？？？？？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EC18",
+  "offset": 3730456,
+  "max": 11,
+  "ptr": [
+   [
+    1999452,
+    1999456
+   ],
+   [
+    2000260,
+    2000264
+   ],
+   [
+    2000520,
+    2000524
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Color[9]　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EC98",
+  "offset": 3730584,
+  "max": 2,
+  "ptr": [
+   [
+    2000068,
+    2000072
+   ]
+  ],
+  "box": "ui",
+  "jp": "１",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38ECC0",
+  "offset": 3730624,
+  "max": 12,
+  "ptr": [
+   [
+    2001964,
+    2001968
+   ]
+  ],
+  "box": "ui",
+  "jp": "%sができた！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38ED98",
+  "offset": 3730840,
+  "max": 4,
+  "ptr": [
+   [
+    2009900,
+    2009904
+   ]
+  ],
+  "box": "ui",
+  "jp": "攻%s",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EDA0",
+  "offset": 3730848,
+  "max": 4,
+  "ptr": [
+   [
+    2009956,
+    2009960
+   ]
+  ],
+  "box": "ui",
+  "jp": "防%s",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EDA8",
+  "offset": 3730856,
+  "max": 4,
+  "ptr": [
+   [
+    2010012,
+    2010016
+   ]
+  ],
+  "box": "ui",
+  "jp": "魔%s",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EDB0",
+  "offset": 3730864,
+  "max": 6,
+  "ptr": [
+   [
+    2010072,
+    2010076
+   ]
+  ],
+  "box": "ui",
+  "jp": "魔防%s",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EDB8",
+  "offset": 3730872,
+  "max": 4,
+  "ptr": [
+   [
+    2010136,
+    2010140
+   ]
+  ],
+  "box": "ui",
+  "jp": "速%s",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EDC0",
+  "offset": 3730880,
+  "max": 4,
+  "ptr": [
+   [
+    2010196,
+    2010200
+   ]
+  ],
+  "box": "ui",
+  "jp": "全%s",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EDC8",
+  "offset": 3730888,
+  "max": 8,
+  "ptr": [
+   [
+    2010228,
+    2010232
+   ]
+  ],
+  "box": "ui",
+  "jp": "？？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EEB0",
+  "offset": 3731120,
+  "max": 127,
+  "ptr": [
+   [
+    2011048,
+    2011052
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]%s と %s を %s に#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]合成して使用します。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38EFB0",
+  "offset": 3731376,
+  "max": 2,
+  "ptr": [
+   [
+    2014352,
+    2014356
+   ],
+   [
+    2025168,
+    2025172
+   ]
+  ],
+  "box": "ui",
+  "jp": "　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F000",
+  "offset": 3731456,
+  "max": 26,
+  "ptr": [
+   [
+    2017952,
+    2017956
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Style[1]#I[0]スタート！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F020",
+  "offset": 3731488,
+  "max": 26,
+  "ptr": [
+   [
+    2018356,
+    2018360
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Style[1]#I[0]ストップ！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F150",
+  "offset": 3731792,
+  "max": 16,
+  "ptr": [
+   [
+    2031736,
+    2031740
+   ]
+  ],
+  "box": "ui",
+  "jp": "宿舎が満員です！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F170",
+  "offset": 3731824,
+  "max": 18,
+  "ptr": [
+   [
+    2032768,
+    2032772
+   ]
+  ],
+  "box": "ui",
+  "jp": "%sが仲間になった！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F190",
+  "offset": 3731856,
+  "max": 26,
+  "ptr": [
+   [
+    2033204,
+    2033208
+   ]
+  ],
+  "box": "ui",
+  "jp": "お別れできる人がいません！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F230",
+  "offset": 3732016,
+  "max": 45,
+  "ptr": [
+   [
+    2038220,
+    2038224
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]#Scale[0.8f]全員の体力を回復します。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F260",
+  "offset": 3732064,
+  "max": 45,
+  "ptr": [
+   [
+    2038268,
+    2038272
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]#Scale[0.8f]全員の疲労を回復します。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F290",
+  "offset": 3732112,
+  "max": 45,
+  "ptr": [
+   [
+    2038320,
+    2038324
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]#Scale[0.8f]全員を完全に回復します。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F2D0",
+  "offset": 3732176,
+  "max": 10,
+  "ptr": [
+   [
+    2038436,
+    2038440
+   ]
+  ],
+  "box": "ui",
+  "jp": "回復する！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F2E0",
+  "offset": 3732192,
+  "max": 10,
+  "ptr": [
+   [
+    2038444,
+    2038448
+   ]
+  ],
+  "box": "ui",
+  "jp": "やめとく！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F438",
+  "offset": 3732536,
+  "max": 2,
+  "ptr": [
+   [
+    2751040
+   ],
+   [
+    2751072
+   ]
+  ],
+  "box": "ui",
+  "jp": "△",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F440",
+  "offset": 3732544,
+  "max": 2,
+  "ptr": [
+   [
+    2751044
+   ],
+   [
+    2751076
+   ]
+  ],
+  "box": "ui",
+  "jp": "○",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F448",
+  "offset": 3732552,
+  "max": 2,
+  "ptr": [
+   [
+    2751048
+   ],
+   [
+    2751052
+   ],
+   [
+    2751056
+   ],
+   [
+    2751080
+   ],
+   [
+    2751084
+   ],
+   [
+    2751088
+   ]
+  ],
+  "box": "ui",
+  "jp": "◎",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F478",
+  "offset": 3732600,
+  "max": 6,
+  "ptr": [
+   [
+    2049836,
+    2049840
+   ],
+   [
+    2051448,
+    2051452
+   ],
+   [
+    2051920,
+    2051924
+   ],
+   [
+    2051952,
+    2051956
+   ],
+   [
+    2051984,
+    2051988
+   ],
+   [
+    2052028,
+    2052032
+   ],
+   [
+    2052060,
+    2052064
+   ],
+   [
+    2052092,
+    2052096
+   ]
+  ],
+  "box": "ui",
+  "jp": "－－－",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F4B8",
+  "offset": 3732664,
+  "max": 2,
+  "ptr": [
+   [
+    2052116,
+    2052120
+   ],
+   [
+    2052132,
+    2052136
+   ],
+   [
+    2052148,
+    2052152
+   ],
+   [
+    2053548,
+    2053552
+   ],
+   [
+    2054236,
+    2054240
+   ],
+   [
+    2060324,
+    2060328
+   ],
+   [
+    2060976,
+    2060980
+   ],
+   [
+    2061004,
+    2061008
+   ],
+   [
+    2061032,
+    2061036
+   ],
+   [
+    2061060,
+    2061064
+   ],
+   [
+    2061088,
+    2061092
+   ],
+   [
+    2061116,
+    2061120
+   ],
+   [
+    2061144,
+    2061148
+   ],
+   [
+    2061180,
+    2061184
+   ],
+   [
+    2061208,
+    2061212
+   ],
+   [
+    2061592,
+    2061596
+   ],
+   [
+    2062220,
+    2062224
+   ],
+   [
+    2080208,
+    2080212
+   ],
+   [
+    2080480,
+    2080484
+   ],
+   [
+    2081228,
+    2081232
+   ],
+   [
+    2081256,
+    2081260
+   ],
+   [
+    2081284,
+    2081288
+   ],
+   [
+    2081312,
+    2081316
+   ],
+   [
+    2081340,
+    2081344
+   ],
+   [
+    2081368,
+    2081372
+   ],
+   [
+    2081396,
+    2081400
+   ],
+   [
+    2081424,
+    2081428
+   ],
+   [
+    2081452,
+    2081456
+   ],
+   [
+    2082072,
+    2082076
+   ],
+   [
+    2082704,
+    2082708
+   ],
+   [
+    2100404,
+    2100408
+   ]
+  ],
+  "box": "ui",
+  "jp": "　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F620",
+  "offset": 3733024,
+  "max": 2,
+  "ptr": [
+   [
+    2053276,
+    2053280
+   ],
+   [
+    2053288,
+    2053292
+   ],
+   [
+    2053300,
+    2053304
+   ],
+   [
+    2053344,
+    2053348
+   ],
+   [
+    2053352,
+    2053356
+   ],
+   [
+    2053360,
+    2053364
+   ]
+  ],
+  "box": "ui",
+  "jp": "－",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F690",
+  "offset": 3733136,
+  "max": 185,
+  "ptr": [
+   [
+    2059960,
+    2059964
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]#Pos[%d,%d]#Style[3]%s#Style[0]#Scale[0.8]#Width[0.85]#Pos[%d,%d]%s#Pos[%d,%d]%s#Width[0.7]#Pos[%d,%d]あと%sでレベルアップ#Width[1.0]#LineH[%d]#Pos[%d,%d]%s#n%s#n%s#n%s#n%s#n%s",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F900",
+  "offset": 3733760,
+  "max": 31,
+  "ptr": [
+   [
+    2072060,
+    2072064
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Color[9]#Scale[0.8]#Speed[0]　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F958",
+  "offset": 3733848,
+  "max": 14,
+  "ptr": [
+   [
+    2073380,
+    2073384
+   ]
+  ],
+  "box": "ui",
+  "jp": "未経験者歓迎！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F968",
+  "offset": 3733864,
+  "max": 14,
+  "ptr": [
+   [
+    2073416,
+    2073420
+   ]
+  ],
+  "box": "ui",
+  "jp": "体力自慢募集！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F980",
+  "offset": 3733888,
+  "max": 18,
+  "ptr": [
+   [
+    2073448,
+    2073452
+   ]
+  ],
+  "box": "ui",
+  "jp": "週６出れる方募集！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38F9F8",
+  "offset": 3734008,
+  "max": 8,
+  "ptr": [
+   [
+    2077132,
+    2077136
+   ]
+  ],
+  "box": "ui",
+  "jp": "決めた！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FA08",
+  "offset": 3734024,
+  "max": 8,
+  "ptr": [
+   [
+    2077140,
+    2077144
+   ],
+   [
+    2087608,
+    2087612
+   ]
+  ],
+  "box": "ui",
+  "jp": "やめとく",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FA80",
+  "offset": 3734144,
+  "max": 8,
+  "ptr": [
+   [
+    2087600,
+    2087604
+   ]
+  ],
+  "box": "ui",
+  "jp": "別れる！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FA98",
+  "offset": 3734168,
+  "max": 14,
+  "ptr": [
+   [
+    2090032,
+    2090036
+   ]
+  ],
+  "box": "ui",
+  "jp": "誰とも会わない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FB18",
+  "offset": 3734296,
+  "max": 11,
+  "ptr": [
+   [
+    2093860,
+    2093864
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Color[9]　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FB28",
+  "offset": 3734312,
+  "max": 4,
+  "ptr": [
+   [
+    2094912,
+    2094916
+   ]
+  ],
+  "box": "ui",
+  "jp": "%sの",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FB58",
+  "offset": 3734360,
+  "max": 4,
+  "ptr": [
+   [
+    2751216
+   ]
+  ],
+  "box": "ui",
+  "jp": "回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FB60",
+  "offset": 3734368,
+  "max": 4,
+  "ptr": [
+   [
+    2751220
+   ]
+  ],
+  "box": "ui",
+  "jp": "戦闘",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FB68",
+  "offset": 3734376,
+  "max": 4,
+  "ptr": [
+   [
+    2751224
+   ]
+  ],
+  "box": "ui",
+  "jp": "全部",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FBB0",
+  "offset": 3734448,
+  "max": 52,
+  "ptr": [
+   [
+    2098936,
+    2098940
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]#Pos[%d,%d]#Scale[0.8]アイテム#Pos[%d,%d]%s",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FC40",
+  "offset": 3734592,
+  "max": 6,
+  "ptr": [
+   [
+    2751248
+   ]
+  ],
+  "box": "ui",
+  "jp": "近距離",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FC48",
+  "offset": 3734600,
+  "max": 6,
+  "ptr": [
+   [
+    2751252
+   ]
+  ],
+  "box": "ui",
+  "jp": "中距離",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FC50",
+  "offset": 3734608,
+  "max": 6,
+  "ptr": [
+   [
+    2751256
+   ]
+  ],
+  "box": "ui",
+  "jp": "遠距離",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FC80",
+  "offset": 3734656,
+  "max": 92,
+  "ptr": [
+   [
+    2105480,
+    2105484
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]#Pos[%d,%d]#Scale[0.75]スキル#Pos[%d,%d]%s#Pos[%d,%d]疲労%s#Pos[%d,%d]#Scale[0.8]%s",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FD78",
+  "offset": 3734904,
+  "max": 10,
+  "ptr": [
+   [
+    3656560
+   ]
+  ],
+  "box": "ui",
+  "jp": "ステータス",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FD88",
+  "offset": 3734920,
+  "max": 8,
+  "ptr": [
+   [
+    3656564
+   ]
+  ],
+  "box": "ui",
+  "jp": "アイテム",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FD98",
+  "offset": 3734936,
+  "max": 8,
+  "ptr": [
+   [
+    3656568
+   ]
+  ],
+  "box": "ui",
+  "jp": "着替える",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FDA8",
+  "offset": 3734952,
+  "max": 4,
+  "ptr": [
+   [
+    3656572
+   ]
+  ],
+  "box": "ui",
+  "jp": "帰る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FE00",
+  "offset": 3735040,
+  "max": 26,
+  "ptr": [
+   [
+    2133288,
+    2133292
+   ]
+  ],
+  "box": "ui",
+  "jp": "どこからスタートしますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FE60",
+  "offset": 3735136,
+  "max": 12,
+  "ptr": [
+   [
+    2133420,
+    2133424
+   ]
+  ],
+  "box": "ui",
+  "jp": "スタート地点",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FE70",
+  "offset": 3735152,
+  "max": 16,
+  "ptr": [
+   [
+    2133468,
+    2133472
+   ]
+  ],
+  "box": "ui",
+  "jp": "チェックポイント",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FE90",
+  "offset": 3735184,
+  "max": 18,
+  "ptr": [
+   [
+    2136992,
+    2136996
+   ]
+  ],
+  "box": "ui",
+  "jp": "モンスター強襲！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_38FFE0",
+  "offset": 3735520,
+  "max": 39,
+  "ptr": [
+   [
+    2149384,
+    2149388
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]編成する場所を選んでください！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390040",
+  "offset": 3735616,
+  "max": 49,
+  "ptr": [
+   [
+    2151128,
+    2151132
+   ],
+   [
+    2152856,
+    2152860
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]キャラクターを選択し#n編入してください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390110",
+  "offset": 3735824,
+  "max": 4,
+  "ptr": [
+   [
+    2152976,
+    2152980
+   ]
+  ],
+  "box": "ui",
+  "jp": "編入",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390118",
+  "offset": 3735832,
+  "max": 4,
+  "ptr": [
+   [
+    2153020,
+    2153024
+   ]
+  ],
+  "box": "ui",
+  "jp": "装備",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390120",
+  "offset": 3735840,
+  "max": 10,
+  "ptr": [
+   [
+    2153068,
+    2153072
+   ]
+  ],
+  "box": "ui",
+  "jp": "ステータス",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390130",
+  "offset": 3735856,
+  "max": 8,
+  "ptr": [
+   [
+    2153172,
+    2153176
+   ],
+   [
+    2153216,
+    2153220
+   ]
+  ],
+  "box": "ui",
+  "jp": "戦闘中止",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390170",
+  "offset": 3735920,
+  "max": 33,
+  "ptr": [
+   [
+    2155824,
+    2155828
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]この編成で出撃しますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3901B0",
+  "offset": 3735984,
+  "max": 50,
+  "ptr": [
+   [
+    2155996,
+    2156000
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]#Style[3]#Pos[%d,%d]はい#Pos[%d,%d]いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390268",
+  "offset": 3736168,
+  "max": 2,
+  "ptr": [
+   [
+    2166112,
+    2166116
+   ]
+  ],
+  "box": "ui",
+  "jp": "　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390360",
+  "offset": 3736416,
+  "max": 24,
+  "ptr": [
+   [
+    2171532,
+    2171536
+   ]
+  ],
+  "box": "ui",
+  "jp": "体#n攻#n魔#n防#n魔防#n速",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3903C0",
+  "offset": 3736512,
+  "max": 8,
+  "ptr": [
+   [
+    3656896
+   ]
+  ],
+  "box": "ending_key",
+  "jp": "[09]マヤED[09]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3903D0",
+  "offset": 3736528,
+  "max": 10,
+  "ptr": [
+   [
+    3656908
+   ]
+  ],
+  "box": "ending_key",
+  "jp": "[09]レイアED[09]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3903E0",
+  "offset": 3736544,
+  "max": 8,
+  "ptr": [
+   [
+    3656920
+   ]
+  ],
+  "box": "ending_key",
+  "jp": "[09]ピヨED[09]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3903F0",
+  "offset": 3736560,
+  "max": 10,
+  "ptr": [
+   [
+    3656932
+   ]
+  ],
+  "box": "ending_key",
+  "jp": "[09]セレナED[09]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_390400",
+  "offset": 3736576,
+  "max": 12,
+  "ptr": [
+   [
+    3656944
+   ]
+  ],
+  "box": "ending_key",
+  "jp": "[09]ムラサキED[09]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_390410",
+  "offset": 3736592,
+  "max": 10,
+  "ptr": [
+   [
+    3656956
+   ]
+  ],
+  "box": "ending_key",
+  "jp": "[09]ルールED[09]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_390420",
+  "offset": 3736608,
+  "max": 12,
+  "ptr": [
+   [
+    3656968
+   ]
+  ],
+  "box": "ending_key",
+  "jp": "[09]弱肉強食ED[09]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_390430",
+  "offset": 3736624,
+  "max": 10,
+  "ptr": [
+   [
+    3656980
+   ]
+  ],
+  "box": "ending_key",
+  "jp": "[09]バッドED[09]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_390440",
+  "offset": 3736640,
+  "max": 8,
+  "ptr": [
+   [
+    3656992
+   ]
+  ],
+  "box": "ending_key",
+  "jp": "終端記号",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3904A0",
+  "offset": 3736736,
+  "max": 35,
+  "ptr": [
+   [
+    2183700,
+    2183704
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "スクリプトエラーだぞ ﾌｧｲﾙ番号%dだな",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3904D0",
+  "offset": 3736784,
+  "max": 24,
+  "ptr": [
+   [
+    2183864,
+    2183868
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "スクリプトの起動に失敗！",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_390500",
+  "offset": 3736832,
+  "max": 4,
+  "ptr": [
+   [
+    3658064
+   ],
+   [
+    3658108
+   ],
+   [
+    3658152
+   ],
+   [
+    3658196
+   ],
+   [
+    3658240
+   ],
+   [
+    3658284
+   ]
+  ],
+  "box": "ui",
+  "jp": "全身",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390508",
+  "offset": 3736840,
+  "max": 4,
+  "ptr": [
+   [
+    3658068
+   ],
+   [
+    3658112
+   ],
+   [
+    3658156
+   ],
+   [
+    3658200
+   ],
+   [
+    3658244
+   ],
+   [
+    3658288
+   ]
+  ],
+  "box": "ui",
+  "jp": "真顔",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390510",
+  "offset": 3736848,
+  "max": 4,
+  "ptr": [
+   [
+    3658072
+   ],
+   [
+    3658116
+   ],
+   [
+    3658160
+   ],
+   [
+    3658204
+   ],
+   [
+    3658248
+   ],
+   [
+    3658292
+   ]
+  ],
+  "box": "ui",
+  "jp": "笑い",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390518",
+  "offset": 3736856,
+  "max": 4,
+  "ptr": [
+   [
+    3658076
+   ],
+   [
+    3658120
+   ],
+   [
+    3658164
+   ],
+   [
+    3658208
+   ],
+   [
+    3658252
+   ],
+   [
+    3658296
+   ]
+  ],
+  "box": "ui",
+  "jp": "驚き",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390520",
+  "offset": 3736864,
+  "max": 6,
+  "ptr": [
+   [
+    3658080
+   ],
+   [
+    3658124
+   ],
+   [
+    3658168
+   ],
+   [
+    3658212
+   ],
+   [
+    3658256
+   ],
+   [
+    3658300
+   ]
+  ],
+  "box": "ui",
+  "jp": "悲しみ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390528",
+  "offset": 3736872,
+  "max": 4,
+  "ptr": [
+   [
+    3658084
+   ],
+   [
+    3658128
+   ],
+   [
+    3658172
+   ],
+   [
+    3658216
+   ],
+   [
+    3658260
+   ],
+   [
+    3658304
+   ]
+  ],
+  "box": "ui",
+  "jp": "叫び",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390530",
+  "offset": 3736880,
+  "max": 4,
+  "ptr": [
+   [
+    3658088
+   ],
+   [
+    3658132
+   ],
+   [
+    3658176
+   ],
+   [
+    3658220
+   ],
+   [
+    3658264
+   ],
+   [
+    3658308
+   ]
+  ],
+  "box": "ui",
+  "jp": "怒り",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390538",
+  "offset": 3736888,
+  "max": 6,
+  "ptr": [
+   [
+    3658092
+   ],
+   [
+    3658136
+   ],
+   [
+    3658180
+   ],
+   [
+    3658224
+   ],
+   [
+    3658268
+   ],
+   [
+    3658312
+   ]
+  ],
+  "box": "ui",
+  "jp": "苦しみ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390540",
+  "offset": 3736896,
+  "max": 6,
+  "ptr": [
+   [
+    3658096
+   ],
+   [
+    3658140
+   ],
+   [
+    3658184
+   ],
+   [
+    3658228
+   ],
+   [
+    3658272
+   ],
+   [
+    3658316
+   ]
+  ],
+  "box": "ui",
+  "jp": "頬染め",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390548",
+  "offset": 3736904,
+  "max": 4,
+  "ptr": [
+   [
+    3658100
+   ],
+   [
+    3658144
+   ],
+   [
+    3658188
+   ],
+   [
+    3658232
+   ],
+   [
+    3658276
+   ],
+   [
+    3658320
+   ]
+  ],
+  "box": "ui",
+  "jp": "困惑",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390558",
+  "offset": 3736920,
+  "max": 10,
+  "ptr": [
+   [
+    3658148
+   ]
+  ],
+  "box": "ui",
+  "jp": "頬染め　怒",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390568",
+  "offset": 3736936,
+  "max": 4,
+  "ptr": [
+   [
+    3658192
+   ]
+  ],
+  "box": "ui",
+  "jp": "白目",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3905B0",
+  "offset": 3737008,
+  "max": 16,
+  "ptr": [
+   [
+    2187936,
+    2187940
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Color[13]？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390608",
+  "offset": 3737096,
+  "max": 6,
+  "ptr": [
+   [
+    2189496,
+    2189500
+   ]
+  ],
+  "box": "ui",
+  "jp": "？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390630",
+  "offset": 3737136,
+  "max": 52,
+  "ptr": [
+   [
+    2216004,
+    2216008
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Style[1]#Scale[1.0]ちゃんと名前を入力してください！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390670",
+  "offset": 3737200,
+  "max": 76,
+  "ptr": [
+   [
+    2216336,
+    2216340
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Style[1]#Scale[1.0]キャラの名前は#n#Color[2]%s#n#Color[0]でよろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3906C0",
+  "offset": 3737280,
+  "max": 78,
+  "ptr": [
+   [
+    2216404,
+    2216408
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Style[1]#Scale[1.0]主人公の名前は#n#Color[2]%s%s#n#Color[0]でよろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390710",
+  "offset": 3737360,
+  "max": 64,
+  "ptr": [
+   [
+    2216928,
+    2216932
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Style[1]#Scale[1.0]名前入力をやめて戻ります。#nよろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390758",
+  "offset": 3737432,
+  "max": 4,
+  "ptr": [
+   [
+    3658336
+   ]
+  ],
+  "box": "ui",
+  "jp": "なし",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390760",
+  "offset": 3737440,
+  "max": 4,
+  "ptr": [
+   [
+    3658340
+   ]
+  ],
+  "box": "ui",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390768",
+  "offset": 3737448,
+  "max": 6,
+  "ptr": [
+   [
+    3658344
+   ]
+  ],
+  "box": "ui",
+  "jp": "いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390770",
+  "offset": 3737456,
+  "max": 6,
+  "ptr": [
+   [
+    3658348
+   ]
+  ],
+  "box": "ui",
+  "jp": "未確認",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390778",
+  "offset": 3737464,
+  "max": 4,
+  "ptr": [
+   [
+    3658352
+   ]
+  ],
+  "box": "ui",
+  "jp": "決定",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390780",
+  "offset": 3737472,
+  "max": 4,
+  "ptr": [
+   [
+    3658356
+   ]
+  ],
+  "box": "ui",
+  "jp": "戻る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390788",
+  "offset": 3737480,
+  "max": 10,
+  "ptr": [
+   [
+    3658360
+   ]
+  ],
+  "box": "name_menu",
+  "jp": "キャンセル",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390798",
+  "offset": 3737496,
+  "max": 8,
+  "ptr": [
+   [
+    3658364
+   ]
+  ],
+  "box": "name_menu",
+  "jp": "ランダム",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3907A8",
+  "offset": 3737512,
+  "max": 10,
+  "ptr": [
+   [
+    3658368
+   ]
+  ],
+  "box": "name_menu",
+  "jp": "１文字消去",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3907B8",
+  "offset": 3737528,
+  "max": 4,
+  "ptr": [
+   [
+    3658372
+   ],
+   [
+    3658384
+   ]
+  ],
+  "box": "name_menu",
+  "jp": "終了",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3907C0",
+  "offset": 3737536,
+  "max": 16,
+  "ptr": [
+   [
+    3658376
+   ]
+  ],
+  "box": "ui",
+  "jp": "－－－－－－－－",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3907D8",
+  "offset": 3737560,
+  "max": 4,
+  "ptr": [
+   [
+    3658380
+   ]
+  ],
+  "box": "ui",
+  "jp": "区長",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3907E0",
+  "offset": 3737568,
+  "max": 52,
+  "ptr": [
+   [
+    3749032
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[4]#Scale[1.0]指定不可な番号が#n指定されました",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390820",
+  "offset": 3737632,
+  "max": 26,
+  "ptr": [
+   [
+    3749036
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[4]#Scale[1.0]準備中",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390840",
+  "offset": 3737664,
+  "max": 24,
+  "ptr": [
+   [
+    3658400
+   ]
+  ],
+  "box": "ui",
+  "jp": "－－－－－－－－－－－－",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390860",
+  "offset": 3737696,
+  "max": 6,
+  "ptr": [
+   [
+    3658404
+   ]
+  ],
+  "box": "ui",
+  "jp": "を探索",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390870",
+  "offset": 3737712,
+  "max": 16,
+  "ptr": [
+   [
+    3658408
+   ]
+  ],
+  "box": "ui",
+  "jp": "この区に攻め込む",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390890",
+  "offset": 3737744,
+  "max": 16,
+  "ptr": [
+   [
+    3658412
+   ]
+  ],
+  "box": "ui",
+  "jp": "この区を防衛する",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3908B0",
+  "offset": 3737776,
+  "max": 16,
+  "ptr": [
+   [
+    3658416
+   ]
+  ],
+  "box": "ui",
+  "jp": "この区に投資する",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3908D0",
+  "offset": 3737808,
+  "max": 24,
+  "ptr": [
+   [
+    3658420
+   ]
+  ],
+  "box": "ui",
+  "jp": "この区の支配力を回復する",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3908F0",
+  "offset": 3737840,
+  "max": 20,
+  "ptr": [
+   [
+    3658424
+   ]
+  ],
+  "box": "ui",
+  "jp": "この区に建物を建てる",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390910",
+  "offset": 3737872,
+  "max": 18,
+  "ptr": [
+   [
+    3658428
+   ],
+   [
+    3658432
+   ]
+  ],
+  "box": "ui",
+  "jp": "この区の建物を壊す",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390930",
+  "offset": 3737904,
+  "max": 53,
+  "ptr": [
+   [
+    3658448
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]投資すると区の収入を増やす#nことができます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390970",
+  "offset": 3737968,
+  "max": 59,
+  "ptr": [
+   [
+    3658452
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]資金を使うことで支配力を#n回復することができます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3909B0",
+  "offset": 3738032,
+  "max": 39,
+  "ptr": [
+   [
+    3658456
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]建物を建築することができます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3909E0",
+  "offset": 3738080,
+  "max": 49,
+  "ptr": [
+   [
+    3658460
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]この区の建物を破壊すること#nができます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390A20",
+  "offset": 3738144,
+  "max": 59,
+  "ptr": [
+   [
+    3658464
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]この区の建物は重要文化財！#n壊すことはできません。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390A60",
+  "offset": 3738208,
+  "max": 49,
+  "ptr": [
+   [
+    3658468
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Speed[0]投資限界です。#nこれ以上投資出来ません。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390AA0",
+  "offset": 3738272,
+  "max": 97,
+  "ptr": [
+   [
+    3658472
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]買う#n試着して買う#n売る#n合成所を借りる#n服を繕う（回復）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390B10",
+  "offset": 3738384,
+  "max": 63,
+  "ptr": [
+   [
+    3658476
+   ]
+  ],
+  "box": "ui",
+  "jp": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]服の合成#nアイテムの合成",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390B78",
+  "offset": 3738488,
+  "max": 8,
+  "ptr": [
+   [
+    3658496
+   ]
+  ],
+  "box": "ui",
+  "jp": "個別回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390B88",
+  "offset": 3738504,
+  "max": 14,
+  "ptr": [
+   [
+    3658500
+   ]
+  ],
+  "box": "ui",
+  "jp": "体力　全員回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390B98",
+  "offset": 3738520,
+  "max": 14,
+  "ptr": [
+   [
+    3658504
+   ]
+  ],
+  "box": "ui",
+  "jp": "疲労　全員回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390BA8",
+  "offset": 3738536,
+  "max": 10,
+  "ptr": [
+   [
+    3658508
+   ]
+  ],
+  "box": "ui",
+  "jp": "全員全回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390E60",
+  "offset": 3739232,
+  "max": 26,
+  "ptr": [
+   [
+    2246632,
+    2246636
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s#Color[1]#Pos[%d,%d]英字",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390E80",
+  "offset": 3739264,
+  "max": 26,
+  "ptr": [
+   [
+    2246672,
+    2246676
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s#Color[1]#Pos[%d,%d]数字",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390EA0",
+  "offset": 3739296,
+  "max": 26,
+  "ptr": [
+   [
+    2247276,
+    2247280
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s#Color[1]#Pos[%d,%d]記号",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_390EC0",
+  "offset": 3739328,
+  "max": 41,
+  "ptr": [
+   [
+    2247340,
+    2247344
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s#Color[1]#Pos[%d,%d]第二#Pos[%d,%d]水準",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_391490",
+  "offset": 3740816,
+  "max": 60,
+  "ptr": [
+   [
+    2289424,
+    2289428
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s#Pos[16,160]資金#Pos[300,160]実行する#Pos[430,160]やめとく",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3914D0",
+  "offset": 3740880,
+  "max": 59,
+  "ptr": [
+   [
+    2289488,
+    2289492
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s#Pos[16,130]資金#Pos[30,160]実行する#Pos[160,160]やめとく",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_391510",
+  "offset": 3740944,
+  "max": 43,
+  "ptr": [
+   [
+    2289520,
+    2289524
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s#Pos[30,160]実行する#Pos[160,160]やめとく",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_391560",
+  "offset": 3741024,
+  "max": 30,
+  "ptr": [
+   [
+    2289764,
+    2289768
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s#Color[%d]収入変化#n必要資金",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_391580",
+  "offset": 3741056,
+  "max": 44,
+  "ptr": [
+   [
+    2289876,
+    2289880
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s#Color[%d]１マス回復#n#Color[%d]全マス回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3915B0",
+  "offset": 3741104,
+  "max": 20,
+  "ptr": [
+   [
+    2290016,
+    2290020
+   ]
+  ],
+  "box": "ui",
+  "jp": "%s#Color[%d]必要資金",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3918B0",
+  "offset": 3741872,
+  "max": 41,
+  "ptr": [
+   [
+    2304852,
+    2304856
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Style[1]##LineH[24]#Speed[0]はい#nいいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3918E0",
+  "offset": 3741920,
+  "max": 33,
+  "ptr": [
+   [
+    2304884,
+    2304888
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Style[1]##LineH[24]#Speed[0]はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_391910",
+  "offset": 3741968,
+  "max": 16,
+  "ptr": [
+   [
+    2305792,
+    2305796
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "スクリプトなーい",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_391940",
+  "offset": 3742016,
+  "max": 24,
+  "ptr": [
+   [
+    2306244,
+    2306248
+   ],
+   [
+    2306292,
+    2306296
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "スクリプトの起動に失敗！",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_391970",
+  "offset": 3742064,
+  "max": 29,
+  "ptr": [
+   [
+    2307836,
+    2307840
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "不正な数値です＠TK_GetPosGrid",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_391A50",
+  "offset": 3742288,
+  "max": 18,
+  "ptr": [
+   [
+    2333792,
+    2333796
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "開始　effNum = %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_391A80",
+  "offset": 3742336,
+  "max": 16,
+  "ptr": [
+   [
+    2333864,
+    2333868
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "スクリプトなーい",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_391AA0",
+  "offset": 3742368,
+  "max": 20,
+  "ptr": [
+   [
+    2333928,
+    2333932
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "◇スキルエフェクト[0A][0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_391AC0",
+  "offset": 3742400,
+  "max": 24,
+  "ptr": [
+   [
+    2334020,
+    2334024
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "スクリプトの起動に失敗！",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_391B38",
+  "offset": 3742520,
+  "max": 2,
+  "ptr": [
+   [
+    2342772,
+    2342776
+   ],
+   [
+    2346256,
+    2346268
+   ],
+   [
+    2350384,
+    2350388
+   ],
+   [
+    2360464,
+    2360468
+   ],
+   [
+    2362112,
+    2362124
+   ],
+   [
+    2364684,
+    2364688
+   ]
+  ],
+  "box": "battle",
+  "jp": "　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_391C00",
+  "offset": 3742720,
+  "max": 52,
+  "ptr": [
+   [
+    2376072,
+    2376076
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Scale[0.8]#Style[3]#Pos[10,0]#Speed[0]#Color[7]防御",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_391E10",
+  "offset": 3743248,
+  "max": 27,
+  "ptr": [
+   [
+    2396500,
+    2396504
+   ],
+   [
+    2396724,
+    2396728
+   ],
+   [
+    2396932,
+    2396936
+   ],
+   [
+    2397204,
+    2397208
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "AtkPoint 味方 = %d 敵 = %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_391E30",
+  "offset": 3743280,
+  "max": 18,
+  "ptr": [
+   [
+    2396524,
+    2396528
+   ],
+   [
+    2396748,
+    2396752
+   ],
+   [
+    2396956,
+    2396960
+   ],
+   [
+    2397228,
+    2397232
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "差分AtkPoint = %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_391FF8",
+  "offset": 3743736,
+  "max": 10,
+  "ptr": [
+   [
+    2398704,
+    2398716
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "場所 = %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392010",
+  "offset": 3743760,
+  "max": 15,
+  "ptr": [
+   [
+    2398760,
+    2398764
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "支配力MAX = %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392020",
+  "offset": 3743776,
+  "max": 12,
+  "ptr": [
+   [
+    2398860,
+    2398864
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "支配力 = %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392030",
+  "offset": 3743792,
+  "max": 24,
+  "ptr": [
+   [
+    2398908,
+    2398920
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "１：侵略、２：防衛 = %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392070",
+  "offset": 3743856,
+  "max": 26,
+  "ptr": [
+   [
+    2403112,
+    2403116
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]－－－－",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392100",
+  "offset": 3744000,
+  "max": 29,
+  "ptr": [
+   [
+    2415236,
+    2415240
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]体　%3d/%3d",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392158",
+  "offset": 3744088,
+  "max": 14,
+  "ptr": [
+   [
+    2416140,
+    2416152
+   ],
+   [
+    2416276,
+    2416288
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "◆Result = %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3921A0",
+  "offset": 3744160,
+  "max": 15,
+  "ptr": [
+   [
+    2422564,
+    2422568
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "キャンセル　１[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3921B0",
+  "offset": 3744176,
+  "max": 15,
+  "ptr": [
+   [
+    2422592,
+    2422596
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "キャンセル　２[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3921C0",
+  "offset": 3744192,
+  "max": 13,
+  "ptr": [
+   [
+    2423936,
+    2423940
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "チェック　０[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3921D0",
+  "offset": 3744208,
+  "max": 13,
+  "ptr": [
+   [
+    2423992,
+    2423996
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "チェック　１[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_3923A0",
+  "offset": 3744672,
+  "max": 31,
+  "ptr": [
+   [
+    2427544,
+    2427548
+   ],
+   [
+    2428152,
+    2428156
+   ],
+   [
+    2428784,
+    2428788
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "属性にその数値は使われていない[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392980",
+  "offset": 3746176,
+  "max": 72,
+  "ptr": [
+   [
+    2457096,
+    2457100
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]たたかう#nスキル#n防御#n着替え#nアイテム#n隊列#n逃げる",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3929E0",
+  "offset": 3746272,
+  "max": 28,
+  "ptr": [
+   [
+    2457192,
+    2457196
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]キャラ詳細",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392AF0",
+  "offset": 3746544,
+  "max": 47,
+  "ptr": [
+   [
+    2461248,
+    2461252
+   ],
+   [
+    2467256,
+    2467260
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]体　　/#n攻#n魔#n防#n魔防#n速",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392B50",
+  "offset": 3746640,
+  "max": 32,
+  "ptr": [
+   [
+    2469616,
+    2469620
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "PARTY %d  HPエラー修正します %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392B80",
+  "offset": 3746688,
+  "max": 30,
+  "ptr": [
+   [
+    2469848,
+    2469852
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "ENE %d  HPエラー修正します %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392CB0",
+  "offset": 3746992,
+  "max": 43,
+  "ptr": [
+   [
+    2500036,
+    2500048
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "エクセルのデータが不正です＠スキル対象人数[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392D20",
+  "offset": 3747104,
+  "max": 30,
+  "ptr": [
+   [
+    2502684,
+    2502688
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "%d 人目：EffRange BTLNum = %d[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392D50",
+  "offset": 3747152,
+  "max": 8,
+  "ptr": [
+   [
+    2503000,
+    2503004
+   ]
+  ],
+  "box": "battle",
+  "jp": "たたかう",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392D60",
+  "offset": 3747168,
+  "max": 24,
+  "ptr": [
+   [
+    2504340,
+    2504344
+   ],
+   [
+    2504732,
+    2504736
+   ],
+   [
+    2516284,
+    2516288
+   ],
+   [
+    2516948,
+    2516952
+   ],
+   [
+    2517632,
+    2517636
+   ],
+   [
+    2518208,
+    2518212
+   ],
+   [
+    2545964,
+    2545976
+   ],
+   [
+    2546600,
+    2546604
+   ],
+   [
+    2547332,
+    2547344
+   ],
+   [
+    2547948,
+    2547952
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "BtlNum %d番をターゲット[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392D90",
+  "offset": 3747216,
+  "max": 37,
+  "ptr": [
+   [
+    2507844,
+    2507848
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "エクセルのデータが不正です＠武器属性[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392E30",
+  "offset": 3747376,
+  "max": 6,
+  "ptr": [
+   [
+    2509548,
+    2509560
+   ]
+  ],
+  "box": "battle",
+  "jp": "スキル",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392EB0",
+  "offset": 3747504,
+  "max": 28,
+  "ptr": [
+   [
+    2513632,
+    2513644
+   ],
+   [
+    2514164,
+    2514168
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]－－－－－",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392ED0",
+  "offset": 3747536,
+  "max": 28,
+  "ptr": [
+   [
+    2514608,
+    2514620
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]スキル詳細",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392EF0",
+  "offset": 3747568,
+  "max": 27,
+  "ptr": [
+   [
+    2518348,
+    2518360
+   ],
+   [
+    2548108,
+    2548120
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "自分対象の技はタゲ移動なし[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392F10",
+  "offset": 3747600,
+  "max": 57,
+  "ptr": [
+   [
+    2522116,
+    2522128
+   ],
+   [
+    2524076,
+    2524088
+   ],
+   [
+    2524588,
+    2524592
+   ],
+   [
+    2551436,
+    2551440
+   ],
+   [
+    2551884,
+    2551888
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "エクセルのデータが不正です@アガレスト風ライン タゲタイプ[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392F50",
+  "offset": 3747664,
+  "max": 55,
+  "ptr": [
+   [
+    2524164,
+    2524168
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "エクセルのデータが不正です＠アガレスト風ライン 単体複数",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "elf_392F88",
+  "offset": 3747720,
+  "max": 6,
+  "ptr": [
+   [
+    3670608
+   ],
+   [
+    3670688
+   ],
+   [
+    3670704
+   ]
+  ],
+  "box": "battle",
+  "jp": "　一覧",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392F90",
+  "offset": 3747728,
+  "max": 8,
+  "ptr": [
+   [
+    3670612
+   ]
+  ],
+  "box": "battle",
+  "jp": "耐久度順",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392FA0",
+  "offset": 3747744,
+  "max": 8,
+  "ptr": [
+   [
+    3670616
+   ]
+  ],
+  "box": "battle",
+  "jp": "総合力順",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392FB0",
+  "offset": 3747760,
+  "max": 8,
+  "ptr": [
+   [
+    3670620
+   ]
+  ],
+  "box": "battle",
+  "jp": "攻撃力順",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392FC0",
+  "offset": 3747776,
+  "max": 8,
+  "ptr": [
+   [
+    3670624
+   ]
+  ],
+  "box": "battle",
+  "jp": "防御力順",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392FD0",
+  "offset": 3747792,
+  "max": 6,
+  "ptr": [
+   [
+    3670628
+   ]
+  ],
+  "box": "battle",
+  "jp": "魔力順",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392FD8",
+  "offset": 3747800,
+  "max": 8,
+  "ptr": [
+   [
+    3670632
+   ]
+  ],
+  "box": "battle",
+  "jp": "魔防御順",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392FE8",
+  "offset": 3747816,
+  "max": 6,
+  "ptr": [
+   [
+    3670636
+   ]
+  ],
+  "box": "battle",
+  "jp": "速度順",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_392FF0",
+  "offset": 3747824,
+  "max": 6,
+  "ptr": [
+   [
+    2527224,
+    2527236
+   ]
+  ],
+  "box": "battle",
+  "jp": "着替え",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_393000",
+  "offset": 3747840,
+  "max": 32,
+  "ptr": [
+   [
+    2528248,
+    2528252
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]着替えれない！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_393080",
+  "offset": 3747968,
+  "max": 6,
+  "ptr": [
+   [
+    3670692
+   ],
+   [
+    3670708
+   ]
+  ],
+  "box": "battle",
+  "jp": "　回復",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_393088",
+  "offset": 3747976,
+  "max": 6,
+  "ptr": [
+   [
+    3670696
+   ],
+   [
+    3670712
+   ]
+  ],
+  "box": "battle",
+  "jp": "　攻撃",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_393090",
+  "offset": 3747984,
+  "max": 6,
+  "ptr": [
+   [
+    3670700
+   ],
+   [
+    3670716
+   ]
+  ],
+  "box": "battle",
+  "jp": "　補助",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3930A0",
+  "offset": 3748000,
+  "max": 26,
+  "ptr": [
+   [
+    2534584,
+    2534596
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]アイテム",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_393120",
+  "offset": 3748128,
+  "max": 28,
+  "ptr": [
+   [
+    2536156,
+    2536168
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]使えない！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_393150",
+  "offset": 3748176,
+  "max": 30,
+  "ptr": [
+   [
+    2538100,
+    2538104
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]　　からっぽ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3931B0",
+  "offset": 3748272,
+  "max": 30,
+  "ptr": [
+   [
+    2543220,
+    2543224
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]アイテム詳細",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_393280",
+  "offset": 3748480,
+  "max": 24,
+  "ptr": [
+   [
+    2555544,
+    2555548
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]　隊列",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3932A0",
+  "offset": 3748512,
+  "max": 34,
+  "ptr": [
+   [
+    2555960,
+    2555964
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]変更できません！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3932D0",
+  "offset": 3748560,
+  "max": 24,
+  "ptr": [
+   [
+    2556636,
+    2556640
+   ],
+   [
+    2557124,
+    2557128
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]逃げる",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_3932F0",
+  "offset": 3748592,
+  "max": 32,
+  "ptr": [
+   [
+    2556996,
+    2557000
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]逃げられない！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_393320",
+  "offset": 3748640,
+  "max": 36,
+  "ptr": [
+   [
+    2557984,
+    2557988
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]本当に逃げますか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_393350",
+  "offset": 3748688,
+  "max": 30,
+  "ptr": [
+   [
+    2558048,
+    2558052
+   ]
+  ],
+  "box": "battle",
+  "jp": "#Speed[0]#Color[7]はい#nいいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "elf_393370",
+  "offset": 3748720,
+  "max": 30,
+  "ptr": [
+   [
+    2558928,
+    2558932
+   ]
+  ],
+  "box": "diagnostic",
+  "jp": "たたかう 相手決め　強引に脱出[0A]",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

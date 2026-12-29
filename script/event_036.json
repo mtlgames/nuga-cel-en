@@ -1,0 +1,440 @@
+[
+ {
+  "id": "event_036_001480",
+  "offset": 5248,
+  "max": 51,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ここがロストヴィレッジ…#n本当に廃墟のままなのね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_036_001510",
+  "offset": 5392,
+  "max": 11,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 5364,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_036_00156C",
+  "offset": 5484,
+  "max": 51,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 5456,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "静かなる大地。#n静かなる風…。#n静かなる太陽の炎…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_0015F0",
+  "offset": 5616,
+  "max": 27,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 5588,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そして静かなる恵みの雨…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_001690",
+  "offset": 5776,
+  "max": 11,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 5748,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレット？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_036_0016F8",
+  "offset": 5880,
+  "max": 11,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 5852,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_036_001754",
+  "offset": 5972,
+  "max": 35,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 5944,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "フフフ…#nあはははははははは！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_0017C8",
+  "offset": 6088,
+  "max": 43,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 6060,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ついに、ついにきたのよ！　#nこの時が！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_001844",
+  "offset": 6212,
+  "max": 31,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 6184,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]？　何をいってるの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_036_0018B4",
+  "offset": 6324,
+  "max": 75,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 6296,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]全ての勢力は滅び、もうすぐ#n世界は我がザンビ軍のものと#nなる！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_001984",
+  "offset": 6532,
+  "max": 39,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 6504,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]っ！？　クレットあなた何を！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_036_0019FC",
+  "offset": 6652,
+  "max": 83,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 6624,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]見て、マヤ…この場所#nこの大気に集まり渦巻く争いの#n遺恨…禍々しい憎悪…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_001AA0",
+  "offset": 6816,
+  "max": 47,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 6788,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そう、この負のエネルギーこそ#n必要だったのよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_001B20",
+  "offset": 6944,
+  "max": 71,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 6916,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あなた達愚かな人間が争って#nきてくれたおかげで…#n復活が出来るわ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_001BB8",
+  "offset": 7096,
+  "max": 35,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 7068,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]まさか…あなたが…ザンビ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_036_001C2C",
+  "offset": 7212,
+  "max": 55,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 7184,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ククク…あはははは！　#n今こそ開放の時！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_001CC0",
+  "offset": 7360,
+  "max": 11,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 7332,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_036_00205C",
+  "offset": 8284,
+  "max": 71,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 8256,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]あっ！　#n『#Color[3]欠落たる異聞書#Color[0]』！！#Kn[1,9999]",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_036_002190",
+  "offset": 8592,
+  "max": 35,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 8564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "しまった！　#n間に合わなかったか！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_036_002238",
+  "offset": 8760,
+  "max": 23,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 8732,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "アン！　それにレイア！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_036_002314",
+  "offset": 8980,
+  "max": 11,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 8952,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_036_0023A4",
+  "offset": 9124,
+  "max": 63,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 9096,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "話は聞かせてもらいました…#nまさかあなたがザンビだった#nとは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_036_002434",
+  "offset": 9268,
+  "max": 35,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 9240,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ほんと…#nあなたたちはおバカねぇ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_002510",
+  "offset": 9488,
+  "max": 47,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 9460,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,14]むぅー！　#nピヨはバカじゃないもん！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_036_002590",
+  "offset": 9616,
+  "max": 55,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 9588,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]とりあえず…揃ったとこで#n相手してあげるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_036_002618",
+  "offset": 9752,
+  "max": 23,
+  "members": [
+   36
+  ],
+  "base": 32,
+  "ptr": 9724,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "かかってらっしゃい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ }
+]

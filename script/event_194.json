@@ -1,0 +1,188 @@
+[
+ {
+  "id": "event_194_001470",
+  "offset": 5232,
+  "max": 55,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "何にもしないで、ボーとしてる#n区は滅びちゃえーってね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_194_001504",
+  "offset": 5380,
+  "max": 7,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 5352,
+  "op": 209,
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_194_00155C",
+  "offset": 5468,
+  "max": 35,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 5440,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "パレット様、すぐに爆破しますか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "？？？"
+ },
+ {
+  "id": "event_194_0015D0",
+  "offset": 5584,
+  "max": 43,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 5556,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "んーー#n…もうちょっと様子を見ましょうか",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_194_00164C",
+  "offset": 5708,
+  "max": 43,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 5680,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これからやる気を見せるかも#nしれないからね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_194_0016C8",
+  "offset": 5832,
+  "max": 15,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 5804,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "了解致しました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "？？？"
+ },
+ {
+  "id": "event_194_001728",
+  "offset": 5928,
+  "max": 55,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 5900,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ゲームオーバーに向けて#nカウントダウン開始よ…ふふふっ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_194_0017B0",
+  "offset": 6064,
+  "max": 63,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 6036,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ゲームオーバーが嫌だったら、#nキリキリとゲームを進める事ね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_194_001840",
+  "offset": 6208,
+  "max": 43,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 6180,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "パレット様？#n誰と話しておられるので…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "？？？"
+ },
+ {
+  "id": "event_194_0018BC",
+  "offset": 6332,
+  "max": 39,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 6304,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "んん！？何でもないわよ！#nほほほほほ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_194_001934",
+  "offset": 6452,
+  "max": 7,
+  "members": [
+   194
+  ],
+  "base": 32,
+  "ptr": 6424,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "？？？"
+ }
+]

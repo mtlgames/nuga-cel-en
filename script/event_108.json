@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_108_001470",
+  "offset": 5232,
+  "max": 79,
+  "members": [
+   108
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いらっしゃい、マスター…#n実は今面白い本を読んでて…#nええと、ここなんですけっ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_108_001544",
+  "offset": 5444,
+  "max": 83,
+  "members": [
+   108
+  ],
+  "base": 32,
+  "ptr": 5416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "わわっ！！　あ、すいません！　#nうう…歩いてないのに転び#nかけるなんて恥ずかしい…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_108_0016A0",
+  "offset": 5792,
+  "max": 19,
+  "members": [
+   108
+  ],
+  "base": 32,
+  "ptr": 5764,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

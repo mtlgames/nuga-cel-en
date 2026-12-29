@@ -1,0 +1,42 @@
+[
+ {
+  "id": "event_166_001604",
+  "offset": 5636,
+  "max": 51,
+  "members": [
+   166,
+   167,
+   168,
+   169
+  ],
+  "base": 32,
+  "ptr": 5608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ぬぁっ！？　#nなんですの一体！？#Kn[0,9999]",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_166_001710",
+  "offset": 5904,
+  "max": 39,
+  "members": [
+   166,
+   167,
+   168,
+   169
+  ],
+  "base": 32,
+  "ptr": 5876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "トラップにより疲労度が#n増加えました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ }
+]

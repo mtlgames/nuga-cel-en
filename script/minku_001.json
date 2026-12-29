@@ -1,0 +1,738 @@
+[
+ {
+  "id": "minku_001_002318",
+  "offset": 8984,
+  "max": 15,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 8944,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "ゲームスタート",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_002360",
+  "offset": 9056,
+  "max": 15,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 9016,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "スクリプト起動",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0023A8",
+  "offset": 9128,
+  "max": 23,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 9088,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "イベント立ちえチェック",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0023F8",
+  "offset": 9208,
+  "max": 15,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 9168,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "選んでバトル",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_002440",
+  "offset": 9280,
+  "max": 23,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 9240,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "いきなりワーるドマップ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_002490",
+  "offset": 9360,
+  "max": 31,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 9320,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "編成する※服自動追加されます",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0024E8",
+  "offset": 9448,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 9408,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "ロード",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_00280C",
+  "offset": 10252,
+  "max": 3,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 10212,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "朝",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_002848",
+  "offset": 10312,
+  "max": 3,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 10272,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "昼",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_002884",
+  "offset": 10372,
+  "max": 3,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 10332,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "夜",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0029F8",
+  "offset": 10744,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 10716,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "背景",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_002C00",
+  "offset": 11264,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 11236,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "敵勢力",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_002E08",
+  "offset": 11784,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 11756,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "敵配置",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003044",
+  "offset": 12356,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 12328,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "ターン",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0032A4",
+  "offset": 12964,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 12924,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "戻る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003360",
+  "offset": 13152,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 13124,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "背景 ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003588",
+  "offset": 13704,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 13664,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "戻る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003644",
+  "offset": 13892,
+  "max": 15,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 13864,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "キャラクター ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0037D8",
+  "offset": 14296,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 14256,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "戻る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003894",
+  "offset": 14484,
+  "max": 3,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 14456,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "服 ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003A1C",
+  "offset": 14876,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 14836,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "戻る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003AD8",
+  "offset": 15064,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 15036,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "表情 ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003BA8",
+  "offset": 15272,
+  "max": 15,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 15232,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "以降左に出す",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003BF0",
+  "offset": 15344,
+  "max": 15,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 15304,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "以降右に出す",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003C38",
+  "offset": 15416,
+  "max": 15,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 15376,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "以降中央に出す",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003C80",
+  "offset": 15488,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 15448,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "クリア",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003D94",
+  "offset": 15764,
+  "max": 11,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 15736,
+  "op": 209,
+  "box": "speaker",
+  "jp": "？？？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003E0C",
+  "offset": 15884,
+  "max": 39,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 15856,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "#Kn[0,4]#Kn[1,4]#Kn[2,4]キャラクター ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003EA0",
+  "offset": 16032,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 16004,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "#n服 ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_003F14",
+  "offset": 16148,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 16120,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "#n表情 ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_004048",
+  "offset": 16456,
+  "max": 11,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 16428,
+  "op": 209,
+  "box": "speaker",
+  "jp": "？？？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0040B0",
+  "offset": 16560,
+  "max": 11,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 16532,
+  "op": 209,
+  "box": "speaker",
+  "jp": "？？？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_004118",
+  "offset": 16664,
+  "max": 11,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 16636,
+  "op": 209,
+  "box": "speaker",
+  "jp": "？？？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0045B0",
+  "offset": 17840,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 17800,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "戻る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_004604",
+  "offset": 17924,
+  "max": 11,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 17884,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "01_Minku",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_004648",
+  "offset": 17992,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 17952,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "02_SD",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_004688",
+  "offset": 18056,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 18016,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "03_CG",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0046C8",
+  "offset": 18120,
+  "max": 11,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 18080,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "04_Model",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_00470C",
+  "offset": 18188,
+  "max": 11,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 18148,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "05_Event",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_004750",
+  "offset": 18256,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 18216,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "06_Taka",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_004790",
+  "offset": 18320,
+  "max": 11,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 18280,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "07_Fuzzy",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0047D4",
+  "offset": 18388,
+  "max": 11,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 18348,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "08_cg_stand",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_004818",
+  "offset": 18456,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 18416,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "10_dot",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_0048D0",
+  "offset": 18640,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 18600,
+  "op": 185,
+  "box": "debug_option",
+  "jp": "戻る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_004A34",
+  "offset": 18996,
+  "max": 3,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 18968,
+  "op": 188,
+  "box": "debug_label",
+  "jp": "　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "minku_001_004AA4",
+  "offset": 19108,
+  "max": 7,
+  "members": [
+   1
+  ],
+  "base": 768,
+  "ptr": 19080,
+  "op": 188,
+  "box": "debug_label",
+  "jp": " Byte",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,616 @@
+[
+ {
+  "id": "event_068_00143C",
+  "offset": 5180,
+  "max": 15,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 5152,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ナレーション",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_00149C",
+  "offset": 5276,
+  "max": 11,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 5248,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "数ヵ月後",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ナレーション"
+ },
+ {
+  "id": "event_068_001710",
+  "offset": 5904,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 5876,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_001768",
+  "offset": 5992,
+  "max": 51,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 5964,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]マスター！　マスター！　#n遊びにいこ～！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_0017F8",
+  "offset": 6136,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 6108,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_001850",
+  "offset": 6224,
+  "max": 55,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 6196,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]っと、そうだオシトヤカに#nしないと…えー…と",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_0018D8",
+  "offset": 6360,
+  "max": 47,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 6332,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ま、マスターぁん#n私とあ・そ・び・ま・しょ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_001958",
+  "offset": 6488,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 6460,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_0019BC",
+  "offset": 6588,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 6560,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_001A14",
+  "offset": 6676,
+  "max": 87,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 6648,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,6]あれぇ？　なんか違った？　#nおかしいなぁ、ルゥちゃんから#n教えてもらったのに…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_001AC8",
+  "offset": 6856,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 6828,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_001B20",
+  "offset": 6944,
+  "max": 47,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 6916,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]まあいいや！　#nお外いこ！　お外！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_001D80",
+  "offset": 7552,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 7524,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_001DD8",
+  "offset": 7640,
+  "max": 27,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 7612,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,6]う～…あ～…あ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_001E44",
+  "offset": 7748,
+  "max": 55,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 7720,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]あのね！　ピヨ最近凄い背が#n伸びてるんだよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_001ECC",
+  "offset": 7884,
+  "max": 43,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 7856,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "きっとすぐにセレナちゃん#nみたいになるよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_001F48",
+  "offset": 8008,
+  "max": 47,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 7980,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え、えっと…それでね！　#nお勉強もしてるの！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_001FC8",
+  "offset": 8136,
+  "max": 67,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 8108,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "セレナちゃんに凄く自由な#nはっそうをするって#nほめられるんだよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_00205C",
+  "offset": 8284,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 8256,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "……",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_0020C0",
+  "offset": 8384,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 8356,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_002118",
+  "offset": 8472,
+  "max": 39,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 8444,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、あはは…#nなんだかピヨ変だよね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_002190",
+  "offset": 8592,
+  "max": 59,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 8564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "実は…ルゥちゃんがね…ピヨが#nステキなレディになれないと",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_00221C",
+  "offset": 8732,
+  "max": 71,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 8704,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスターがヨソの人と#n結婚しちゃって…#nピヨと遊んでくれなくなるって",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_0022B4",
+  "offset": 8884,
+  "max": 39,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 8856,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんなのイヤだから…#nピヨ頑張るんだ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_00232C",
+  "offset": 9004,
+  "max": 79,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 8976,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,4]見ててね？　すぐマスターが#nゾッコンになるようなレディに#nなるから！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_0023D8",
+  "offset": 9176,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 9148,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_002430",
+  "offset": 9264,
+  "max": 39,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 9236,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]あ！？　ピヨコ饅頭の新味だ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_00267C",
+  "offset": 9852,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 9824,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ピヨ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_0026D4",
+  "offset": 9940,
+  "max": 35,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 9912,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ピヨ買ってくるから#n待っててね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_068_002B68",
+  "offset": 11112,
+  "max": 3,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 11084,
+  "op": 209,
+  "box": "speaker",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_068_002BBC",
+  "offset": 11196,
+  "max": 103,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 11168,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クリアデータのセーブを行いますか？#n（クリアデータをロードする事で#n２週目をプレイする事ができます）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_068_002CA8",
+  "offset": 11432,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 11380,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_002D00",
+  "offset": 11520,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 11468,
+  "op": 211,
+  "box": "choice",
+  "jp": "いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_003230",
+  "offset": 12848,
+  "max": 3,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 12820,
+  "op": 209,
+  "box": "speaker",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_068_003284",
+  "offset": 12932,
+  "max": 91,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 12904,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クリアデータはセーブされませんが#n本当によろしいですか？#nよろしければタイトルに戻ります。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_068_003364",
+  "offset": 13156,
+  "max": 7,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 13104,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_068_0033BC",
+  "offset": 13244,
+  "max": 19,
+  "members": [
+   68
+  ],
+  "base": 32,
+  "ptr": 13192,
+  "op": 211,
+  "box": "choice",
+  "jp": "やっぱりセーブする",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

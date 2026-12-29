@@ -1,0 +1,86 @@
+[
+ {
+  "id": "event_104_001470",
+  "offset": 5232,
+  "max": 19,
+  "members": [
+   104
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "う！　マ…うぐぐ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_104_001508",
+  "offset": 5384,
+  "max": 19,
+  "members": [
+   104
+  ],
+  "base": 32,
+  "ptr": 5356,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "う、うぅ…#nぐぐ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_104_0015A0",
+  "offset": 5536,
+  "max": 63,
+  "members": [
+   104
+  ],
+  "base": 32,
+  "ptr": 5508,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "っけほけほっ！！　#nああ…お饅頭に殺されるところ#nだったよぉ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_104_001664",
+  "offset": 5732,
+  "max": 79,
+  "members": [
+   104
+  ],
+  "base": 32,
+  "ptr": 5704,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター、気をつけて！　#nピヨコ饅頭は一度に５つまで#nしか食べたら駄目だよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_104_0017BC",
+  "offset": 6076,
+  "max": 15,
+  "members": [
+   104
+  ],
+  "base": 32,
+  "ptr": 6048,
+  "op": 12,
+  "box": "log",
+  "jp": "ピヨ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

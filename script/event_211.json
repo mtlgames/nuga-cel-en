@@ -1,0 +1,136 @@
+[
+ {
+  "id": "event_211_0014F8",
+  "offset": 5368,
+  "max": 55,
+  "members": [
+   211
+  ],
+  "base": 32,
+  "ptr": 5340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ！　これルゥちゃんが欲しいって#n言ってたやつだ～♪",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_211_0015B4",
+  "offset": 5556,
+  "max": 23,
+  "members": [
+   211
+  ],
+  "base": 32,
+  "ptr": 5528,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ルゥちゃん喜ぶかな～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_211_001648",
+  "offset": 5704,
+  "max": 59,
+  "members": [
+   211
+  ],
+  "base": 32,
+  "ptr": 5676,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]うぉーぴっく#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_211_0019CC",
+  "offset": 6604,
+  "max": 55,
+  "members": [
+   211
+  ],
+  "base": 32,
+  "ptr": 6576,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さあ！　ミナトのマスター！！#nこちらへ行きますわよ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_211_001C5C",
+  "offset": 7260,
+  "max": 31,
+  "members": [
+   211
+  ],
+  "base": 32,
+  "ptr": 7232,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ここは…物置のようですわね。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_211_001D00",
+  "offset": 7424,
+  "max": 43,
+  "members": [
+   211
+  ],
+  "base": 32,
+  "ptr": 7396,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こっ…これは！？#nか、かわいいですわ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_211_001DB0",
+  "offset": 7600,
+  "max": 79,
+  "members": [
+   211
+  ],
+  "base": 32,
+  "ptr": 7572,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター！#n今度の戦闘からこれが使えますわ。#nよく覚えておきなさいですわ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_211_001E7C",
+  "offset": 7804,
+  "max": 59,
+  "members": [
+   211
+  ],
+  "base": 32,
+  "ptr": 7776,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]うぉーぴっく#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,746 @@
+[
+ {
+  "id": "event_022_001458",
+  "offset": 5208,
+  "max": 11,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 5180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_022_0014B4",
+  "offset": 5300,
+  "max": 75,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "みなさん、目ぼしい勢力は#nシンジュク区パープルメイス軍#nのみとなりました！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_022_001550",
+  "offset": 5456,
+  "max": 47,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 5428,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "シンジュクを落とせば全エリア#n制覇も目前です！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_022_001604",
+  "offset": 5636,
+  "max": 103,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 5608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ねぇ、全エリア制覇しちゃえば#n『#Color[3]欠落たる異聞書#Color[0]』の力なんて#nいらないんじゃないの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_022_001724",
+  "offset": 5924,
+  "max": 63,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 5896,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ばかねぇ。#nもし誰か別の勢力に揃えられ#nでもしたらどうするのよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_022_0017E8",
+  "offset": 6120,
+  "max": 15,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 6092,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、そうか…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_022_0018B0",
+  "offset": 6320,
+  "max": 87,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 6292,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "念の為『#Color[3]欠落たる異聞書#Color[0]』の#n情報は集めておいた方が#nよさそうですね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_022_0019C0",
+  "offset": 6592,
+  "max": 43,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 6564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "伝説の異聞書を念の為か…#nなんだか余裕ね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_022_001AF8",
+  "offset": 6904,
+  "max": 23,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 6876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "み、みなさん大変です！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_022_001BC8",
+  "offset": 7112,
+  "max": 35,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 7084,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "どうしたの？　#nそんなに慌てて？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_022_001C3C",
+  "offset": 7228,
+  "max": 47,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 7200,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "パープルメイス軍が、#nここに攻めて来ました！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_022_001CFC",
+  "offset": 7420,
+  "max": 11,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 7392,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_022_001D58",
+  "offset": 7512,
+  "max": 23,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 7484,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]にゃんと！　",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_022_001DF4",
+  "offset": 7668,
+  "max": 67,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 7640,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]まさかこのタイミングで攻めて#nくるとは！　油断しました…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_022_001EF0",
+  "offset": 7920,
+  "max": 43,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 7892,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マスター！　#n危険だからお下がりください！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_022_002044",
+  "offset": 8260,
+  "max": 27,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 8232,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はーい、お邪魔しますよー",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_022_0020B0",
+  "offset": 8368,
+  "max": 11,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 8340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "パレット！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_022_0021A8",
+  "offset": 8616,
+  "max": 35,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 8588,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こんにちは、#nレッドランスの皆さん",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_022_002250",
+  "offset": 8784,
+  "max": 27,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 8756,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いったいどうやってここに！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_022_002324",
+  "offset": 8996,
+  "max": 55,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 8968,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんなの簡単なことよ。#n正面から歩いてきただけだから",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_022_002414",
+  "offset": 9236,
+  "max": 35,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 9208,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "パレットさんの魔の力を使って#nね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_022_002488",
+  "offset": 9352,
+  "max": 51,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 9324,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今頃、門兵たちはぐぅぐぅ#n寝てるわよ♪　あはははは",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_022_002574",
+  "offset": 9588,
+  "max": 67,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 9560,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "パレット！　#nパープルメイス軍！　#nこれ以上好きにはさせません！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_022_002670",
+  "offset": 9840,
+  "max": 7,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 9812,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "覚悟！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_022_002730",
+  "offset": 10032,
+  "max": 35,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 10004,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こちらのセリフ、というやつ#nですね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_022_0030B8",
+  "offset": 12472,
+  "max": 27,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 12444,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なかなかお強いですわね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_022_003158",
+  "offset": 12632,
+  "max": 27,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 12604,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そう簡単には負けないわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_022_003260",
+  "offset": 12896,
+  "max": 27,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 12868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん？　パレットがいない？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_022_003334",
+  "offset": 13108,
+  "max": 51,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 13080,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "じゃ～ん！　#nこれ、必要になったから#n持ってくね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_022_003738",
+  "offset": 14136,
+  "max": 11,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 14108,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_022_003794",
+  "offset": 14228,
+  "max": 11,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 14200,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "にゃっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_022_003858",
+  "offset": 14424,
+  "max": 31,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 14396,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]異聞書が！　しまった！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_022_0038C8",
+  "offset": 14536,
+  "max": 63,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 14508,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,4]じゃ、これで帰るね、#nウェル、やっちゃって！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_022_00398C",
+  "offset": 14732,
+  "max": 19,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 14704,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]まて！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_022_003A74",
+  "offset": 14964,
+  "max": 19,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 14936,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい、煙幕ですわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_022_003CAC",
+  "offset": 15532,
+  "max": 35,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 15504,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]わっ！　なんで手からっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_022_003D54",
+  "offset": 15700,
+  "max": 35,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 15672,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]えほっ！　えほえほっ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_022_003E30",
+  "offset": 15920,
+  "max": 23,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 15892,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "目が～！　目が～！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_022_003F34",
+  "offset": 16180,
+  "max": 15,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 16152,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "じゃねーーー…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "パレット"
+ },
+ {
+  "id": "event_022_003FC8",
+  "offset": 16328,
+  "max": 15,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 16300,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ごきげんよう～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_022_00409C",
+  "offset": 16540,
+  "max": 11,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 16512,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_022_0040F8",
+  "offset": 16632,
+  "max": 75,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 16604,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "な、なんてこと！　#nゲホゲホ！　こんなあっさりと#n奪われてしまうなんて！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_022_0041FC",
+  "offset": 16892,
+  "max": 31,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 16864,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "排煙口のスイッチはどこっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_022_0042A0",
+  "offset": 17056,
+  "max": 19,
+  "members": [
+   22
+  ],
+  "base": 32,
+  "ptr": 17028,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ゴホゴホゴホッ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ }
+]

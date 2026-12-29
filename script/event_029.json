@@ -1,0 +1,376 @@
+[
+ {
+  "id": "event_029_0014B4",
+  "offset": 5300,
+  "max": 35,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さて…#nこれから尋問を始めますが…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_029_00155C",
+  "offset": 5468,
+  "max": 71,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 5440,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まず！　ミナトタワーを砲撃#nする、なんて暴挙に出た理由は#nなんですか",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_029_00165C",
+  "offset": 5724,
+  "max": 31,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 5696,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ま、まずそこなの！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_029_001700",
+  "offset": 5888,
+  "max": 71,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 5860,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ちょっとマヤ、あなたタワーの#n事になると本当おかしいわよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_029_001800",
+  "offset": 6144,
+  "max": 75,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 6116,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "折角トチョウに砲台を造って#n貰ったのに使う機会が無かった#nものですから～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_029_00189C",
+  "offset": 6300,
+  "max": 55,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 6272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんな感じでレッドランスを#n攻撃する事になったので～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_029_001958",
+  "offset": 6488,
+  "max": 39,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 6460,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…折角だから？　#nそ、そんな理由で…！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_029_001A6C",
+  "offset": 6764,
+  "max": 39,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 6736,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]こんなマヤさん初めて見ます…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_029_001B18",
+  "offset": 6936,
+  "max": 91,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 6908,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]は、話が反れて進まない気が#nするわ…セレナさん、私が#nマヤをなだめてるからお話を",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_029_001C94",
+  "offset": 7316,
+  "max": 19,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 7288,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい、それでは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_029_001CF8",
+  "offset": 7416,
+  "max": 79,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 7388,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ウェルさん、造って貰った…と#n仰いましたが、一体誰が造って#nくれたのですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_029_001D98",
+  "offset": 7576,
+  "max": 7,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 7548,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "……",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_029_001DF0",
+  "offset": 7664,
+  "max": 63,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 7636,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "シンジュクはトーキョーの#n中でも一番栄えているエリア#nです…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_029_001E80",
+  "offset": 7808,
+  "max": 75,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 7780,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そのシンジュクに援助できる#nほどの力を持った何か…#nそれは何なのですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_029_001F1C",
+  "offset": 7964,
+  "max": 31,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 7936,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "恩人を売る事はできませんの～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_029_001F8C",
+  "offset": 8076,
+  "max": 75,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 8048,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…裏に組織か個人かは#n解りませんが、何かが居る事は#n間違い無いようですね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_029_00205C",
+  "offset": 8284,
+  "max": 51,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 8256,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、あら～？　ヒドイです～#n鎌をかけたんですか～？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_029_0020E0",
+  "offset": 8416,
+  "max": 75,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 8388,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんなことはないですよ。#nところで、作ったのはやはり#nパレットさんですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_029_0021B0",
+  "offset": 8624,
+  "max": 23,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 8596,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "もう何も話しません～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_029_002218",
+  "offset": 8728,
+  "max": 35,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 8700,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…今日はこれぐらいに#nしましょうか",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_029_002328",
+  "offset": 9000,
+  "max": 75,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 8972,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,14]レイア！　放して！　#nあの人に自分のした事の罪深さ#nを教えないと！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_029_0023F8",
+  "offset": 9208,
+  "max": 83,
+  "members": [
+   29
+  ],
+  "base": 32,
+  "ptr": 9180,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ちょっ、落ち着きなさい！　#nあーもう、私の役割はこんなん#nじゃないのに～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ }
+]

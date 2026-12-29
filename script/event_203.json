@@ -1,0 +1,458 @@
+[
+ {
+  "id": "event_203_001458",
+  "offset": 5208,
+  "max": 11,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 5180,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_203_0014B4",
+  "offset": 5300,
+  "max": 43,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そ、そんな！　#nマスター！　マスター！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_203_001598",
+  "offset": 5528,
+  "max": 27,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 5500,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うう…こんな、こんな結末…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_203_001638",
+  "offset": 5688,
+  "max": 15,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 5660,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "な、なんで…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_203_001734",
+  "offset": 5940,
+  "max": 15,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 5912,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "うぐっえぐっ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_203_0017C8",
+  "offset": 6088,
+  "max": 43,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 6060,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "アン、再度封印することは#n出来るのですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_203_0018AC",
+  "offset": 6316,
+  "max": 47,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 6288,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…無理よ。　流石にそこまで#n調べられなかった…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_203_001994",
+  "offset": 6548,
+  "max": 15,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 6520,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "じゃ、じゃあ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_203_001A90",
+  "offset": 6800,
+  "max": 23,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 6772,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "滅ぼすしか…ありません",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_203_001B2C",
+  "offset": 6956,
+  "max": 7,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 6928,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_203_001BEC",
+  "offset": 7148,
+  "max": 27,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 7120,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そ、そこまでしなくても！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_203_001C58",
+  "offset": 7256,
+  "max": 75,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 7228,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "マ…この男は今までの#n暮らしを、思いを、否定し#n魔王として私達と戦いました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_203_001CF4",
+  "offset": 7412,
+  "max": 39,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 7384,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "もう…#n私達のマスターは居ないのです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_203_001DD4",
+  "offset": 7636,
+  "max": 11,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 7608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_203_001ECC",
+  "offset": 7884,
+  "max": 23,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 7856,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "セレナ、私の魔術で…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_203_001F68",
+  "offset": 8040,
+  "max": 27,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 8012,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いいえ、私が決着をつけます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_203_001FD4",
+  "offset": 8148,
+  "max": 7,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 8120,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_203_0020C8",
+  "offset": 8392,
+  "max": 27,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 8364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…マスター…さようなら…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_203_002190",
+  "offset": 8592,
+  "max": 11,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 8564,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_203_0021EC",
+  "offset": 8684,
+  "max": 19,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 8656,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ぐっ、がはっ！！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_203_002284",
+  "offset": 8836,
+  "max": 11,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 8808,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_203_002348",
+  "offset": 9032,
+  "max": 23,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 9004,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]クレット！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_203_0023B0",
+  "offset": 9136,
+  "max": 47,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 9108,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]マスター…もう独りは…#nお傍…に…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_203_002498",
+  "offset": 9368,
+  "max": 15,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 9340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こ、こんな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_203_00271C",
+  "offset": 10012,
+  "max": 7,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 9984,
+  "op": 209,
+  "box": "speaker",
+  "jp": "アン",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_203_002774",
+  "offset": 10100,
+  "max": 43,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 10072,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "さようなら…#nミナト区のマスター。#nそして",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ },
+ {
+  "id": "event_203_0027F0",
+  "offset": 10224,
+  "max": 27,
+  "members": [
+   203
+  ],
+  "base": 32,
+  "ptr": 10196,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレット…魔王の婚約者…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "アン"
+ }
+]

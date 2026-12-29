@@ -1,0 +1,52 @@
+[
+ {
+  "id": "event_099_001470",
+  "offset": 5232,
+  "max": 59,
+  "members": [
+   99
+  ],
+  "base": 32,
+  "ptr": 5204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,0]あ、あら突然どうしたんです？　#nなにか用事でも…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_099_001530",
+  "offset": 5424,
+  "max": 87,
+  "members": [
+   99
+  ],
+  "base": 32,
+  "ptr": 5396,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]いや、別に用が無くても来て#nくれていいんですからね？　#nどんどんガンガンと！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_099_001690",
+  "offset": 5776,
+  "max": 15,
+  "members": [
+   99
+  ],
+  "base": 32,
+  "ptr": 5748,
+  "op": 12,
+  "box": "log",
+  "jp": "レイア好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

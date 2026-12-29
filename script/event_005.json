@@ -1,0 +1,172 @@
+[
+ {
+  "id": "event_005_0014B4",
+  "offset": 5300,
+  "max": 35,
+  "members": [
+   5
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あれ？　#nピヨちゃんどうしたの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_005_00155C",
+  "offset": 5468,
+  "max": 39,
+  "members": [
+   5
+  ],
+  "base": 32,
+  "ptr": 5440,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ！　マヤちゃん！#nえ、えっと…えへへ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_005_001608",
+  "offset": 5640,
+  "max": 47,
+  "members": [
+   5
+  ],
+  "base": 32,
+  "ptr": 5612,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]本！？　ピヨちゃん…#n勉強してた…の？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_005_0016BC",
+  "offset": 5820,
+  "max": 31,
+  "members": [
+   5
+  ],
+  "base": 32,
+  "ptr": 5792,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,4]あ、これは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_005_00172C",
+  "offset": 5932,
+  "max": 31,
+  "members": [
+   5
+  ],
+  "base": 32,
+  "ptr": 5904,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ピヨちゃんが勉強…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_005_0017D0",
+  "offset": 6096,
+  "max": 83,
+  "members": [
+   5
+  ],
+  "base": 32,
+  "ptr": 6068,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,10]大変！　えっと…どうすれば#n頭を心臓よりも高くして#n横になる、だったかな",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_005_0018A8",
+  "offset": 6312,
+  "max": 23,
+  "members": [
+   5
+  ],
+  "base": 32,
+  "ptr": 6284,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,6]え？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_005_001910",
+  "offset": 6416,
+  "max": 79,
+  "members": [
+   5
+  ],
+  "base": 32,
+  "ptr": 6388,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,10]ピヨちゃん待っててね#nすぐにセレナさんを#n呼んでくるから！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_005_0019B0",
+  "offset": 6576,
+  "max": 63,
+  "members": [
+   5
+  ],
+  "base": 32,
+  "ptr": 6548,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]大丈夫！　大丈夫だから！　#nすぐに良くなるからね？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_005_001AA8",
+  "offset": 6824,
+  "max": 35,
+  "members": [
+   5
+  ],
+  "base": 32,
+  "ptr": 6796,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "えーーと…#n自分の部屋で読もっと",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ }
+]

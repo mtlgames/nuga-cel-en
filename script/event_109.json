@@ -1,0 +1,119 @@
+[
+ {
+  "id": "event_109_001448",
+  "offset": 5192,
+  "max": 11,
+  "members": [
+   109
+  ],
+  "base": 32,
+  "ptr": 5164,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ムラサキ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_109_0014A4",
+  "offset": 5284,
+  "max": 7,
+  "members": [
+   109
+  ],
+  "base": 32,
+  "ptr": 5256,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_109_0014FC",
+  "offset": 5372,
+  "max": 7,
+  "members": [
+   109
+  ],
+  "base": 32,
+  "ptr": 5344,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_109_001554",
+  "offset": 5460,
+  "max": 7,
+  "members": [
+   109
+  ],
+  "base": 32,
+  "ptr": 5432,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_109_0015E0",
+  "offset": 5600,
+  "max": 79,
+  "members": [
+   109
+  ],
+  "base": 32,
+  "ptr": 5572,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,0]…はっ！　すみませんマスター、#n転んで気を失ってしまっていた#nようで…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_109_0016B4",
+  "offset": 5812,
+  "max": 91,
+  "members": [
+   109
+  ],
+  "base": 32,
+  "ptr": 5784,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]本当にすみません…今日の#n所はこれで…まだフラフラして#nお話できなさそうです…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_109_001818",
+  "offset": 6168,
+  "max": 19,
+  "members": [
+   109
+  ],
+  "base": 32,
+  "ptr": 6140,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

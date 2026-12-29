@@ -1,0 +1,172 @@
+[
+ {
+  "id": "event_026_001544",
+  "offset": 5444,
+  "max": 55,
+  "members": [
+   26
+  ],
+  "base": 32,
+  "ptr": 5416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あああ…………#n私たちのミナトタワーが#n壊れちゃうぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_026_001634",
+  "offset": 5684,
+  "max": 51,
+  "members": [
+   26
+  ],
+  "base": 32,
+  "ptr": 5656,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,6]な、なんかマヤちゃんの様子が#nおかしいよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_026_0016EC",
+  "offset": 5868,
+  "max": 51,
+  "members": [
+   26
+  ],
+  "base": 32,
+  "ptr": 5840,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]マヤはミナトタワーが大好き#nだからね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_026_001770",
+  "offset": 6000,
+  "max": 51,
+  "members": [
+   26
+  ],
+  "base": 32,
+  "ptr": 5972,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あちこちに置いてあるタワーの#n置物もマヤの私物よ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_026_00185C",
+  "offset": 6236,
+  "max": 47,
+  "members": [
+   26
+  ],
+  "base": 32,
+  "ptr": 6208,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうだったの？　じゃあ電灯が#nタワー型なのも…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_026_0018DC",
+  "offset": 6364,
+  "max": 75,
+  "members": [
+   26
+  ],
+  "base": 32,
+  "ptr": 6336,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そそ、あの子が改造したの。#n機械に弱いのにあの時だけは#n随分頑張ってたわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_026_001978",
+  "offset": 6520,
+  "max": 19,
+  "members": [
+   26
+  ],
+  "base": 32,
+  "ptr": 6492,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そ、そうでしたの…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_026_001AF0",
+  "offset": 6896,
+  "max": 67,
+  "members": [
+   26
+  ],
+  "base": 32,
+  "ptr": 6868,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]うわわっ！　#nのんびり話してる場合では#nありませんわね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_026_001BB8",
+  "offset": 7096,
+  "max": 63,
+  "members": [
+   26
+  ],
+  "base": 32,
+  "ptr": 7068,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]そうね！　#nさっさとシンジュクを#n占領しましょう！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_026_001DA8",
+  "offset": 7592,
+  "max": 15,
+  "members": [
+   26
+  ],
+  "base": 32,
+  "ptr": 7564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああああぁぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ }
+]

@@ -1,0 +1,728 @@
+[
+ {
+  "id": "event_204_001410",
+  "offset": 5136,
+  "max": 11,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 5108,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_00146C",
+  "offset": 5228,
+  "max": 23,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 5200,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ～酷い目にあったわ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_204_0014D4",
+  "offset": 5332,
+  "max": 79,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 5304,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "度々すいませんマスター。#n何をやっていいか解らない～！#nってならないように…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_204_001574",
+  "offset": 5492,
+  "max": 83,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 5464,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "念の為メインメニューの説明も#nしておこうかと思うのですが、#nお聞きになりますか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_204_00164C",
+  "offset": 5708,
+  "max": 7,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 5656,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_0016A4",
+  "offset": 5796,
+  "max": 7,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 5744,
+  "op": 211,
+  "box": "choice",
+  "jp": "いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_001770",
+  "offset": 6000,
+  "max": 11,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 5972,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_0017CC",
+  "offset": 6092,
+  "max": 55,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 6064,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "流石マスター！　自分の力で#n進める、ということですね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_204_001854",
+  "offset": 6228,
+  "max": 47,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 6200,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "失礼しました。それでは#nご指示をお願いします！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_204_001970",
+  "offset": 6512,
+  "max": 11,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 6484,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_0019CC",
+  "offset": 6604,
+  "max": 55,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 6576,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "では、ここじゃ説明しづらいので#n移動いたしましょう。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_204_001BDC",
+  "offset": 7132,
+  "max": 83,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 7104,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]おっと、ちょっとカメラに近かったかしら…#n#X[-20]まあ、気にしないで下さい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_001C68",
+  "offset": 7272,
+  "max": 67,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 7244,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ここの辺の項目の説明は#n#X[-20]マヤ達がすると思いますから…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_001CE4",
+  "offset": 7396,
+  "max": 47,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 7368,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]今回はちょっと突っ込んだ説明をしますね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_001E28",
+  "offset": 7720,
+  "max": 91,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 7692,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ゲームを進めるにはまずここ！#n#X[-20]移動です！#n#X[-20]ここから全てが始まります！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_001F98",
+  "offset": 8088,
+  "max": 19,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 8060,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]そしてお店！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_001FE4",
+  "offset": 8164,
+  "max": 107,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 8136,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]コスチュームを買ったり、#n#X[-20]合成で強化したりできます。#n#X[-20]あと服の修理はここで出来ます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002088",
+  "offset": 8328,
+  "max": 139,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 8300,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]…申し訳ないのですがマスター。#n#X[-20]マヤたちの服では勝てないかもしれませんので、#n#X[-20]出来れば新しい服を買ってあげてください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002228",
+  "offset": 8744,
+  "max": 19,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 8716,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]さらに仲間！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002274",
+  "offset": 8820,
+  "max": 115,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 8792,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ここで着替えたり、回復したり出来ます。#n#X[-20]あと仲間を集めるで、兵士を募集することも#n#X[-20]出来ます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002360",
+  "offset": 9056,
+  "max": 79,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 9028,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]それではゲーム進行上で#n#X[-20]一番重要な『移動』について説明しますね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002554",
+  "offset": 9556,
+  "max": 75,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 9528,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]まず、自分の区を選択すると#n#X[-20]こんな感じのメニューが出ます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_0025D8",
+  "offset": 9688,
+  "max": 35,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 9660,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ゲーム進行上重要なイベントは",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002710",
+  "offset": 10000,
+  "max": 31,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 9972,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ここに星で表示されます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002768",
+  "offset": 10088,
+  "max": 127,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 10060,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]とりあえず選んどけば間違いありません。#n#X[-20]星はマップの上からでも解るように#n#X[-20]なっているので安心してください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002820",
+  "offset": 10272,
+  "max": 127,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 10244,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]マヤ達の個人的なイベントはハートで表示されます。#n#X[-20]これは星が出てる時には表示されません。#n#X[-20]仕事第一です。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_0029B4",
+  "offset": 10676,
+  "max": 47,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 10648,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]迷宮がある区はここから入る事ができますよ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002A1C",
+  "offset": 10780,
+  "max": 99,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 10752,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ミナトの迷宮は物置！#n#X[-20]…ちょっとは整理しなさいって言ってるのに、#n#X[-20]あの子達は…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002AB8",
+  "offset": 10936,
+  "max": 35,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 10908,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]おっと話がそれちゃいましたね",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002B14",
+  "offset": 11028,
+  "max": 119,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 11000,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]迷宮は通路と玉（部屋）で構成されてます。#n#X[-20]玉には色がついているのですが、#n#X[-20]それぞれ意味があります。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002BC4",
+  "offset": 11204,
+  "max": 143,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 11176,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[1]赤い玉#Color[0]』はモンスターが潜んでいるので、#n#X[-20]踏むと戦闘になります。#n#X[-20]しかも消えないので注意してくださいね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002C8C",
+  "offset": 11404,
+  "max": 79,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 11376,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『白い玉』は特に何もありません。#n#X[-20]インターバルポイントですね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002D14",
+  "offset": 11540,
+  "max": 171,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 11512,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[10]緑の玉#Color[0]』は素材収集やイベントが発生します。#n#X[-20]イベントは一回しか発生しませんが、素材収集は#n#X[-20]ダンジョンを出入りすると復活します。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002DF8",
+  "offset": 11768,
+  "max": 179,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 11740,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]厄介なのが『#Color[3]？#Color[0]』です！ これはトラップのマークで、#n#X[-20]ＨＰが減ったり、モンスターが襲ってきたりして#n#X[-20]大変な目にあうので気をつけてくださいね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002EE4",
+  "offset": 12004,
+  "max": 119,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 11976,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]そして最後に看板！#n#X[-20]これを踏むと、それ以降この看板から#n#X[-20]スタートすることが出来るようになります。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_002F94",
+  "offset": 12180,
+  "max": 55,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 12152,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]迷宮の説明は以上です。#n#X[-20]では次の説明は…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_0030E0",
+  "offset": 12512,
+  "max": 123,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 12484,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]投資！　支配した区の収入をＵＰ出来ます。#n#X[-20]地味ですが、ここにお金をかけておかないと#n#X[-20]後々困りますよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_003194",
+  "offset": 12692,
+  "max": 127,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 12664,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]区ごとに投資できる上限がありますが、#n#X[-20]とりあえず６００～８００ぐらいには#n#X[-20]しておいた方がいいと思います！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_00328C",
+  "offset": 12940,
+  "max": 31,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 12912,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]さて、お次は攻め込み方",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_00352C",
+  "offset": 13612,
+  "max": 91,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 13584,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]我が軍の支配している区に隣接していて、#n#X[-20]攻め込める区にはこの項目が出ます！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_0035C0",
+  "offset": 13760,
+  "max": 167,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 13732,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]これを選択すれば、攻め込む事ができますよ！　ただし！！#n#X[-20]#Scale[1.3]#Color[1]自分の支配してる区と#n#X[-20]隣接してないといけません！#Color[0]#Scale[1.0]",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_0036A0",
+  "offset": 13984,
+  "max": 99,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 13956,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]あ、そうそう、強敵がいる区はあたしやセレナが#n#X[-20]ＧＯサインを出すまで待って下さいね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_00373C",
+  "offset": 14140,
+  "max": 87,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 14112,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]ぶっちゃけるとイベントが起きるまで#n#X[-20]攻め込めない区があるってことです。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_00380C",
+  "offset": 14348,
+  "max": 39,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 14320,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]さて、こんなところでしょうか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_204_00386C",
+  "offset": 14444,
+  "max": 39,
+  "members": [
+   204
+  ],
+  "base": 32,
+  "ptr": 14416,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]それではご指示をお願いしますね！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

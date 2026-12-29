@@ -1,0 +1,1170 @@
+[
+ {
+  "id": "event_091_001464",
+  "offset": 5220,
+  "max": 19,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 5192,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "おはようございます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_0014FC",
+  "offset": 5372,
+  "max": 11,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 5344,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "おはよう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_091_0015C0",
+  "offset": 5568,
+  "max": 7,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 5540,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_091_00164C",
+  "offset": 5708,
+  "max": 23,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 5680,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…どうしたんですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_00171C",
+  "offset": 5916,
+  "max": 23,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 5888,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]な、なにが？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_001784",
+  "offset": 6020,
+  "max": 67,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 5992,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]いえ、なんだかみんな…#n落ち着かない感じがするな、#nって",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_00184C",
+  "offset": 6220,
+  "max": 39,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 6192,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんなことないわよ！　#nねえ、マヤ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_00192C",
+  "offset": 6444,
+  "max": 51,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 6416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]えっ！？　ええ！　#n今日は良い天気ですね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_091_0019B0",
+  "offset": 6576,
+  "max": 35,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 6548,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]……？　#nごほごほッ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_001A8C",
+  "offset": 6796,
+  "max": 23,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 6768,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]だ、大丈夫！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_001AF4",
+  "offset": 6900,
+  "max": 47,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 6872,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ええ、別にそんな大した#nことでは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_001BB4",
+  "offset": 7092,
+  "max": 11,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 7064,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_091_001C10",
+  "offset": 7184,
+  "max": 11,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 7156,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "健気ね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_091_001CD4",
+  "offset": 7380,
+  "max": 11,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 7352,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ヒック…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_091_001D30",
+  "offset": 7472,
+  "max": 23,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 7444,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あの、本当に何か…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_001E00",
+  "offset": 7680,
+  "max": 51,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 7652,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "……駄目ッ！　やっぱりいつも#n通りなんて無理よ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_001E84",
+  "offset": 7812,
+  "max": 7,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 7784,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "え…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_001EDC",
+  "offset": 7900,
+  "max": 51,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 7872,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あのね、ムラサキ良く聞いて？　#n私達…知ってるのよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_001F60",
+  "offset": 8032,
+  "max": 27,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 8004,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "知ってるって…何をです？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_001FCC",
+  "offset": 8140,
+  "max": 43,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 8112,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "もう、隠さなくてもいいの…#nつまりね…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002100",
+  "offset": 8448,
+  "max": 19,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 8420,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "詳細が解りました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_091_002198",
+  "offset": 8600,
+  "max": 27,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 8572,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "セレナさん？　詳細って…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002204",
+  "offset": 8708,
+  "max": 59,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 8680,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ムラサキの病状です…#n医療班の方からレポートを#n頂きました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_091_00232C",
+  "offset": 9004,
+  "max": 19,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 8976,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]えッ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_0023C4",
+  "offset": 9156,
+  "max": 39,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 9128,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]それですね、見せてください",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002470",
+  "offset": 9328,
+  "max": 43,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 9300,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,10]あ、ああ…#nレイアちょっと待って！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_002520",
+  "offset": 9504,
+  "max": 79,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 9476,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ごめんね、もう…#n知らない振りも、知らないで#nいることも耐えられない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_0025C0",
+  "offset": 9664,
+  "max": 59,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 9636,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あなたとこれから正しく接して#nいく為に必要なの、わかって？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002680",
+  "offset": 9856,
+  "max": 7,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 9828,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_00270C",
+  "offset": 9996,
+  "max": 47,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 9968,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "読むわ…ムラサキ・シグレの#n病状について記す",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_00278C",
+  "offset": 10124,
+  "max": 63,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 10096,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "患者は一見健康体に見えるが#n著しく健常者と異なる部分が#nある…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_00281C",
+  "offset": 10268,
+  "max": 15,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 10240,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それは神経系…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_00287C",
+  "offset": 10364,
+  "max": 71,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 10336,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "思考速度と末端神経との#n伝達速度に齟齬が見られ稀に#n運動に支障が出る。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002914",
+  "offset": 10516,
+  "max": 75,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 10488,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "また、感覚器にも異常がみられ#n…眼球に異物が付着しても#n知覚しにくい模様。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_0029B0",
+  "offset": 10672,
+  "max": 71,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 10644,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "至極稀な病状であり、該当する#n病名が存在しないが命名すると#nすれば…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002A7C",
+  "offset": 10876,
+  "max": 35,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 10848,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]ドジっ子症候群…はぁ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002B24",
+  "offset": 11044,
+  "max": 91,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 11016,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]患者は発達しすぎた運動神経を#n持て余し、体の動きに感覚が#n追いついていない様子。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002BD0",
+  "offset": 11216,
+  "max": 75,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 11188,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "よって常人では考えられない#n場所で転ぶ、四肢をぶつける#nなどの行動をとる。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002C6C",
+  "offset": 11372,
+  "max": 71,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 11344,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "また、一部神経が発達しすぎた#n為か知覚神経が一部鈍感に#nなっており…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002D04",
+  "offset": 11524,
+  "max": 59,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 11496,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "度の合っていないコンタクト#nレンズを付けっ放しにしていた",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002DC4",
+  "offset": 11716,
+  "max": 43,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 11688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "とても萌える。#Kn[1,0]#nってなにこれ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_002E74",
+  "offset": 11892,
+  "max": 23,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 11864,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]え…ええ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_091_002F7C",
+  "offset": 12156,
+  "max": 39,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 12128,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なに？　なに？　#nどういうことなの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_091_00305C",
+  "offset": 12380,
+  "max": 23,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 12352,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ぷっ！　くくくく………",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_091_00312C",
+  "offset": 12588,
+  "max": 23,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 12560,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああ…恥ずかしいです…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_0031FC",
+  "offset": 12796,
+  "max": 31,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 12768,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]ちょ、これ…ええ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_00326C",
+  "offset": 12908,
+  "max": 51,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 12880,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]つまり私達の勘違いだったって#nことです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_091_0032F0",
+  "offset": 13040,
+  "max": 35,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 13012,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そ、そんな…#nよく咳をしてるのは？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_0033CC",
+  "offset": 13260,
+  "max": 43,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 13232,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ツバを飲み込む時よく絡んで#nしまうんです…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_0034B0",
+  "offset": 13488,
+  "max": 63,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 13460,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]ああ、たまになるよね！　#n変なところにツバが入るの！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_091_003540",
+  "offset": 13632,
+  "max": 67,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 13604,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]だから大丈夫ですっていつも#n言ってたじゃないですかぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_00363C",
+  "offset": 13884,
+  "max": 59,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 13856,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,14]ああ、なんか腹立ってきた！　#n一発叩かせなさい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_0036FC",
+  "offset": 14076,
+  "max": 71,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 14048,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ええ！？　#nそんな！　私は何も…！　#nマスター助けて下さい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_0037C8",
+  "offset": 14280,
+  "max": 7,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 14228,
+  "op": 211,
+  "box": "choice",
+  "jp": "助ける",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_091_003820",
+  "offset": 14368,
+  "max": 11,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 14316,
+  "op": 211,
+  "box": "choice",
+  "jp": "助けない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_091_0038E8",
+  "offset": 14568,
+  "max": 19,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 14540,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキ好感度+2",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_091_00394C",
+  "offset": 14668,
+  "max": 59,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 14640,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,14]あ、マスターはムラサキの#n味方なんですね！　もう！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_003A0C",
+  "offset": 14860,
+  "max": 35,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 14832,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]あ、ありがとうございます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_003AB4",
+  "offset": 15028,
+  "max": 43,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 15000,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,14]でも、見てなさいよぉ…#n絶対に…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_003B64",
+  "offset": 15204,
+  "max": 39,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 15176,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ひーーん…レイアが怖いよう…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_003C38",
+  "offset": 15416,
+  "max": 31,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 15388,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,0]ええっ！？　そんなぁ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_003CDC",
+  "offset": 15580,
+  "max": 59,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 15552,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,14]ふふっ！　#nマスターも気持ちは同じよ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_003D68",
+  "offset": 15720,
+  "max": 51,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 15692,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]よくも要らない気を使わせて#nくれたわね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_003E20",
+  "offset": 15904,
+  "max": 23,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 15876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "レイア、それは逆切れ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_003EBC",
+  "offset": 16060,
+  "max": 23,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 16032,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,14]うるさーーい！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_091_003F24",
+  "offset": 16164,
+  "max": 27,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 16136,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ひゃーーーー！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_091_004048",
+  "offset": 16456,
+  "max": 27,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 16428,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]んと…一件落着？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_091_0040E8",
+  "offset": 16616,
+  "max": 27,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 16588,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]かな？　はは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_091_0041C0",
+  "offset": 16832,
+  "max": 19,
+  "members": [
+   91
+  ],
+  "base": 32,
+  "ptr": 16804,
+  "op": 12,
+  "box": "log",
+  "jp": "ムラサキ好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

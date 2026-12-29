@@ -1,0 +1,146 @@
+[
+ {
+  "id": "minku_009_002350",
+  "offset": 9040,
+  "max": 7,
+  "members": [
+   9
+  ],
+  "base": 2432,
+  "ptr": 8928,
+  "op": 197,
+  "box": "texture",
+  "jp": "star",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_009_0029A4",
+  "offset": 10660,
+  "max": 7,
+  "members": [
+   9
+  ],
+  "base": 2432,
+  "ptr": 10548,
+  "op": 197,
+  "box": "texture",
+  "jp": "star",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_009_003A58",
+  "offset": 14936,
+  "max": 3,
+  "members": [
+   9
+  ],
+  "base": 2432,
+  "ptr": 14824,
+  "op": 197,
+  "box": "texture",
+  "jp": "火",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_009_004098",
+  "offset": 16536,
+  "max": 15,
+  "members": [
+   9
+  ],
+  "base": 2432,
+  "ptr": 16424,
+  "op": 197,
+  "box": "texture",
+  "jp": "battle_bar02",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_009_00452C",
+  "offset": 17708,
+  "max": 15,
+  "members": [
+   9
+  ],
+  "base": 2432,
+  "ptr": 17596,
+  "op": 197,
+  "box": "texture",
+  "jp": "battle_bar02",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_009_004A00",
+  "offset": 18944,
+  "max": 3,
+  "members": [
+   9
+  ],
+  "base": 2432,
+  "ptr": 18832,
+  "op": 197,
+  "box": "texture",
+  "jp": "★",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_009_0053E0",
+  "offset": 21472,
+  "max": 7,
+  "members": [
+   9
+  ],
+  "base": 2432,
+  "ptr": 21360,
+  "op": 197,
+  "box": "texture",
+  "jp": "star",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_009_00608C",
+  "offset": 24716,
+  "max": 3,
+  "members": [
+   9
+  ],
+  "base": 2432,
+  "ptr": 24604,
+  "op": 197,
+  "box": "texture",
+  "jp": "★",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "minku_009_0066DC",
+  "offset": 26332,
+  "max": 3,
+  "members": [
+   9
+  ],
+  "base": 2432,
+  "ptr": 26220,
+  "op": 197,
+  "box": "texture",
+  "jp": "★",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

@@ -1,0 +1,467 @@
+[
+ {
+  "id": "event_067_00143C",
+  "offset": 5180,
+  "max": 15,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 5152,
+  "op": 209,
+  "box": "speaker",
+  "jp": "ナレーション",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_067_00149C",
+  "offset": 5276,
+  "max": 11,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 5248,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "数ヵ月後",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ナレーション"
+ },
+ {
+  "id": "event_067_001710",
+  "offset": 5904,
+  "max": 7,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 5876,
+  "op": 209,
+  "box": "speaker",
+  "jp": "レイア",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_067_001768",
+  "offset": 5992,
+  "max": 35,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 5964,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,14]いいですか？　#nマスター？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_0017DC",
+  "offset": 6108,
+  "max": 67,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 6080,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]#Kn[2,14]ふ、夫婦になったとはいえ#n公私混同は駄目です！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_001870",
+  "offset": 6256,
+  "max": 59,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 6228,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]#Kn[2,14]イチャイチャするなんて#n持ってのほか！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_0018FC",
+  "offset": 6396,
+  "max": 75,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 6368,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]#Kn[2,14]上に立つ者はキチンと自分を#n律しないといけないんです！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_001998",
+  "offset": 6552,
+  "max": 71,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 6524,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]#Kn[2,14]私に対する態度もマヤ達と#n同じ様にしてください！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_001A30",
+  "offset": 6704,
+  "max": 27,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 6676,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]#Kn[2,14]……",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_001AA8",
+  "offset": 6824,
+  "max": 7,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 6796,
+  "op": 209,
+  "box": "speaker",
+  "jp": "レイア",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_067_001B00",
+  "offset": 6912,
+  "max": 31,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 6884,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]あ…でも…あ、あの",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_001B70",
+  "offset": 7024,
+  "max": 55,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 6996,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,10]マ、マス…あなたが#nどうしてもって言うなら…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_001BF8",
+  "offset": 7160,
+  "max": 39,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 7132,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]考えてあげても…いいですよ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_001C70",
+  "offset": 7280,
+  "max": 39,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 7252,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "で、でもちょっとだけです#nからね！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_001CE8",
+  "offset": 7400,
+  "max": 27,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 7372,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "昨日みたいなのは特別です！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_001D60",
+  "offset": 7520,
+  "max": 7,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 7492,
+  "op": 209,
+  "box": "speaker",
+  "jp": "レイア",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_067_001DB8",
+  "offset": 7608,
+  "max": 55,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 7580,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,10]う…あ…じゃ、じゃあ#n見回りに行ってきます！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_001E5C",
+  "offset": 7772,
+  "max": 27,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 7744,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[2,9999]あ、あなたっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_00209C",
+  "offset": 8348,
+  "max": 7,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 8320,
+  "op": 209,
+  "box": "speaker",
+  "jp": "レイア",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_067_0020F4",
+  "offset": 8436,
+  "max": 15,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 8408,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "愛してるわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_067_002574",
+  "offset": 9588,
+  "max": 3,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 9560,
+  "op": 209,
+  "box": "speaker",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_067_0025C8",
+  "offset": 9672,
+  "max": 103,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 9644,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クリアデータのセーブを行いますか？#n（クリアデータをロードする事で#n２週目をプレイする事ができます）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_067_0026B4",
+  "offset": 9908,
+  "max": 7,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 9856,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_067_00270C",
+  "offset": 9996,
+  "max": 7,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 9944,
+  "op": 211,
+  "box": "choice",
+  "jp": "いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_067_002C3C",
+  "offset": 11324,
+  "max": 3,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 11296,
+  "op": 209,
+  "box": "speaker",
+  "jp": "",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_067_002C90",
+  "offset": 11408,
+  "max": 91,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 11380,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クリアデータはセーブされませんが#n本当によろしいですか？#nよろしければタイトルに戻ります。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_067_002D70",
+  "offset": 11632,
+  "max": 7,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 11580,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_067_002DC8",
+  "offset": 11720,
+  "max": 19,
+  "members": [
+   67
+  ],
+  "base": 32,
+  "ptr": 11668,
+  "op": 211,
+  "box": "choice",
+  "jp": "やっぱりセーブする",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

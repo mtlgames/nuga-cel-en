@@ -1,0 +1,206 @@
+[
+ {
+  "id": "event_023_0014B4",
+  "offset": 5300,
+  "max": 11,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 5272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ウェル！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_023_001510",
+  "offset": 5392,
+  "max": 39,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 5364,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あら、やっぱり取り返しに#n来たんですね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_023_001588",
+  "offset": 5512,
+  "max": 15,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 5484,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "当たり前よ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_023_001650",
+  "offset": 5712,
+  "max": 43,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 5684,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "借りた物は返さないと#nドロボウなんだよー！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_023_001734",
+  "offset": 5940,
+  "max": 51,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 5912,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,6]さ、最初からドロボウ#nっていうか、強盗？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_023_0017EC",
+  "offset": 6124,
+  "max": 67,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 6096,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]あらあら、それは困りました…#n返すと私が怒られるんですが",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_023_0018E8",
+  "offset": 6376,
+  "max": 51,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 6348,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]ピヨのボケを真面目に#n受け取っている！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_023_0019A0",
+  "offset": 6560,
+  "max": 55,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 6532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]では、ドロボウになりたく#nありませんのでー…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_023_001A90",
+  "offset": 6800,
+  "max": 3,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 6772,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_023_001AE4",
+  "offset": 6884,
+  "max": 27,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 6856,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "口封じをさせて頂きますね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ウェル"
+ },
+ {
+  "id": "event_023_001BB8",
+  "offset": 7096,
+  "max": 19,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 7068,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "な、なにそれ！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_023_001C84",
+  "offset": 7300,
+  "max": 67,
+  "members": [
+   23
+  ],
+  "base": 32,
+  "ptr": 7272,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…この人が色々と裏で糸を#n引いていたとは思えない…#nどういうこと？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ }
+]

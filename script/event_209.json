@@ -1,0 +1,119 @@
+[
+ {
+  "id": "event_209_0014F8",
+  "offset": 5368,
+  "max": 19,
+  "members": [
+   209
+  ],
+  "base": 32,
+  "ptr": 5340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "これは…杖ですね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_209_001590",
+  "offset": 5520,
+  "max": 59,
+  "members": [
+   209
+  ],
+  "base": 32,
+  "ptr": 5492,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "多分セレナさんが使えると思うので#n私が持っておきますね。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_209_001648",
+  "offset": 5704,
+  "max": 63,
+  "members": [
+   209
+  ],
+  "base": 32,
+  "ptr": 5676,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]いやされない杖#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_209_0019D0",
+  "offset": 6608,
+  "max": 19,
+  "members": [
+   209
+  ],
+  "base": 32,
+  "ptr": 6580,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あら？#nこれは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_209_001A68",
+  "offset": 6760,
+  "max": 99,
+  "members": [
+   209
+  ],
+  "base": 32,
+  "ptr": 6732,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…どうやら私専用武器のようですね。#n今度からはこれも装備できます。#nいつでもお申し付けください。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_209_001B1C",
+  "offset": 6940,
+  "max": 15,
+  "members": [
+   209
+  ],
+  "base": 32,
+  "ptr": 6912,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（お姉さま…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_209_001BA8",
+  "offset": 7080,
+  "max": 63,
+  "members": [
+   209
+  ],
+  "base": 32,
+  "ptr": 7052,
+  "op": 249,
+  "box": "narration",
+  "jp": "#X[-20]『#Color[3]いやされない杖#Color[0]』を手に入れました。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

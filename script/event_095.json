@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "event_095_001464",
+  "offset": 5220,
+  "max": 59,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 5192,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（不思議ですわ…なんであんなに#nムキになったのかしら？）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_0014F0",
+  "offset": 5360,
+  "max": 59,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 5332,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（普通に考えれば…#nシブヤで大人しくしていた方が#n良い…）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_00157C",
+  "offset": 5500,
+  "max": 23,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 5472,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（いや！　駄目よ！）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_0015E4",
+  "offset": 5604,
+  "max": 31,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 5576,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（…？？　だからどうして？）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_001654",
+  "offset": 5716,
+  "max": 15,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 5688,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（…むむむ？）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_001754",
+  "offset": 5972,
+  "max": 15,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 5944,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ルゥちゃん？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_0017E8",
+  "offset": 6120,
+  "max": 23,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 6092,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]うわぁあ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_001884",
+  "offset": 6276,
+  "max": 35,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 6248,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,0]うひゃああ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_00192C",
+  "offset": 6444,
+  "max": 87,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 6416,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,6]きゅ、急に声をかけるんじゃ#nありません！　#nあと私はルールですわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_001A08",
+  "offset": 6664,
+  "max": 91,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 6636,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,14]もう！　折角遊びに来たのに#nずっと難しい顔で唸ってて#nピヨつまんない～",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_001AE8",
+  "offset": 6888,
+  "max": 83,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 6860,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ああ、それはごめんなさい…#nちょっと私の心について考えて#nいましたの…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_001BC0",
+  "offset": 7104,
+  "max": 11,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 7076,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "こころ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_001C1C",
+  "offset": 7196,
+  "max": 47,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 7168,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そう、難しいですわよね…#n自分のことなのに…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_001CD0",
+  "offset": 7376,
+  "max": 91,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 7348,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]またまた～ピヨ騙されない#nからね？　どうせ今晩のオカズ#nの事とか考えてたんでしょ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_001DB0",
+  "offset": 7600,
+  "max": 71,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 7572,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]#Kn[1,14]ぬうぁあ！　あなたと一緒に#nするんじゃありません！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_001E48",
+  "offset": 7752,
+  "max": 71,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 7724,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,4]うわわ！　追いかけっこだね！　#nこっちこっち～！　",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_001EE0",
+  "offset": 7904,
+  "max": 35,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 7876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]待ちなさいピヨ～～ッ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_002190",
+  "offset": 8592,
+  "max": 63,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 8564,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ひぃ…はぁ…う、うぅ…#nやっぱり、体力勝負では…#nひぃ…はぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_002254",
+  "offset": 8788,
+  "max": 39,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 8760,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]ふっふっふ、ピヨの勝ちだね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_002300",
+  "offset": 8960,
+  "max": 91,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 8932,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]もう…負けでいいですわよ…#nふぅ…なんだか悩むのが#nバカバカしくなってきましたわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_002448",
+  "offset": 9288,
+  "max": 15,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 9260,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ピヨちゃーーん",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_002510",
+  "offset": 9488,
+  "max": 27,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 9460,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,4]あ、マヤちゃんだ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_0025B0",
+  "offset": 9648,
+  "max": 39,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 9620,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]なんだかデジャビュですわね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_0026AC",
+  "offset": 9900,
+  "max": 31,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 9872,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "た、たいっ…大変…はっはっ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_002750",
+  "offset": 10064,
+  "max": 19,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 10036,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "どうしましたの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_0027B4",
+  "offset": 10164,
+  "max": 23,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 10136,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ま、マスた…マスター…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_00281C",
+  "offset": 10268,
+  "max": 23,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 10240,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ミナトのマスターが？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_002884",
+  "offset": 10372,
+  "max": 27,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 10344,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "お、お…そっ…わ、れて…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_002924",
+  "offset": 10532,
+  "max": 23,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 10504,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]襲われた！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_00298C",
+  "offset": 10636,
+  "max": 39,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 10608,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]あのっ…さっき、と…つぜん",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_002A38",
+  "offset": 10808,
+  "max": 19,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 10780,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "無事でいてっ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_002B04",
+  "offset": 11012,
+  "max": 19,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 10984,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、ルゥちゃん！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_002B68",
+  "offset": 11112,
+  "max": 47,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 11084,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はぁ！　はぁ！　#n…ふぅ…ふぅ…はああぁぁ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_002C1C",
+  "offset": 11292,
+  "max": 39,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 11264,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ねぇねぇマヤちゃん、#nなにがあったの？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_002C94",
+  "offset": 11412,
+  "max": 75,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 11384,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああ実は、マスターが赤槍から#nおすそわけでアイスを貰ったの#n…ふぅ、ふぅ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_002D64",
+  "offset": 11620,
+  "max": 27,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 11592,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,4]おお太っ腹だね！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_002DD0",
+  "offset": 11728,
+  "max": 95,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 11700,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]凄い沢山だから冷蔵庫に入ら#nなくてね？　急いで食べないと#n溶けちゃうから…ふぅふぅ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_002E80",
+  "offset": 11904,
+  "max": 47,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 11876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,2]急いで走ってきて知らせて#nくれたんだ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_002F00",
+  "offset": 12032,
+  "max": 27,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 12004,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]ええ…ふぅふぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_002FA0",
+  "offset": 12192,
+  "max": 71,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 12164,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]あ！？　だからルゥちゃん#nあんな凄い勢いで走って#nいったんだ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_003038",
+  "offset": 12344,
+  "max": 35,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 12316,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]何か叫んでたね…ふぅはぁ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_0030AC",
+  "offset": 12460,
+  "max": 79,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 12432,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]急がなきゃルゥちゃんに#n全部食べられちゃう！　#nよーし負けないぞ～！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_095_003180",
+  "offset": 12672,
+  "max": 75,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 12644,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]あ、ピヨちゃん！　#n待って～…はぁ…私の分…#n残ってるといいなぁ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_095_003458",
+  "offset": 13400,
+  "max": 23,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 13372,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "（無事でいて…っ！）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_0036C8",
+  "offset": 14024,
+  "max": 19,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 13996,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ご無事ですか！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_003760",
+  "offset": 14176,
+  "max": 31,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 14148,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええ、まだ溶けてませんよ？　",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_095_003804",
+  "offset": 14340,
+  "max": 7,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 14312,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "へ…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_0038C4",
+  "offset": 14532,
+  "max": 71,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 14504,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そんなに急いで…#n食いしん坊ですね。マスターは#nバニラでいいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_095_003990",
+  "offset": 14736,
+  "max": 7,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 14684,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_095_0039E8",
+  "offset": 14824,
+  "max": 15,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 14772,
+  "op": 211,
+  "box": "choice",
+  "jp": "違うのがいい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_095_003AB0",
+  "offset": 15024,
+  "max": 15,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 14996,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい、どうぞ。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_095_003B6C",
+  "offset": 15212,
+  "max": 43,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 15184,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええっと～では…#nこのチョコでいいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_095_003C04",
+  "offset": 15364,
+  "max": 55,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 15336,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あ、あれ？　#nミナトのマスター？　#n今、マヤさんが…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_003CF4",
+  "offset": 15604,
+  "max": 67,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 15576,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ああ、随分急いでたでしょう？　#n溶けちゃうといけない#nからって…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_095_003DF0",
+  "offset": 15856,
+  "max": 59,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 15828,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ドライアイスがあるから暫くは#n大丈夫だったんですけどね…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_095_003E7C",
+  "offset": 15996,
+  "max": 63,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 15968,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん？　へ？　アイス？？　#n…さっきマスターが#n襲われたって…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_003F74",
+  "offset": 16244,
+  "max": 83,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 16216,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええ？　赤槍さんからアイスの#nおすそわけがありまして…#n発注し過ぎたらしいんです",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_095_004080",
+  "offset": 16512,
+  "max": 83,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 16484,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんでも桁を二つも間違えた#nとか…ルールさんはバニラと#nチョコどっちがいいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_095_004190",
+  "offset": 16784,
+  "max": 19,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 16756,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "は、はは…勘違い…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_004228",
+  "offset": 16936,
+  "max": 3,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 16908,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_095_0042B0",
+  "offset": 17072,
+  "max": 71,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 17044,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんでこんなに必死になったの#nかしら…ってもう流石に#nわかりましたわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_004348",
+  "offset": 17224,
+  "max": 35,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 17196,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私、ミナトのマスターの#nことが…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_0043BC",
+  "offset": 17340,
+  "max": 15,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 17312,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ルールさん？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_095_004450",
+  "offset": 17488,
+  "max": 31,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 17460,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]よし！　決めましたわ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_0044C0",
+  "offset": 17600,
+  "max": 39,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 17572,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]え？　ええ…で、どちらに…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_095_004538",
+  "offset": 17720,
+  "max": 67,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 17692,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私はしつこいですからね？　#n覚悟なさい！　#nミナトのマスター！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ルール"
+ },
+ {
+  "id": "event_095_004638",
+  "offset": 17976,
+  "max": 15,
+  "members": [
+   95
+  ],
+  "base": 32,
+  "ptr": 17948,
+  "op": 12,
+  "box": "log",
+  "jp": "ルール好感度+5",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

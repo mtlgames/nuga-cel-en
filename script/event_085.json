@@ -1,0 +1,906 @@
+[
+ {
+  "id": "event_085_001480",
+  "offset": 5248,
+  "max": 51,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 5220,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…以上です。#n定例作戦会議はこれで#n終了となります",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_001538",
+  "offset": 5432,
+  "max": 55,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 5404,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "おわったーーー！！　#nルゥちゃん家に行って#nくるねっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ピヨ"
+ },
+ {
+  "id": "event_085_00165C",
+  "offset": 5724,
+  "max": 19,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 5696,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]はやっ！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_085_0016F4",
+  "offset": 5876,
+  "max": 35,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 5848,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]３秒前までは寝てたのに…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "マヤ"
+ },
+ {
+  "id": "event_085_001804",
+  "offset": 6148,
+  "max": 51,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 6120,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "クレット、マスターちょっと#nお時間宜しいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_001894",
+  "offset": 6292,
+  "max": 11,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 6264,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_0018F0",
+  "offset": 6384,
+  "max": 23,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 6356,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ん？　ええ、いいわよ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_085_001B94",
+  "offset": 7060,
+  "max": 19,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 7032,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なんの相談かしら？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_085_001C2C",
+  "offset": 7212,
+  "max": 79,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 7184,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "レッドランスの軍師二人と#n指導者ですから、色々と#n込み入った話もあるのでは？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "ムラサキ"
+ },
+ {
+  "id": "event_085_001D00",
+  "offset": 7424,
+  "max": 23,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 7396,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "まあ、そりゃそうよね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "レイア"
+ },
+ {
+  "id": "event_085_001FA4",
+  "offset": 8100,
+  "max": 83,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 8072,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…以上により、シブヤから#nコスチューム資源の買い入れと#n食料輸出は順調といえます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_002054",
+  "offset": 8276,
+  "max": 11,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 8248,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_0020B0",
+  "offset": 8368,
+  "max": 71,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 8340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "シブヤへは一方的な援助に#nなるかと思ってたけど、#n結構良い感じなのねぇ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_085_002148",
+  "offset": 8520,
+  "max": 43,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 8492,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええ、なんとか対等な立場を#n保っております",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_0021D0",
+  "offset": 8656,
+  "max": 11,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 8628,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_00222C",
+  "offset": 8748,
+  "max": 51,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 8720,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そこまでしなくても…#nとも、ちょっと思っちゃうわ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_085_0022B0",
+  "offset": 8880,
+  "max": 75,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 8852,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今後のこともあります。#n私達は侵略者ではないと周囲の#n区に喧伝もしませんと",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_002358",
+  "offset": 9048,
+  "max": 11,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 9020,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_0023B4",
+  "offset": 9140,
+  "max": 35,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 9112,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "あなたも気苦労が絶えない#nわねぇ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_085_002428",
+  "offset": 9256,
+  "max": 23,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 9228,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "苦労だなんてそんな…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_002490",
+  "offset": 9360,
+  "max": 79,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 9332,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "私の前々からやりたかった事を#nやれているのです。#n苦労なんて思っておりません",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_002530",
+  "offset": 9520,
+  "max": 35,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 9492,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "関心な心がけね。#nね？　マスター",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_085_0025D8",
+  "offset": 9688,
+  "max": 11,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 9636,
+  "op": 211,
+  "box": "choice",
+  "jp": "ご苦労様",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_002634",
+  "offset": 9780,
+  "max": 11,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 9728,
+  "op": 211,
+  "box": "choice",
+  "jp": "当然の事",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_0026F8",
+  "offset": 9976,
+  "max": 27,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 9948,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "はい…ありがとうございます",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_002764",
+  "offset": 10084,
+  "max": 55,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 10056,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "今後も一層マスターのお力に#nなれるように努力致します",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_0027EC",
+  "offset": 10220,
+  "max": 15,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 10192,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "硬いわねぇ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_085_002880",
+  "offset": 10368,
+  "max": 39,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 10340,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "性格ですので、こればっかりは#n…ふふふ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_0028FC",
+  "offset": 10492,
+  "max": 15,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 10464,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナ好感度+3",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_085_0029EC",
+  "offset": 10732,
+  "max": 63,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 10704,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ええ、おっしゃる通りです。#n軍師としてはこれぐらい当然#nです…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_002A7C",
+  "offset": 10876,
+  "max": 39,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 10848,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "と、言いつつもなんだか#n悲しそうね…？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_085_002B28",
+  "offset": 11048,
+  "max": 23,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 11020,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "いえ、そんなことは…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_002BE0",
+  "offset": 11232,
+  "max": 19,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 11204,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…ところでクレット",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_002C44",
+  "offset": 11332,
+  "max": 11,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 11304,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "なによ？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_085_002CA0",
+  "offset": 11424,
+  "max": 35,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 11396,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "毛が生え揃うのが随分早いん#nですね",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_002D20",
+  "offset": 11552,
+  "max": 11,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 11524,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_002D7C",
+  "offset": 11644,
+  "max": 67,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 11616,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,0]ニャッ！？　#nま、まさか、またあたしの毛を#n狙って…！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_085_002E10",
+  "offset": 11792,
+  "max": 39,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 11764,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[1,9999]#Kn[0,4]そんなことは…ふふふ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_002E94",
+  "offset": 11924,
+  "max": 11,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 11896,
+  "op": 209,
+  "box": "speaker",
+  "jp": "クレット",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_002EF0",
+  "offset": 12016,
+  "max": 31,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 11988,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "#Kn[0,9999]ニャ！　ニャー！？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "クレット"
+ },
+ {
+  "id": "event_085_003018",
+  "offset": 12312,
+  "max": 23,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 12284,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "本当に冗談だったのに…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_003080",
+  "offset": 12416,
+  "max": 55,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 12388,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "…さて、マスター？　クレット#nにはああ言いましたが…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_003108",
+  "offset": 12552,
+  "max": 39,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 12524,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "やっぱり、ちょっと疲れて#nしまいました",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_003180",
+  "offset": 12672,
+  "max": 43,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 12644,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ですので、少しだけご褒美を#n頂けませんか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_003230",
+  "offset": 12848,
+  "max": 7,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 12796,
+  "op": 211,
+  "box": "choice",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_003288",
+  "offset": 12936,
+  "max": 7,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 12884,
+  "op": 211,
+  "box": "choice",
+  "jp": "ダメ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_00337C",
+  "offset": 13180,
+  "max": 55,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 13152,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ありがとうございます…では、#n背中を貸して頂けますか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_003408",
+  "offset": 13320,
+  "max": 15,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 13292,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナ好感度+2",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "event_085_0034F8",
+  "offset": 13560,
+  "max": 55,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 13532,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "そうですか…我侭を言って#nしまい申し訳ありませんでした",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_003580",
+  "offset": 13696,
+  "max": 47,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 13668,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それでは次の作戦の準備が#nありますのでこれで…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_003650",
+  "offset": 13904,
+  "max": 23,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 13876,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "それでは失礼します…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": ""
+ },
+ {
+  "id": "event_085_0036F8",
+  "offset": 14072,
+  "max": 7,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 14044,
+  "op": 209,
+  "box": "speaker",
+  "jp": "セレナ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "event_085_003750",
+  "offset": 14160,
+  "max": 7,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 14132,
+  "op": 205,
+  "box": "dialogue",
+  "jp": "ふぅ…",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "speaker": "セレナ"
+ },
+ {
+  "id": "event_085_0037E0",
+  "offset": 14304,
+  "max": 15,
+  "members": [
+   85
+  ],
+  "base": 32,
+  "ptr": 14276,
+  "op": 12,
+  "box": "log",
+  "jp": "セレナ好感度+3",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]
