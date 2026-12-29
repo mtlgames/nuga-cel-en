@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT/'tools'))
 import adapter  # noqa: E402
 import art2  # noqa: E402
+import disc_check  # noqa: E402
 import english  # noqa: E402
 import findings  # noqa: E402
 import gfx  # noqa: E402
@@ -22,6 +23,15 @@ import vwf  # noqa: E402
 ROW = next(r for r in json.loads((ROOT/'script/event_003.json').read_text(encoding='utf8'))
            if r['box'] == 'dialogue' and r['en'])
 LUT = bytes(range(256))
+
+
+def test_disc_check_finds_a_byte_outside_the_allowed_ranges():
+    old = bytes(16)
+    new = bytearray(old + b'appended')
+    new[2] = new[9] = 1
+    assert disc_check.stray(old, bytes(new), [(2, 1)]) == [9]
+    assert disc_check.stray(old, bytes(new), [(0, 16)]) == []
+    assert disc_check.stray(old, old[:8], [(0, 16)]) == [8]
 
 
 def test_measure_rounds_each_letter_like_the_engine():

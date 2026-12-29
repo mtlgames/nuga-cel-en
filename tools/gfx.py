@@ -399,6 +399,22 @@ def draw(group, key, labels):
     return new, notes
 
 
+SPILL = 8       # an outline or shadow may reach this far past a declared rectangle
+WIDE_SPILL = {'minku_131_103_galleryback': 20}      # "Gallery" runs at an angle through its box, as the Japanese did
+
+
+def spilled(key, blob, labels):
+    """Visible pixels changed farther from every rectangle of the texture's rows than its outline may reach."""
+    old = art2.rgba((art2.JP/f'{key}.art2').read_bytes())
+    new = art2.rgba(blob)
+    changed = (old != new).any(2) & ((old[..., 3] > 0) | (new[..., 3] > 0))
+    reach = WIDE_SPILL.get(key, SPILL)
+    for _, _, clear, _, box, *_ in labels:
+        for x, y, w, h in map(rect, (clear.split(';') if clear != '-' else []) + ([box] if box != '-' else [])):
+            changed[max(0, y-reach):y+h+reach, max(0, x-reach):x+w+reach] = False
+    return int(changed.sum())
+
+
 def groups():
     return sorted(p.stem for p in GFX.glob('*.tsv') if p.stem != 'todo')
 
@@ -498,6 +514,9 @@ def main():
                 if line and not line.startswith('#')]
         have = {key for _, key, *_ in done}
         errors += [f'{key}: not redrawn ({what})' for key, state, what in need if state == 'draw' and key not in have]
+        for group, key, blob, _, error in done:
+            if not error and (n := spilled(key, blob, by_key(group)[key])):
+                errors.append(f'{key}: {n} pixels changed far outside its rectangles')
         print(f'{len(have)} textures drawn, {len(errors)} problems')
     else:
         for group in args.groups or groups():

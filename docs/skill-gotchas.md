@@ -2,6 +2,9 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `platform-ps2.md` (disc compare): `dumps2iso` writes some names in upper case (`SLPM_551.93`, `02_SD.uni`); match them case-blind, or a per-file allow list silently applies to nothing and every byte reads as stray.
+- `translation.md` (review rounds): each story round after the gate passes adds Minor remarks, many reversing the last round's. Apply real faults, tick the rest as taste, and stop.
+
 - `platform-ps2.md` (ELF growth): bump the initialized libc sbrk word as well as InitHeap. A clean boot still lost the first 4 KB of relocated strings to the file cache. Compare PH[1] to live eeMemory.bin.
 - `emulator-qa.md` (battle warps): loaded archive sizes affect heap addresses. Use the battle context pointer at 0x394254. The main script flag alone passed with victory still on the command menu.
 - `emulator-qa.md` (viewer reruns): a v*.png input glob reads viewer_sheet.png on the second run. Match only numbered shots.

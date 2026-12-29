@@ -349,7 +349,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それがどこにも…#n私達とは別の場所に飛ばされた#nようですわ",
-  "en": "We can't find them anywhere... It seems they were simply blown somewhere else.",
+  "en": "We can't find them anywhere... I'm afraid the blast sent them somewhere else.",
   "status": "done",
   "notes": "",
   "speaker": "ルゥ"
@@ -1193,7 +1193,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスターは初めからこういう#n風に感じて、考えてたんだ、#n凄いなぁ…",
-  "en": "So you felt like this and thought about it right from the start, Master. You're amazing...",
+  "en": "You felt that way too, Master? And you thought of all that right from the start? Wow...",
   "status": "done",
   "notes": "",
   "speaker": "ピヨ"

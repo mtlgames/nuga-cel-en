@@ -307,7 +307,7 @@
   "record": 25,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]移動して、内政を#n#Speed[2.0]…ゴホゴホッ",
-  "en": "#Scale[1.0]#Speed[5.0]We travel, and govern the wards... #Speed[2.0]Koff, koff!",
+  "en": "#Scale[1.0]#Speed[5.0]We travel and see to#nlocal aff... #Speed[2.0]Koff, koff!",
   "status": "done",
   "notes": ""
  },
@@ -535,7 +535,7 @@
   "record": 44,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]有利な服に着替え#nさせてよ？",
-  "en": "#Scale[1.0]#Speed[3.0]Let us change into something that gives us an edge, okay?",
+  "en": "#Scale[1.0]#Speed[3.0]Pick something for us to wear#nthat'll give us an edge, okay?",
   "status": "done",
   "notes": ""
  },
@@ -1171,7 +1171,7 @@
   "record": 97,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]移動して、内政を#n行いましょう",
-  "en": "#Scale[1.0]#Speed[5.0]Let's travel, and govern the wards...",
+  "en": "#Scale[1.0]#Speed[5.0]Let's travel and see to#nlocal affairs.",
   "status": "done",
   "notes": ""
  },

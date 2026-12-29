@@ -17,6 +17,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Movies:   `python -X utf8 tools/movies.py --shots` plays the build's movies and shoots the English over them (`script/movies.tsv`)
 - Names:    `python -X utf8 tools/name_check.py` (emulator, 1 to 4 minutes: name entry pages, typing, name order, save and load; `--only CASE`)
 - Phase 6:  `python -X utf8 tools/phase6_check.py` (text, story verdicts still on the current script, name entry labels, graphics, movies)
+- Phase 7:  `python -X utf8 tools/phase7_check.py` (build, tests and lint, phase 6, `disc_check.py`, polish ticked)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 
 ## Paths

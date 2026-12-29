@@ -1953,7 +1953,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "癪だねぇ…#nこうなったら私の手で#n引導を渡してやるよ！",
-  "en": "That gets my goat... Fine, then! I'll finish them off with my own two hands!",
+  "en": "Damn, that stings... Fine, then! I'll finish them off with my own two hands!",
   "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
@@ -2392,7 +2392,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]戦いというのは…#n頭で戦うものなのです…#nお姉様…",
-  "en": "#Kn[1,9999]Battles... are to be fought with one's head... Onee-sama...",
+  "en": "#Kn[1,9999]You win battles... with your head... Onee-sama...",
   "status": "done",
   "notes": "",
   "speaker": "セレナ"

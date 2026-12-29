@@ -111,7 +111,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,14]そうよ！　マスターが断らない#nのを良い事に手をつないだり#n寄りかかったり！",
-  "en": "#Kn[0,9999]#Kn[1,14]You have! He never says no, so you take advantage! Holding his hand, leaning on him!",
+  "en": "#Kn[0,9999]#Kn[1,14]You have! If he doesn't say no, you take full advantage! Holding his hand, leaning on him!",
   "status": "done",
   "notes": "",
   "speaker": "クレット"
@@ -330,7 +330,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]ひっ！？　#nセレナ…！　#n貴方の仕業ね！",
-  "en": "#Kn[1,0]Eek!? Selena...! This is your doing!",
+  "en": "#Kn[1,0]Eek!? Selena...! You sent them after my hide!",
   "status": "done",
   "notes": "",
   "speaker": "クレット"

@@ -349,7 +349,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それがどこにも…#n私達とは別の場所に飛ばされた#nようですわ",
-  "en": "We can't find them anywhere... It seems they were simply blown somewhere else.",
+  "en": "We can't find them anywhere... I'm afraid the blast must have thrown them somewhere else.",
   "status": "done",
   "notes": "",
   "speaker": "ルゥ"
@@ -1074,7 +1074,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "生きていくことに大切なこと#nを学ぶことが出来たんです…",
-  "en": "I've been able to learn the things that really matter in life...",
+  "en": "You've taught me so much about what really matters in life...",
   "status": "done",
   "notes": "",
   "speaker": "マヤ"

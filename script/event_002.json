@@ -663,7 +663,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]みたいな目は！",
-  "en": "#Kn[0,9999]kind of look!",
+  "en": "#Kn[0,9999]look you're giving me!?",
   "status": "done",
   "notes": "",
   "speaker": "クレット"
@@ -950,7 +950,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]素材は良いもの使ってるん#nだから、きっと強くなるわよ！　#n文句いわずにこの…",
-  "en": "#Kn[0,9999]They're made of good stuff, so I'm sure they'll get stronger! Now quit complaining and take these...",
+  "en": "#Kn[0,9999]They're made of good stuff, so I'm sure they'll get stronger! Now quit complaining! These...",
   "status": "done",
   "notes": "",
   "speaker": "クレット"

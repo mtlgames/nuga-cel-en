@@ -973,7 +973,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]キャーーーーーー！！！",
-  "en": "#Kn[0,0]KYAAAAAAAH!!!",
+  "en": "#Kn[0,0]KYAAAAAAH!!!",
   "status": "done",
   "notes": "",
   "speaker": "ピヨ"
@@ -1143,7 +1143,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いやぁぁぁぁぁぁぁぁ！！！",
-  "en": "NOOOOOOOOO!!!",
+  "en": "NOOOOOO!!!",
   "status": "done",
   "notes": "",
   "speaker": "ピヨ"

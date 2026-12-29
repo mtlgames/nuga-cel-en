@@ -1306,7 +1306,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "え？　私？　私は",
-  "en": "Huh? Me? I like...",
+  "en": "Huh? Me? Well, I--",
   "status": "done",
   "notes": "",
   "speaker": "レイア"
@@ -1339,7 +1339,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]レイアちゃんは#nマスターだよね！！",
-  "en": "#Kn[1,4]Rayre-chan likes Master, right!!",
+  "en": "#Kn[1,4]Rayre-chan likes the Master, right!!",
   "status": "done",
   "notes": "",
   "speaker": "ピヨ"
@@ -1521,7 +1521,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "好きな…人か…#n私もマスターのような…",
-  "en": "Someone I like... Maybe someone like the Master, for me too...",
+  "en": "Someone I like... For me, maybe someone like the Master...",
   "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
@@ -2735,7 +2735,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "見えない意思で#n水着シーンを出すために#n登場させられたのね！",
-  "en": "An unseen will made you show up, just to get a swimsuit scene out of you!",
+  "en": "Some invisible force made you show up just so we'd get a swimsuit scene!",
   "status": "done",
   "notes": "",
   "speaker": "ピヨ"

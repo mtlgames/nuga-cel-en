@@ -1522,7 +1522,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "まいがく？　ってなぁに？",
-  "en": "Maggie's medicine? Who's Maggie?",
+  "en": "Maggie's medicine? What's that?",
   "status": "done",
   "notes": "",
   "speaker": "ピヨ"
@@ -1843,7 +1843,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "残りの『#Color[3]欠落たる異聞書#Color[0]』が#nどこにあるか知っている…と？",
-  "en": "You know where the rest of the '#Color[3]Fragmented Apocrypha#Color[0]' is... you say?",
+  "en": "You know where the remaining pieces of the '#Color[3]Fragmented Apocrypha#Color[0]' are...?",
   "status": "done",
   "notes": "",
   "speaker": "リール"

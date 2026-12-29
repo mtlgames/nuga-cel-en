@@ -163,7 +163,7 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "クレットと同じ所で買った#nルール専用服#nこだわりが詰まった一品",
-  "en": "Rule's exclusive outfit, bought at the same place as Kurette's. A piece made with true devotion.",
+  "en": "Rule's exclusive outfit, bought at the same place as Kurette's. Every detail is just right.",
   "status": "done",
   "notes": ""
  },
@@ -271,7 +271,7 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ミニチャイナ",
-  "en": "Mini China Dress",
+  "en": "Mini Cheongsam",
   "status": "done",
   "notes": ""
  },
@@ -871,7 +871,7 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "セーラー会長",
-  "en": "President Sailor",
+  "en": "President's Sailor",
   "status": "done",
   "notes": ""
  },
@@ -1027,7 +1027,7 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "最早なにも言うことは無い#n至高の一品です#nやり過ぎたかも…？",
-  "en": "A supreme masterpiece that leaves nothing more to be said. Did we go too far...?",
+  "en": "Words fail me. It's the ultimate maid outfit. Did we go too far...?",
   "status": "done",
   "notes": ""
  },
@@ -1075,7 +1075,7 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "鬼と付けたくなるかも#nしれないですが、あれは軍曹#nですからね？",
-  "en": "You may want to add \"drill\" to the name, but that's the plain old sergeant, all right?",
+  "en": "You may be tempted to add 'Drill', but that one's just Sergeant, all right?",
   "status": "done",
   "notes": ""
  },
@@ -1459,7 +1459,7 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "王の名を冠する非常に強力な#n着ぐるみ#n強いですよ",
-  "en": "An extremely powerful costume that bears the name of king. It's strong, all right.",
+  "en": "A monster suit powerful enough to earn the title of King. It's strong, all right.",
   "status": "done",
   "notes": ""
  },
@@ -2935,7 +2935,7 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "鉛筆ロケト",
-  "en": "Pen Rocket",
+  "en": "Pencil Jet",
   "status": "done",
   "notes": ""
  },

@@ -1618,7 +1618,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "『#Color[3]欠落たる異聞書#Color[0]』の情報を#n入手しました",
-  "en": "I have obtained information on that very '#Color[3]Fragmented Apocrypha#Color[0]'.",
+  "en": "I have news of the '#Color[3]Fragmented Apocrypha#Color[0]' spoken of in that legend.",
   "status": "done",
   "notes": "",
   "speaker": "セレナ"
@@ -2426,7 +2426,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]ちょっとピヨ！　#nしっかりしなさい！",
-  "en": "#Kn[0,0]Hey, Piyo! Pull yourself together!",
+  "en": "#Kn[0,0]Hey, Piyo! Stay with me!",
   "status": "done",
   "notes": "",
   "speaker": "レイア"
