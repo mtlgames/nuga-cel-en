@@ -727,7 +727,7 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "旧スク水名札付",
-  "en": "Name Tag Swimsuit",
+  "en": "Old School Suit (Tag)",
   "status": "done",
   "notes": ""
  },
@@ -739,7 +739,7 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "胸に名札を追加する事で#n完成した最強水着#n至高のロマンを貴方に",
-  "en": "A name tag on the chest completes the ultimate swimsuit. A dream come true, just for you!",
+  "en": "A name tag on the chest completes the ultimate school swimsuit. A dream come true, just for you!",
   "status": "done",
   "notes": ""
  },
@@ -763,7 +763,7 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "布地が少ないから早い訳では#nありません#n本当だよ？",
-  "en": "It's not fast because there's so little fabric. Really, it's not.",
+  "en": "It's fast, but not because there's so little fabric. Honest!",
   "status": "done",
   "notes": ""
  },
@@ -811,7 +811,7 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "付属品を少なくし素材の良さ#nを生かす事でついでに速度も#nアップ",
-  "en": "Fewer accessories let the quality of the material shine, and raised Speed along the way.",
+  "en": "Fewer accessories let the quality of the material shine, and give a Speed boost to boot.",
   "status": "done",
   "notes": ""
  },
@@ -2359,7 +2359,7 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "逆三角さん",
-  "en": "Mr. Wedge",
+  "en": "Wedge-san",
   "status": "done",
   "notes": ""
  },

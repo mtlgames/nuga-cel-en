@@ -1,0 +1,8 @@
+# Page selectors of the name entry. page: 0 kana (the original main page), 2 letters, 3 digits; - for the two that open
+# through the record of their cell on the kana page. The left margin of a page names it: elf_390E60 to elf_390EC0.
+key	page	jp	en
+letters	2	英	ABC
+digits	3	数	123
+symbols	-	記	!?&
+kanji	-	難	Kanji
+kana	0	かな	Kana

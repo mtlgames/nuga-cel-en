@@ -169,3 +169,11 @@
 - [ ] sd_18_000B7D - Murasaki coughs before finishing her explanation of domestic affairs - She finishes the sentence before coughing, weakening the contrast with her uninterrupted Shibuya version - #Scale[1.0]#Speed[5.0]We travel and see to#nlocal aff... #Speed[2.0]Koff, koff!
 - [ ] sd_18_000F8E - Rayre asks for clothes that give the party an advantage - "Let us change" sounds unusually formal beside her other instructions - #Scale[1.0]#Speed[3.0]Pick something for us to wear#nthat'll give us an edge, okay?
 - [ ] sd_18_001AAF - Murasaki proposes traveling and handling domestic affairs - The stray comma and trailing ellipsis weaken her newly composed delivery while the Master is missing - #Scale[1.0]#Speed[5.0]Let's travel and see to#nlocal affairs.
+- [ ] sd_00_00B0C8 - 鉛筆ロケト means pencil rocket - "Pen Rocket" changes the writing implement; the name holds ten letters (also sd_01_006F90) - 2B Rocket
+- [ ] sd_01_000690 - こだわりが詰まった一品 means painstaking attention to detail - "A piece made with true devotion" sounds stiff - Rule's exclusive outfit, bought at the same place as Kurette's. Every detail is just right.
+- [ ] sd_01_000AF8 - ミニチャイナ means a short Chinese-style dress - "Mini China Dress" is a calque - Mini Cheongsam
+- [ ] sd_01_001C30 - 旧スク水名札付 is the old school swimsuit with a name tag - "Old School Suit (Tag)" keeps school and old design but says swimwear only in the description - Tagged Old Swimsuit
+- [ ] sd_01_0021A0 - セーラー会長 is the student council president's sailor uniform - "President Sailor" sounds like a person's title - President's Uniform
+- [ ] sd_01_002730 - 最早なにも言うことは無い - "A supreme masterpiece" sounds redundant and loses the comic pause - Words fail me. It's the ultimate maid outfit. Did we go too far...?
+- [ ] sd_01_002900 - 鬼と付けたくなる／あれは軍曹 - The rank joke gets muddled in "the plain old sergeant" - Drill Sergeant Major? If you're going to add "Drill," you'll have to drop the "Major"!
+- [ ] sd_01_003780 - 王の名を冠する非常に強力な着ぐるみ - "Bears the name of king" is an awkward calque - A monster suit powerful enough to earn the title of King. It's strong, all right.

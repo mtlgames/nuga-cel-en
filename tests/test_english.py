@@ -14,7 +14,9 @@ import art2  # noqa: E402
 import english  # noqa: E402
 import findings  # noqa: E402
 import gfx  # noqa: E402
+import keypad  # noqa: E402
 import movies  # noqa: E402
+import phase6_check  # noqa: E402
 import vwf  # noqa: E402
 
 ROW = next(r for r in json.loads((ROOT/'script/event_003.json').read_text(encoding='utf8'))
@@ -95,6 +97,55 @@ def test_movie_lists_end_and_point_at_letters():
 
 def test_shipped_movie_lists_are_clean():
     assert not movies.check()
+
+
+def test_name_entry_selectors_are_english_and_apart_from_the_letters():
+    assert not keypad.check()
+    names = [key for key, *_ in keypad.labels()]
+    pages = keypad.pages()
+    for page, first in ((keypad.LETTERS, 'digits'), (keypad.DIGITS, 'letters')):
+        cells = pages[page]
+        at = next(i for i, c in enumerate(cells) if isinstance(c, int))
+        assert at % keypad.COLUMNS == 0 and cells[at:] == [names.index(first), keypad.GAP, names.index('kana')]
+    kana = pages[keypad.KANA]
+    assert {i: names[c] for i, c in enumerate(kana) if isinstance(c, int)} == {
+        38: 'letters', 39: 'digits', 48: 'symbols', 49: 'kanji'}
+    data, grids, table, targets = keypad.build(0x1990000)
+    assert len(table) == 8*len(names) and list(targets) == [2, 3, 0, 0, 0]
+    letters = data[grids[keypad.LETTERS] - 0x1990000:]
+    assert letters.startswith('ａｂｃ'.encode('cp932'))
+    assert letters[120:127] == bytes((1, 0x30 + names.index('digits'))) + b'\x81\x40' + bytes((1, 0x34, 0))
+    text = unpack_from('<I', table, 0)[0] - 0x1990000
+    assert data[text:].startswith(b'#Scale[0.85]ABC#Scale[1.0]\0')
+
+
+def test_a_lost_character_or_a_japanese_selector_is_reported(monkeypatch):
+    good = keypad.labels()
+    monkeypatch.setattr(keypad, 'labels', lambda: [('letters', 2, '英', '英'), *good[1:]])
+    assert keypad.check() == ['letters: no English label']
+    monkeypatch.setattr(keypad, 'labels', lambda: good)
+    pages = keypad.pages()
+    monkeypatch.setattr(keypad, 'pages', lambda: {**pages, keypad.LETTERS: pages[keypad.LETTERS][1:]})
+    assert any('differ from the original' in p for p in keypad.check())
+
+
+def test_given_name_goes_first_and_the_original_code_is_required():
+    elf = bytearray(0x3A0000 - english.BASE)
+    with pytest.raises(ValueError, match='hero name site'):
+        english.given_name_first(elf)
+    for addr, old, _ in english.NAME_ORDER:
+        elf[addr-english.BASE:addr-english.BASE+len(old)] = old
+    english.given_name_first(elf)
+    assert all(elf[addr-english.BASE:].startswith(new) for addr, _, new in english.NAME_ORDER)
+
+
+def test_story_verdicts_go_stale_with_the_script(tmp_path):
+    old, new = tmp_path/'old', tmp_path/'new'
+    for folder, files in ((old, {'a': 'x', 'b': 'x', 'c': 'x'}), (new, {'a': 'x', 'b': 'y', 'd': 'x'})):
+        folder.mkdir()
+        for name, text in files.items():
+            (folder/f'{name}.txt').write_text(text)
+    assert phase6_check.differences(old, new) == ['b.txt', 'c.txt', 'd.txt']
 
 
 def test_findings_reads_level_reason_and_suggestion(tmp_path):

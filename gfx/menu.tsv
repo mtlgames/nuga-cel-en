@@ -51,7 +51,7 @@ minku_101_101_generalfont01	-	keep	70,0,68,27	map_label	l	Building
 minku_101_101_generalfont01	-	keep	0,28,68,27	map_label	l	Control
 minku_101_101_generalfont01	-	keep	70,28,68,27	map_label	l	Dungeon
 minku_101_101_generalfont01	-	keep	0,56,68,27	map_label	l	Spoils
-minku_101_101_generalfont01	-	keep	70,56,68,27	map_label	l	EXP
+minku_101_101_generalfont01	-	keep	70,56,68,27	map_label	l	Experience
 minku_101_101_generalfont01	-	keep	0,84,68,27	map_label	l	Income
 minku_101_101_generalfont01	-	keep	70,84,68,27	map_label	l	Bonus
 minku_101_101_generalfont01	-	keep	140,28,44,27	map_label	l	Power

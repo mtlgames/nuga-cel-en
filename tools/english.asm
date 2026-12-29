@@ -218,9 +218,96 @@ movie_cell:
     jr ra
     addiu sp,sp,0x20
 
+; Name entry, tools/keypad.py. 1983F78 chosen character, 1983F7C page (0 kana, 1 variants of a kana cell,
+; 2 letters, 3 digits), 1983F80 cell and 1983F84 first row on pages 1 to 3.
+.definelabel SPRINTF,0x00122258
+.definelabel SOUND,0x00221190
+.definelabel KEY_DRAW,0x002244E0
+.definelabel KEY_CODE,0x00224BE0
+.definelabel KEY_COUNT,5                ; rows of script/keyboard.tsv
+; Called in place of sprintf(buffer, "%s#Pos[%d,%d]%s", buffer, a3 = x, t0 = y, t1 = cell).
+; Cell 01 '0'+n is label n: text, s16 x, s16 y.
+key_label:
+    lbu v0,0(t1)
+    li v1,1
+    bne v0,v1,key_plain
+    nop
+    lbu v0,1(t1)
+    lui t1,hi(key_labels - 0x180)       ; '0' * 8
+    sll v0,v0,3
+    addu v0,v0,t1
+    lw t1,lo(key_labels - 0x180)(v0)
+    lh v1,lo(key_labels - 0x180 + 4)(v0)
+    addu a3,a3,v1
+    lh v1,lo(key_labels - 0x180 + 6)(v0)
+    addu t0,t0,v1
+key_plain:
+    j SPRINTF
+    nop
+
+; From 223ACC, Circle on pages 1 to 3. s2 = page. The caller has saved all s registers.
+; 223B10 returns 2 (a character was chosen), 223B80 returns 0.
+key_pick:
+    lui s1,0x198
+    jal KEY_CODE
+    lh a0,0x3F80(s1)
+    li v1,0x8140
+    beq v0,v1,key_none                  ; an empty cell
+    srl v1,v0,8
+    li a0,1
+    beq v1,a0,key_page
+    nop
+    sw v0,0x3F78(s1)
+    bne s2,a0,key_typed                 ; letters and digits stay open
+    sh zero,0x3F84(s1)
+    sh zero,0x3F7C(s1)
+key_typed:
+    jal SOUND
+    li a0,0x270F
+    jal KEY_DRAW
+    nop
+    j 0x223B10
+    nop
+key_page:
+    andi v0,v0,0xFF
+    lui a0,hi(key_targets - 0x30)
+    addu a0,a0,v0
+    lbu a0,lo(key_targets - 0x30)(a0)
+    li v0,0x270F
+key_open:                               ; page a0, sound v0
+    sh a0,0x3F7C(s1)
+    sh zero,0x3F80(s1)
+    sh zero,0x3F84(s1)
+    jal SOUND
+    move a0,v0
+    jal KEY_DRAW
+    nop
+key_none:
+    j 0x223B80
+    nop
+
+; From 223B28, Cross. The letters are the first page: from there it leaves the name entry.
+key_cancel:
+    lui s1,0x198
+    li a0,2
+    beq s2,a0,key_leave
+    li v1,1
+    bne s2,v1,key_open
+    li v0,0x2710
+    b key_open                          ; from the variants back to the kana
+    li a0,0
+key_leave:
+    j 0x223B30
+    nop
+
 .align 16
 advances:
     .fill 1024
+key_labels:
+    .fill KEY_COUNT * 8
+key_targets:
+    .fill KEY_COUNT
+.align 4
 ; Pointers follow, filled in by tools/english.py.
 movies:
     .fill 24

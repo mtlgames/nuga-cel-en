@@ -127,6 +127,8 @@ The movies are not re-encoded: that would put over 100 MB of carried video into 
 - **Layers:** 0x200 lists, walked from 0x1FF (back) to 0 (front), but the movie's 1,120 tiles are on 0x1FE and only text added later to the same list showed up on top of it.
 - **Sprite calls:** `0x1AB630(tex0,1,1)` bind, `0x1AB8B0()` normal blend, `0x1ABD70(x,y,layer,w,h)`, `0x1AC640(u,v,w,h)`, `0x1ABAC0(r,g,b,a)` with 0x80 = full, `0x1AC730()` flush. A texture's TEX0 is at +0x28 of its 48-byte row, found by `0x1B7FD0(name,id)`.
 
+- **Sprite records:** the battle and result screens draw from 60-byte records in the ELF (seen from `0x37E0F4` to `0x37E568`): texture name pointer, id, u, v, w, h, x, y, layer, drawn w, h, r, g, b, a. A label redrawn wider than the Japanese also needs its record widened: "Experience" on the result cards is `0x37E34C`, 62 → 70 (`EXPERIENCE` in `tools/english.py`). `docs/gfx_cells.tsv` lists only cells seen in its scenes and missed this one.
+
 ## 7. Second survey: event pictures, battle stages, sound effects
 
 Found by looking at the built game: the first survey had cleared these archives without viewing them. All textures of `CG.UNI` 3001–3802, `04_MODEL`, `06_TAKA` and `11EFFECT` were viewed as contact sheets.

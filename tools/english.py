@@ -7,6 +7,7 @@ from struct import pack, pack_into, unpack_from
 from tempfile import TemporaryDirectory
 
 import gfx
+import keypad
 import movies
 import vwf
 from adapter import wrap
@@ -21,6 +22,17 @@ PHDR = 0x54
 SEGMENT, CODE, CODE_END = 0x1985000, 0x1986000, 0x1988000
 LIMIT = 0x10000                 # insert.py moves the heap this far
 ADVANCE, COPY, PLAYER_END = 0x2045D8, 0x204098, 0x18B8DC
+# Hero's name, surname first in the save record and in the original arguments: (address, original bytes, new bytes).
+NAME_ORDER = [
+    (0x21D1DC, pack('<2I', 0x27A60010, 0x27A70020), pack('<2I', 0x27A60020, 0x27A70010)),   # confirmation, sp+10 / 20
+    (0x131C1C, pack('<2I', 0x72003628, 0x26070008), pack('<2I', 0x26060008, 0x72003E28)),   # save slot, s0 / s0+8
+    (0x230EBC, pack('<2I', 0x72203628, 0x72603E28), pack('<2I', 0x72603628, 0x72203E28)),   # ruler of a ward, s1 / s3
+    # The ruler's format has only ASCII and so no row in script/. Its slot is 48 bytes long.
+    (0x3916F0, b'#Speed[0]#Scale[0.9]#Style[1]%s%s\0\0', b'#Speed[0]#Scale[0.9]#Style[1]%s %s\0'),
+]
+# Label "Experience" on the cards after a battle: the sprite record (texture, id, u, v, w, h, x, y, layer, drawn w, h)
+# cuts 62 pixels out of general_font01, made for the shorter 経験値. The texture has 70 there and the card has room.
+EXPERIENCE = 0x37E34C
 COMMAND = re.compile(rb'(#[A-Za-z]+\[[^]]*\]|#n|%[-.0-9]*[dsf])')
 # Typed into the name entry and stored in the save: no escapes.
 LITERAL = {'OriginHeroRandomName_given', 'OriginHeroRandomName_surname', 'OriginChara_name', 'OriginRandName_name'}
@@ -75,6 +87,14 @@ def banks(pool):
     return edits
 
 
+def given_name_first(elf):
+    """Swap the two name arguments of each sprintf that shows the hero's whole name. The record keeps its order."""
+    for addr, old, new in NAME_ORDER:
+        size = len(old)
+        require(elf[addr-BASE:addr-BASE+size] == old and len(new) == size, f'hero name site {addr:#x}')
+        elf[addr-BASE:addr-BASE+size] = new
+
+
 def patch_elf(data, pool):
     out = bytearray(data)
     pos, start = unpack_from('<II', out, PHDR+4)
@@ -95,6 +115,11 @@ def patch_elf(data, pool):
     out += blob
     at = symbols['movies'] - CODE
     code[at:at+24] = pack('<6I', *pointers)
+    blob, grids, table, targets = keypad.build(start + len(out) - pos)
+    out += blob
+    at = symbols['key_labels'] - CODE
+    require(symbols['key_targets'] == symbols['key_labels'] + len(table), 'KEY_COUNT in english.asm')
+    code[at:at+len(table)+len(targets)] = table + targets
     require(symbols['strings'] == CODE + len(code), 'string table must end the code')
     for raw in pool.strings:
         code += pack('<I', start + len(out) - pos)
@@ -116,6 +141,12 @@ def patch_elf(data, pool):
               0x10000000 | (0x2040F4 - COPY - 12) >> 2, 0)
     require(unpack_from('<II', out, PLAYER_END-BASE) == (0x03E00008, 0), 'movie player site')
     pack_into('<I', out, PLAYER_END-BASE, 0x08000000 | symbols['movie'] >> 2)
+    keypad.patch(out, BASE, grids, symbols)
+    given_name_first(out)
+    at = EXPERIENCE - BASE
+    require(unpack_from('<10I', out, at+4) == (9999, 68, 56, 62, 28, 175, 316, 490, 62, 28), 'experience label')
+    pack_into('<I', out, at+16, 70)
+    pack_into('<I', out, at+36, 70)
     print(f"PH[1]: {size:,} of {LIMIT:,} bytes, {len(pool.strings)} long strings", flush=True)
     return out
 

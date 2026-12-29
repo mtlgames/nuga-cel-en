@@ -63,10 +63,23 @@ All player-visible text lives in **four** uncompressed locations (100% of `.UNI`
     - `0x0037D310`: 50 records of 32 bytes, each with a 16-byte variants/selector field at +4, including `英字`, `数字`, `第二水準`.
       Record (verified by disassembly of `0x223A40`, `0x2248C0`, `0x224BE0`): +0 `s32` kind (0 = the variants listed here, 2 = Latin page, 3 = number page, 4 = punctuation variants, 5 = kanji range), +4 up to 8 two-byte characters, +0x14 `s32` number of variants, +0x18 `s32` first Shift-JIS code of the kanji that follow, +0x1C `s32` how many. Cell n of the grid opens record n, so grid and records can be rewritten together without code.
     - The grid drawer `0x224500` reads two-byte characters up to a NUL: five per row, 25 per half, 40 px apart. The chosen character is a 16-bit code at `0x01983F78`; the page is `0x01983F7C`. Up to three two-byte characters fit a name half.
+    - **English build** (`tools/keypad.py`, `script/keyboard.tsv`; every switch tested by `tools/name_check.py`): the grids are rebuilt in PH[1] with each typed character unchanged. Page selectors are cells `01 '0'+n`, drawn by `key_label` as ABC, 123, !?&, Kanji, Kana. Pages: 0 kana, 1 variants of a kana cell (records above), 2 letters, 3 digits. It opens on 2 (init `0x223500`) and stays on 2 and 3 while typing (`key_pick`, from `0x223ACC`); Cross goes 1 → 0, 0 and 3 → 2, and leaves from 2 (`key_cancel`, from `0x223B28`). Chosen cell: `0x01983F7E` on page 0, `0x01983F80` on the others. Typed name: `0x01983F50`, three two-byte cells per half, surname first.
     - `0x0037D950`: Hiragana grid + mode labels `英数`, `記`, `難`
     - `0x0037D9C0`: Full-width Latin grid `ａ..ｚ`, `．・’＠`, `Ａ..Ｚ` (both lowercase and uppercase already exist!)
     - `0x0037DA40`: Full-width digits `１..０`, circled numbers, Roman numerals, formal kanji numerals.
   - Note: `04_MODEL.UNI`, `06_TAKA.UNI`, `07_FUZZY.UNI`, `11EFFECT.UNI` have **no** player-facing Shift-JIS strings (prior scan hits in `01_MINKU`/`06_TAKA`/`07_FUZZY` were 8bpp `ART2` pixel noise).
+
+### The hero's name
+
+Surname at +0x40 and given name at +0x48 of the save data (`*0x00393AB0`), copied to +0 and +8 for the save list. Verified: the English build keeps that order in the save and swaps the arguments where both are shown (`NAME_ORDER` in `tools/english.py`):
+
+| Shown | Call | Format |
+|---|---|---|
+| Confirmation of the name entry | `0x21D1E4` | `elf_3906C0` |
+| Save and load list | `0x131C30` | `elf_383CF0` |
+| Ruler of a ward, world map | `0x230EC4` | `0x3916F0`, ASCII only, so it has no row in `script/`; `0x2200A0` returns the two halves |
+
+`#Swap[0]` is the surname alone and `#Swap[1]` the given name; only event 62 uses one (`#Swap[0]`).
 
 ## Extraction and coverage
 
