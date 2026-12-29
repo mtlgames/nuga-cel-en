@@ -1,7 +1,7 @@
-# <Game title> English translation
+# NUGA-CEL! Nurture Garment Celebration English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
-that build the patch.
+Unofficial English fan translation of **NUGA-CEL! Nurture Garment Celebration** (PlayStation 2, Idea Factory, 2009):
+the source text and tools that build the patch. Work in progress: no patch yet.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -13,13 +13,12 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue / story | Not started |
+| Menus, items, skills, system messages | Not started |
+| Title screen, logos, graphics with text | Not started |
+| Movies, credits | Not started |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: see [Issues](../../issues).
 
 ## What's here
 
@@ -40,11 +39,11 @@ Known issues: <none known / see [Issues](../../issues)>.
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/mtlgames/nuga-cel-en
+cd nuga-cel-en
+# copy your dump to: rom/Nuga-Cel!.iso
+#   (2140930048 bytes, SHA-1 469819af70a4fec79c1b21872824f5fa6aa00071; the build refuses any other dump, see rom.sha1)
+python -X utf8 tools/build.py                          # -> build/nuga_cel_en.iso
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -56,8 +55,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
+Tools and English translation: MIT. The original Japanese text in `script/` is Idea Factory's and is included only so
+the translation can be checked against it. NUGA-CEL! is (c) 2009 Idea Factory, Saki Hasemi and KEI; this project is not affiliated with them.
 Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

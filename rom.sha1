@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+469819af70a4fec79c1b21872824f5fa6aa00071  rom/Nuga-Cel!.iso

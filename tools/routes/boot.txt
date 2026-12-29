@@ -1,0 +1,14 @@
+# Start skips the logos, the notice and the opening movie; the title menu is up by frame ~1700.
+600 -
+4 start
+200 -
+4 start
+200 -
+4 start
+200 -
+4 start
+200 -
+4 start
+200 -
+4 start
+300 -
