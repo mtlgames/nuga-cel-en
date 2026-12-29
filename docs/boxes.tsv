@@ -1,0 +1,63 @@
+# group	wrap	line_max_px	shot	rows	advance_px	measurement at 640x480
+bubble_right	px	269	work/qa/marker/states/ev_dialogue.png	3	11.2	296..565 ending before heart at 590
+bubble_left	px	269	work/qa/marker/later/final.png	3	11.2	64..333 above left heart
+panel	px	336	work/qa/marker/states/ev_ending_good.png	3	11	174..510 across caption band before wait heart
+tag	px	110	work/qa/marker/states/ev_prologue.png	1	11	27..137 inside gold tag
+choice	px	294	work/qa/marker/states/ev_choice.png	1	14	173..467 cyan selection
+caption	px	420	work/qa/marker/states/ev_synth_tut.png	2	11	centered single caption line per band
+tutorial	px	440	work/qa/marker/lesson/f001050.png	3	11	tutorial caption centered near x300 after #X
+debug_option	px	308	work/qa/marker/states/debug_menu.png	1	11.2	68..376 menu highlight
+debug_label	px	200	work/qa/marker/debug/final.png	2	11.2	left fragment before numeric suffix
+actor	px	96	work/qa/marker/states/party_status.png	1	9	172..268 inside L2 and R2
+formation_strip	px	20	work/qa/marker/states/formation.png	5	10	182..202 beside first portrait, 16 high rows
+turn_strip	px	18	work/qa/marker/states/battle.png	5	8.2	17..35 turn strip above blue bars
+roster	px	188	work/qa/marker/states/party_dismiss.png	1	11	72..260 before scroll bar
+input	px	120	work/qa/marker/random/final.png	1	20	3 paired slots on each side of divider
+input_button	px	36	work/qa/marker/states/name_entry.png	1	11	92..128 before next pad icon
+name_menu	px	88	work/qa/marker/states/name_entry.png	1	11	384..472 between Select and Start
+input_mode	px	48	work/qa/marker/latin/final.png	2	14	78..126 before first Latin key
+confirm	px	434	work/qa/marker/confirm/final.png	3	14	centered in confirmation band
+yes_no	px	140	work/qa/marker/confirm/final.png	2	14	confirmation cursor band
+memory_card	px	515	work/qa/marker/states/load_menu.png	3	11.2	68..583 inside bottom frame
+slot	px	500	work/qa/marker/slots/final.png	3	11.2	84..584 after slot number
+date	px	80	work/qa/marker/slots/final.png	1	11.2	one date fragment inside slot
+save_title	px	176	work/qa/marker/slots/final.png	1	11.2	title allowance inside slot
+purchase	px	102	work/qa/marker/buy/final.png	1	9	176..278 yes and cancel cursor
+shop_costume	px	164	work/qa/marker/states/shop_buy.png	1	10	62..226 before price
+shop_item	px	180	work/qa/marker/items/final.png	1	10	46..226 before price
+equipped	px	144	work/qa/marker/states/party_equip.png	1	9.5	158..302 beside clothing icon
+recipe	px	163	work/qa/marker/states/synth_costume.png	1	11.2	88..251 between icon and right margin
+ingredient	px	209	work/qa/marker/states/synth_item.png	1	10	345..554 before fraction
+ingredient_count	px	216	work/qa/marker/states/synth_item.png	1	10	42..258 before count
+loot	px	192	work/qa/marker/states/battle_result.png	1	9	centered x320 between 224 and 416
+description	px	268	work/qa/marker/states/synth_item.png	3	11	342..610 in green detail panel
+passive_detail	px	268	work/qa/marker/skill/final.png	3	11	342..610 below passive list
+passive	px	193	work/qa/marker/states/party_status.png	1	11	98..291 after blue heading
+skill	px	193	work/qa/marker/states/party_status.png	1	11	98..291 after yellow heading
+battle_list	px	150	work/qa/marker/states/battle_skill.png	1	10	244..394 in highlighted list
+battle_detail	px	132	work/qa/marker/detail/final.png	1	10	centered on skill detail highlight
+skill_detail	px	268	work/qa/marker/auto/final.png	3	11	342..610 green description
+target	px	154	work/qa/marker/target/final.png	3	10	242..396 red detail
+detail_label	px	154	work/qa/marker/detail/final.png	1	10	independent positioned fields in red panel
+battle_gear	px	154	work/qa/marker/gear/final.png	1	10	242..396 clothing list
+commands	px	114	work/qa/marker/states/battle.png	7	9	288..402 command start and right frame
+battle_label	px	151	work/qa/marker/bag/final.png	1	11	246..397 center panel
+stats	px	30	work/qa/marker/states/battle.png	6	10	102..132 before HP digits
+hp	px	104	work/qa/marker/states/battle.png	1	10	102..206 across numeric card
+dungeon	px	142	work/qa/marker/states/dungeon.png	1	11.2	57..199 inside dungeon list
+formation	px	250	work/qa/marker/states/formation.png	2	9	32..282 to left of party
+deploy	px	78	work/qa/marker/states/formation.png	1	9	140..218 blue selector
+shop	px	266	work/qa/marker/states/shop_menu.png	5	14	52..318 inside shop list
+heal	px	266	work/qa/marker/states/party_heal.png	1	14	52..318 inside clinic list
+recruit	px	220	work/qa/marker/states/party_recruit.png	1	11.2	54..274 highlighted headline
+tooltip	px	308	work/qa/marker/states/world_map.png	2	14	44..352 before speech tail
+map_help	px	252	work/qa/marker/ward/final.png	4	10.5	349..601 four-line tooltip
+map_value	px	185	work/qa/marker/states/map_move.png	1	12	132..317 after row icon
+map_action	px	234	work/qa/marker/states/map_move.png	1	10	82..316 inside dashed list
+map_destination	px	174	work/qa/marker/states/map_move.png	1	10	82..256 reserves suffix
+map_cost	px	126	work/qa/marker/cost/final.png	2	11	82..208 before next button in cost dialog
+level	px	182	work/qa/marker/states/party_status.png	6	9.5	level strip plus separately positioned fields
+notice	px	448	work/qa/marker/confirm/final.png	3	11.2	centered system notice band
+prompt	px	280	work/qa/marker/confirm/final.png	3	14	centered action prompt
+synthesis	px	520	work/qa/marker/confirm/final.png	1	10.1	confirmation including source and result names
+video	px	548	work/qa/marker/video/final.png	10	11.2	display setup inside safe margins

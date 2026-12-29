@@ -61,7 +61,17 @@ L.on_exec(0x001CCD44, function()
     idx = idx + 1
     local it = items[idx]
     local a1 = pcsx2.get_reg("a1")
-    local payload = "#Speed[0]" .. it.raw
+    local s = {}
+    for i = 0, 127 do
+      local b = pcsx2.read8(a1 + i)
+      if b == 0 or b > 127 then break end
+      s[#s+1] = string.char(b)
+    end
+    -- SetText receives a formatted bubble. Keep the engine's scale and
+    -- inset, otherwise line one sits above the top of the balloon.
+    local prefix = table.concat(s):match("^(#Scale%[[^%]]+%]#Speed%[[^%]]+%]#Pos%[[^%]]+%])")
+    assert(prefix, "unexpected dialogue format")
+    local payload = prefix .. "#Speed[0]" .. it.raw
     if #payload > 980 then payload = payload:sub(1, 980) end
     pcsx2.write_bytes(a1, payload .. "\0")
     active = true

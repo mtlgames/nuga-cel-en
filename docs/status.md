@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build (not started). The current build is the unedited Japanese game.
+- **Phase:** 6. Translate (not started). `build/marker.iso` is a QA fixture. The default build is still the unedited Japanese game.
 - **Done:**
   - Phase 0: emulator (`pcsx2-headless` qa-2), BIOS and patch tools fetched; `tools/doctor_check.py` green; boot route reaches the title menu.
   - Phase 1 (Research and recon): complete and verified in `docs/re/` (`disc.md`, `containers.md`, `text.md`, `font.md`, `graphics.md`).
@@ -19,7 +19,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `python -X utf8 tools/check.py --slow` passed all 11 tests including the independent SHA-1 comparison. The default `build/nuga_cel_en.iso` matched `rom.sha1` and cold-booted to the title menu (`work/qa/smoke/final.png`).
   - Phase 4 (Extract) passed. `python -X utf8 tools/extract.py --check` verified 8,989 rows in 184 banks against the original disc. `python -X utf8 tools/check.py --slow` passed all 17 tests. The dump command without `--check` only creates missing files.
     - `script/` contains 6,203 event rows (6,265 nonempty physical strings + 16 empty speaker slots across 213 members), 83 MINKU rows, 1,912 SDL fields, 379 tooltip slots, 359 ELF literals and 53 name-entry records. See `docs/re/text.md` for the schema, coverage and exclusions.
-- **Next:** Phase 5. Keep the identity path independent. Implement marker insertion for the 8,533 editable rows, including all duplicate `members`. Review the 456 protected rows against real screens, particularly the keyboard and diagnostic labels. Test the font/VWF decision on a cold boot, measure each box in-game and run the skill's `boxes.py` width gate before translation. The JSON `max` is the original byte budget.
+  - Phase 5 (Engine spike and marker build) passed. `python -X utf8 tools/marker.py --check` verified 8,491 unique marker IDs, 19,960 placements across 62 layouts, 36 cold-boot scenes plus submenu routes, printable ASCII, and zero problems from `boxes.py`. `python -X utf8 tools/check.py --slow` passed all 21 tests. See [marker notes](re/marker.md), [box measurements](boxes.tsv) and `work/qa/marker/index.tsv`.
+    - Keep native half-width spacing and the new punctuation and vertical-name code. `tools/insert.py` handles growth, duplicates and both heap pointers. The debug battle warp now follows the live context. The dialogue viewer preserves the game's positioning prefix.
+- **Next:** Phase 6. Prepare translation and graphics batches per the skill. Use `marker.protected` to skip 42 formatting rows in addition to the 456 protected rows. Use `windows.groups` and `docs/boxes.tsv` for measured widths. The JSON `max` is a hard limit for fixed SDL fields only. Adapt the four kana-grid selectors without breaking either Latin case. Preserve the independent identity build. Run independent reviews through `review_agent.py` with codex.
+- **Coverage limits:** The marker tour measures shared layouts. It does not exercise every ID, rare message, BIOS save title or runtime substitution. Verify those in the translated build. Graphics and movies still contain Japanese.
 - **Not tested:** typing on a real keyboard in the emulator window (`humanqa.py play`): unattended run, only scripted input was checked.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

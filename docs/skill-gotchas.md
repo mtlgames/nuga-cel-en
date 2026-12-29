@@ -2,6 +2,11 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `platform-ps2.md` (ELF growth): bump the initialized libc sbrk word as well as InitHeap. A clean boot still lost the first 4 KB of relocated strings to the file cache. Compare PH[1] to live eeMemory.bin.
+- `emulator-qa.md` (battle warps): loaded archive sizes affect heap addresses. Use the battle context pointer at 0x394254. The main script flag alone passed with victory still on the command menu.
+- `emulator-qa.md` (viewer reruns): a v*.png input glob reads viewer_sheet.png on the second run. Match only numbered shots.
+- `emulator-qa.md` (SetText hooks): preserve the engine-generated Scale, Speed and Pos prefix when swapping dialogue payloads. Without the inset, the viewer placed line one 36 px above the normal speech text.
+
 - `pipeline.md` (Extract, tbl.py): two decimal digits inside a native control like `#I[12]` look like a hex byte escape. The local `GameTable` quotes the opening bracket for the encoder while retaining the original command in JSON.
 
 - `pipeline.md` (Identity build, PS2): mkps2iso 1.1.1 preserved the UDF name but expanded the original ISO9660 alias `SOUNDM~1.IRX` to `SOUNDMOD_HD.IRX`. Restore the short record and both directory lengths for a byte match (see `docs/re/disc.md`).

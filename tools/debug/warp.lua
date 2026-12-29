@@ -56,7 +56,11 @@ end
 local G_SAVEDATA_PTR = 0x00393AB0  -- -> 0x003B1C80
 local MAIN_STATE     = 0x00393500  -- 0x208 = MainScript running
 local WMAP_STATE_FN  = 0x00394218  -- 0x00217EC0 = World Map main menu idle
-local BATTLE_ACTORS  = 0x00712610  -- 6 actors (0..2 allies, 3..5 enemies), stride 0x540
+-- 0x2442A0 returns the dynamically allocated battle context. Growing SD moves it.
+local function battle_actors()
+  local ctx = pcsx2.read32(0x394254)
+  if ctx >= 0x100000 and ctx < 0x1FF0000 then return ctx + 0x2510 end
+end
 
 -- PROJECT 2: Scene definitions
 --   slot, id:   MainScript (uni_slot, uni_id) poked at 0x0012771C before load
@@ -144,7 +148,7 @@ local SCENES = {
 }
 
 -- PROJECT 3 & 4: Opt-in cheats applied every frame + instant text hook when FAST=1
-local function apply_cheats(sc)
+local function apply_cheats(sc, actors)
   local sd = pcsx2.read32(G_SAVEDATA_PTR)
   if sd == 0 then return end
   if GOD then
@@ -158,8 +162,9 @@ local function apply_cheats(sc)
       end
     end
     -- Keep active battle allies (slots 0..2) at max HP
+    if not actors then return end
     for i = 0, 2 do
-      local act = BATTLE_ACTORS + i * 0x540
+      local act = actors + i * 0x540
       local mhp = pcsx2.read32(act + 0xC8)
       if mhp > 0 and mhp < 10000 then
         pcsx2.write32(act + 0xC4, mhp)
@@ -180,17 +185,17 @@ local function apply_cheats(sc)
       end
     end
   end
-  if sc and sc.one_hit then
+  if actors and sc and sc.one_hit then
     -- Lower enemies (slots 3..5) to 1 HP and buff allies ATK so battle ends cleanly in 1 round
     for i = 0, 2 do
-      local act = BATTLE_ACTORS + i * 0x540
+      local act = actors + i * 0x540
       if pcsx2.read32(act + 0xC8) > 0 then
         pcsx2.write32(act + 0xC4, pcsx2.read32(act + 0xC8))
         pcsx2.write32(act + 0xD4, 999)
       end
     end
     for i = 3, 5 do
-      local act = BATTLE_ACTORS + i * 0x540
+      local act = actors + i * 0x540
       local cur = pcsx2.read32(act + 0xC4)
       if cur > 1 and cur < 10000 then
         pcsx2.write32(act + 0xC4, 1)
@@ -260,12 +265,13 @@ end)
 
 local last
 L.on_frame(function(n)
-  apply_cheats(sc)
-  if warped and sc and sc.mash_battle and n >= 1200 then
+  local actors = battle_actors()
+  apply_cheats(sc, actors)
+  if actors and warped and sc and sc.mash_battle and n >= 1200 then
     -- Press circle periodically while any enemy still has HP > 0; stop once victory triggers
     local alive = false
     for i = 3, 5 do
-      if pcsx2.read32(BATTLE_ACTORS + i * 0x540 + 0xC4) > 0 then alive = true end
+      if pcsx2.read32(actors + i * 0x540 + 0xC4) > 0 then alive = true end
     end
     if alive and L.route_done() and (n % 26 == 0) then
       L.press("circle", 6)

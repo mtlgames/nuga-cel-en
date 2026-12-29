@@ -5,6 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/nuga_cel_en.iso (from phase 3 on; checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds ISO rebuilds and emulator runs)
+- Markers:  `python -X utf8 tools/marker.py --check` (separate `build/marker.iso`, cold boots, glyphs, width gate and evidence in `work/qa/marker/`; see `docs/re/marker.md`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/nuga_cel_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Nuga-Cel!.iso" --warp tools/debug/warp.lua --out work/states --jobs 3 --sav-cases "work/saves/*.ps2" --sav-route "600 -;4 start;200 -;4 start;200 -;4 start;200 -;4 start;200 -;4 start;200 -;4 start;300 -;6 circle;260 -;6 circle;60 -;6 left;30 -;6 circle;260 -;6 circle;550 -" --sav-flag 00394218=00217EC0`
 - Viewer:   `python -X utf8 tools/debug/viewer.py --rom "rom/Nuga-Cel!.iso" --out work/qa/viewer --state-in work/states/ev_dialogue.p2s --event 3 --limit 20 --sheet`

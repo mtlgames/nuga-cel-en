@@ -63,5 +63,5 @@ Addresses are for the dump in `rom.sha1` (`rom/Nuga-Cel!.iso`, PS2 DVD-5, `SLPM-
 
 - **Disc (verified):** Because there are no hardcoded LBAs, any `.UNI` file can grow by whole 2048-byte sectors when rebuilt via `mkps2iso`. `DUMMY.DAT` (32 MB) can be shrunk or kept as needed; DVD-5 has >2.5 GB of headroom.
 - **ELF / EE RAM (verified by CRT0 disassembly, to be boot-verified in phase 5):**
-  - **Recommended:** Populate existing `PH[1]` at `0x01985000` (e.g. `0x20000` = 128 KB) for MIPS hooks, VWF width table, and relocated ELF strings, and bump `InitHeap` base at `0x001001D0`/`0x001001D8` (`lui/addiu`) from `0x01985000` to `0x019A5000`. CRT0's `.bss` clear ends at `0x01985000`, so `PH[1]` is loaded cleanly and never overwritten by `.bss` or heap.
+  - **Verified in phase 5:** The marker uses `PH[1]` at `0x01985000` and reserves 64 KiB. Move both the `InitHeap` base at `0x001001D0`/`0x001001D8` and the libc program break at `0x00273294` to `0x01995000`. Without the second change the file cache overwrites relocated text. See [marker.md](marker.md).
   - Note: Do **not** blindly reuse zero runs in `0x00274A14..0x0029E220` without write-watch verification, as they sit inside `.data`.

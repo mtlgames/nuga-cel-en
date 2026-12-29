@@ -6,4 +6,6 @@ per file; a font with no known licence doesn't go into a release.
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
 
-No fonts added yet (decided in phase 5).
+| `tools/insert.py` PUNCT | Original project bitmaps | Repository licence | Yes | 13 missing ASCII symbols | Five by seven bit patterns expanded and outlined in HalfFont cells 62–74 |
+
+The remaining glyphs come from the player's verified disc. The build modifies the existing palette-indexed HalfFont in memory. No external font file or extracted font sheet is distributed. See [engine measurements](re/marker.md).

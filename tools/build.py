@@ -1,4 +1,4 @@
-"""Build the PS2 disc from the supported Japanese dump. Phase 3 has no edits yet."""
+"""Build the PS2 disc from the supported Japanese dump."""
 import argparse
 import struct
 import subprocess
@@ -62,7 +62,7 @@ def verify_identical(original: Path, rebuilt: Path) -> None:
                 return
 
 
-def build_identity(output: Path) -> None:
+def build(output: Path, edits=None) -> None:
     check_rom.check()
     output.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=output.parent) as temp:
@@ -71,13 +71,22 @@ def build_identity(output: Path) -> None:
         # Let mkps2iso assign LBAs in XML order so later edits can grow files.
         subprocess.run([TOOLS / "dumps2iso.exe", "-q", "-o", "files", "-x", "disc.xml", ORIGINAL],
                        cwd=work, check=True)
-        repack_archives(work / "files/union")
+        if edits is None:
+            repack_archives(work / "files/union")
+        else:
+            from insert import insert
+            insert(work / "files", edits)
         subprocess.run([TOOLS / "mkps2iso.exe", "-q", "-o", image.name, "disc.xml"],
                        cwd=work, check=True)
         restore_module_alias(image)
-        verify_identical(ORIGINAL, image)
+        if edits is None:
+            verify_identical(ORIGINAL, image)
         image.replace(output)
-    print(f"{output} is byte-identical to {ORIGINAL} ({output.stat().st_size:,} bytes)")
+    print(f"{output} ({output.stat().st_size:,} bytes)")
+
+
+def build_identity(output: Path) -> None:
+    build(output)
 
 
 if __name__ == "__main__":

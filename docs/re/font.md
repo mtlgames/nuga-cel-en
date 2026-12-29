@@ -46,7 +46,9 @@ The engine natively supports **two** fonts inside the same string:
     - `+0x10` `f32 scale`, `+0x14` `f32 width_factor`, `+0x18` `f32 delay`
   - Line alignment pass `0x002046B0` walks the current line's nodes, computes `[min_x, max_x]` using `x` and `x + w`, and shifts all nodes for `#Style[1]` (center) or `#Style[2]` (right).
 
-## Phase 5 engine spike plan (VWF)
+## Original phase 5 proposal (superseded)
+
+The [marker tour](marker.md) verified the native advance with the game's existing scale factors. Retain fixed spacing and use paired half-width characters in the short vertical strips. Revisit proportional spacing if English fitting needs it.
 
 1. Use **1-byte ASCII** (`HalfFont`) for all English text: halves byte length (fitting fixed-width `02_SD.UNI` `SDL ` structs cleanly) and avoids touching the 904 KB Shift-JIS glyph cache.
 2. Hook `0x002044BC..0x00204618` (placed in `PH[1]` at `0x01985000`) to replace the fixed `14.0f` advance (and `draw_width` / `x` centering) with a per-ASCII-byte **proportional advance table (VWF)**, keeping `#Scale`, `#Width`, and `#Style[1]` centering working automatically via `0x002046B0`.

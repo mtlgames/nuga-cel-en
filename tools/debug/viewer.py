@@ -136,7 +136,7 @@ def main(argv: list[str] | None = None) -> int:
         return rc
 
     if args.sheet:
-        shots = sorted(out_dir.glob("v*.png"))
+        shots = sorted(out_dir.glob("v[0-9]*_*.png"))
         if shots:
             scmd = [
                 sys.executable, "-X", "utf8", os.path.join(SCRIPTS, "sheet.py"),
