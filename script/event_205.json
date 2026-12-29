@@ -11,8 +11,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]合成チュートリアルをご覧になりますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Would you like to see the synthesis tutorial?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 211,
   "box": "choice",
   "jp": "見る",
-  "en": "",
-  "status": "todo",
+  "en": "Watch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "op": 211,
   "box": "choice",
   "jp": "見ない",
-  "en": "",
-  "status": "todo",
+  "en": "Don't watch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]かしこまりました。#n#X[-20]それではがんばってくださいねマスター",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Very well.#n#X[-20]Then please do your best, Master.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここは合成所です。#n#X[-20]ここでは２つの合成が出来るのですが、#n#X[-20]まずは『アイテム合成』から説明しますね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]This is the Synthesis Workshop.#n#X[-20]You can do two kinds of synthesis here.#n#X[-20]Let me start with 'Item Synthesis'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]まず、アイテム合成には２種類あります。#n#X[-20]１つ目はレシピ合成。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]First, there are two ways to synthesize items.#n#X[-20]The first is recipe synthesis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]１度作ったことがあったり、レシピを持っているアイテムを#n#X[-20]選ぶだけで簡単に作れます。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]If you've made an item before or you have its recipe,#n#X[-20]you can easily make it just by selecting it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ただし！#n#X[-20]素材になるアイテムの数が足りないと作れないので、#n#X[-20]がんばって素材を集めてくださいね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]But remember!#n#X[-20]You need enough materials to make it,#n#X[-20]so please do your best to gather them.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]２つ目は手動合成。#n#X[-20]その名のとおり自分でアイテムを選んで合成をします。#n#X[-20]じゃあ実際にやってみましょう。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]The second is manual synthesis.#n#X[-20]As the name says, you pick the items to combine yourself.#n#X[-20]Now, let's actually try it out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]まず合成したいアイテムを選びます。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]First, choose an item you want to combine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]１つ目のアイテムを選ぶと、#n#X[-20]それと合成できるアイテムが下に表示されます。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]When you choose the first item,#n#X[-20]the items you can combine it with are shown below.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]それぞれのアイテムの右側に#n#X[-20]その合成結果が事前に出るので確認も簡単です。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]The result is shown in advance to the right#n#X[-20]of each item, so it's easy to check, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]あとは合成したいアイテムを選んで決定するだけです。#n#X[-20]あと、右側が？？？で表示されているアイテムは#n#X[-20]一度も作ったことがないアイテムという事です。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Then just choose the item to combine it with and confirm.#n#X[-20]Oh, and if it says ??? on the right,#n#X[-20]that's an item you've never made before.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]アイテムの中には服を強化したり、敵を攻撃する等、#n#X[-20]様々な効果を持つアイテムがあるので、どんどん#n#X[-20]手動合成でアイテムを合成してみてくださいね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Items can strengthen costumes, attack enemies#n#X[-20]and much more, so please try all sorts of#n#X[-20]combinations with manual synthesis!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]次は『服の合成』について説明しますね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Next, let me explain 'Costume Synthesis'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]まず合成したい服を選びます。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]First, choose the costume you want to use.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]服を選んだら素材のところに服合成に使えるアイテムが#n#X[-20]表示されます。アイテムの右側はそのアイテムの効果です。#n#X[-20]じゃあ実際にアイテムを選んでみます。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Once you do, the items you can use on it appear#n#X[-20]under materials, with their effects on the right.#n#X[-20]Now, let's actually choose an item.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここで合成したときの結果を事前に確認できます。#n#X[-20]ここが合成する服とアイテム。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Here you can preview the result of synthesis.#n#X[-20]Here are the costume and item you'll combine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここが合成後の服。#n#X[-20]アイテムの中には服を変化させるアイテムもあるらしいです。#n#X[-20]どんな服になるかは、やってみてのお楽しみですね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]This is the costume after synthesis.#n#X[-20]I hear some items even turn it into a different costume.#n#X[-20]What kind? You'll have to try it and see!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここにステータスの変化が表示されます。#n#X[-20]左側が合成前のステータスで、#n#X[-20]右側が合成後のステータスです。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]The changes in stats are shown here.#n#X[-20]On the left are the stats before synthesis,#n#X[-20]and on the right are the stats after synthesis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここでアイテム左側の赤いマークに注目です！#n#X[-20]このマークが出ているアイテムは所持数が０でも、#n#X[-20]素材が揃っているって意味なのです！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Now, note the red mark to the left of the item!#n#X[-20]Even if you have 0 of an item with this mark,#n#X[-20]it means you have all the materials to make it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]このマークが出ている素材を選ぶと、自動でその素材を#n#X[-20]合成してくれます。いちいちアイテム合成に#n#X[-20]戻らなくていいので便利ですよね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Choose a material with this mark, and it will be#n#X[-20]synthesized automatically. No need to keep going back#n#X[-20]to Item Synthesis. Isn't that handy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]最後に服を変化させるアイテムで合成をすると#n#X[-20]こんな風にボーナスルーレットが出ます。#n#X[-20]このルーレットの数と色に対応したステータスがＵＰします。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Finally, if an item changes the costume,#n#X[-20]a bonus roulette wheel appears.#n#X[-20]Its number and color determine which stat rises.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]長くなりましたがこれで合成場の説明はおしまいです。#n#X[-20]ではがんばってくださいマスター。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]That's all there is to the Synthesis Workshop.#n#X[-20]Now, please do your best, Master.",
+  "status": "done",
   "notes": ""
  }
 ]

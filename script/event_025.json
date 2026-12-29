@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]にゃ！　にゃにごと！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Nya! What's nyappening!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ミナトタワーがこんなに揺れる#nなんて！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]I can't believe Minato Tower is shaking this much!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]た、大変です！　#nパープルメイス本部・トチョウ#nからの砲撃です！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]I-It's terrible! We're being shelled from Tocho, Purple Mace's headquarters!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ほ、砲撃！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]S-Shelled!?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ますます邪法っぽくなくなって#nきましたわね…",
-  "en": "",
-  "status": "todo",
+  "en": "This is looking less and less like the dark arts, I must say...",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -112,8 +112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "被害は！？",
-  "en": "",
-  "status": "todo",
+  "en": "What is the damage!?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -129,8 +129,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "砲撃はミナトタワー支柱に#n命中した為市街への被害は#nありませんが",
-  "en": "",
-  "status": "todo",
+  "en": "The shells hit Minato Tower's supports, so the city wasn't damaged, but...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -146,8 +146,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "市民の動揺が見られます。#nこのままではタワーも#nいつまで持つか…",
-  "en": "",
-  "status": "todo",
+  "en": "the citizens are shaken. At this rate, I don't know how long the tower will last, either...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -163,8 +163,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,8 +179,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "こ、これはマズイわね！　早く#nパープルメイスを倒さないと#n家が無くなるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "T-This is bad! If we don't beat Purple Mace soon, we'll lose our home!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -196,8 +196,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター！　#nシンジュク制圧を最優先で#n行いましょう！",
-  "en": "",
-  "status": "todo",
+  "en": "Master! Let us make the capture of Shinjuku our top priority!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -213,8 +213,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "わ、私たちのミナトタワーを#n守りましょう！！",
-  "en": "",
-  "status": "todo",
+  "en": "L-Let's protect our Minato Tower!!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -230,8 +230,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]シンジュク軍の砲撃で支配力が１減りました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]The Shinjuku Army's shelling lowered your Control by 1.",
+  "status": "done",
   "notes": ""
  }
 ]

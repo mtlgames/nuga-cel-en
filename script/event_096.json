@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]あ、マスター会いに来て#nくれたんですねうれしいです",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Oh, Master, you came to see me! I'm so happy.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]お茶でもいかがですか？　#nどうぞ、お掛けになって#nお待ち下さい…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Would you like some tea? Please, have a seat and wait just a moment...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },

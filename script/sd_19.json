@@ -7,8 +7,8 @@
   "field": 0,
   "box": "OriginRoulette_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "field": 0,
   "box": "OriginRoulette_name",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "field": 0,
   "box": "OriginRoulette_name",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "field": 0,
   "box": "OriginRoulette_name",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "field": 0,
   "box": "OriginRoulette_name",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "field": 0,
   "box": "OriginRoulette_name",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "field": 0,
   "box": "OriginRoulette_name",
   "jp": "ルール",
-  "en": "",
-  "status": "todo",
+  "en": "Rule",
+  "status": "done",
   "notes": ""
  }
 ]

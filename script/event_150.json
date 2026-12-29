@@ -14,8 +14,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]きゃっ！？　#nちょっ、なによこれ？！　#nもう最悪！！#Kn[0,9999]",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Eek!? Hey, what is this!? Oh, this is the worst!!#Kn[0,9999]",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -34,8 +34,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "トラップによりＨＰが#n減少しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The trap reduced HP.",
+  "status": "done",
   "notes": "",
   "speaker": ""
  }

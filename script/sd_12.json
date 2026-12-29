@@ -7,8 +7,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "有田",
-  "en": "",
-  "status": "todo",
+  "en": "Arita",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "愛斗",
-  "en": "",
-  "status": "todo",
+  "en": "Aito",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "荒木",
-  "en": "",
-  "status": "todo",
+  "en": "Araki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "大胸筋",
-  "en": "",
-  "status": "todo",
+  "en": "Pecs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "新井",
-  "en": "",
-  "status": "todo",
+  "en": "Arai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "居合",
-  "en": "",
-  "status": "todo",
+  "en": "Iai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "夏目",
-  "en": "",
-  "status": "todo",
+  "en": "Natsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "貴志",
-  "en": "",
-  "status": "todo",
+  "en": "Taka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "飯田",
-  "en": "",
-  "status": "todo",
+  "en": "Iida",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "子持ち",
-  "en": "",
-  "status": "todo",
+  "en": "Papa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "下田",
-  "en": "",
-  "status": "todo",
+  "en": "Shimo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "潮",
-  "en": "",
-  "status": "todo",
+  "en": "Ushio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "池田",
-  "en": "",
-  "status": "todo",
+  "en": "Ikeda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "円鬼",
-  "en": "",
-  "status": "todo",
+  "en": "Enki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "伊集院",
-  "en": "",
-  "status": "todo",
+  "en": "Ijuin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "三世？",
-  "en": "",
-  "status": "todo",
+  "en": "III?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "石田",
-  "en": "",
-  "status": "todo",
+  "en": "Ishida",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "鴎外",
-  "en": "",
-  "status": "todo",
+  "en": "Ogai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "生駒",
-  "en": "",
-  "status": "todo",
+  "en": "Ikoma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "発見器",
-  "en": "",
-  "status": "todo",
+  "en": "Finder",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "伊藤",
-  "en": "",
-  "status": "todo",
+  "en": "Ito",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "脊瑠",
-  "en": "",
-  "status": "todo",
+  "en": "Seru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "井村",
-  "en": "",
-  "status": "todo",
+  "en": "Imura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "貴腐人",
-  "en": "",
-  "status": "todo",
+  "en": "Fujo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "井口",
-  "en": "",
-  "status": "todo",
+  "en": "Iguchi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "ラブ",
-  "en": "",
-  "status": "todo",
+  "en": "Love",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "新谷",
-  "en": "",
-  "status": "todo",
+  "en": "Araya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "不思議",
-  "en": "",
-  "status": "todo",
+  "en": "Wonder",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "伊豆",
-  "en": "",
-  "status": "todo",
+  "en": "Izu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "木耳",
-  "en": "",
-  "status": "todo",
+  "en": "Fungus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "内田",
-  "en": "",
-  "status": "todo",
+  "en": "Uchida",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "おまる",
-  "en": "",
-  "status": "todo",
+  "en": "Potty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "浮雲",
-  "en": "",
-  "status": "todo",
+  "en": "Cloudy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "九郎",
-  "en": "",
-  "status": "todo",
+  "en": "Kuro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "河本",
-  "en": "",
-  "status": "todo",
+  "en": "Komoto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "光輝",
-  "en": "",
-  "status": "todo",
+  "en": "Koki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,8 +439,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "卯骨",
-  "en": "",
-  "status": "todo",
+  "en": "Ukotsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "賢治",
-  "en": "",
-  "status": "todo",
+  "en": "Kenji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "ＣＫ",
-  "en": "",
-  "status": "todo",
+  "en": "CK",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "ＤＧ５",
-  "en": "",
-  "status": "todo",
+  "en": "DG5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "佐藤",
-  "en": "",
-  "status": "todo",
+  "en": "Sato",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "草食系",
-  "en": "",
-  "status": "todo",
+  "en": "Herbie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "高橋",
-  "en": "",
-  "status": "todo",
+  "en": "Takase",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "越空",
-  "en": "",
-  "status": "todo",
+  "en": "Esora",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "後藤",
-  "en": "",
-  "status": "todo",
+  "en": "Goto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "鍋奉行",
-  "en": "",
-  "status": "todo",
+  "en": "Hotpot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "浦路",
-  "en": "",
-  "status": "todo",
+  "en": "Uraji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "吾郎",
-  "en": "",
-  "status": "todo",
+  "en": "Goro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "罵詈",
-  "en": "",
-  "status": "todo",
+  "en": "Insult",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,8 +595,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "雑言",
-  "en": "",
-  "status": "todo",
+  "en": "Abuse",
+  "status": "done",
   "notes": ""
  },
  {
@@ -607,8 +607,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "榎木",
-  "en": "",
-  "status": "todo",
+  "en": "Enoki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "スター",
-  "en": "",
-  "status": "todo",
+  "en": "Star",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,8 +631,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "疫風",
-  "en": "",
-  "status": "todo",
+  "en": "Plague",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,8 +643,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "ピザ",
-  "en": "",
-  "status": "todo",
+  "en": "Pizza",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,8 +655,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "堀江",
-  "en": "",
-  "status": "todo",
+  "en": "Horie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,8 +667,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "宇宙",
-  "en": "",
-  "status": "todo",
+  "en": "Cosmos",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,8 +679,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "大城",
-  "en": "",
-  "status": "todo",
+  "en": "Oshiro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -691,8 +691,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "汁粉",
-  "en": "",
-  "status": "todo",
+  "en": "Mochi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,8 +703,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "泥沼",
-  "en": "",
-  "status": "todo",
+  "en": "Swamp",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,8 +715,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "大脱走",
-  "en": "",
-  "status": "todo",
+  "en": "Escape",
+  "status": "done",
   "notes": ""
  },
  {
@@ -727,8 +727,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "鞍馬",
-  "en": "",
-  "status": "todo",
+  "en": "Kurama",
+  "status": "done",
   "notes": ""
  },
  {
@@ -739,8 +739,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "いぬ",
-  "en": "",
-  "status": "todo",
+  "en": "Inu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,8 +751,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "阿国",
-  "en": "",
-  "status": "todo",
+  "en": "Okuni",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,8 +763,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "修羅場",
-  "en": "",
-  "status": "todo",
+  "en": "Drama",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "隠岐",
-  "en": "",
-  "status": "todo",
+  "en": "Oki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,8 +787,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "巣立",
-  "en": "",
-  "status": "todo",
+  "en": "Fledge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -799,8 +799,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "大奥",
-  "en": "",
-  "status": "todo",
+  "en": "Ooku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -811,8 +811,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "星斗",
-  "en": "",
-  "status": "todo",
+  "en": "Seito",
+  "status": "done",
   "notes": ""
  },
  {
@@ -823,8 +823,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "桶屋",
-  "en": "",
-  "status": "todo",
+  "en": "Okeya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,8 +835,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "漆塗り",
-  "en": "",
-  "status": "todo",
+  "en": "Urushi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,8 +847,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "御塩",
-  "en": "",
-  "status": "todo",
+  "en": "Oshio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -859,8 +859,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "引篭",
-  "en": "",
-  "status": "todo",
+  "en": "Hermit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,8 +871,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "丸鍋",
-  "en": "",
-  "status": "todo",
+  "en": "Nabe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -883,8 +883,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "ねこ",
-  "en": "",
-  "status": "todo",
+  "en": "Neko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -895,8 +895,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "四道丸",
-  "en": "",
-  "status": "todo",
+  "en": "Shido",
+  "status": "done",
   "notes": ""
  },
  {
@@ -907,8 +907,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "茶漬け",
-  "en": "",
-  "status": "todo",
+  "en": "Chazu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -919,8 +919,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "甲斐",
-  "en": "",
-  "status": "todo",
+  "en": "Kai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "総司",
-  "en": "",
-  "status": "todo",
+  "en": "Soji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -943,8 +943,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "樫戸",
-  "en": "",
-  "status": "todo",
+  "en": "Kashi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -955,8 +955,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "渚",
-  "en": "",
-  "status": "todo",
+  "en": "Nagisa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -967,8 +967,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "枯葉",
-  "en": "",
-  "status": "todo",
+  "en": "Kareha",
+  "status": "done",
   "notes": ""
  },
  {
@@ -979,8 +979,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "コアラ",
-  "en": "",
-  "status": "todo",
+  "en": "Koala",
+  "status": "done",
   "notes": ""
  },
  {
@@ -991,8 +991,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "櫛灘",
-  "en": "",
-  "status": "todo",
+  "en": "Kushi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1003,8 +1003,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "粗茶",
-  "en": "",
-  "status": "todo",
+  "en": "Socha",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,8 +1015,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "一人",
-  "en": "",
-  "status": "todo",
+  "en": "Hitori",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1027,8 +1027,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "インパ",
-  "en": "",
-  "status": "todo",
+  "en": "Impa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1039,8 +1039,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "九頭龍",
-  "en": "",
-  "status": "todo",
+  "en": "Hydra",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1051,8 +1051,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "隆",
-  "en": "",
-  "status": "todo",
+  "en": "Ryu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1063,8 +1063,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "葛葉",
-  "en": "",
-  "status": "todo",
+  "en": "Kuzuha",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1075,8 +1075,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "琢磨",
-  "en": "",
-  "status": "todo",
+  "en": "Takuma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "桂木",
-  "en": "",
-  "status": "todo",
+  "en": "Katsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1099,8 +1099,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "タガメ",
-  "en": "",
-  "status": "todo",
+  "en": "Tagame",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1111,8 +1111,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "九鬼",
-  "en": "",
-  "status": "todo",
+  "en": "Kuki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1123,8 +1123,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "百足",
-  "en": "",
-  "status": "todo",
+  "en": "Mukade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1135,8 +1135,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "久々津",
-  "en": "",
-  "status": "todo",
+  "en": "Kugu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1147,8 +1147,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "猛",
-  "en": "",
-  "status": "todo",
+  "en": "Takeru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,8 +1159,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "近藤",
-  "en": "",
-  "status": "todo",
+  "en": "Kondo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,8 +1171,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "昭和専",
-  "en": "",
-  "status": "todo",
+  "en": "Showa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1183,8 +1183,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "華厳",
-  "en": "",
-  "status": "todo",
+  "en": "Kegon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1195,8 +1195,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "粽",
-  "en": "",
-  "status": "todo",
+  "en": "Zongzi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1207,8 +1207,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "剣聖",
-  "en": "",
-  "status": "todo",
+  "en": "Kensei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1219,8 +1219,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "薫",
-  "en": "",
-  "status": "todo",
+  "en": "Kaoru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,8 +1231,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "喜多村",
-  "en": "",
-  "status": "todo",
+  "en": "Kita",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,8 +1243,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "千草",
-  "en": "",
-  "status": "todo",
+  "en": "Chika",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1255,8 +1255,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "小金持",
-  "en": "",
-  "status": "todo",
+  "en": "Monied",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,8 +1267,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "知新",
-  "en": "",
-  "status": "todo",
+  "en": "Tomo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1279,8 +1279,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "小倉",
-  "en": "",
-  "status": "todo",
+  "en": "Kokura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1291,8 +1291,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "貧相",
-  "en": "",
-  "status": "todo",
+  "en": "Shabby",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1303,8 +1303,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "佐倉",
-  "en": "",
-  "status": "todo",
+  "en": "Sakura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1315,8 +1315,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "師匠",
-  "en": "",
-  "status": "todo",
+  "en": "Sensei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1327,8 +1327,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "桜井",
-  "en": "",
-  "status": "todo",
+  "en": "Sakai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,8 +1339,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "天丸",
-  "en": "",
-  "status": "todo",
+  "en": "Tenma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,8 +1351,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "頭頂部",
-  "en": "",
-  "status": "todo",
+  "en": "Crown",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1363,8 +1363,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "カッパ",
-  "en": "",
-  "status": "todo",
+  "en": "Kappa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1375,8 +1375,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "鰹節",
-  "en": "",
-  "status": "todo",
+  "en": "Bonito",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1387,8 +1387,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "提弦",
-  "en": "",
-  "status": "todo",
+  "en": "Teigen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,8 +1399,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "藤堂",
-  "en": "",
-  "status": "todo",
+  "en": "Todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1411,8 +1411,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "非天然",
-  "en": "",
-  "status": "todo",
+  "en": "Faux",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1423,8 +1423,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "佐渡",
-  "en": "",
-  "status": "todo",
+  "en": "Sado",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1435,8 +1435,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "照",
-  "en": "",
-  "status": "todo",
+  "en": "Teru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1447,8 +1447,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "猿顔",
-  "en": "",
-  "status": "todo",
+  "en": "Monkey",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1459,8 +1459,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "天叫太",
-  "en": "",
-  "status": "todo",
+  "en": "Tenkyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1471,8 +1471,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "東雲",
-  "en": "",
-  "status": "todo",
+  "en": "Shino",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1483,8 +1483,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "悠一",
-  "en": "",
-  "status": "todo",
+  "en": "Yuichi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1495,8 +1495,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "紫生",
-  "en": "",
-  "status": "todo",
+  "en": "Shisei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1507,8 +1507,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "大輔",
-  "en": "",
-  "status": "todo",
+  "en": "Dai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1519,8 +1519,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "縞村",
-  "en": "",
-  "status": "todo",
+  "en": "Shima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1531,8 +1531,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "徳麻",
-  "en": "",
-  "status": "todo",
+  "en": "Tokuma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1543,8 +1543,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "志木",
-  "en": "",
-  "status": "todo",
+  "en": "Shiki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1555,8 +1555,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "寿命",
-  "en": "",
-  "status": "todo",
+  "en": "Mortal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,8 +1567,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "止水",
-  "en": "",
-  "status": "todo",
+  "en": "Shisui",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1579,8 +1579,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "トグロ",
-  "en": "",
-  "status": "todo",
+  "en": "Toguro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1591,8 +1591,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "宗雅",
-  "en": "",
-  "status": "todo",
+  "en": "Shuga",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1603,8 +1603,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "時計",
-  "en": "",
-  "status": "todo",
+  "en": "Clock",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1615,8 +1615,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "獅子雄",
-  "en": "",
-  "status": "todo",
+  "en": "Leo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1627,8 +1627,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "ちくわ",
-  "en": "",
-  "status": "todo",
+  "en": "Naruto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1639,8 +1639,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "皇",
-  "en": "",
-  "status": "todo",
+  "en": "Royal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1651,8 +1651,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "おしめ",
-  "en": "",
-  "status": "todo",
+  "en": "Diaper",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1663,8 +1663,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "寿司",
-  "en": "",
-  "status": "todo",
+  "en": "Sushi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1675,8 +1675,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "鳴隆",
-  "en": "",
-  "status": "todo",
+  "en": "Meiryu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1687,8 +1687,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "肉村",
-  "en": "",
-  "status": "todo",
+  "en": "Beefy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1699,8 +1699,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "ミート",
-  "en": "",
-  "status": "todo",
+  "en": "Meat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1711,8 +1711,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "須郷",
-  "en": "",
-  "status": "todo",
+  "en": "Sugo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1723,8 +1723,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "奈留",
-  "en": "",
-  "status": "todo",
+  "en": "Naru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1735,8 +1735,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "駿河",
-  "en": "",
-  "status": "todo",
+  "en": "Suruga",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1747,8 +1747,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "美肌",
-  "en": "",
-  "status": "todo",
+  "en": "Smooth",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1759,8 +1759,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "石製",
-  "en": "",
-  "status": "todo",
+  "en": "Stone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1771,8 +1771,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "結婚",
-  "en": "",
-  "status": "todo",
+  "en": "Wedded",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1783,8 +1783,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "神谷",
-  "en": "",
-  "status": "todo",
+  "en": "Kamiya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1795,8 +1795,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "浩史",
-  "en": "",
-  "status": "todo",
+  "en": "Hiro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1807,8 +1807,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "瀬戸",
-  "en": "",
-  "status": "todo",
+  "en": "Seto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1819,8 +1819,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "雅史",
-  "en": "",
-  "status": "todo",
+  "en": "Masa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1831,8 +1831,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "世界",
-  "en": "",
-  "status": "todo",
+  "en": "World",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1843,8 +1843,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "薄命",
-  "en": "",
-  "status": "todo",
+  "en": "Doomed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1855,8 +1855,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "名塚",
-  "en": "",
-  "status": "todo",
+  "en": "Nazuka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,8 +1867,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "会議",
-  "en": "",
-  "status": "todo",
+  "en": "Summit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1879,8 +1879,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "田代",
-  "en": "",
-  "status": "todo",
+  "en": "Tasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1891,8 +1891,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "トリオ",
-  "en": "",
-  "status": "todo",
+  "en": "Trio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1903,8 +1903,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "相馬",
-  "en": "",
-  "status": "todo",
+  "en": "Soma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1915,8 +1915,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "雑学王",
-  "en": "",
-  "status": "todo",
+  "en": "Trivia",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1927,8 +1927,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "伊豫",
-  "en": "",
-  "status": "todo",
+  "en": "Iyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1939,8 +1939,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "龍太",
-  "en": "",
-  "status": "todo",
+  "en": "Ryuta",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1951,8 +1951,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "田口",
-  "en": "",
-  "status": "todo",
+  "en": "Tagawa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1963,8 +1963,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "条約",
-  "en": "",
-  "status": "todo",
+  "en": "Treaty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1975,8 +1975,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "中村",
-  "en": "",
-  "status": "todo",
+  "en": "Nakano",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1987,8 +1987,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "駿",
-  "en": "",
-  "status": "todo",
+  "en": "Shun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1999,8 +1999,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "藤井",
-  "en": "",
-  "status": "todo",
+  "en": "Fujii",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2011,8 +2011,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "商店街",
-  "en": "",
-  "status": "todo",
+  "en": "Arcade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,8 +2023,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "匠",
-  "en": "",
-  "status": "todo",
+  "en": "Takumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2035,8 +2035,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "孝弥",
-  "en": "",
-  "status": "todo",
+  "en": "Takaya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2047,8 +2047,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "鎮守",
-  "en": "",
-  "status": "todo",
+  "en": "Chinju",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2059,8 +2059,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "慶",
-  "en": "",
-  "status": "todo",
+  "en": "Kei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2071,8 +2071,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "南雲",
-  "en": "",
-  "status": "todo",
+  "en": "Nagumo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2083,8 +2083,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "パンチ",
-  "en": "",
-  "status": "todo",
+  "en": "Punch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2095,8 +2095,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "秩父",
-  "en": "",
-  "status": "todo",
+  "en": "Chiba",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2107,8 +2107,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "貫丸",
-  "en": "",
-  "status": "todo",
+  "en": "Kanta",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2119,8 +2119,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "飛鳥",
-  "en": "",
-  "status": "todo",
+  "en": "Asuka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2131,8 +2131,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "寝太郎",
-  "en": "",
-  "status": "todo",
+  "en": "Snoozy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2143,8 +2143,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "李",
-  "en": "",
-  "status": "todo",
+  "en": "Li",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2155,8 +2155,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "伯爵",
-  "en": "",
-  "status": "todo",
+  "en": "Count",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2167,8 +2167,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "橋本",
-  "en": "",
-  "status": "todo",
+  "en": "Hashi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2179,8 +2179,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "泣挿",
-  "en": "",
-  "status": "todo",
+  "en": "Nakisa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2191,8 +2191,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "釣武",
-  "en": "",
-  "status": "todo",
+  "en": "Tsuri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2203,8 +2203,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "組合",
-  "en": "",
-  "status": "todo",
+  "en": "Union",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2215,8 +2215,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "獅子",
-  "en": "",
-  "status": "todo",
+  "en": "Shishi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2227,8 +2227,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "教会",
-  "en": "",
-  "status": "todo",
+  "en": "Church",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2239,8 +2239,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "雪舟",
-  "en": "",
-  "status": "todo",
+  "en": "Sesshu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2251,8 +2251,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "大会",
-  "en": "",
-  "status": "todo",
+  "en": "Derby",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2263,8 +2263,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "大継",
-  "en": "",
-  "status": "todo",
+  "en": "Otsugu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2275,8 +2275,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "ハマチ",
-  "en": "",
-  "status": "todo",
+  "en": "Buri",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2287,8 +2287,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "松木",
-  "en": "",
-  "status": "todo",
+  "en": "Matsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2299,8 +2299,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "離婚",
-  "en": "",
-  "status": "todo",
+  "en": "Unwed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2311,8 +2311,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "充電",
-  "en": "",
-  "status": "todo",
+  "en": "Charge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2323,8 +2323,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "大典",
-  "en": "",
-  "status": "todo",
+  "en": "Daiten",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2335,8 +2335,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "友兼",
-  "en": "",
-  "status": "todo",
+  "en": "Tomoka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2347,8 +2347,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "チタン",
-  "en": "",
-  "status": "todo",
+  "en": "Titan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,8 +2359,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "小野坂",
-  "en": "",
-  "status": "todo",
+  "en": "Onoda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2371,8 +2371,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "メタボ",
-  "en": "",
-  "status": "todo",
+  "en": "Tubby",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2383,8 +2383,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "玄人",
-  "en": "",
-  "status": "todo",
+  "en": "Expert",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2395,8 +2395,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "菱形",
-  "en": "",
-  "status": "todo",
+  "en": "Rhombi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2407,8 +2407,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "名塚",
-  "en": "",
-  "status": "todo",
+  "en": "Nazuka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2419,8 +2419,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "日暮",
-  "en": "",
-  "status": "todo",
+  "en": "Higure",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2431,8 +2431,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "黒須",
-  "en": "",
-  "status": "todo",
+  "en": "Kurosu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2443,8 +2443,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "大王",
-  "en": "",
-  "status": "todo",
+  "en": "King",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2455,8 +2455,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "大八木",
-  "en": "",
-  "status": "todo",
+  "en": "Oyagi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2467,8 +2467,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "ニート",
-  "en": "",
-  "status": "todo",
+  "en": "NEET",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2479,8 +2479,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "森下",
-  "en": "",
-  "status": "todo",
+  "en": "Morita",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2491,8 +2491,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "平社員",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2503,8 +2503,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "姉原",
-  "en": "",
-  "status": "todo",
+  "en": "Aneha",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2515,8 +2515,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "聡史郎",
-  "en": "",
-  "status": "todo",
+  "en": "Soshi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,8 +2527,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "沼咲",
-  "en": "",
-  "status": "todo",
+  "en": "Numa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2539,8 +2539,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "和明",
-  "en": "",
-  "status": "todo",
+  "en": "Kazu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2551,8 +2551,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "戸松",
-  "en": "",
-  "status": "todo",
+  "en": "Toma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2563,8 +2563,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "平治",
-  "en": "",
-  "status": "todo",
+  "en": "Heiji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2575,8 +2575,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "濡雅",
-  "en": "",
-  "status": "todo",
+  "en": "Nurega",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2587,8 +2587,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "蛍",
-  "en": "",
-  "status": "todo",
+  "en": "Hotaru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2599,8 +2599,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "伊豫",
-  "en": "",
-  "status": "todo",
+  "en": "Iyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2611,8 +2611,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "彫蔵",
-  "en": "",
-  "status": "todo",
+  "en": "Horizo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2623,8 +2623,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "貫指",
-  "en": "",
-  "status": "todo",
+  "en": "Kanshi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2635,8 +2635,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "タコス",
-  "en": "",
-  "status": "todo",
+  "en": "Tacos",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2647,8 +2647,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "一ノ瀬",
-  "en": "",
-  "status": "todo",
+  "en": "Ichino",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2659,8 +2659,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "社長",
-  "en": "",
-  "status": "todo",
+  "en": "CEO",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2671,8 +2671,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "春原",
-  "en": "",
-  "status": "todo",
+  "en": "Suno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2683,8 +2683,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "チョコ",
-  "en": "",
-  "status": "todo",
+  "en": "Choco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2695,8 +2695,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "阿澄",
-  "en": "",
-  "status": "todo",
+  "en": "Asumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2707,8 +2707,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "智和",
-  "en": "",
-  "status": "todo",
+  "en": "Tomoya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2719,8 +2719,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "灰羽",
-  "en": "",
-  "status": "todo",
+  "en": "Haiba",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2731,8 +2731,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "充",
-  "en": "",
-  "status": "todo",
+  "en": "Mitsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2743,8 +2743,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "寺田",
-  "en": "",
-  "status": "todo",
+  "en": "Terada",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2755,8 +2755,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "才蔵",
-  "en": "",
-  "status": "todo",
+  "en": "Saizo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2767,8 +2767,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "谷井",
-  "en": "",
-  "status": "todo",
+  "en": "Tanii",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2779,8 +2779,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "専務",
-  "en": "",
-  "status": "todo",
+  "en": "Exec",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2791,8 +2791,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "加藤",
-  "en": "",
-  "status": "todo",
+  "en": "Kato",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2803,8 +2803,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "雫",
-  "en": "",
-  "status": "todo",
+  "en": "Shizu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2815,8 +2815,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "日佐壁",
-  "en": "",
-  "status": "todo",
+  "en": "Hisaka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2827,8 +2827,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "一文無",
-  "en": "",
-  "status": "todo",
+  "en": "Broke",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2839,8 +2839,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "本郷",
-  "en": "",
-  "status": "todo",
+  "en": "Hongo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2851,8 +2851,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "剛毛",
-  "en": "",
-  "status": "todo",
+  "en": "Shaggy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2863,8 +2863,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "星影",
-  "en": "",
-  "status": "todo",
+  "en": "Hoshi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2875,8 +2875,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "骸",
-  "en": "",
-  "status": "todo",
+  "en": "Mukuro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2887,8 +2887,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "田村",
-  "en": "",
-  "status": "todo",
+  "en": "Tamura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2899,8 +2899,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "自演乙",
-  "en": "",
-  "status": "todo",
+  "en": "Shill",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2911,8 +2911,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "真鍋",
-  "en": "",
-  "status": "todo",
+  "en": "Manabe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2923,8 +2923,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "盲腸",
-  "en": "",
-  "status": "todo",
+  "en": "Cecum",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2935,8 +2935,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "前田",
-  "en": "",
-  "status": "todo",
+  "en": "Maeda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2947,8 +2947,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "肉食系",
-  "en": "",
-  "status": "todo",
+  "en": "Carnie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2959,8 +2959,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "蒔田",
-  "en": "",
-  "status": "todo",
+  "en": "Makita",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2971,8 +2971,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "肉すけ",
-  "en": "",
-  "status": "todo",
+  "en": "Meaty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2983,8 +2983,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "陸奥",
-  "en": "",
-  "status": "todo",
+  "en": "Mutsu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2995,8 +2995,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "陽一郎",
-  "en": "",
-  "status": "todo",
+  "en": "Yoichi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3007,8 +3007,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "牧之瀬",
-  "en": "",
-  "status": "todo",
+  "en": "Makino",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3019,8 +3019,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "部長",
-  "en": "",
-  "status": "todo",
+  "en": "Boss",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3031,8 +3031,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "矢来",
-  "en": "",
-  "status": "todo",
+  "en": "Yarai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3043,8 +3043,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "課長",
-  "en": "",
-  "status": "todo",
+  "en": "Chief",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3055,8 +3055,8 @@
   "field": 0,
   "box": "OriginHeroRandomName_surname",
   "jp": "明野",
-  "en": "",
-  "status": "todo",
+  "en": "Akeno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3067,8 +3067,8 @@
   "field": 8,
   "box": "OriginHeroRandomName_given",
   "jp": "メイン",
-  "en": "",
-  "status": "todo",
+  "en": "Main",
+  "status": "done",
   "notes": ""
  }
 ]

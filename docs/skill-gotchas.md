@@ -14,3 +14,9 @@ One line each: the reference file it belongs in, then the fact.
 - `emulator-qa.md` (emu.py `--selfcheck`): on this PS2 disc Start at frame 900 meets a black screen; the built-in retry with start, circle and cross then passes.
 - `emulator-qa.md` (`pcsx2-headless` parallel `scene_states.py regen`): `--jobs 4` occasionally hits a frame-1 exit 1 startup failure on Windows; `--jobs 3` ran 39/39 cleanly.
 - `platform-ps2.md` (PS2 Memory Card `.ps2` save editing): an 8 MB PCSX2 `.ps2` image stores 16-byte Hamming ECC after every 512-byte page (528-byte raw pages), and a brand-new PCSX2 card is unformatted until formatted in-game; save editors must traverse the PS2 MC FAT and recompute page ECC on every written page.
+- `graphics.md` (Survey): a survey that clears an archive must have looked at it. Event pictures, battle stages and 36 sound effects were listed as having no Japanese; the first tour of the English build showed them. Make contact sheets of every texture, also of art archives.
+- `pipeline.md` (Checks): `batches.py check` passes with untranslated rows; only `lint` lists missing English. Use `lint` in the phase 6 check.
+- `emulator-qa.md` (emu.py `--var`): `FRAMES` is the driver's own global; a script variable of that name stops the run early. Use another name.
+- `emulator-qa.md` (`pcsx2-headless` parallel): with `--jobs 8` 2 of 36 cold boots died partway without a message; the same scenes passed 4 of 4 on their own. Rerun with `--resume` before looking for a bug.
+- `translation.md` (Voiced FMV): text can be drawn over a PS2 movie at the player's return. The player has no new picture on every second frame, so draw then too, and into the movie's own layer, after its tiles.
+- `translation.md` (Story pass): an `ok` verdict still lists new minor remarks each round. Stop at a round without Critical or Important findings; every later edit makes its chapter stale.

@@ -11,8 +11,8 @@
   "op": 249,
   "box": "narration",
   "jp": "語ろうか？",
-  "en": "",
-  "status": "todo",
+  "en": "Shall I explain?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 211,
   "box": "choice",
   "jp": "見る",
-  "en": "",
-  "status": "todo",
+  "en": "Watch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "op": 211,
   "box": "choice",
   "jp": "見ない",
-  "en": "",
-  "status": "todo",
+  "en": "Don't watch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "op": 249,
   "box": "narration",
   "jp": "ご～にょごにょごにょご～にょ#nごにょ？！",
-  "en": "",
-  "status": "todo",
+  "en": "Mu~tter mutter mutter mu~tter#nMutter?!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "op": 249,
   "box": "narration",
   "jp": "ご～にょごにょごにょご～にょ",
-  "en": "",
-  "status": "todo",
+  "en": "Mu~tter mutter mutter mu~tter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "op": 249,
   "box": "narration",
   "jp": "といった感じで　合成できますＹＯ",
-  "en": "",
-  "status": "todo",
+  "en": "And that's how you do synthesis, YO",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -16,8 +16,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]アイテムを手に入れました！#Kn[0,9999]",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]I found an item!#Kn[0,9999]",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  }

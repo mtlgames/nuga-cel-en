@@ -1,0 +1,173 @@
+JP	EN	note
+マヤ	Maya	heroine, Red Lance
+レイア	Rayre	heroine; alt Leia (closest Western name, but it recalls Star Wars), Rhea
+ピヨ	Piyo	heroine; chick's cheep, ties in with ピヨコ饅頭 and her chick-headed hammer (207)
+セレナ	Selena	heroine, strategist
+ムラサキ	Murasaki	heroine; "purple"
+ムラサキ・シグレ	Murasaki Shigure	full name only in 091; already given name first
+ルール	Rule	Ruu's disguise; must start with the same letters as Ruu (joke in 015_001C78); alt Rulu, Lule
+ミューテル・ルール	Mutel Rule	full magical-girl name; alt Mutelle, Muter
+ルゥ	Ruu	Master of Shibuya; alt Roux, Lou, Lu. If changed, change Rule to match
+キャッツ・ルゥ	Cats Ruu	full name; keep this order, Ruu is what she is called; alt Katz Ruu
+クレット	Kurette	talking cat; alt Clet, Crett, Curette
+アン	Ann	short for Anglet; alt An, Anne
+アングレット	Anglet	full name (008, 014); alt Anglette
+リール	Riel	Master of Ota; alt Reel, Lir, Lille. "２リール" in sd_18 is just two reels of thread
+リールレイ・フェレス	Rielray Pheles	full name (007); surname probably from Mephistopheles; alt Feles
+ラミュウ	Lamyu	Master of Toshima; alt Ramyu, Lamew
+ラミュウ・ベリアス	Lamyu Belias	full name; surname probably from Belial; alt Berias
+千代	Chiyo	Master of Chiyoda (reveal in 020)
+流瀬千代	Chiyo Nagase	Western order. Reading of 流瀬 is not given in the game text: Nagase assumed, Ruse or Nagarese possible
+ウェル	Wel	Master of Shinjuku; single l so it does not read as the word "Well"
+ウェルディー	Weldy	full name, 021; sd_01 has ウェルディ; alt Verdi, Weldie
+パレット	Palette	Zambi's agent; alt Pallet
+ザンビ	Zambi	demon king; alt Zanbi. Not "Zombie"
+ザンビ・ザンバ	Zambi Zamba	full name, only in sd_01
+メナ	Mena	sd_00 only, never speaks in the events
+メレナ	Melena	full name of Mena, sd_01
+マスター	Master	player's title and that of all ward rulers; capital M
+ミナトのマスター	Master of Minato	how Ruu/Rule addresses the player
+ナレーション	Narrator	speaker tag
+兵士	Soldier	speaker tag
+店員	Shopkeeper	speaker tag, exactly 10 letters; alt Clerk
+一同	Everyone	speaker tag; alt All
+？？？	???	speaker tag
+お姉様	Onee-sama	Selena to Lamyu; also written お姉さま; alt Sister
+区長	Ward Mayor	menu word for Master; alt Ward Chief
+代理区長	acting mayor	086
+トーキョー２３	Tokyo 23	setting; トーキョー alone is Tokyo
+ミナト	Minato	player's ward
+シブヤ	Shibuya	ward
+オオタ	Ota	ward
+トシマ	Toshima	ward
+チヨダ	Chiyoda	ward
+シンジュク	Shinjuku	ward
+ブンキョウ	Bunkyo	ward, ruined
+イタバシ	Itabashi	ward
+チュウオウ	Chuo	ward
+セタガヤ	Setagaya	ward
+メグロ	Meguro	ward
+シナガワ	Shinagawa	ward
+スギナミ	Suginami	ward
+ネリマ	Nerima	ward
+ナカノ	Nakano	ward
+キタ	Kita	ward
+アダチ	Adachi	ward
+アラカワ	Arakawa	ward
+タイトウ	Taito	ward
+カツシカ	Katsushika	ward
+エドガワ	Edogawa	ward
+コウトウ	Koto	ward
+スミダ	Sumida	ward
+サイタマ	Saitama	in the ward list; also 埼玉 in elf.json
+〜区	... Ward	"Minato Ward"; drop "Ward" when space is short and the sense is clear
+エリア	area	synonym of ward in dialogue
+レッドランス	Red Lance	Minato's army; "Red Lance Army" for レッドランス軍
+ホワイトテール	White Tail	Shibuya's army
+ブルーセイル	Blue Sail	Ota's army
+グリーンシーズ	Green Seeds	Toshima's army; alt Green Seas, Green Seize
+オレンジネイル	Orange Nail	Chiyoda's army
+パープルメイス	Purple Mace	Shinjuku's army
+ブラックロック	Black Rock	sd_02 only, unused
+ザンビ軍	Zambi Army	demon army
+ぽけっとナイツ	Pocket Knights	Palette's strike unit (011); cute hiragana, alt Pokey Knights
+赤槍	Red Spear	general store; same meaning as Red Lance, so an in-joke; alt Akayari. 赤槍さん in dialogue: "the Red Spear"
+白槍	White Spear	the shop while the party is in Shibuya (sd_18); alt Shirayari
+ミナトタワー	Minato Tower	home base, Tokyo Tower spoof, Maya's obsession
+ミナトタワー君１号	Minato Tower-kun No. 1	Maya's named ornaments (073); also ２号君, ４９号
+タワー電灯君	Tower Lamp-kun	073
+トチョウ	Tocho	Shinjuku headquarters, city hall spoof; alt City Hall
+ロストヴィレッジ	Lost Village	ruin in Bunkyo; keep "Lost" out of the Apocrypha name
+ミナトドリームランド	Minato Dreamland	amusement park (076)
+ミナドリ	MinaDream	short form of Minato Dreamland
+封印の地	the land of the seal	035 and parallels
+『欠落たる異聞書』	Fragmented Apocrypha	key item, three pieces: a book, a gem and a person, so do not say "books" before 014 reveals it; alt Missing Apocrypha, Lacunary Apocrypha
+異聞書	Apocrypha	short form
+魔光石	Magilight Stone	the gem, second piece (062); alt Demonlight Stone
+転移封印	Transference Seal	seals into a bloodline (062); alt Transfer Seal
+負のエネルギー	negative energy	what Kurette gathers
+覇者	ruler of the world	世界の覇者; alt supreme ruler, conqueror
+世界統一	unify the world	the "world" is the 23 wards
+カオスカルチャー	Chaos Culture	Zambi's goal
+カオス	chaos	001; narrator's favourite word
+魔王	demon king	lower case
+魔族	demons	alt demonkind
+女神と魔王	The Goddess and the Demon King	fairy tale, 010
+邪法	dark arts	Riel's research; alt forbidden arts
+邪の力	dark power	008
+魔医学	magimedicine	Riel; Piyo mishears it as まいがく in 011
+魔科学	magiscience	Chiyoda; must pair with magimedicine
+理の時	the hour of reason	Riel's cry, 011; meaning unclear, alt the time of truth
+時空振動爆弾	spacetime bomb	Wel, 031; full: spacetime oscillation bomb
+人体実験	human experiments	007
+同盟区	allied ward	Shibuya's status, 006
+共存	coexistence	093
+軍師	strategist	Selena; 085 calls Kurette one too
+参謀	staff officer	Palette, 011
+支配力	Control	ward control gauge
+疲労度	Fatigue	gauge
+耐久度	Durability	costume gauge
+必殺技	Special	costume power attack; alt Finisher
+コスチュームパワー	Costume Power	002
+コスチューム	costume	clothes that give power
+圧勝	Total Victory	battle result, 002
+勝利	Victory	battle result, 002
+引き分け	Draw	battle result, 002
+敗北	Defeat	battle result, 002
+惨敗	Crushing Defeat	battle result, 002
+１００００Ｇ	10,000G	price of one costume, running gag (002, 006)
+ピヨコ饅頭	Piyoko Manju	Piyo's favourite, spoof of the chick-shaped Hiyoko sweets; alt Piyoko buns
+ピヨコ饅頭Ｚ	Piyoko Manju Z	003
+ピヨコ饅頭ハバネロ味	Habanero Piyoko Manju	094
+チョコドリアントマト風味	choco-durian-tomato flavor	086
+マンドラゴラ	mandragora	love potion ingredient, 074; alt mandrake
+惚れ薬	love potion	074
+三味線協会	Shamisen Association	087; shamisen are covered in cat skin, which is why Kurette panics
+医療班	medical team	088-091
+ドジっ子症候群	klutz syndrome	091 punchline; alt Clumsy Girl Syndrome
+ドジっコ	klutz	001, 088-091
+とても萌える	extremely moe	091, in the medical report
+脳筋	musclebrain	092, Rayre on Piyo; alt meathead
+魔法少女	magical girl	Rule
+パネールポエレール フルレットォ	Panel Poelle, Fullretto!	Rule's spell, 014; garbled differently every time, nonsense in JP too
+パエールポレール	Pael Porelle	second garbled version, 014
+パレールモレール フルラットー	Parel Morelle, Fullratto!	third garbled version, 014
+マジックハンマー	Magic Hammer	014
+サービス回	service episode	016; alt fan-service episode
+ぺたんこ	flat	016 insult gag; ぺったんこ the same
+ぺたんこ星人	flat alien	Piyo's name for Palette (016, 065); alt Flat-tian
+ぺたんこパワー	flat power	016
+飛んで日にいる夏みかん	like summer oranges to the flame	Ruu 004; from 飛んで火に入る夏の虫 (moths to a flame)
+早起きは３Ｇの毒	the early bird gets 3G of poison	Rule 057; from 早起きは三文の徳
+噂をすれば蜂が刺す	speak of the devil and a bee will sting	Rule 112; from 噂をすれば影
+立ってるものは孫でも使え	if he's standing, put even your grandson to work	Rule 113; from 立っている者は親でも使え
+君子危きに豹変す	a wise man turns leopard at danger	Rule 094; blend of 君子危うきに近寄らず and 君子豹変す. Rayre asks if the wise man snaps
+急がばネコも棒に当たる	haste makes the cat walk into a stick	Piyo 011; blend of 急がば回れ and 犬も歩けば棒に当たる
+おちゃのこ茶飯	easy as pie and tea	Rule, sd_18; blend of お茶の子さいさい and 日常茶飯
+ダディャーナザァンオンドゥルルラギッタンディスカー	garbled "Why did you betray us!?"	Piyo 014; Kamen Rider Blade meme, write it slurred; Kurette calls the joke too old
+呪文なんて飾り	Spells are only for show	Rule 014; Gundam, Zeong's legs
+初ミモガ	Hatsu-Mi-mmph!	Piyo 014_008F28; Hatsune Miku cut off after 初耳, Rayre cites copyright
+目が～	My eyes!	Rule 022; Laputa
+返事が無い、ただの…	No reply. It's just a...	Piyo 042; Dragon Quest corpse line
+ガタガタ震えて命乞いする準備はＯＫ？	Ready to shiver, shake and beg for your life?	Piyo 031; Hellsing
+見せてもらおうか 新型のコスチュームの性能とやらを	Show me what this new costume can do!	Piyo 074; Gundam, Char
+こんな石ころピヨが押し返してやる	Piyo will push back a lousy rock like this!	Piyo 074; Char's Counterattack
+奴らは化け物か	Are they monsters!?	Kurette 212; Gundam, Char
+悲しいけど、これ戦争なのよ	Sad, but this is war...	Maya, sd_18 dismiss menu; Gundam, Sleggar
+今は私のルートなんだから	this is my route now	Piyo 083
+２周目	second playthrough	002
+大人の事情	grown-up reasons	014
+空気読め	read the room	021, 071, 079
+ガメオベラ	Gaem Ovar	title of 027, comic misreading of GAME OVER
+セラフェノ	Serafeno	title of 065; meaning unknown, perhaps seraph
+弱肉強食ED	Survival of the Fittest Ending	elf.json name of 063
+バッドED	Bad Ending	elf.json name of 064
+もにょもにょ	mumble mumble	Palette 021; Wel comments on the word itself
+襲われた・おすそわけ	(mishearing)	Rule and Maya 095: gasped "お、お…そっ…わ、れて" (she means おすそわけ, sharing) heard as 襲われて (attacked); needs an English pair
+ビリビリソード	Zappy Sword	Maya's weapon, 206
+まさかり	Battle-axe	Piyo's weapon, 207; carries a chick
+火炎槍	Flame Spear	Rayre's weapon, 208
+いやされない杖	Unhealing Staff	Selena's weapon, 209; pun on いやしの杖, Healing Staff
+祝い杖	Blessing Staff	Murasaki's weapon, 210; pun on 呪い杖, Cursed Staff (look-alike kanji)
+うぉーぴっく	War Pick	Rule's weapon, 211; cute hiragana
+ミナトの迷宮 物置	Minato storeroom	first dungeon, 204; sd_10 ミナトタワー物置

@@ -15,8 +15,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]アイテムを手入しましたわ！#Kn[0,9999]",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]I've acquired an item, I'll have you know!#Kn[0,9999]",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  }

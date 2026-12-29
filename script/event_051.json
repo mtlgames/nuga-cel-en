@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ロストヴィレッジ…#nこんなにも荒れ果てて…",
-  "en": "",
-  "status": "todo",
+  "en": "The Lost Village... To think that it lies in such ruin...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -28,8 +28,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "静かなる大地。#n静かなる風…。#n静かなる太陽の炎…",
-  "en": "",
-  "status": "todo",
+  "en": "Silent earth. Silent wind... Silent flames of the sun...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そして静かなる恵みの雨…",
-  "en": "",
-  "status": "todo",
+  "en": "And silent rain of blessing...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレット？",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -95,8 +95,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "フフフ…#nあはははははははは！！",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... Ahahahahahahaha!!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -128,8 +128,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ついに、ついにきたのよ！　#nこの時が！！",
-  "en": "",
-  "status": "todo",
+  "en": "At last! At long last, the time has come!!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -145,8 +145,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレット、あなた…？",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette, are you...?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -162,8 +162,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "全ての勢力は滅び、もうすぐ#n世界は我がザンビ軍のものと#nなる！！",
-  "en": "",
-  "status": "todo",
+  "en": "Every power has fallen, and soon the world will belong to my Zambi Army!!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -179,8 +179,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "！？",
-  "en": "",
-  "status": "todo",
+  "en": "!?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -196,8 +196,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "見て、セレナ…この場所#nこの大気に集まり渦巻く争いの#n遺恨…禍々しい憎悪…",
-  "en": "",
-  "status": "todo",
+  "en": "Look, Selena... The grudges of war gather and swirl in the air of this place... Such baleful hatred...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -213,8 +213,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そう、この負のエネルギーこそ#n必要だったのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, this negative energy is exactly what I needed!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -230,8 +230,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あなた達愚かな人間が争って#nきてくれたおかげで…#n復活が出来るわ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks to all your fighting, you foolish humans... resurrection is at last within reach!!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -247,8 +247,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "まさか、あなたがっ！？",
-  "en": "",
-  "status": "todo",
+  "en": "It cannot be... You!?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -264,8 +264,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ククク…あはははは！　#n今こそ開放の時！！",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... Ahahahaha! Now is the hour of release!!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -281,8 +281,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -297,8 +297,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "『#Color[3]欠落たる異聞書#Color[0]』！？",
-  "en": "",
-  "status": "todo",
+  "en": "The '#Color[3]Fragmented Apocrypha#Color[0]'!?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -314,8 +314,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "しまった！　#n間に合わなかったか！",
-  "en": "",
-  "status": "todo",
+  "en": "Damn! We are too late!",
+  "status": "done",
   "notes": "",
   "speaker": "アン"
  },
@@ -331,8 +331,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "アン！　それにみんな！",
-  "en": "",
-  "status": "todo",
+  "en": "Ann! And everyone!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -348,8 +348,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -364,8 +364,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "話はアンから聞いたわ！　#nまさか…あなたがザンビ#nだったなんてね！",
-  "en": "",
-  "status": "todo",
+  "en": "Ann told us everything! I can't believe it... You, of all people, were Zambi!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -381,8 +381,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ほんと…#nあなたたちはおバカねぇ…",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly... What a bunch of dummies you are...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -398,8 +398,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,14]むぅー！　#nピヨはバカじゃないもん！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,14]Muuu! Piyo's not a dummy!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -415,8 +415,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]とりあえず…揃ったとこで#n相手してあげるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Now that you're all here... I'll do you the honor of taking you all on!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -432,8 +432,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "かかってらっしゃい！",
-  "en": "",
-  "status": "todo",
+  "en": "Come and get me!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  }

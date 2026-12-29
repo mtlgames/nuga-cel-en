@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ～酷い目にあったわ…",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, that was a nightmare...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "度々すいませんマスター。#n何をやっていいか解らない～！#nってならないように…",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry to bother you again, Master. I don't want you wailing 'I have no idea what to do!'...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "念の為メインメニューの説明も#nしておこうかと思うのですが、#nお聞きになりますか？",
-  "en": "",
-  "status": "todo",
+  "en": "So, just in case, I thought I'd explain the main menu as well. Would you like to hear it?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -78,8 +78,8 @@
   "op": 211,
   "box": "choice",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Yes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "op": 211,
   "box": "choice",
   "jp": "いいえ",
-  "en": "",
-  "status": "todo",
+  "en": "No",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "流石マスター！　自分の力で#n進める、ということですね！",
-  "en": "",
-  "status": "todo",
+  "en": "That's our Master! So you're going to figure it all out on your own!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -143,8 +143,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "失礼しました。それでは#nご指示をお願いします！",
-  "en": "",
-  "status": "todo",
+  "en": "Pardon me. Well then, your orders, please!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -160,8 +160,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,8 +176,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "では、ここじゃ説明しづらいので#n移動いたしましょう。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, it's hard to explain here, so let's go somewhere else.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -193,8 +193,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]おっと、ちょっとカメラに近かったかしら…#n#X[-20]まあ、気にしないで下さい",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Oops, was I a little too close to the camera...?#n#X[-20]Well, please don't mind that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,8 +209,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここの辺の項目の説明は#n#X[-20]マヤ達がすると思いますから…",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]I expect Maya and the others will explain#n#X[-20]the menu items around here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,8 +225,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]今回はちょっと突っ込んだ説明をしますね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]So this time, I'll go into a bit more depth.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,8 +241,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ゲームを進めるにはまずここ！#n#X[-20]移動です！#n#X[-20]ここから全てが始まります！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]To get anywhere in the game, start here!#n#X[-20]It's Move!#n#X[-20]This is where everything begins!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,8 +257,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]そしてお店！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]And the Shop!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,8 +273,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]コスチュームを買ったり、#n#X[-20]合成で強化したりできます。#n#X[-20]あと服の修理はここで出来ます。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]You can buy costumes here,#n#X[-20]or strengthen them through synthesis.#n#X[-20]This is also where you get clothes repaired.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]…申し訳ないのですがマスター。#n#X[-20]マヤたちの服では勝てないかもしれませんので、#n#X[-20]出来れば新しい服を買ってあげてください。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]...I'm sorry to have to ask, Master, but Maya and the girls#n#X[-20]might not be able to win in the clothes they have now.#n#X[-20]Please buy them some new ones if you can.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,8 +305,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]さらに仲間！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]And then there's Party!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,8 +321,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここで着替えたり、回復したり出来ます。#n#X[-20]あと仲間を集めるで、兵士を募集することも#n#X[-20]出来ます。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Here you can change outfits, heal and so on.#n#X[-20]You can also sign up soldiers#n#X[-20]with Recruit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]それではゲーム進行上で#n#X[-20]一番重要な『移動』について説明しますね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Now let me explain Move,#n#X[-20]the most important part of making progress.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -353,8 +353,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]まず、自分の区を選択すると#n#X[-20]こんな感じのメニューが出ます。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]First, when you select your own ward,#n#X[-20]a menu like this appears.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ゲーム進行上重要なイベントは",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Events that matter for making progress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここに星で表示されます。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]are marked here with a star.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]とりあえず選んどけば間違いありません。#n#X[-20]星はマップの上からでも解るように#n#X[-20]なっているので安心してください。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Just pick those and you can't go wrong.#n#X[-20]You can see the stars from the map too,#n#X[-20]so don't worry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -417,8 +417,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]マヤ達の個人的なイベントはハートで表示されます。#n#X[-20]これは星が出てる時には表示されません。#n#X[-20]仕事第一です。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Maya and the girls' personal events have a heart.#n#X[-20]These don't show up while there's a star.#n#X[-20]Work comes first.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -433,8 +433,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]迷宮がある区はここから入る事ができますよ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]If a ward has a dungeon, you can enter it from here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,8 +449,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ミナトの迷宮は物置！#n#X[-20]…ちょっとは整理しなさいって言ってるのに、#n#X[-20]あの子達は…",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Minato's dungeon is the storeroom!#n#X[-20]...I keep telling them to tidy it up a little,#n#X[-20]but those girls...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -465,8 +465,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]おっと話がそれちゃいましたね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Oops, I got sidetracked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -481,8 +481,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]迷宮は通路と玉（部屋）で構成されてます。#n#X[-20]玉には色がついているのですが、#n#X[-20]それぞれ意味があります。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Dungeons are made up of passages and orbs (rooms).#n#X[-20]The orbs come in different colors,#n#X[-20]and each color has a meaning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,8 +497,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[1]赤い玉#Color[0]』はモンスターが潜んでいるので、#n#X[-20]踏むと戦闘になります。#n#X[-20]しかも消えないので注意してくださいね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]A '#Color[1]red orb#Color[0]' has monsters lurking in it,#n#X[-20]so stepping on it starts a battle.#n#X[-20]And it never goes away, so please be careful.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -513,8 +513,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『白い玉』は特に何もありません。#n#X[-20]インターバルポイントですね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]A 'white orb' has nothing in particular.#n#X[-20]It's a rest point.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -529,8 +529,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[10]緑の玉#Color[0]』は素材収集やイベントが発生します。#n#X[-20]イベントは一回しか発生しませんが、素材収集は#n#X[-20]ダンジョンを出入りすると復活します。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]A '#Color[10]green orb#Color[0]' lets you gather materials or starts an event.#n#X[-20]Events only happen once, but materials come back#n#X[-20]when you leave the dungeon and enter again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,8 +545,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]厄介なのが『#Color[3]？#Color[0]』です！ これはトラップのマークで、#n#X[-20]ＨＰが減ったり、モンスターが襲ってきたりして#n#X[-20]大変な目にあうので気をつけてくださいね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]The nasty one is the '#Color[3]?#Color[0]'! That's the mark of a trap.#n#X[-20]You might lose HP or get attacked by monsters.#n#X[-20]It's just awful, so please watch out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -561,8 +561,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]そして最後に看板！#n#X[-20]これを踏むと、それ以降この看板から#n#X[-20]スタートすることが出来るようになります。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]And last of all, signposts!#n#X[-20]Once you step on one,#n#X[-20]you can start from that signpost from then on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,8 +577,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]迷宮の説明は以上です。#n#X[-20]では次の説明は…",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]That's all for dungeons.#n#X[-20]Now, the next thing to explain is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]投資！　支配した区の収入をＵＰ出来ます。#n#X[-20]地味ですが、ここにお金をかけておかないと#n#X[-20]後々困りますよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Invest! This raises the income of wards you control.#n#X[-20]It's not flashy, but if you don't spend money here,#n#X[-20]you'll be in trouble later on!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,8 +609,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]区ごとに投資できる上限がありますが、#n#X[-20]とりあえず６００～８００ぐらいには#n#X[-20]しておいた方がいいと思います！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]There's a limit to how much you can invest in each ward,#n#X[-20]but for now, I think you should raise it#n#X[-20]to about 600 to 800!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -625,8 +625,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]さて、お次は攻め込み方",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Now, next up is how to invade.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,8 +641,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]我が軍の支配している区に隣接していて、#n#X[-20]攻め込める区にはこの項目が出ます！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]This option appears for wards you can invade,#n#X[-20]the ones bordering a ward our army controls!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -657,8 +657,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]これを選択すれば、攻め込む事ができますよ！　ただし！！#n#X[-20]#Scale[1.3]#Color[1]自分の支配してる区と#n#X[-20]隣接してないといけません！#Color[0]#Scale[1.0]",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Select it, and you can invade! However!!#n#X[-20]#Scale[1.3]#Color[1]It has to border a ward#n#X[-20]that you control!#Color[0]#Scale[1.0]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -673,8 +673,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]あ、そうそう、強敵がいる区はあたしやセレナが#n#X[-20]ＧＯサインを出すまで待って下さいね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Oh, that's right. If a ward has a powerful enemy,#n#X[-20]please wait until Selena or I give the go-ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,8 +689,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ぶっちゃけるとイベントが起きるまで#n#X[-20]攻め込めない区があるってことです。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]To be blunt, there are wards you can't invade#n#X[-20]until an event happens.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -705,8 +705,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]さて、こんなところでしょうか。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Well, I think that about covers it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,8 +721,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]それではご指示をお願いしますね！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Now then, your orders, please!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -29,7 +29,7 @@ def main():
     files = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "tests").glob("test_*.py"))
     parts = [["-m", "pytest", "-q", "-m", "not slow", f] for f in files]
     if (ROOT / "tools/batches.py").exists():
-        parts.append(["tools/batches.py", "check"])
+        parts.append(["tools/batches.py", "lint"])
     with ThreadPoolExecutor(JOBS) as pool:
         passed = list(pool.map(run, parts))
         if "--slow" in sys.argv and all(passed):

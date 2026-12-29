@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そ、そんな！　#nマスター！　マスター！！",
-  "en": "",
-  "status": "todo",
+  "en": "N-No! Master! Master!!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "うう…こんな、こんな結末…",
-  "en": "",
-  "status": "todo",
+  "en": "Uhh... It can't... It can't end like this...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "な、なんで…",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Why...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "うぐっえぐっ…",
-  "en": "",
-  "status": "todo",
+  "en": "Hic... sniff...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "アン、再度封印することは#n出来るのですか？",
-  "en": "",
-  "status": "todo",
+  "en": "Ann, is it possible to seal him again?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -112,8 +112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…無理よ。　流石にそこまで#n調べられなかった…",
-  "en": "",
-  "status": "todo",
+  "en": "...No. Even I could not find out that much...",
+  "status": "done",
   "notes": "",
   "speaker": "アン"
  },
@@ -129,8 +129,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "じゃ、じゃあ…",
-  "en": "",
-  "status": "todo",
+  "en": "Th-Then...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -146,8 +146,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "滅ぼすしか…ありません",
-  "en": "",
-  "status": "todo",
+  "en": "We have no choice... but to destroy him.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -163,8 +163,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "！？",
-  "en": "",
-  "status": "todo",
+  "en": "!?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -180,8 +180,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そ、そこまでしなくても！",
-  "en": "",
-  "status": "todo",
+  "en": "Y-You don't have to go that far!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -197,8 +197,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マ…この男は今までの#n暮らしを、思いを、否定し#n魔王として私達と戦いました",
-  "en": "",
-  "status": "todo",
+  "en": "Ma... This man turned his back on his old life and all he felt, and fought us as the demon king.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -214,8 +214,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "もう…#n私達のマスターは居ないのです",
-  "en": "",
-  "status": "todo",
+  "en": "Our Master... is no longer here.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -231,8 +231,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そんな…",
-  "en": "",
-  "status": "todo",
+  "en": "No...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -248,8 +248,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "セレナ、私の魔術で…",
-  "en": "",
-  "status": "todo",
+  "en": "Selena, with my magic...",
+  "status": "done",
   "notes": "",
   "speaker": "アン"
  },
@@ -265,8 +265,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いいえ、私が決着をつけます",
-  "en": "",
-  "status": "todo",
+  "en": "No. I shall end this myself.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -282,8 +282,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そう…",
-  "en": "",
-  "status": "todo",
+  "en": "I see...",
+  "status": "done",
   "notes": "",
   "speaker": "アン"
  },
@@ -299,8 +299,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…マスター…さようなら…",
-  "en": "",
-  "status": "todo",
+  "en": "...Master... Goodbye...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -316,8 +316,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ぐっ、がはっ！！！",
-  "en": "",
-  "status": "todo",
+  "en": "Ghk... Gah!!!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -349,8 +349,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なっ！？",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -366,8 +366,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]クレット！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Kurette!?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -383,8 +383,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]マスター…もう独りは…#nお傍…に…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Master... I don't want to be alone again... Let me stay... by your side...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -400,8 +400,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "こ、こんな…",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is just...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -417,8 +417,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "アン",
-  "en": "",
-  "status": "todo",
+  "en": "Ann",
+  "status": "done",
   "notes": ""
  },
  {
@@ -433,8 +433,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さようなら…#nミナト区のマスター。#nそして",
-  "en": "",
-  "status": "todo",
+  "en": "Farewell... Master of Minato Ward. And...",
+  "status": "done",
   "notes": "",
   "speaker": "アン"
  },
@@ -450,8 +450,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレット…魔王の婚約者…",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette... the demon king's fiancee...",
+  "status": "done",
   "notes": "",
   "speaker": "アン"
  },
@@ -483,8 +483,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クリアデータのセーブを行いますか？#n（クリアデータをロードする事で#n２週目をプレイする事ができます）",
-  "en": "",
-  "status": "todo",
+  "en": "Save clear data?#n(Load clear data to start a second playthrough.)",
+  "status": "done",
   "notes": "",
   "speaker": ""
  },
@@ -500,8 +500,8 @@
   "op": 211,
   "box": "choice",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Yes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -516,8 +516,8 @@
   "op": 211,
   "box": "choice",
   "jp": "いいえ",
-  "en": "",
-  "status": "todo",
+  "en": "No",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,8 +548,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クリアデータはセーブされませんが#n本当によろしいですか？#nよろしければタイトルに戻ります。",
-  "en": "",
-  "status": "todo",
+  "en": "Clear data will not be saved. Are you sure? If so, you will return to the title screen.",
+  "status": "done",
   "notes": "",
   "speaker": ""
  },
@@ -565,8 +565,8 @@
   "op": 211,
   "box": "choice",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Yes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,8 +581,8 @@
   "op": 211,
   "box": "choice",
   "jp": "やっぱりセーブする",
-  "en": "",
-  "status": "todo",
+  "en": "Save after all",
+  "status": "done",
   "notes": ""
  }
 ]

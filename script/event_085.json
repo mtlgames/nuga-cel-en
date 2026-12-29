@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…以上です。#n定例作戦会議はこれで#n終了となります",
-  "en": "",
-  "status": "todo",
+  "en": "...That is all. This concludes our regular strategy meeting.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "おわったーーー！！　#nルゥちゃん家に行って#nくるねっ！",
-  "en": "",
-  "status": "todo",
+  "en": "All doooone!! I'm going over to Ruu-chan's house!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -45,8 +45,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]はやっ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]That was fast!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -62,8 +62,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]３秒前までは寝てたのに…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]She was asleep until three seconds ago...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -79,8 +79,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレット、マスターちょっと#nお時間宜しいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette, Master, may I have a moment of your time?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -96,8 +96,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ん？　ええ、いいわよ",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Sure, that's fine.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -129,8 +129,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なんの相談かしら？",
-  "en": "",
-  "status": "todo",
+  "en": "Wonder what they're discussing.",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -146,8 +146,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "レッドランスの軍師二人と#n指導者ですから、色々と#n込み入った話もあるのでは？",
-  "en": "",
-  "status": "todo",
+  "en": "It's Red Lance's two strategists and its leader... I'm sure they have some complicated things to discuss.",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -163,8 +163,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "まあ、そりゃそうよね",
-  "en": "",
-  "status": "todo",
+  "en": "Well, yeah, I guess they would.",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -180,8 +180,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…以上により、シブヤから#nコスチューム資源の買い入れと#n食料輸出は順調といえます",
-  "en": "",
-  "status": "todo",
+  "en": "...Thus, our costume material imports from Shibuya and our food exports are going smoothly.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -197,8 +197,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,8 +213,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "シブヤへは一方的な援助に#nなるかと思ってたけど、#n結構良い感じなのねぇ",
-  "en": "",
-  "status": "todo",
+  "en": "I figured we'd be helping Shibuya out for nothing in return, but this is working out pretty nicely, huh?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -230,8 +230,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ええ、なんとか対等な立場を#n保っております",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. We are managing to keep things on an equal footing.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -247,8 +247,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -263,8 +263,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そこまでしなくても…#nとも、ちょっと思っちゃうわ",
-  "en": "",
-  "status": "todo",
+  "en": "Do we really have to go that far, though...? I can't help wondering a little.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -280,8 +280,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "今後のこともあります。#n私達は侵略者ではないと周囲の#n区に喧伝もしませんと",
-  "en": "",
-  "status": "todo",
+  "en": "We must think of the future. We need to let the wards around us know that we are not invaders.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -297,8 +297,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,8 +313,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あなたも気苦労が絶えない#nわねぇ",
-  "en": "",
-  "status": "todo",
+  "en": "There's just no end to your worries, is there?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -330,8 +330,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦労だなんてそんな…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I would not call them worries...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -347,8 +347,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "私の前々からやりたかった事を#nやれているのです。#n苦労なんて思っておりません",
-  "en": "",
-  "status": "todo",
+  "en": "I am finally able to do what I have wanted to do for so long. I do not see it as a hardship at all.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -364,8 +364,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "関心な心がけね。#nね？　マスター",
-  "en": "",
-  "status": "todo",
+  "en": "Now that's an admirable attitude. Right, Master?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -381,8 +381,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ご苦労様",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for your hard work",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,8 +397,8 @@
   "op": 211,
   "box": "choice",
   "jp": "当然の事",
-  "en": "",
-  "status": "todo",
+  "en": "It's only to be expected",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はい…ありがとうございます",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... Thank you very much.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -430,8 +430,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "今後も一層マスターのお力に#nなれるように努力致します",
-  "en": "",
-  "status": "todo",
+  "en": "I shall strive to be of even greater help to you from now on, Master.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -447,8 +447,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "硬いわねぇ…",
-  "en": "",
-  "status": "todo",
+  "en": "So stiff...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -464,8 +464,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "性格ですので、こればっかりは#n…ふふふ",
-  "en": "",
-  "status": "todo",
+  "en": "It is my nature, so I am afraid there is no helping that... Hee hee hee.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -497,8 +497,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ええ、おっしゃる通りです。#n軍師としてはこれぐらい当然#nです…",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, it is just as you say. For a strategist, this much is only to be expected...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -514,8 +514,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "と、言いつつもなんだか#n悲しそうね…？",
-  "en": "",
-  "status": "todo",
+  "en": "You say that, but you look kind of sad...?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -531,8 +531,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いえ、そんなことは…",
-  "en": "",
-  "status": "todo",
+  "en": "No, not at all...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -548,8 +548,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…ところでクレット",
-  "en": "",
-  "status": "todo",
+  "en": "...By the way, Kurette.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -565,8 +565,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なによ？",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -582,8 +582,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "毛が生え揃うのが随分早いん#nですね",
-  "en": "",
-  "status": "todo",
+  "en": "Your fur has grown back remarkably quickly, has it not?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -599,8 +599,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -615,8 +615,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]ニャッ！？　#nま、まさか、またあたしの毛を#n狙って…！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Nya!? D-Don't tell me you're after my fur again...!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -632,8 +632,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,4]そんなことは…ふふふ",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,4]Why, I would never... Hee hee hee.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -649,8 +649,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,8 +665,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ニャ！　ニャー！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Nya! Nyaaah!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -682,8 +682,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "本当に冗談だったのに…",
-  "en": "",
-  "status": "todo",
+  "en": "I really was only joking...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -699,8 +699,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…さて、マスター？　クレット#nにはああ言いましたが…",
-  "en": "",
-  "status": "todo",
+  "en": "...Now then, Master? I know what I told Kurette, but...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -716,8 +716,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "やっぱり、ちょっと疲れて#nしまいました",
-  "en": "",
-  "status": "todo",
+  "en": "The truth is, I'm a little tired after all.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -733,8 +733,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ですので、少しだけご褒美を#n頂けませんか？",
-  "en": "",
-  "status": "todo",
+  "en": "So might I ask you for just a small reward?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -750,8 +750,8 @@
   "op": 211,
   "box": "choice",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Yes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -766,8 +766,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ダメ",
-  "en": "",
-  "status": "todo",
+  "en": "No",
+  "status": "done",
   "notes": ""
  },
  {
@@ -782,8 +782,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ありがとうございます…では、#n背中を貸して頂けますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you... Then, may I lean against your back for a moment?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -815,8 +815,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そうですか…我侭を言って#nしまい申し訳ありませんでした",
-  "en": "",
-  "status": "todo",
+  "en": "I see... I am sorry for being so selfish.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -832,8 +832,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それでは次の作戦の準備が#nありますのでこれで…",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, I have our next operation to prepare for, so if you will excuse me...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -849,8 +849,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それでは失礼します…",
-  "en": "",
-  "status": "todo",
+  "en": "Please excuse me, then...",
+  "status": "done",
   "notes": "",
   "speaker": ""
  },
@@ -866,8 +866,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -882,8 +882,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ふぅ…",
-  "en": "",
-  "status": "todo",
+  "en": "Phew...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },

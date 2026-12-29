@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスターお疲れではない#nですか？　マッサージでも#n致しましょうか？",
-  "en": "",
-  "status": "todo",
+  "en": "Are you not tired, Master? Shall I give you a massage?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "こう見えても、マッサージ、#n整体が得意なんですよ♪#nどうぞ、横になって下さい…",
-  "en": "",
-  "status": "todo",
+  "en": "I may not look it, but I have quite a knack for massages and spinal adjustments♪ Please, lie down...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },

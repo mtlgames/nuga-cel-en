@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これは…剣かしら？#nマヤが使えそうですので念のため#n持って行きましょう。",
-  "en": "",
-  "status": "todo",
+  "en": "This is... a sword, I believe? Maya should be able to use it, so let us take it along, just in case.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -28,8 +28,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]ビリビリソード#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Zappy Sword#Color[0]'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あっ！？#nこれ、こんな所にあったんだ…#nすっかり忘れてた。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh!? So this is where it was... I'd completely forgotten about it.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター。#n今度からはこの武器も#n使えますからね。",
-  "en": "",
-  "status": "todo",
+  "en": "Master. From now on, I can use this weapon, too, okay?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -78,8 +78,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]ビリビリソード#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Zappy Sword#Color[0]'.",
+  "status": "done",
   "notes": ""
  }
 ]

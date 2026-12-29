@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ザンビ軍が攻めて来ました！",
-  "en": "",
-  "status": "todo",
+  "en": "The Zambi Army is attacking!",
+  "status": "done",
   "notes": "",
   "speaker": "兵士"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ザンビ軍の猛威がここまで…",
-  "en": "",
-  "status": "todo",
+  "en": "So the fury of the Zambi Army has reached even here...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -45,8 +45,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ここは絶対に死守して#nみせるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "I'll defend this place to the death, just you watch!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -62,8 +62,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "私達は負けるわけには#nいかないのですから！",
-  "en": "",
-  "status": "todo",
+  "en": "After all... we can't afford to lose!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -79,8 +79,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "うん！　負けない！",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! We won't lose!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  }

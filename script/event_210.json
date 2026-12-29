@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これは…私には使えないタイプの#n杖ですね。",
-  "en": "",
-  "status": "todo",
+  "en": "This is... not a type of staff that I can use, it seems.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ムラサキなら使えると思いますので#n拾っておきましょう。",
-  "en": "",
-  "status": "todo",
+  "en": "I believe Murasaki could use it, so let us pick it up.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -45,8 +45,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]祝い杖#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Blessing Staff#Color[0]'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これは…私には使えないタイプの#n杖ですね。",
-  "en": "",
-  "status": "todo",
+  "en": "This is... not a type of staff that I can use, it seems.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ムラサキなら使えると思いますので#n拾っておきましょう。",
-  "en": "",
-  "status": "todo",
+  "en": "I believe Murasaki could use it, so let us pick it up.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -95,8 +95,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]祝い杖#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Blessing Staff#Color[0]'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "すごいですねー",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, isn't this amazing...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -128,8 +128,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ちょっとムラサキ。#nちゃんと前向いて歩かないと#n危ないわよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Murasaki. Watch where you're walking or you'll get hurt.",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -145,8 +145,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "もう…そこまでドジじゃないよ",
-  "en": "",
-  "status": "todo",
+  "en": "Come on... I'm not that much of a klutz.",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -162,8 +162,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "っきゃ！？",
-  "en": "",
-  "status": "todo",
+  "en": "Eep!?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -179,8 +179,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ちょっ！？#n大丈夫ムラサキ？",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa!? Murasaki, are you okay?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -196,8 +196,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "へ、平気…慣れてるから…",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm fine... I'm used to it...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -213,8 +213,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そういう問題じゃないでしょ…",
-  "en": "",
-  "status": "todo",
+  "en": "That's not the point...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -230,8 +230,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…あれ？#nこれなんだろう？",
-  "en": "",
-  "status": "todo",
+  "en": "...Huh? I wonder what this is...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -247,8 +247,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "どれどれ？#n…あー、これ今のあなたに#nぴったりだわ。",
-  "en": "",
-  "status": "todo",
+  "en": "Let me see... Oh, this could be a real blessing for you right about now.",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -264,8 +264,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "え？#nど、どういうこと？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Wh-What do you mean?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -281,8 +281,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はいはい。#n判らないならいいから#n先に進みましょう。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah. If you don't get it, never mind. Let's keep moving.",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -298,8 +298,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ちょ、ちょっとレイア？！",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey, Rayre!?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -315,8 +315,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]祝い杖#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Blessing Staff#Color[0]'.",
+  "status": "done",
   "notes": ""
  }
 ]

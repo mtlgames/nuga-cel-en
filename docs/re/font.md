@@ -46,6 +46,14 @@ The engine natively supports **two** fonts inside the same string:
     - `+0x10` `f32 scale`, `+0x14` `f32 width_factor`, `+0x18` `f32 delay`
   - Line alignment pass `0x002046B0` walks the current line's nodes, computes `[min_x, max_x]` using `x` and `x + w`, and shifts all nodes for `#Style[1]` (center) or `#Style[2]` (right).
 
+## The English build (verified in the emulator)
+
+- **Proportional spacing.** The hook at `0x2045D8` (`advance` in `tools/english.asm`) replaces the fixed 14.0 by a table of 256 floats, `vwf.advances()`. The engine still multiplies by scale and width and rounds per letter; `vwf.measure()` does the same, so the width checks match the screen.
+- **Palette.** The text engine never uses the texture's own palette: it builds a TEX0 with tbp + 1 (`0x1C51`) and the CLUT at `0x1C40` + `#Color`. Only four indices show: 0 clear, 1 grey halo at half alpha, 2 text colour at 3/4, 3 text colour. The texture's own CLUT (tbp `0x1C50`) is free, and holds white at rising alpha for the movie text.
+- **Long strings.** Fixed `SDL ` fields hold 15 or 63 bytes. The hook at `0x204098` (`copy`) expands byte `01` + two characters `'0'..'o'` into a string from a table in PH[1] (`english.Pool`). 135 strings use it. Names typed or stored in the save must not (`english.LITERAL`).
+- **PH[1]** (`0x1985000`, limit `0x10000`): vertical-name code, then `english.bin` at `0x1986000`–`0x1988000`, then strings and movie lists. The build prints the bytes used.
+- Cell `0x77` is a solid block, drawn stretched for the rectangles over the movies.
+
 ## Original phase 5 proposal (superseded)
 
 The [marker tour](marker.md) verified the native advance with the game's existing scale factors. Retain fixed spacing and use paired half-width characters in the short vertical strips. Revisit proportional spacing if English fitting needs it.

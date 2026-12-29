@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]おお、いい所に来ましたわね#n今からそちらに行こうかと#n思ってたところですわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Oh, you've come at a good time. I was just thinking of paying you a visit.",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]これ、ピヨに返しておいて#nくださいます？　#n面白かったって伝えて…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Would you return this to Piyo for me? And do tell her it was fun...",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -45,8 +45,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なんですの？　#n立ってるものは孫でも使えと#nいうではありませんか！",
-  "en": "",
-  "status": "todo",
+  "en": "What is it? Don't they say 'if he's standing, put even your grandson to work'!?",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },

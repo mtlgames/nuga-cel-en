@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いらっしゃい、マスター。#n丁度よかったわ",
-  "en": "",
-  "status": "todo",
+  "en": "Come on in, Master. You're just in time.",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ムラサキがさっき変なこと#n言っててね！　#nなんと…",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki said the weirdest thing a minute ago! Get this...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },

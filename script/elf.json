@@ -167,8 +167,8 @@
   ],
   "box": "save_title",
   "jp": "ＮＵＧＡーＣＥＬ！",
-  "en": "",
-  "status": "todo",
+  "en": "NUGA-CEL!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,8 +183,8 @@
   ],
   "box": "save_title",
   "jp": "ＮＵＧＡーＣＥＬ！",
-  "en": "",
-  "status": "todo",
+  "en": "NUGA-CEL!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   ],
   "box": "save_title",
   "jp": "ヴァラのわーる",
-  "en": "",
-  "status": "todo",
+  "en": "Vara Noir",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   ],
   "box": "memory_card",
   "jp": "起動時の初期化なので無視！",
-  "en": "",
-  "status": "todo",
+  "en": "Startup initialization, so ignore this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   ],
   "box": "memory_card",
   "jp": "セーブする場所を選択してください。",
-  "en": "",
-  "status": "todo",
+  "en": "Select where to save.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   ],
   "box": "memory_card",
   "jp": "ロードするデータを選択してください。",
-  "en": "",
-  "status": "todo",
+  "en": "Select the data to load.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   ],
   "box": "memory_card",
   "jp": "コンバートするデータを選択してください。",
-  "en": "",
-  "status": "todo",
+  "en": "Select the data to convert.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,8 +274,8 @@
   ],
   "box": "memory_card",
   "jp": "初期化中です。メモリーカード（ＰＳ２）を抜いたり#nコントローラを抜き差ししたり#n電源を切ったりしないでください。",
-  "en": "",
-  "status": "todo",
+  "en": "Formatting. Do not remove the memory card (PS2), connect or disconnect controllers, or turn off the power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   ],
   "box": "memory_card",
   "jp": "セーブ中です。メモリーカード（ＰＳ２）を抜いたり#nコントローラを抜き差ししたり#n電源を切ったりしないでください。",
-  "en": "",
-  "status": "todo",
+  "en": "Saving. Do not remove the memory card (PS2), connect or disconnect controllers, or turn off the power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   ],
   "box": "memory_card",
   "jp": "ロード中です。メモリーカード（ＰＳ２）を抜いたり#nコントローラを抜き差ししたり#n電源を切ったりしないでください。",
-  "en": "",
-  "status": "todo",
+  "en": "Loading. Do not remove the memory card (PS2), connect or disconnect controllers, or turn off the power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -322,8 +322,8 @@
   ],
   "box": "memory_card",
   "jp": "削除中です。メモリーカード（ＰＳ２）を抜いたり#nコントローラを抜き差ししたり#n電源を切ったりしないでください。",
-  "en": "",
-  "status": "todo",
+  "en": "Deleting. Do not remove the memory card (PS2), connect or disconnect controllers, or turn off the power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -337,8 +337,8 @@
   ],
   "box": "memory_card",
   "jp": "初期化に失敗しました。",
-  "en": "",
-  "status": "todo",
+  "en": "Format failed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,8 +352,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）に空き容量がないため#n新規データを作成することができません。#n新規データを作成するには１３１ＫＢ以上の空き容量が必要です。",
-  "en": "",
-  "status": "todo",
+  "en": "New data cannot be created because there is no free space on the memory card (PS2).#nAt least 131 KB of free space is required to create new data.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）の空き容量不足のため#n新規データを作成することができません。#n新規データを作成するには１３１ＫＢ以上の空き容量が必要です。",
-  "en": "",
-  "status": "todo",
+  "en": "New data cannot be created because there is not enough free space on the memory card (PS2).#nAt least 131 KB of free space is required to create new data.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）が初期化されていません。#nメモリーカード（ＰＳ２）を初期化しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "The memory card (PS2) is not formatted.#nFormat the memory card (PS2)?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,8 +397,8 @@
   ],
   "box": "memory_card",
   "jp": "セーブしますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Save?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -412,8 +412,8 @@
   ],
   "box": "memory_card",
   "jp": "上書きセーブしますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Overwrite this save data?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,8 +430,8 @@
   ],
   "box": "memory_card",
   "jp": "ロードしますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Load?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,8 +445,8 @@
   ],
   "box": "memory_card",
   "jp": "クリアデータです。ロードしますか？",
-  "en": "",
-  "status": "todo",
+  "en": "This is a completed game save. Load it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,8 +460,8 @@
   ],
   "box": "memory_card",
   "jp": "破損データです。削除しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "This data is corrupted. Delete it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   ],
   "box": "memory_card",
   "jp": "データを削除してよろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "Are you sure you want to delete this data?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   ],
   "box": "memory_card",
   "jp": "コンバートするために読み込みますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Load this data to convert it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,8 +508,8 @@
   ],
   "box": "memory_card",
   "jp": "セーブしないで戻ります。よろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "Return without saving?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   ],
   "box": "memory_card",
   "jp": "ロードしないで戻ります。よろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "Return without loading?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,8 +538,8 @@
   ],
   "box": "memory_card",
   "jp": "コンバートしないで戻ります。よろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "Return without converting?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,8 +553,8 @@
   ],
   "box": "memory_card",
   "jp": "このゲームのセーブデータは存在しません。#nロードできません。",
-  "en": "",
-  "status": "todo",
+  "en": "There is no save data for this game.#nUnable to load.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -568,8 +568,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）に空き容量がありません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nこのままではセーブできませんが宜しいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "There is no free space on the memory card (PS2).#nAt least 131 KB of free space is required to save.#nYou will not be able to save. Continue anyway?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）の空き容量がたりません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nこのままではセーブできませんが宜しいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "There is not enough free space on the memory card (PS2).#nAt least 131 KB of free space is required to save.#nYou will not be able to save. Continue anyway?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,8 +598,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）に空き容量がありません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nセーブしないで戻りますがよろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "There is no free space on the memory card (PS2).#nAt least 131 KB of free space is required to save.#nReturn without saving?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -613,8 +613,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）の空き容量がたりません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nセーブしないで戻りますがよろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "There is not enough free space on the memory card (PS2).#nAt least 131 KB of free space is required to save.#nReturn without saving?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -628,8 +628,8 @@
   ],
   "box": "memory_card",
   "jp": "不明なエラーが発生しています。",
-  "en": "",
-  "status": "todo",
+  "en": "An unknown error has occurred.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,8 +643,8 @@
   ],
   "box": "memory_card",
   "jp": "上書きセーブしますか？#n※DELETEを選択するとデータを削除します。",
-  "en": "",
-  "status": "todo",
+  "en": "Overwrite this save data?#n* Select DELETE to delete the data.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）が抜かれたため初期化に失敗しました。",
-  "en": "",
-  "status": "todo",
+  "en": "Format failed because the memory card (PS2) was removed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,8 +676,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）が抜かれたためセーブに失敗しました。#nデータが破損した可能性があります！",
-  "en": "",
-  "status": "todo",
+  "en": "Save failed because the memory card (PS2) was removed.#nThe data may be corrupted!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -691,8 +691,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）が抜かれたためロードに失敗しました。",
-  "en": "",
-  "status": "todo",
+  "en": "Load failed because the memory card (PS2) was removed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -706,8 +706,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）が抜かれたため削除に失敗しました。#nデータが破損した可能性があります！",
-  "en": "",
-  "status": "todo",
+  "en": "Delete failed because the memory card (PS2) was removed.#nThe data may be corrupted!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,8 +721,8 @@
   ],
   "box": "memory_card",
   "jp": "セーブ完了しました。",
-  "en": "",
-  "status": "todo",
+  "en": "Save complete.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   ],
   "box": "memory_card",
   "jp": "ロード完了しました。",
-  "en": "",
-  "status": "todo",
+  "en": "Load complete.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,8 +751,8 @@
   ],
   "box": "memory_card",
   "jp": "初期化完了しました。",
-  "en": "",
-  "status": "todo",
+  "en": "Format complete.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -766,8 +766,8 @@
   ],
   "box": "memory_card",
   "jp": "削除完了しました。",
-  "en": "",
-  "status": "todo",
+  "en": "Delete complete.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -781,8 +781,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）がスロット１に差さっていません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nこのままではセーブができませんが宜しいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "There is no memory card (PS2) in MEMORY CARD slot 1.#nAt least 131 KB of free space is required to save.#nYou will not be able to save. Continue anyway?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -796,8 +796,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）がスロット１に差さっていません。#nセーブするには１３１ＫＢ以上の空き容量が必要です。#nこのままではセーブができません。",
-  "en": "",
-  "status": "todo",
+  "en": "There is no memory card (PS2) in MEMORY CARD slot 1.#nAt least 131 KB of free space is required to save.#nYou will not be able to save.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -811,8 +811,8 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）がスロット１に差さっていません。",
-  "en": "",
-  "status": "todo",
+  "en": "There is no memory card (PS2) in MEMORY CARD slot 1.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   ],
   "box": "memory_card",
   "jp": "#Speed[0]#Color[10]#Scale[0.8]新規データを作成します。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[10]#Scale[0.8]Create new data.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -843,8 +843,8 @@
   ],
   "box": "memory_card",
   "jp": "#Speed[0]#Color[1]#Scale[0.8]データに異常があります。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[1]#Scale[0.8]There is a problem with this data.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -859,8 +859,8 @@
   ],
   "box": "memory_card",
   "jp": "%s年",
-  "en": "",
-  "status": "todo",
+  "en": "Year %s,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -875,8 +875,8 @@
   ],
   "box": "memory_card",
   "jp": "%s月",
-  "en": "",
-  "status": "todo",
+  "en": " %s/",
+  "status": "done",
   "notes": ""
  },
  {
@@ -891,8 +891,8 @@
   ],
   "box": "memory_card",
   "jp": "%s日",
-  "en": "",
-  "status": "todo",
+  "en": "%s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -907,8 +907,8 @@
   ],
   "box": "memory_card",
   "jp": "#Speed[0]#Color[0]#Scale[0.8]%s%s#n#nゲーム内時間 %s%s%s",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[0]#Scale[0.8]%s %s#n#nIn-Game Date: %s%s%s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1583,8 +1583,8 @@
   ],
   "box": "ui",
   "jp": "%sに、#n　%sを奪われました！",
-  "en": "",
-  "status": "todo",
+  "en": "%s has taken %s!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1599,8 +1599,8 @@
   ],
   "box": "ui",
   "jp": "%s制圧完了！",
-  "en": "",
-  "status": "todo",
+  "en": "%s captured!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1615,8 +1615,8 @@
   ],
   "box": "ui",
   "jp": "%sが#n%sに攻め込んできました！",
-  "en": "",
-  "status": "todo",
+  "en": "%s is attacking %s!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1635,8 +1635,8 @@
   ],
   "box": "ui",
   "jp": "領地収入　%sＧ#n",
-  "en": "",
-  "status": "todo",
+  "en": "Ward Income: %sG#n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1655,8 +1655,8 @@
   ],
   "box": "ui",
   "jp": "施設収支　%sＧ#n",
-  "en": "",
-  "status": "todo",
+  "en": "Facility Balance: %sG#n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1675,8 +1675,8 @@
   ],
   "box": "ui",
   "jp": "資金　　　　%sＧ#n",
-  "en": "",
-  "status": "todo",
+  "en": "Funds: %sG#n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1691,8 +1691,8 @@
   ],
   "box": "ui",
   "jp": "テレビの表示モードを選択してください。#n#n#n#nプログレッシブモードを使用するためには、#nプログレッシブ（５２５Ｐ）表示に対応したテレビと#n”ＰｌａｙＳｔａｔｉｏｎ ２”専用コンポーネントＡＶケーブルが#n必要になります。#n画面が正しく表示されない場合、１０秒後にこの画面が#nもう一度表示されます。",
-  "en": "",
-  "status": "todo",
+  "en": "Select a display mode for your TV.#n#n#n#nProgressive mode requires a TV that supports progressive (525p) display and a component AV cable made for \"PlayStation 2\".#nIf the picture is not displayed correctly, this screen will appear again after 10 seconds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1707,8 +1707,8 @@
   ],
   "box": "ui",
   "jp": "標準の表示モード",
-  "en": "",
-  "status": "todo",
+  "en": "Standard Display Mode",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1723,8 +1723,8 @@
   ],
   "box": "ui",
   "jp": "プログレッシブモード",
-  "en": "",
-  "status": "todo",
+  "en": "Progressive Mode",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1739,8 +1739,8 @@
   ],
   "box": "ui",
   "jp": "#Style[1]プログレッシブモードに変更しました。#nゲームを開始しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]Now in progressive mode.#nStart the game?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1755,8 +1755,8 @@
   ],
   "box": "ui",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Yes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1771,8 +1771,8 @@
   ],
   "box": "ui",
   "jp": "いいえ",
-  "en": "",
-  "status": "todo",
+  "en": "No",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2065,8 +2065,8 @@
   ],
   "box": "ui",
   "jp": "%sの%s　",
-  "en": "",
-  "status": "todo",
+  "en": "%s: %s ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2085,8 +2085,8 @@
   ],
   "box": "ui",
   "jp": "%s体力が%s回復",
-  "en": "",
-  "status": "todo",
+  "en": "%sHP restored by %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2101,8 +2101,8 @@
   ],
   "box": "ui",
   "jp": "%s疲労が%s回復",
-  "en": "",
-  "status": "todo",
+  "en": "%sFatigue reduced by %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2117,8 +2117,8 @@
   ],
   "box": "ui",
   "jp": "%s%sＧ取得",
-  "en": "",
-  "status": "todo",
+  "en": "%sGained %sG",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2133,8 +2133,8 @@
   ],
   "box": "ui",
   "jp": "%s%sＧ出費",
-  "en": "",
-  "status": "todo",
+  "en": "%sSpent %sG",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2149,8 +2149,8 @@
   ],
   "box": "ui",
   "jp": "%s%sの支配力が%s回復",
-  "en": "",
-  "status": "todo",
+  "en": "%s%s Control restored by %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2165,8 +2165,8 @@
   ],
   "box": "ui",
   "jp": "%sコスチュームの耐久値が回復",
-  "en": "",
-  "status": "todo",
+  "en": "%sCostume Durability restored",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2185,8 +2185,8 @@
   ],
   "box": "ui",
   "jp": "%sを買ってしまった！",
-  "en": "",
-  "status": "todo",
+  "en": "You went and bought %s!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2205,8 +2205,8 @@
   ],
   "box": "ui",
   "jp": "%sを手に入れた。",
-  "en": "",
-  "status": "todo",
+  "en": "Obtained %s.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2229,8 +2229,8 @@
   ],
   "box": "ui",
   "jp": "何も見当たらなかった。",
-  "en": "",
-  "status": "todo",
+  "en": "There was nothing to be found.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2245,8 +2245,8 @@
   ],
   "box": "ui",
   "jp": "トラップにかかりました。#nＨＰが%s減りました",
-  "en": "",
-  "status": "todo",
+  "en": "You set off a trap.#nHP reduced by %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2261,8 +2261,8 @@
   ],
   "box": "ui",
   "jp": "服を引っ掛けました。#n服耐久度が%s減りました",
-  "en": "",
-  "status": "todo",
+  "en": "Your clothes got snagged.#nDurability reduced by %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2277,8 +2277,8 @@
   ],
   "box": "ui",
   "jp": "虫が降ってきた！！#n疲労度が%s溜まりました",
-  "en": "",
-  "status": "todo",
+  "en": "It's raining bugs!!#nFatigue increased by %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2293,8 +2293,8 @@
   ],
   "box": "ui",
   "jp": "メンバーの体力が少し回復しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The party recovered a little HP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2309,8 +2309,8 @@
   ],
   "box": "ui",
   "jp": "メンバーの体力が回復しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The party recovered HP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2325,8 +2325,8 @@
   ],
   "box": "ui",
   "jp": "メンバーの体力が大量に回復しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The party recovered a lot of HP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2341,8 +2341,8 @@
   ],
   "box": "ui",
   "jp": "メンバーの疲労が少し回復しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The party's fatigue eased a little.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2357,8 +2357,8 @@
   ],
   "box": "ui",
   "jp": "メンバーの疲労が回復しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The party's fatigue eased.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2373,8 +2373,8 @@
   ],
   "box": "ui",
   "jp": "メンバーの疲労が大量に回復しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The party's fatigue eased a lot.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2389,8 +2389,8 @@
   ],
   "box": "ui",
   "jp": "コスチュームの耐久値がかなり回復しました！",
-  "en": "",
-  "status": "todo",
+  "en": "Restored a lot of costume durability!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2405,8 +2405,8 @@
   ],
   "box": "ui",
   "jp": "コスチュームの耐久値が少し回復しました。",
-  "en": "",
-  "status": "todo",
+  "en": "Restored a little costume durability.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2445,8 +2445,8 @@
   ],
   "box": "ui",
   "jp": "購入",
-  "en": "",
-  "status": "todo",
+  "en": "Buy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2477,8 +2477,8 @@
   ],
   "box": "ui",
   "jp": "キャンセル",
-  "en": "",
-  "status": "todo",
+  "en": "Cancel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2497,8 +2497,8 @@
   ],
   "box": "ui",
   "jp": "売却",
-  "en": "",
-  "status": "todo",
+  "en": "Sell",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2541,8 +2541,8 @@
   ],
   "box": "ui",
   "jp": "繕う",
-  "en": "",
-  "status": "todo",
+  "en": "Mend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2557,8 +2557,8 @@
   ],
   "box": "ui",
   "jp": "やめとく",
-  "en": "",
-  "status": "todo",
+  "en": "Never Mind",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2589,8 +2589,8 @@
   ],
   "box": "ui",
   "jp": "レシピが開放されてません",
-  "en": "",
-  "status": "todo",
+  "en": "This recipe isn't unlocked yet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2661,8 +2661,8 @@
   ],
   "box": "ui",
   "jp": "%sができた！",
-  "en": "",
-  "status": "todo",
+  "en": "Made %s!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2677,8 +2677,8 @@
   ],
   "box": "ui",
   "jp": "攻%s",
-  "en": "",
-  "status": "todo",
+  "en": "Attack %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2693,8 +2693,8 @@
   ],
   "box": "ui",
   "jp": "防%s",
-  "en": "",
-  "status": "todo",
+  "en": "Defense %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2709,8 +2709,8 @@
   ],
   "box": "ui",
   "jp": "魔%s",
-  "en": "",
-  "status": "todo",
+  "en": "Magic %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2725,8 +2725,8 @@
   ],
   "box": "ui",
   "jp": "魔防%s",
-  "en": "",
-  "status": "todo",
+  "en": "Resistance %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2741,8 +2741,8 @@
   ],
   "box": "ui",
   "jp": "速%s",
-  "en": "",
-  "status": "todo",
+  "en": "Speed %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2757,8 +2757,8 @@
   ],
   "box": "ui",
   "jp": "全%s",
-  "en": "",
-  "status": "todo",
+  "en": "All %s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2789,8 +2789,8 @@
   ],
   "box": "ui",
   "jp": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]%s と %s を %s に#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]合成して使用します。",
-  "en": "",
-  "status": "todo",
+  "en": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]Make %s and %s into %s#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]and use it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2825,8 +2825,8 @@
   ],
   "box": "ui",
   "jp": "#Style[1]#I[0]スタート！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]#I[0]Start!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2841,8 +2841,8 @@
   ],
   "box": "ui",
   "jp": "#Style[1]#I[0]ストップ！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]#I[0]Stop!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2857,8 +2857,8 @@
   ],
   "box": "ui",
   "jp": "宿舎が満員です！",
-  "en": "",
-  "status": "todo",
+  "en": "The dorm is full!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2873,8 +2873,8 @@
   ],
   "box": "ui",
   "jp": "%sが仲間になった！",
-  "en": "",
-  "status": "todo",
+  "en": "%s joined the team!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2889,8 +2889,8 @@
   ],
   "box": "ui",
   "jp": "お別れできる人がいません！",
-  "en": "",
-  "status": "todo",
+  "en": "There's no one to dismiss!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2905,8 +2905,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]#Scale[0.8f]全員の体力を回復します。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Scale[0.8f]Restores everyone's HP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2921,8 +2921,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]#Scale[0.8f]全員の疲労を回復します。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Scale[0.8f]Relieves everyone's fatigue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2937,8 +2937,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]#Scale[0.8f]全員を完全に回復します。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Scale[0.8f]Fully restores everyone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2953,8 +2953,8 @@
   ],
   "box": "ui",
   "jp": "回復する！",
-  "en": "",
-  "status": "todo",
+  "en": "Heal Up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2969,8 +2969,8 @@
   ],
   "box": "ui",
   "jp": "やめとく！",
-  "en": "",
-  "status": "todo",
+  "en": "Never Mind!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3267,8 +3267,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]#Pos[%d,%d]#Style[3]%s#Style[0]#Scale[0.8]#Width[0.85]#Pos[%d,%d]%s#Pos[%d,%d]%s#Width[0.7]#Pos[%d,%d]あと%sでレベルアップ#Width[1.0]#LineH[%d]#Pos[%d,%d]%s#n%s#n%s#n%s#n%s#n%s",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Pos[%d,%d]#Style[3]%s#Style[0]#Scale[0.8]#Width[0.85]#Pos[%d,%d]%s#Pos[%d,%d]%s#Width[0.7]#Pos[%d,%d]%s to Next Level#Width[1.0]#LineH[%d]#Pos[%d,%d]%s#n%s#n%s#n%s#n%s#n%s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3299,8 +3299,8 @@
   ],
   "box": "ui",
   "jp": "未経験者歓迎！",
-  "en": "",
-  "status": "todo",
+  "en": "No Experience Needed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3315,8 +3315,8 @@
   ],
   "box": "ui",
   "jp": "体力自慢募集！",
-  "en": "",
-  "status": "todo",
+  "en": "Got Stamina? Join Us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3331,8 +3331,8 @@
   ],
   "box": "ui",
   "jp": "週６出れる方募集！",
-  "en": "",
-  "status": "todo",
+  "en": "Must Work 6 Days a Week!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3347,8 +3347,8 @@
   ],
   "box": "ui",
   "jp": "決めた！",
-  "en": "",
-  "status": "todo",
+  "en": "You're In!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3367,8 +3367,8 @@
   ],
   "box": "ui",
   "jp": "やめとく",
-  "en": "",
-  "status": "todo",
+  "en": "Never Mind",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3383,8 +3383,8 @@
   ],
   "box": "ui",
   "jp": "別れる！",
-  "en": "",
-  "status": "todo",
+  "en": "Say Goodbye!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3399,8 +3399,8 @@
   ],
   "box": "ui",
   "jp": "誰とも会わない",
-  "en": "",
-  "status": "todo",
+  "en": "Don't Meet Anyone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3431,8 +3431,8 @@
   ],
   "box": "ui",
   "jp": "%sの",
-  "en": "",
-  "status": "todo",
+  "en": "%s's",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3446,8 +3446,8 @@
   ],
   "box": "ui",
   "jp": "回復",
-  "en": "",
-  "status": "todo",
+  "en": "Recovery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3461,8 +3461,8 @@
   ],
   "box": "ui",
   "jp": "戦闘",
-  "en": "",
-  "status": "todo",
+  "en": "Battle",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3476,8 +3476,8 @@
   ],
   "box": "ui",
   "jp": "全部",
-  "en": "",
-  "status": "todo",
+  "en": "All",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3492,8 +3492,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]#Pos[%d,%d]#Scale[0.8]アイテム#Pos[%d,%d]%s",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Pos[%d,%d]#Scale[0.8]Item#Pos[%d,%d]%s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3507,8 +3507,8 @@
   ],
   "box": "ui",
   "jp": "近距離",
-  "en": "",
-  "status": "todo",
+  "en": "Close Range",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3522,8 +3522,8 @@
   ],
   "box": "ui",
   "jp": "中距離",
-  "en": "",
-  "status": "todo",
+  "en": "Mid Range",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3537,8 +3537,8 @@
   ],
   "box": "ui",
   "jp": "遠距離",
-  "en": "",
-  "status": "todo",
+  "en": "Long Range",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3553,8 +3553,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]#Pos[%d,%d]#Scale[0.75]スキル#Pos[%d,%d]%s#Pos[%d,%d]疲労%s#Pos[%d,%d]#Scale[0.8]%s",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Pos[%d,%d]#Scale[0.75]Skill#Pos[%d,%d]%s#Pos[%d,%d]Fatigue %s#Pos[%d,%d]#Scale[0.8]%s",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3568,8 +3568,8 @@
   ],
   "box": "ui",
   "jp": "ステータス",
-  "en": "",
-  "status": "todo",
+  "en": "Status",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3583,8 +3583,8 @@
   ],
   "box": "ui",
   "jp": "アイテム",
-  "en": "",
-  "status": "todo",
+  "en": "Items",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3598,8 +3598,8 @@
   ],
   "box": "ui",
   "jp": "着替える",
-  "en": "",
-  "status": "todo",
+  "en": "Change Clothes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3613,8 +3613,8 @@
   ],
   "box": "ui",
   "jp": "帰る",
-  "en": "",
-  "status": "todo",
+  "en": "Leave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3629,8 +3629,8 @@
   ],
   "box": "ui",
   "jp": "どこからスタートしますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Where do you want to start?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3645,8 +3645,8 @@
   ],
   "box": "ui",
   "jp": "スタート地点",
-  "en": "",
-  "status": "todo",
+  "en": "Starting Point",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3661,8 +3661,8 @@
   ],
   "box": "ui",
   "jp": "チェックポイント",
-  "en": "",
-  "status": "todo",
+  "en": "Checkpoint",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3677,8 +3677,8 @@
   ],
   "box": "ui",
   "jp": "モンスター強襲！！",
-  "en": "",
-  "status": "todo",
+  "en": "Monster Ambush!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3693,8 +3693,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]編成する場所を選んでください！",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]Choose a position to fill!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3713,8 +3713,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]キャラクターを選択し#n編入してください。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]Choose a character to add to the formation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3729,8 +3729,8 @@
   ],
   "box": "ui",
   "jp": "編入",
-  "en": "",
-  "status": "todo",
+  "en": "Add",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3745,8 +3745,8 @@
   ],
   "box": "ui",
   "jp": "装備",
-  "en": "",
-  "status": "todo",
+  "en": "Equip",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3761,8 +3761,8 @@
   ],
   "box": "ui",
   "jp": "ステータス",
-  "en": "",
-  "status": "todo",
+  "en": "Status",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3781,8 +3781,8 @@
   ],
   "box": "ui",
   "jp": "戦闘中止",
-  "en": "",
-  "status": "todo",
+  "en": "Cancel Battle",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3797,8 +3797,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]この編成で出撃しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]Head out in this formation?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3813,8 +3813,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]#Style[3]#Pos[%d,%d]はい#Pos[%d,%d]いいえ",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Style[3]#Pos[%d,%d]Yes#Pos[%d,%d]No",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3845,8 +3845,8 @@
   ],
   "box": "ui",
   "jp": "体#n攻#n魔#n防#n魔防#n速",
-  "en": "",
-  "status": "todo",
+  "en": "HP#nAtk#nMag#nDef#nRes#nSpd",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4042,8 +4042,8 @@
   ],
   "box": "ui",
   "jp": "全身",
-  "en": "",
-  "status": "todo",
+  "en": "Full Body",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4072,8 +4072,8 @@
   ],
   "box": "ui",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4102,8 +4102,8 @@
   ],
   "box": "ui",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4132,8 +4132,8 @@
   ],
   "box": "ui",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4162,8 +4162,8 @@
   ],
   "box": "ui",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4192,8 +4192,8 @@
   ],
   "box": "ui",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4222,8 +4222,8 @@
   ],
   "box": "ui",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4252,8 +4252,8 @@
   ],
   "box": "ui",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4282,8 +4282,8 @@
   ],
   "box": "ui",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4312,8 +4312,8 @@
   ],
   "box": "ui",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4327,8 +4327,8 @@
   ],
   "box": "ui",
   "jp": "頬染め　怒",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing, Angry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4342,8 +4342,8 @@
   ],
   "box": "ui",
   "jp": "白目",
-  "en": "",
-  "status": "todo",
+  "en": "Eyes Rolled Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4390,8 +4390,8 @@
   ],
   "box": "ui",
   "jp": "#Style[1]#Scale[1.0]ちゃんと名前を入力してください！",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]#Scale[1.0]Please enter a proper name!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4406,8 +4406,8 @@
   ],
   "box": "ui",
   "jp": "#Style[1]#Scale[1.0]キャラの名前は#n#Color[2]%s#n#Color[0]でよろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]#Scale[1.0]This character's name will be#n#Color[2]%s#n#Color[0]Is that okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4422,8 +4422,8 @@
   ],
   "box": "ui",
   "jp": "#Style[1]#Scale[1.0]主人公の名前は#n#Color[2]%s%s#n#Color[0]でよろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]#Scale[1.0]Your name will be#n#Color[2]%s %s#n#Color[0]Is that okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4438,8 +4438,8 @@
   ],
   "box": "ui",
   "jp": "#Style[1]#Scale[1.0]名前入力をやめて戻ります。#nよろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]#Scale[1.0]Quit name entry and go back?#nAre you sure?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4453,8 +4453,8 @@
   ],
   "box": "ui",
   "jp": "なし",
-  "en": "",
-  "status": "todo",
+  "en": "None",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4468,8 +4468,8 @@
   ],
   "box": "ui",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Yes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4483,8 +4483,8 @@
   ],
   "box": "ui",
   "jp": "いいえ",
-  "en": "",
-  "status": "todo",
+  "en": "No",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4498,8 +4498,8 @@
   ],
   "box": "ui",
   "jp": "未確認",
-  "en": "",
-  "status": "todo",
+  "en": "Unconfirmed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4513,8 +4513,8 @@
   ],
   "box": "ui",
   "jp": "決定",
-  "en": "",
-  "status": "todo",
+  "en": "OK",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4528,8 +4528,8 @@
   ],
   "box": "ui",
   "jp": "戻る",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4543,8 +4543,8 @@
   ],
   "box": "name_menu",
   "jp": "キャンセル",
-  "en": "",
-  "status": "todo",
+  "en": "Cancel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4558,8 +4558,8 @@
   ],
   "box": "name_menu",
   "jp": "ランダム",
-  "en": "",
-  "status": "todo",
+  "en": "Random",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4573,8 +4573,8 @@
   ],
   "box": "name_menu",
   "jp": "１文字消去",
-  "en": "",
-  "status": "todo",
+  "en": "Erase Letter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4591,8 +4591,8 @@
   ],
   "box": "name_menu",
   "jp": "終了",
-  "en": "",
-  "status": "todo",
+  "en": "Finish",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4621,8 +4621,8 @@
   ],
   "box": "ui",
   "jp": "区長",
-  "en": "",
-  "status": "todo",
+  "en": "Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4636,8 +4636,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[4]#Scale[1.0]指定不可な番号が#n指定されました",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[4]#Scale[1.0]An invalid number#nwas specified",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4651,8 +4651,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[4]#Scale[1.0]準備中",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[4]#Scale[1.0]Not ready yet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4681,8 +4681,8 @@
   ],
   "box": "ui",
   "jp": "を探索",
-  "en": "",
-  "status": "todo",
+  "en": ": Explore",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4696,8 +4696,8 @@
   ],
   "box": "ui",
   "jp": "この区に攻め込む",
-  "en": "",
-  "status": "todo",
+  "en": "Attack This Ward",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4711,8 +4711,8 @@
   ],
   "box": "ui",
   "jp": "この区を防衛する",
-  "en": "",
-  "status": "todo",
+  "en": "Defend This Ward",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4726,8 +4726,8 @@
   ],
   "box": "ui",
   "jp": "この区に投資する",
-  "en": "",
-  "status": "todo",
+  "en": "Invest in This Ward",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4741,8 +4741,8 @@
   ],
   "box": "ui",
   "jp": "この区の支配力を回復する",
-  "en": "",
-  "status": "todo",
+  "en": "Restore Control of This Ward",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4756,8 +4756,8 @@
   ],
   "box": "ui",
   "jp": "この区に建物を建てる",
-  "en": "",
-  "status": "todo",
+  "en": "Construct a Building Here",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4774,8 +4774,8 @@
   ],
   "box": "ui",
   "jp": "この区の建物を壊す",
-  "en": "",
-  "status": "todo",
+  "en": "Demolish This Ward's Building",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4789,8 +4789,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]投資すると区の収入を増やす#nことができます。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]Investing increases the ward's income.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4804,8 +4804,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]資金を使うことで支配力を#n回復することができます。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]You can spend funds to restore Control.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4819,8 +4819,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]建物を建築することができます。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]You can construct a building.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4834,8 +4834,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]この区の建物を破壊すること#nができます。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]You can demolish this ward's building.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4849,8 +4849,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]この区の建物は重要文化財！#n壊すことはできません。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]An Important Cultural Property!#nIt can't be demolished.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4864,8 +4864,8 @@
   ],
   "box": "ui",
   "jp": "#Speed[0]投資限界です。#nこれ以上投資出来ません。",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]Investment limit reached.#nYou can't invest any more here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4879,8 +4879,8 @@
   ],
   "box": "ui",
   "jp": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]買う#n試着して買う#n売る#n合成所を借りる#n服を繕う（回復）",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]Buy#nTry On and Buy#nSell#nRent the Synthesis Workshop#nMend Clothes (Repair)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4894,8 +4894,8 @@
   ],
   "box": "ui",
   "jp": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]服の合成#nアイテムの合成",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]Costume Synthesis#nItem Synthesis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4909,8 +4909,8 @@
   ],
   "box": "ui",
   "jp": "個別回復",
-  "en": "",
-  "status": "todo",
+  "en": "Individual Recovery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4924,8 +4924,8 @@
   ],
   "box": "ui",
   "jp": "体力　全員回復",
-  "en": "",
-  "status": "todo",
+  "en": "Restore Everyone's HP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4939,8 +4939,8 @@
   ],
   "box": "ui",
   "jp": "疲労　全員回復",
-  "en": "",
-  "status": "todo",
+  "en": "Relieve Everyone's Fatigue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4954,8 +4954,8 @@
   ],
   "box": "ui",
   "jp": "全員全回復",
-  "en": "",
-  "status": "todo",
+  "en": "Fully Restore Everyone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4970,8 +4970,8 @@
   ],
   "box": "ui",
   "jp": "%s#Color[1]#Pos[%d,%d]英字",
-  "en": "",
-  "status": "todo",
+  "en": "%s#Color[1]#Pos[%d,%d]ABC",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4986,8 +4986,8 @@
   ],
   "box": "ui",
   "jp": "%s#Color[1]#Pos[%d,%d]数字",
-  "en": "",
-  "status": "todo",
+  "en": "%s#Color[1]#Pos[%d,%d]123",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5002,8 +5002,8 @@
   ],
   "box": "ui",
   "jp": "%s#Color[1]#Pos[%d,%d]記号",
-  "en": "",
-  "status": "todo",
+  "en": "%s#Color[1]#Pos[%d,%d]!?&",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5018,8 +5018,8 @@
   ],
   "box": "ui",
   "jp": "%s#Color[1]#Pos[%d,%d]第二#Pos[%d,%d]水準",
-  "en": "",
-  "status": "todo",
+  "en": "%s#Color[1]#Pos[%d,%d]More#Pos[%d,%d]Kanji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5034,8 +5034,8 @@
   ],
   "box": "ui",
   "jp": "%s#Pos[16,160]資金#Pos[300,160]実行する#Pos[430,160]やめとく",
-  "en": "",
-  "status": "todo",
+  "en": "%s#Pos[16,160]Funds#Pos[300,160]Proceed#Pos[430,160]Never Mind",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5050,8 +5050,8 @@
   ],
   "box": "ui",
   "jp": "%s#Pos[16,130]資金#Pos[30,160]実行する#Pos[160,160]やめとく",
-  "en": "",
-  "status": "todo",
+  "en": "%s#Pos[16,130]Funds#Pos[30,160]Proceed#Pos[160,160]Never Mind",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5066,8 +5066,8 @@
   ],
   "box": "ui",
   "jp": "%s#Pos[30,160]実行する#Pos[160,160]やめとく",
-  "en": "",
-  "status": "todo",
+  "en": "%s#Pos[30,160]Proceed#Pos[160,160]Never Mind",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5082,8 +5082,8 @@
   ],
   "box": "ui",
   "jp": "%s#Color[%d]収入変化#n必要資金",
-  "en": "",
-  "status": "todo",
+  "en": "%s#Color[%d]Income Change#nFunds Needed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5098,8 +5098,8 @@
   ],
   "box": "ui",
   "jp": "%s#Color[%d]１マス回復#n#Color[%d]全マス回復",
-  "en": "",
-  "status": "todo",
+  "en": "%s#Color[%d]Restore 1 Bar#n#Color[%d]Restore All Bars",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5114,8 +5114,8 @@
   ],
   "box": "ui",
   "jp": "%s#Color[%d]必要資金",
-  "en": "",
-  "status": "todo",
+  "en": "%s#Color[%d]Funds Needed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5130,8 +5130,8 @@
   ],
   "box": "battle",
   "jp": "#Style[1]##LineH[24]#Speed[0]はい#nいいえ",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]##LineH[24]#Speed[0]Yes#nNo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5146,8 +5146,8 @@
   ],
   "box": "battle",
   "jp": "#Style[1]##LineH[24]#Speed[0]はい",
-  "en": "",
-  "status": "todo",
+  "en": "#Style[1]##LineH[24]#Speed[0]Yes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5314,8 +5314,8 @@
   ],
   "box": "battle",
   "jp": "#Scale[0.8]#Style[3]#Pos[10,0]#Speed[0]#Color[7]防御",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.8]#Style[3]#Pos[10,0]#Speed[0]#Color[7]Defend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5466,8 +5466,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]体　%3d/%3d",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]HP %3d/%3d",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5590,8 +5590,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]たたかう#nスキル#n防御#n着替え#nアイテム#n隊列#n逃げる",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Fight#nSkills#nDefend#nChange Clothes#nItems#nFormation#nRun Away",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5606,8 +5606,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]キャラ詳細",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Character Details",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5626,8 +5626,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]体　　/#n攻#n魔#n防#n魔防#n速",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]HP          /#nAtk#nMag#nDef#nRes#nSpd",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5706,8 +5706,8 @@
   ],
   "box": "battle",
   "jp": "たたかう",
-  "en": "",
-  "status": "todo",
+  "en": "Fight",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5790,8 +5790,8 @@
   ],
   "box": "battle",
   "jp": "スキル",
-  "en": "",
-  "status": "todo",
+  "en": "Skills",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5826,8 +5826,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]スキル詳細",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Skill Details",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5915,8 +5915,8 @@
   ],
   "box": "battle",
   "jp": "　一覧",
-  "en": "",
-  "status": "todo",
+  "en": " Full List",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5930,8 +5930,8 @@
   ],
   "box": "battle",
   "jp": "耐久度順",
-  "en": "",
-  "status": "todo",
+  "en": "By Durability",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5945,8 +5945,8 @@
   ],
   "box": "battle",
   "jp": "総合力順",
-  "en": "",
-  "status": "todo",
+  "en": "By Overall Power",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5960,8 +5960,8 @@
   ],
   "box": "battle",
   "jp": "攻撃力順",
-  "en": "",
-  "status": "todo",
+  "en": "By Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5975,8 +5975,8 @@
   ],
   "box": "battle",
   "jp": "防御力順",
-  "en": "",
-  "status": "todo",
+  "en": "By Defense",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5990,8 +5990,8 @@
   ],
   "box": "battle",
   "jp": "魔力順",
-  "en": "",
-  "status": "todo",
+  "en": "By Magic",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6005,8 +6005,8 @@
   ],
   "box": "battle",
   "jp": "魔防御順",
-  "en": "",
-  "status": "todo",
+  "en": "By Resistance",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6020,8 +6020,8 @@
   ],
   "box": "battle",
   "jp": "速度順",
-  "en": "",
-  "status": "todo",
+  "en": "By Speed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6036,8 +6036,8 @@
   ],
   "box": "battle",
   "jp": "着替え",
-  "en": "",
-  "status": "todo",
+  "en": "Change Clothes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6052,8 +6052,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]着替えれない！",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Can't change now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6070,8 +6070,8 @@
   ],
   "box": "battle",
   "jp": "　回復",
-  "en": "",
-  "status": "todo",
+  "en": " Recovery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6088,8 +6088,8 @@
   ],
   "box": "battle",
   "jp": "　攻撃",
-  "en": "",
-  "status": "todo",
+  "en": " Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6106,8 +6106,8 @@
   ],
   "box": "battle",
   "jp": "　補助",
-  "en": "",
-  "status": "todo",
+  "en": " Support",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6122,8 +6122,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]アイテム",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Items",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6138,8 +6138,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]使えない！",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Can't use that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6154,8 +6154,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]　　からっぽ",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]  All Empty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6170,8 +6170,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]アイテム詳細",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Item Details",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6186,8 +6186,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]　隊列",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7] Formation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6202,8 +6202,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]変更できません！",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Can't change that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6222,8 +6222,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]逃げる",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Run Away",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6238,8 +6238,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]逃げられない！",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Can't run away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6254,8 +6254,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]本当に逃げますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Really run away?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6270,8 +6270,8 @@
   ],
   "box": "battle",
   "jp": "#Speed[0]#Color[7]はい#nいいえ",
-  "en": "",
-  "status": "todo",
+  "en": "#Speed[0]#Color[7]Yes#nNo",
+  "status": "done",
   "notes": ""
  },
  {

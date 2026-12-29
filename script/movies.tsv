@@ -1,0 +1,128 @@
+movie	kind	a	b	c	d	jp	en
+0002	caption	873	922			マヤ／堀江 由衣	Maya: Yui Horie
+0002	caption	953	1001			レイア／佐藤 利奈	Rayre: Rina Sato
+0002	caption	1108	1147			ピヨ／戸松 遥	Piyo: Haruka Tomatsu
+0002	caption	1254	1303			セレナ／後藤 沙緒里	Selena: Saori Goto
+0002	caption	1334	1369			ムラサキ／高橋 美佳子	Murasaki: Mikako Takahashi
+0002	caption	1414	1446			ルール／能登 麻美子	Rule: Mamiko Noto
+0002	caption	2212	2391	284		OPテーマ「Sweet日和」 アーティスト Cheerful+Colorful	Opening Theme: "Sweet Biyori" by Cheerful+Colorful
+0003	bar	0	1076				
+0003	sub	109	230			ここは「トーキョー23」と呼ばれる大陸。	This is the continent known as Tokyo 23.
+0003	sub	264	380			23の地区に分断されたこの大陸は…	And this land, torn apart into 23 wards...
+0003	sub	418	612			世界統一の為、各地域の代表が我こそはと戦っている。	...is where the champion of every region fights to be the one|who will unify the world.
+0003	sub	657	820			それは血で血を争う、殺戮と欲望の渦巻く	Blood is answered with blood, in a maelstrom|of slaughter and desire...
+0003	sub	844	950			世紀末カオスとでもいうべきであろうか…	...that can only be called chaos at the end of the century...
+0003	sub	966	1076			その聖戦はこの世の創造と破滅を繰り返し…	A holy war, bringing the world creation and ruin,|over and over again...
+0003	oval	1081	1152			おい、ナレーション…	Hey, Narrator...
+0003	bar	1158	1226				
+0003	sub	1169	1226			やがて崩壊した秩序は	And from an order that lies in ruins...
+0003	oval	1228	1258			おい…	Hey...
+0003	bar	1264	1407				
+0003	sub	1280	1407			惨劇はまた繰り返されるのであろうかッ!!	...must the tragedy repeat itself yet again!?
+0003	burst	1408	1452			ナレーション!!	NARRATOR!!
+0003	bar	1462	1560				
+0003	sub	1471	1540			うわあ!なんですかあなたは!	Waah! Wh-Who are you!?
+credits	roll	482	495	53	115	キャスト	Cast
+credits	roll	527	543	59	319	ユウリ・マヤ|堀江 由衣	Maya Yuuri|Yui Horie
+credits	roll	551	567	51	316	レアス・レイア|佐藤 利奈	Rayre Reas|Rina Sato
+credits	roll	574	589	50	297	らびっと・ピヨ|戸松 遥	Rabbit Piyo|Haruka Tomatsu
+credits	roll	597	613	51	339	セレナ・エイファス|後藤 沙緒里	Selena Eifas|Saori Goto
+credits	roll	621	637	49	338	ムラサキ・シグレ|高橋 美佳子	Murasaki Shigure|Mikako Takahashi
+credits	roll	644	660	51	337	ミューテル・ルール|能登 麻美子	Mutel Rule|Mamiko Noto
+credits	roll	667	683	54	339	キャッツ・ルゥ|能登 麻美子	Cats Ruu|Mamiko Noto
+credits	roll	714	730	56	338	ラミュウ・ベリアス|寺田 はるひ	Lamyu Belias|Haruhi Terada
+credits	roll	737	753	56	339	リールレイ・フェレス|喜多村 英梨	Rielray Pheles|Eri Kitamura
+credits	roll	761	777	50	319	流瀬 千代|橋本 まい	Chiyo Nagase|Mai Hashimoto
+credits	roll	784	800	50	298	ウェルディー・アークテリアス|清水 愛	Weldy Arkterias|Ai Shimizu
+credits	roll	807	823	52	318	アングレット|名塚 佳織	Anglet|Kaori Nazuka
+credits	roll	831	847	49	319	パレット|下田 麻美	Palette|Asami Shimoda
+credits	roll	854	870	51	318	クレット|阿澄 佳奈	Kurette|Kana Asumi
+credits	roll	901	917	50	297	ナレーション|近藤 隆	Narration|Takashi Kondo
+credits	roll	947	963	233	319	|小林 眞紀	|Maki Kobayashi
+credits	roll	1044	1055	55	173	プロデューサー	Producer
+credits	roll	1064	1079	91	194	東風輪 敬久	Norihisa Kochiwa
+credits	roll	1112	1126	54	173	シナリオ・脚本	Scenario & Script
+credits	roll	1134	1149	91	195	長谷見 沙貴	Saki Hasemi
+credits	roll	1182	1195	53	229	キャラクターデザイン	Character Design
+credits	roll	1204	1218	93	138	ＫＥＩ	KEI
+credits	roll	1275	1288	54	134	ディレクター	Director
+credits	roll	1298	1313	90	175	河本 雄太	Yuta Kawamoto
+credits	roll	1343	1356	52	246	アシスタントディレクター	Assistant Director
+credits	roll	1365	1381	90	175	栃尾 優仁	Masahito Tochio
+credits	roll	1437	1449	52	192	メインプログラム	Main Program
+credits	roll	1459	1475	89	176	田口 和明	Kazuaki Taguchi
+credits	roll	1504	1518	50	192	バトルプログラム	Battle Program
+credits	roll	1526	1542	90	173	高橋 宏幸	Hiroyuki Takahashi
+credits	roll	1572	1586	50	184	バトルエフェクト	Battle Effects
+credits	roll	1593	1610	90	174	高橋 宏幸	Hiroyuki Takahashi
+credits	roll	1617	1632	89	176	中澤 陽介	Yosuke Nakazawa
+credits	roll	1666	1677	58	204	プログラムサポート	Program Support
+credits	roll	1687	1703	90	176	藤田 智治	Tomoharu Fujita
+credits	roll	1710	1727	89	176	内田 浩輔	Kosuke Uchida
+credits	roll	1783	1791	52	210	グラフィックチーフ	Graphics Chief
+credits	roll	1803	1820	90	176	前田 恵太	Keita Maeda
+credits	roll	1849	1859	52	153	グラフィック	Graphics
+credits	roll	1871	1887	89	175	伊豫 孝弥	Takaya Iyo
+credits	roll	1895	1910	89	175	中村 駿介	Shunsuke Nakamura
+credits	roll	1918	1934	90	175	加藤 杏奈	Anna Kato
+credits	roll	1965	1978	56	190	３Ｄグラフィック	3D Graphics
+credits	roll	1985	2001	91	156	李 東熙	Donghee Lee
+credits	roll	2058	2067	54	284	ドットアニメーションチーフ	Pixel Animation Chief
+credits	roll	2080	2094	89	197	牧之瀬 一也	Kazuya Makinose
+credits	roll	2148	2162	54	303	ドットアニメーション制作協力	Pixel Animation Cooperation
+credits	roll	2240	2255	95	227	ドット絵制作部	Pixel Art Division
+credits	roll	2310	2325	69	346	株式会社ザックス・エンターテインメント	Zax Entertainment
+credits	roll	2333	2349	95	175	上澤 裕之	Hiroyuki Uesawa
+credits	roll	2357	2373	89	175	伊藤 悠香	Yuka Ito
+credits	roll	2380	2396	89	174	山田 慶子	Keiko Yamada
+credits	roll	2403	2419	90	176	黒澤 良太	Ryota Kurosawa
+credits	roll	2475	2489	51	115	背景制作	Background Production
+credits	roll	2590	2606	90	175	堀井 大介	Daisuke Horii
+credits	roll	2683	2696	50	210	サウンドコンポーザー	Sound Composer
+credits	roll	2707	2718	50	247	＆ミュージックデザイン	& Music Design
+credits	roll	2727	2743	90	176	金子 憲次	Kenji Kaneko
+credits	roll	2800	2812	50	153	ムービー制作	Movie Production
+credits	roll	2821	2837	89	175	小畑 敦彦	Atsuhiko Obata
+credits	roll	2917	2928	54	211	オープニングテーマ	Opening Theme
+credits	roll	2938	2953	110	210	「Sweet日和」	"Sweet Biyori"
+credits	roll	2985	2999	91	203	アーティスト	Artist
+credits	roll	3103	3116	52	247	セールスプロモーション	Sales Promotion
+credits	roll	3124	3141	89	174	山口 陽介	Yosuke Yamaguchi
+credits	roll	3147	3164	90	176	河合 智司	Satoshi Kawai
+credits	roll	3202	3210	48	80	広報	Publicity
+credits	roll	3217	3234	92	156	真下 好	Konomi Mashimo
+credits	roll	3241	3257	89	154	山下 真一	Shinichi Yamashita
+credits	roll	3337	3350	49	173	印刷物デザイン	Print Design
+credits	roll	3358	3374	90	174	酒井 綾子	Ayako Sakai
+credits	roll	3404	3417	49	298	印刷物デザイン進行・サポート	Print Design Coordination & Support
+credits	roll	3425	3441	90	175	藤井 麗子	Reiko Fujii
+credits	roll	3475	3486	50	171	ウェブデザイン	Web Design
+credits	roll	3495	3511	90	196	菊池 千恵子	Chieko Kikuchi
+credits	roll	3590	3604	48	151	収録スタジオ	Recording Studio
+credits	roll	3612	3628	90	303	有限会社ロックンバナナ	Rock'n Banana
+credits	roll	3660	3675	53	305	キャスティング協力（５０音順）	Casting Cooperation
+credits	roll	3682	3698	90	307	株式会社アーツビジョン	Arts Vision
+credits	roll	3705	3721	90	345	株式会社アイムエンタープライズ	I'm Enterprise
+credits	roll	3729	3745	90	246	株式会社ヴィムス	VIMS
+credits	roll	3752	3768	90	327	株式会社８１プロデュース	81 Produce
+credits	roll	3775	3791	90	268	株式会社大沢事務所	Osawa Office
+credits	roll	3799	3815	90	327	株式会社カレイドスコープ	Kaleidoscope
+credits	roll	3822	3837	89	125	俳協	Haikyo
+credits	roll	3845	3861	90	226	有限会社ビーボ	Vi-vo
+credits	roll	3869	3885	90	307	有限会社ホーリーピーク	Holy Peak
+credits	roll	3892	3908	90	349	株式会社ミュージックレイン	Music Ray'n
+credits	roll	3964	3977	48	148	開発サポート	Development Support
+credits	roll	3985	4001	90	176	唐鎌 正典	Masanori Karakama
+credits	roll	4009	4024	89	192	鈴木 みつえ	Mitsue Suzuki
+credits	roll	4032	4048	89	176	岸田 理絵	Rie Kishida
+credits	roll	4056	4071	89	174	伊勢 裕貴	Yuki Ise
+credits	roll	4079	4095	89	154	佐藤 洋	Hiroshi Sato
+credits	roll	4102	4118	93	193	五十嵐 夏美	Natsumi Igarashi
+credits	roll	4126	4141	90	156	石川 優	Yu Ishikawa
+credits	roll	4150	4165	91	194	指田 かおり	Kaori Sashida
+credits	roll	4195	4211	91	156	黒須 明	Akira Kurosu
+credits	roll	4312	4325	53	284	エグゼクティブプロデューサー	Executive Producers
+credits	roll	4334	4349	90	174	桑名 真吾	Shingo Kuwana
+credits	roll	4357	4373	89	174	佐藤 嘉晃	Yoshiaki Sato
+credits	roll	4380	4396	90	155	福谷 大	Dai Fukutani
+credits	end	2880	2994			©2009 IDEA FACTORY ©長谷見 沙貴 ©KEI	(C)2009 IDEA FACTORY  (C)Saki Hasemi  (C)KEI

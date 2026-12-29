@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "何にもしないで、ボーとしてる#n区は滅びちゃえーってね…",
-  "en": "",
-  "status": "todo",
+  "en": "Any ward that just sits around doing nothing can drop dead~! Just saying...",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -28,8 +28,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "パレット様、すぐに爆破しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Palette-sama, shall we blow it up right away?",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "んーー#n…もうちょっと様子を見ましょうか",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... Let's wait and see a little longer.",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これからやる気を見せるかも#nしれないからね",
-  "en": "",
-  "status": "todo",
+  "en": "Who knows? They might just get moving yet~",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "了解致しました",
-  "en": "",
-  "status": "todo",
+  "en": "Understood.",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -112,8 +112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ゲームオーバーに向けて#nカウントダウン開始よ…ふふふっ",
-  "en": "",
-  "status": "todo",
+  "en": "Now starting the countdown to Game Over... Hee hee hee!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -129,8 +129,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ゲームオーバーが嫌だったら、#nキリキリとゲームを進める事ね！",
-  "en": "",
-  "status": "todo",
+  "en": "If you don't want a Game Over, then hop to it and get on with the game!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -146,8 +146,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "パレット様？#n誰と話しておられるので…？",
-  "en": "",
-  "status": "todo",
+  "en": "Palette-sama? Who are you talking to...?",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -163,8 +163,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "んん！？何でもないわよ！#nほほほほほ…",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm!? Oh, it's nothing! Ohohohoho...",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -180,8 +180,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はぁ…",
-  "en": "",
-  "status": "todo",
+  "en": "If you say so...",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  }

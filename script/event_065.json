@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]にゃ！？　#nど、どういうことですか！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]What!? Wh-What is the meaning of this!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]どういうこともないです！　#nこれがマスターの出した答え#nですから！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]It means just what it means! This is the answer the Master chose!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -61,8 +61,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "むぐぐぐ！　#nこうなったら！　私が目を#n覚まさせてあげます！",
-  "en": "",
-  "status": "todo",
+  "en": "Mrghhh! In that case! I'll open your eyes for you myself!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -94,8 +94,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "きゃああああ！",
-  "en": "",
-  "status": "todo",
+  "en": "Kyaaaaah!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -127,8 +127,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これで…ザンビ軍は…",
-  "en": "",
-  "status": "todo",
+  "en": "And with that... the Zambi Army is...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -144,8 +144,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,6]こ、こいつはやべー！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,6]Uh-oh, th-this is baaad!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -161,8 +161,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]む！？　#nぺたんこ星人発見！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Hm!? Flat alien spotted!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -178,8 +178,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]ひゃああ！？　見つかった！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Eeeek!? She found me!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -195,8 +195,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]相手になるわよぺたんこ星人！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]I'll take you on, flat alien!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -212,8 +212,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "か、かんべんして～！",
-  "en": "",
-  "status": "todo",
+  "en": "G-Gimme a break~!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -229,8 +229,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "後は、組織力を失った#nザンビ軍の残党を倒すだけ#nですね！",
-  "en": "",
-  "status": "todo",
+  "en": "All that's left is to beat what remains of the Zambi Army... now that it's fallen apart!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -246,8 +246,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "もうすぐ…本当の平和が…",
-  "en": "",
-  "status": "todo",
+  "en": "Soon... true peace will...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -263,8 +263,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さあ、マスター！　#nミナト区に帰りましょう！",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, Master! Let's go home to Minato Ward!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -280,8 +280,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そうです！　#nまずは壊れたミナトタワーを#n直さないと！",
-  "en": "",
-  "status": "todo",
+  "en": "That's right! First, we have to fix our broken Minato Tower!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -297,8 +297,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "本拠地だし、間違ってないん#nだけど…凄く私情が入ってる#nような",
-  "en": "",
-  "status": "todo",
+  "en": "It's our headquarters, so she's not wrong, but... that sounded awfully personal...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -314,8 +314,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さあ、レッツゴー！",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, let's gooo!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },

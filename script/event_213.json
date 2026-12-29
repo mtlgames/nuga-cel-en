@@ -11,8 +11,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]キャラ別服と表情チェック",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Costume and Expression Check by Character",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 211,
   "box": "choice",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "op": 211,
   "box": "choice",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "op": 211,
   "box": "choice",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ルール",
-  "en": "",
-  "status": "todo",
+  "en": "Rule",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "op": 211,
   "box": "choice",
   "jp": "水着",
-  "en": "",
-  "status": "todo",
+  "en": "Swimsuit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "op": 211,
   "box": "choice",
   "jp": "初期装備",
-  "en": "",
-  "status": "todo",
+  "en": "Starting Outfit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "op": 211,
   "box": "choice",
   "jp": "巫女LV1",
-  "en": "",
-  "status": "todo",
+  "en": "Shrine Maiden LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "op": 211,
   "box": "choice",
   "jp": "巫女LV2",
-  "en": "",
-  "status": "todo",
+  "en": "Shrine Maiden LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "op": 211,
   "box": "choice",
   "jp": "巫女LV3",
-  "en": "",
-  "status": "todo",
+  "en": "Shrine Maiden LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "op": 211,
   "box": "choice",
   "jp": "終わる",
-  "en": "",
-  "status": "todo",
+  "en": "End",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -268,8 +268,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -301,8 +301,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -334,8 +334,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -350,8 +350,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -367,8 +367,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -383,8 +383,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -400,8 +400,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -416,8 +416,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -433,8 +433,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,8 +449,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -466,8 +466,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,8 +482,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -499,8 +499,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -532,8 +532,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -548,8 +548,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -565,8 +565,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,8 +581,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -598,8 +598,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -614,8 +614,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -631,8 +631,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -647,8 +647,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -664,8 +664,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,8 +680,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -697,8 +697,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,8 +713,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -730,8 +730,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,8 +746,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -763,8 +763,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -779,8 +779,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -796,8 +796,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -812,8 +812,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -829,8 +829,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,8 +845,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -862,8 +862,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -878,8 +878,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -895,8 +895,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -911,8 +911,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -928,8 +928,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -961,8 +961,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,8 +977,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -994,8 +994,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1010,8 +1010,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1027,8 +1027,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1043,8 +1043,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1060,8 +1060,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1076,8 +1076,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1093,8 +1093,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1109,8 +1109,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1126,8 +1126,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1142,8 +1142,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1159,8 +1159,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1175,8 +1175,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1192,8 +1192,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1208,8 +1208,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1225,8 +1225,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1241,8 +1241,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1258,8 +1258,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,8 +1274,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1291,8 +1291,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1307,8 +1307,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1324,8 +1324,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1340,8 +1340,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1357,8 +1357,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1373,8 +1373,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1390,8 +1390,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1406,8 +1406,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1423,8 +1423,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1439,8 +1439,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1456,8 +1456,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1472,8 +1472,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1489,8 +1489,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1505,8 +1505,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1522,8 +1522,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1538,8 +1538,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1555,8 +1555,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1571,8 +1571,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1588,8 +1588,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1604,8 +1604,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1621,8 +1621,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1637,8 +1637,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1654,8 +1654,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1670,8 +1670,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1687,8 +1687,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1703,8 +1703,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1720,8 +1720,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1736,8 +1736,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1753,8 +1753,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1769,8 +1769,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1786,8 +1786,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,8 +1802,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1819,8 +1819,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1835,8 +1835,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1852,8 +1852,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1868,8 +1868,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1885,8 +1885,8 @@
   "op": 211,
   "box": "choice",
   "jp": "武者LV1",
-  "en": "",
-  "status": "todo",
+  "en": "Armor LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1901,8 +1901,8 @@
   "op": 211,
   "box": "choice",
   "jp": "武者LV2",
-  "en": "",
-  "status": "todo",
+  "en": "Armor LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1917,8 +1917,8 @@
   "op": 211,
   "box": "choice",
   "jp": "武者LV3",
-  "en": "",
-  "status": "todo",
+  "en": "Armor LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1933,8 +1933,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1949,8 +1949,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1965,8 +1965,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -1982,8 +1982,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1998,8 +1998,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2015,8 +2015,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2031,8 +2031,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2048,8 +2048,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2064,8 +2064,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2081,8 +2081,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2097,8 +2097,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2114,8 +2114,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2130,8 +2130,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2147,8 +2147,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2163,8 +2163,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2180,8 +2180,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2196,8 +2196,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2213,8 +2213,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2229,8 +2229,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2246,8 +2246,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2262,8 +2262,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2279,8 +2279,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2295,8 +2295,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2312,8 +2312,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2328,8 +2328,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2345,8 +2345,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2361,8 +2361,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2378,8 +2378,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2394,8 +2394,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2411,8 +2411,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2427,8 +2427,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2444,8 +2444,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2460,8 +2460,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2477,8 +2477,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2493,8 +2493,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2510,8 +2510,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2526,8 +2526,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2543,8 +2543,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2559,8 +2559,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2576,8 +2576,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2592,8 +2592,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2609,8 +2609,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2625,8 +2625,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2642,8 +2642,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2658,8 +2658,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2675,8 +2675,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2691,8 +2691,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2708,8 +2708,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2724,8 +2724,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2741,8 +2741,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2757,8 +2757,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2774,8 +2774,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2790,8 +2790,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2807,8 +2807,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2823,8 +2823,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2840,8 +2840,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2856,8 +2856,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2873,8 +2873,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2889,8 +2889,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2906,8 +2906,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2922,8 +2922,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -2939,8 +2939,8 @@
   "op": 211,
   "box": "choice",
   "jp": "忍者LV1",
-  "en": "",
-  "status": "todo",
+  "en": "Ninja LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2955,8 +2955,8 @@
   "op": 211,
   "box": "choice",
   "jp": "忍者LV2",
-  "en": "",
-  "status": "todo",
+  "en": "Ninja LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2971,8 +2971,8 @@
   "op": 211,
   "box": "choice",
   "jp": "忍者LV3",
-  "en": "",
-  "status": "todo",
+  "en": "Ninja LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2987,8 +2987,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3003,8 +3003,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3019,8 +3019,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3036,8 +3036,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3052,8 +3052,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3069,8 +3069,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3085,8 +3085,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3102,8 +3102,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3118,8 +3118,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3135,8 +3135,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3151,8 +3151,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3168,8 +3168,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3184,8 +3184,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3201,8 +3201,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3217,8 +3217,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3234,8 +3234,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3250,8 +3250,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3267,8 +3267,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3283,8 +3283,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3300,8 +3300,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3316,8 +3316,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3333,8 +3333,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3349,8 +3349,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3366,8 +3366,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3382,8 +3382,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3399,8 +3399,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3415,8 +3415,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3432,8 +3432,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3448,8 +3448,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3465,8 +3465,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3481,8 +3481,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3498,8 +3498,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3514,8 +3514,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3531,8 +3531,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3547,8 +3547,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3564,8 +3564,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3580,8 +3580,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3597,8 +3597,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3613,8 +3613,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3630,8 +3630,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3646,8 +3646,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3663,8 +3663,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3679,8 +3679,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3696,8 +3696,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3712,8 +3712,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3729,8 +3729,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3745,8 +3745,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3762,8 +3762,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3778,8 +3778,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3795,8 +3795,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3811,8 +3811,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3828,8 +3828,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3844,8 +3844,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3861,8 +3861,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3877,8 +3877,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3894,8 +3894,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3910,8 +3910,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3927,8 +3927,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3943,8 +3943,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3960,8 +3960,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3976,8 +3976,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3993,8 +3993,8 @@
   "op": 211,
   "box": "choice",
   "jp": "浴衣LV1",
-  "en": "",
-  "status": "todo",
+  "en": "Yukata LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4009,8 +4009,8 @@
   "op": 211,
   "box": "choice",
   "jp": "浴衣LV2",
-  "en": "",
-  "status": "todo",
+  "en": "Yukata LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4025,8 +4025,8 @@
   "op": 211,
   "box": "choice",
   "jp": "浴衣LV3",
-  "en": "",
-  "status": "todo",
+  "en": "Yukata LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4041,8 +4041,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4057,8 +4057,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4073,8 +4073,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4090,8 +4090,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4106,8 +4106,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4123,8 +4123,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4139,8 +4139,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4156,8 +4156,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4172,8 +4172,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4189,8 +4189,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4205,8 +4205,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4222,8 +4222,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4238,8 +4238,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4255,8 +4255,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4271,8 +4271,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4288,8 +4288,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4304,8 +4304,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4321,8 +4321,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4337,8 +4337,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4354,8 +4354,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4370,8 +4370,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4387,8 +4387,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4403,8 +4403,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4420,8 +4420,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4436,8 +4436,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4453,8 +4453,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4469,8 +4469,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4486,8 +4486,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4502,8 +4502,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4519,8 +4519,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4535,8 +4535,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4552,8 +4552,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4568,8 +4568,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4585,8 +4585,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4601,8 +4601,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4618,8 +4618,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4634,8 +4634,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4651,8 +4651,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4667,8 +4667,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4684,8 +4684,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4700,8 +4700,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4717,8 +4717,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4733,8 +4733,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4750,8 +4750,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4766,8 +4766,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4783,8 +4783,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4799,8 +4799,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4816,8 +4816,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4832,8 +4832,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4849,8 +4849,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4865,8 +4865,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4882,8 +4882,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4898,8 +4898,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4915,8 +4915,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4931,8 +4931,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4948,8 +4948,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4964,8 +4964,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -4981,8 +4981,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4997,8 +4997,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5014,8 +5014,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5030,8 +5030,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5047,8 +5047,8 @@
   "op": 211,
   "box": "choice",
   "jp": "スク水LV1",
-  "en": "",
-  "status": "todo",
+  "en": "School Swimsuit LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5063,8 +5063,8 @@
   "op": 211,
   "box": "choice",
   "jp": "スク水LV2",
-  "en": "",
-  "status": "todo",
+  "en": "School Swimsuit LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5079,8 +5079,8 @@
   "op": 211,
   "box": "choice",
   "jp": "スク水LV3",
-  "en": "",
-  "status": "todo",
+  "en": "School Swimsuit LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5095,8 +5095,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5111,8 +5111,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5127,8 +5127,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5144,8 +5144,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5160,8 +5160,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5177,8 +5177,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5193,8 +5193,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5210,8 +5210,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5226,8 +5226,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5243,8 +5243,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5259,8 +5259,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5276,8 +5276,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5292,8 +5292,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5309,8 +5309,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5325,8 +5325,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5342,8 +5342,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5358,8 +5358,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5375,8 +5375,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5391,8 +5391,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5408,8 +5408,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5424,8 +5424,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5441,8 +5441,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5457,8 +5457,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5474,8 +5474,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5490,8 +5490,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5507,8 +5507,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5523,8 +5523,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5540,8 +5540,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5556,8 +5556,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5573,8 +5573,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5589,8 +5589,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5606,8 +5606,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5622,8 +5622,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5639,8 +5639,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5655,8 +5655,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5672,8 +5672,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5688,8 +5688,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5705,8 +5705,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5721,8 +5721,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5738,8 +5738,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5754,8 +5754,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5771,8 +5771,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5787,8 +5787,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5804,8 +5804,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5820,8 +5820,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5837,8 +5837,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5853,8 +5853,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5870,8 +5870,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5886,8 +5886,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5903,8 +5903,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5919,8 +5919,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5936,8 +5936,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5952,8 +5952,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -5969,8 +5969,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5985,8 +5985,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6002,8 +6002,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6018,8 +6018,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6035,8 +6035,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6051,8 +6051,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6068,8 +6068,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6084,8 +6084,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6101,8 +6101,8 @@
   "op": 211,
   "box": "choice",
   "jp": "YシャツLV1",
-  "en": "",
-  "status": "todo",
+  "en": "Dress Shirt LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6117,8 +6117,8 @@
   "op": 211,
   "box": "choice",
   "jp": "YシャツLV2",
-  "en": "",
-  "status": "todo",
+  "en": "Dress Shirt LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6133,8 +6133,8 @@
   "op": 211,
   "box": "choice",
   "jp": "YシャツLV3",
-  "en": "",
-  "status": "todo",
+  "en": "Dress Shirt LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6149,8 +6149,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6165,8 +6165,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6181,8 +6181,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6198,8 +6198,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6214,8 +6214,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6231,8 +6231,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6247,8 +6247,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6264,8 +6264,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6280,8 +6280,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6297,8 +6297,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6313,8 +6313,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6330,8 +6330,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6346,8 +6346,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6363,8 +6363,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6379,8 +6379,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6396,8 +6396,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6412,8 +6412,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6429,8 +6429,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6445,8 +6445,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6462,8 +6462,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6478,8 +6478,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6495,8 +6495,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6511,8 +6511,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6528,8 +6528,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6544,8 +6544,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6561,8 +6561,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6577,8 +6577,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6594,8 +6594,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6610,8 +6610,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6627,8 +6627,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6643,8 +6643,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6660,8 +6660,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6676,8 +6676,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6693,8 +6693,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6709,8 +6709,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6726,8 +6726,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6742,8 +6742,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6759,8 +6759,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6775,8 +6775,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6792,8 +6792,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6808,8 +6808,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6825,8 +6825,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6841,8 +6841,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6858,8 +6858,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6874,8 +6874,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6891,8 +6891,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6907,8 +6907,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6924,8 +6924,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6940,8 +6940,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6957,8 +6957,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6973,8 +6973,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -6990,8 +6990,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7006,8 +7006,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7023,8 +7023,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7039,8 +7039,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7056,8 +7056,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7072,8 +7072,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7089,8 +7089,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7105,8 +7105,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7122,8 +7122,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7138,8 +7138,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7155,8 +7155,8 @@
   "op": 211,
   "box": "choice",
   "jp": "セーラー服LV1",
-  "en": "",
-  "status": "todo",
+  "en": "Sailor Uniform LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7171,8 +7171,8 @@
   "op": 211,
   "box": "choice",
   "jp": "セーラー服LV2",
-  "en": "",
-  "status": "todo",
+  "en": "Sailor Uniform LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7187,8 +7187,8 @@
   "op": 211,
   "box": "choice",
   "jp": "セーラー服LV3",
-  "en": "",
-  "status": "todo",
+  "en": "Sailor Uniform LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7203,8 +7203,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7219,8 +7219,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7235,8 +7235,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7252,8 +7252,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7268,8 +7268,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7285,8 +7285,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7301,8 +7301,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7318,8 +7318,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7334,8 +7334,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7351,8 +7351,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7367,8 +7367,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7384,8 +7384,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7400,8 +7400,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7417,8 +7417,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7433,8 +7433,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7450,8 +7450,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7466,8 +7466,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7483,8 +7483,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7499,8 +7499,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7516,8 +7516,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7532,8 +7532,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7549,8 +7549,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7565,8 +7565,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7582,8 +7582,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7598,8 +7598,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7615,8 +7615,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7631,8 +7631,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7648,8 +7648,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7664,8 +7664,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7681,8 +7681,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7697,8 +7697,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7714,8 +7714,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7730,8 +7730,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7747,8 +7747,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7763,8 +7763,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7780,8 +7780,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7796,8 +7796,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7813,8 +7813,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7829,8 +7829,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7846,8 +7846,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7862,8 +7862,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7879,8 +7879,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7895,8 +7895,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7912,8 +7912,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7928,8 +7928,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7945,8 +7945,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7961,8 +7961,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -7978,8 +7978,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7994,8 +7994,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8011,8 +8011,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8027,8 +8027,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8044,8 +8044,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8060,8 +8060,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8077,8 +8077,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8093,8 +8093,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8110,8 +8110,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8126,8 +8126,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8143,8 +8143,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8159,8 +8159,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8176,8 +8176,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8192,8 +8192,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8209,8 +8209,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ナースLV1",
-  "en": "",
-  "status": "todo",
+  "en": "Nurse LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8225,8 +8225,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ナースLV2",
-  "en": "",
-  "status": "todo",
+  "en": "Nurse LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8241,8 +8241,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ナースLV3",
-  "en": "",
-  "status": "todo",
+  "en": "Nurse LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8257,8 +8257,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8273,8 +8273,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8289,8 +8289,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8306,8 +8306,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8322,8 +8322,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8339,8 +8339,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8355,8 +8355,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8372,8 +8372,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8388,8 +8388,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8405,8 +8405,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8421,8 +8421,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8438,8 +8438,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8454,8 +8454,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8471,8 +8471,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8487,8 +8487,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8504,8 +8504,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8520,8 +8520,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8537,8 +8537,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8553,8 +8553,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8570,8 +8570,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8586,8 +8586,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8603,8 +8603,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8619,8 +8619,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8636,8 +8636,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8652,8 +8652,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8669,8 +8669,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8685,8 +8685,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8702,8 +8702,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8718,8 +8718,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8735,8 +8735,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8751,8 +8751,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8768,8 +8768,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8784,8 +8784,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8801,8 +8801,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8817,8 +8817,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8834,8 +8834,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8850,8 +8850,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8867,8 +8867,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8883,8 +8883,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8900,8 +8900,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8916,8 +8916,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8933,8 +8933,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8949,8 +8949,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8966,8 +8966,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8982,8 +8982,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -8999,8 +8999,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9015,8 +9015,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9032,8 +9032,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9048,8 +9048,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9065,8 +9065,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9081,8 +9081,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9098,8 +9098,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9114,8 +9114,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9131,8 +9131,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9147,8 +9147,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9164,8 +9164,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9180,8 +9180,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9197,8 +9197,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9213,8 +9213,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9230,8 +9230,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9246,8 +9246,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9263,8 +9263,8 @@
   "op": 211,
   "box": "choice",
   "jp": "メイドLV1",
-  "en": "",
-  "status": "todo",
+  "en": "Maid LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9279,8 +9279,8 @@
   "op": 211,
   "box": "choice",
   "jp": "メイドLV2",
-  "en": "",
-  "status": "todo",
+  "en": "Maid LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9295,8 +9295,8 @@
   "op": 211,
   "box": "choice",
   "jp": "メイドLV3",
-  "en": "",
-  "status": "todo",
+  "en": "Maid LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9311,8 +9311,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9327,8 +9327,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9343,8 +9343,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9360,8 +9360,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9376,8 +9376,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9393,8 +9393,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9409,8 +9409,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9426,8 +9426,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9442,8 +9442,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9459,8 +9459,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9475,8 +9475,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9492,8 +9492,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9508,8 +9508,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9525,8 +9525,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9541,8 +9541,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9558,8 +9558,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9574,8 +9574,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9591,8 +9591,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9607,8 +9607,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9624,8 +9624,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9640,8 +9640,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9657,8 +9657,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9673,8 +9673,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9690,8 +9690,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9706,8 +9706,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9723,8 +9723,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9739,8 +9739,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9756,8 +9756,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9772,8 +9772,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9789,8 +9789,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9805,8 +9805,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9822,8 +9822,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9838,8 +9838,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9855,8 +9855,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9871,8 +9871,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9888,8 +9888,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9904,8 +9904,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9921,8 +9921,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9937,8 +9937,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9954,8 +9954,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9970,8 +9970,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -9987,8 +9987,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10003,8 +10003,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10020,8 +10020,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10036,8 +10036,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10053,8 +10053,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10069,8 +10069,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10086,8 +10086,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10102,8 +10102,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10119,8 +10119,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10135,8 +10135,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10152,8 +10152,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10168,8 +10168,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10185,8 +10185,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10201,8 +10201,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10218,8 +10218,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10234,8 +10234,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10251,8 +10251,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10267,8 +10267,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10284,8 +10284,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10300,8 +10300,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10317,8 +10317,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ミリタリーLV1",
-  "en": "",
-  "status": "todo",
+  "en": "Military LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10333,8 +10333,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ミリタリーLV2",
-  "en": "",
-  "status": "todo",
+  "en": "Military LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10349,8 +10349,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ミリタリーLV3",
-  "en": "",
-  "status": "todo",
+  "en": "Military LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10365,8 +10365,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10381,8 +10381,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10397,8 +10397,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10414,8 +10414,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10430,8 +10430,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10447,8 +10447,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10463,8 +10463,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10480,8 +10480,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10496,8 +10496,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10513,8 +10513,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10529,8 +10529,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10546,8 +10546,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10562,8 +10562,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10579,8 +10579,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10595,8 +10595,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10612,8 +10612,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10628,8 +10628,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10645,8 +10645,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10661,8 +10661,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10678,8 +10678,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10694,8 +10694,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10711,8 +10711,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10727,8 +10727,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10744,8 +10744,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10760,8 +10760,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10777,8 +10777,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10793,8 +10793,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10810,8 +10810,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10826,8 +10826,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10843,8 +10843,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10859,8 +10859,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10876,8 +10876,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10892,8 +10892,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10909,8 +10909,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10925,8 +10925,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10942,8 +10942,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10958,8 +10958,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -10975,8 +10975,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10991,8 +10991,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11008,8 +11008,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11024,8 +11024,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11041,8 +11041,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11057,8 +11057,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11074,8 +11074,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11090,8 +11090,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11107,8 +11107,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11123,8 +11123,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11140,8 +11140,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11156,8 +11156,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11173,8 +11173,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11189,8 +11189,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11206,8 +11206,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11222,8 +11222,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11239,8 +11239,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11255,8 +11255,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11272,8 +11272,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11288,8 +11288,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11305,8 +11305,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11321,8 +11321,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11338,8 +11338,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11354,8 +11354,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11371,8 +11371,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ボンテージLV1",
-  "en": "",
-  "status": "todo",
+  "en": "Bondage Suit LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11387,8 +11387,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ボンテージLV2",
-  "en": "",
-  "status": "todo",
+  "en": "Bondage Suit LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11403,8 +11403,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ボンテージLV3",
-  "en": "",
-  "status": "todo",
+  "en": "Bondage Suit LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11419,8 +11419,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11435,8 +11435,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11451,8 +11451,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11468,8 +11468,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11484,8 +11484,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11501,8 +11501,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11517,8 +11517,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11534,8 +11534,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11550,8 +11550,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11567,8 +11567,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11583,8 +11583,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11600,8 +11600,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11616,8 +11616,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11633,8 +11633,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11649,8 +11649,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11666,8 +11666,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11682,8 +11682,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11699,8 +11699,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11715,8 +11715,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11732,8 +11732,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11748,8 +11748,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11765,8 +11765,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11781,8 +11781,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11798,8 +11798,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11814,8 +11814,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11831,8 +11831,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11847,8 +11847,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11864,8 +11864,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11880,8 +11880,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11897,8 +11897,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11913,8 +11913,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11930,8 +11930,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11946,8 +11946,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11963,8 +11963,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11979,8 +11979,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -11996,8 +11996,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12012,8 +12012,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12029,8 +12029,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12045,8 +12045,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12062,8 +12062,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12078,8 +12078,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12095,8 +12095,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12111,8 +12111,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12128,8 +12128,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12144,8 +12144,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12161,8 +12161,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12177,8 +12177,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12194,8 +12194,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12210,8 +12210,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12227,8 +12227,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12243,8 +12243,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12260,8 +12260,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12276,8 +12276,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12293,8 +12293,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12309,8 +12309,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12326,8 +12326,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12342,8 +12342,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12359,8 +12359,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12375,8 +12375,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12392,8 +12392,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12408,8 +12408,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12425,8 +12425,8 @@
   "op": 211,
   "box": "choice",
   "jp": "カウボーイLV1",
-  "en": "",
-  "status": "todo",
+  "en": "Cowboy LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12441,8 +12441,8 @@
   "op": 211,
   "box": "choice",
   "jp": "カウボーイLV2",
-  "en": "",
-  "status": "todo",
+  "en": "Cowboy LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12457,8 +12457,8 @@
   "op": 211,
   "box": "choice",
   "jp": "カウボーイLV3",
-  "en": "",
-  "status": "todo",
+  "en": "Cowboy LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12473,8 +12473,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12489,8 +12489,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12505,8 +12505,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12522,8 +12522,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12538,8 +12538,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12555,8 +12555,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12571,8 +12571,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12588,8 +12588,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12604,8 +12604,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12621,8 +12621,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12637,8 +12637,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12654,8 +12654,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12670,8 +12670,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12687,8 +12687,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12703,8 +12703,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12720,8 +12720,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12736,8 +12736,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12753,8 +12753,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12769,8 +12769,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12786,8 +12786,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12802,8 +12802,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12819,8 +12819,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12835,8 +12835,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12852,8 +12852,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12868,8 +12868,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12885,8 +12885,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12901,8 +12901,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12918,8 +12918,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12934,8 +12934,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12951,8 +12951,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -12967,8 +12967,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -12984,8 +12984,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13000,8 +13000,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13017,8 +13017,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13033,8 +13033,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13050,8 +13050,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13066,8 +13066,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13083,8 +13083,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13099,8 +13099,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13116,8 +13116,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13132,8 +13132,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13149,8 +13149,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13165,8 +13165,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13182,8 +13182,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13198,8 +13198,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13215,8 +13215,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13231,8 +13231,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13248,8 +13248,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13264,8 +13264,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13281,8 +13281,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13297,8 +13297,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13314,8 +13314,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13330,8 +13330,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13347,8 +13347,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13363,8 +13363,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13380,8 +13380,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13396,8 +13396,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13413,8 +13413,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13429,8 +13429,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13446,8 +13446,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13462,8 +13462,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13479,8 +13479,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ドレスLV1",
-  "en": "",
-  "status": "todo",
+  "en": "Dress LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13495,8 +13495,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ドレスLV2",
-  "en": "",
-  "status": "todo",
+  "en": "Dress LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13511,8 +13511,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ドレスLV3",
-  "en": "",
-  "status": "todo",
+  "en": "Dress LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13527,8 +13527,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13543,8 +13543,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13559,8 +13559,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13576,8 +13576,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13592,8 +13592,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13609,8 +13609,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13625,8 +13625,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13642,8 +13642,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13658,8 +13658,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13675,8 +13675,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13691,8 +13691,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13708,8 +13708,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13724,8 +13724,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13741,8 +13741,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13757,8 +13757,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13774,8 +13774,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13790,8 +13790,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13807,8 +13807,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13823,8 +13823,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13840,8 +13840,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13856,8 +13856,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13873,8 +13873,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13889,8 +13889,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13906,8 +13906,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13922,8 +13922,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13939,8 +13939,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13955,8 +13955,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -13972,8 +13972,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -13988,8 +13988,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14005,8 +14005,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14021,8 +14021,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14038,8 +14038,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14054,8 +14054,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14071,8 +14071,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14087,8 +14087,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14104,8 +14104,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14120,8 +14120,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14137,8 +14137,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14153,8 +14153,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14170,8 +14170,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14186,8 +14186,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14203,8 +14203,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14219,8 +14219,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14236,8 +14236,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14252,8 +14252,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14269,8 +14269,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14285,8 +14285,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14302,8 +14302,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14318,8 +14318,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14335,8 +14335,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14351,8 +14351,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14368,8 +14368,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14384,8 +14384,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14401,8 +14401,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14417,8 +14417,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14434,8 +14434,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14450,8 +14450,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14467,8 +14467,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14483,8 +14483,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14500,8 +14500,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14516,8 +14516,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14533,8 +14533,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ヒーローLV1",
-  "en": "",
-  "status": "todo",
+  "en": "Hero LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14549,8 +14549,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ヒーローLV2",
-  "en": "",
-  "status": "todo",
+  "en": "Hero LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14565,8 +14565,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ヒーローLV3",
-  "en": "",
-  "status": "todo",
+  "en": "Hero LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14581,8 +14581,8 @@
   "op": 211,
   "box": "choice",
   "jp": "次へ",
-  "en": "",
-  "status": "todo",
+  "en": "Next",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14597,8 +14597,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14613,8 +14613,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14630,8 +14630,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14646,8 +14646,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14663,8 +14663,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14679,8 +14679,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14696,8 +14696,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14712,8 +14712,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14729,8 +14729,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14745,8 +14745,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14762,8 +14762,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14778,8 +14778,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14795,8 +14795,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14811,8 +14811,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14828,8 +14828,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14844,8 +14844,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14861,8 +14861,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14877,8 +14877,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14894,8 +14894,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14910,8 +14910,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14927,8 +14927,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14943,8 +14943,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14960,8 +14960,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -14976,8 +14976,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -14993,8 +14993,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15009,8 +15009,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15026,8 +15026,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15042,8 +15042,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15059,8 +15059,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15075,8 +15075,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15092,8 +15092,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15108,8 +15108,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15125,8 +15125,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15141,8 +15141,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15158,8 +15158,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15174,8 +15174,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15191,8 +15191,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15207,8 +15207,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15224,8 +15224,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15240,8 +15240,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15257,8 +15257,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15273,8 +15273,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15290,8 +15290,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15306,8 +15306,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15323,8 +15323,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15339,8 +15339,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15356,8 +15356,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15372,8 +15372,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15389,8 +15389,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15405,8 +15405,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15422,8 +15422,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15438,8 +15438,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15455,8 +15455,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15471,8 +15471,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15488,8 +15488,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15504,8 +15504,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15521,8 +15521,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15537,8 +15537,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15554,8 +15554,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15570,8 +15570,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15587,8 +15587,8 @@
   "op": 211,
   "box": "choice",
   "jp": "モンスターLV1",
-  "en": "",
-  "status": "todo",
+  "en": "Monster LV1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15603,8 +15603,8 @@
   "op": 211,
   "box": "choice",
   "jp": "モンスターLV2",
-  "en": "",
-  "status": "todo",
+  "en": "Monster LV2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15619,8 +15619,8 @@
   "op": 211,
   "box": "choice",
   "jp": "モンスターLV3",
-  "en": "",
-  "status": "todo",
+  "en": "Monster LV3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15635,8 +15635,8 @@
   "op": 211,
   "box": "choice",
   "jp": "最強服",
-  "en": "",
-  "status": "todo",
+  "en": "Strongest Outfit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15651,8 +15651,8 @@
   "op": 211,
   "box": "choice",
   "jp": "戻る",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15667,8 +15667,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15683,8 +15683,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15700,8 +15700,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15716,8 +15716,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15733,8 +15733,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15749,8 +15749,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15766,8 +15766,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15782,8 +15782,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15799,8 +15799,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15815,8 +15815,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15832,8 +15832,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15848,8 +15848,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15865,8 +15865,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15881,8 +15881,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15898,8 +15898,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15914,8 +15914,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15931,8 +15931,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15947,8 +15947,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15964,8 +15964,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -15980,8 +15980,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -15997,8 +15997,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16013,8 +16013,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16030,8 +16030,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16046,8 +16046,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16063,8 +16063,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16079,8 +16079,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16096,8 +16096,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16112,8 +16112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16129,8 +16129,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16145,8 +16145,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16162,8 +16162,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16178,8 +16178,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16195,8 +16195,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16211,8 +16211,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16228,8 +16228,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16244,8 +16244,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16261,8 +16261,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16277,8 +16277,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16294,8 +16294,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16310,8 +16310,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16327,8 +16327,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16343,8 +16343,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16360,8 +16360,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16376,8 +16376,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16393,8 +16393,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16409,8 +16409,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16426,8 +16426,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16442,8 +16442,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16459,8 +16459,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16475,8 +16475,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16492,8 +16492,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16508,8 +16508,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16525,8 +16525,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16541,8 +16541,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16558,8 +16558,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16574,8 +16574,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16591,8 +16591,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16607,8 +16607,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16624,8 +16624,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16640,8 +16640,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16657,8 +16657,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16673,8 +16673,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "真顔",
-  "en": "",
-  "status": "todo",
+  "en": "Straight Face",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16690,8 +16690,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16706,8 +16706,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "笑い",
-  "en": "",
-  "status": "todo",
+  "en": "Smiling",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16723,8 +16723,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16739,8 +16739,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "驚き",
-  "en": "",
-  "status": "todo",
+  "en": "Surprised",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16756,8 +16756,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16772,8 +16772,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "悲しみ",
-  "en": "",
-  "status": "todo",
+  "en": "Sad",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16789,8 +16789,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16805,8 +16805,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "叫び",
-  "en": "",
-  "status": "todo",
+  "en": "Shouting",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16822,8 +16822,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16838,8 +16838,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒り",
-  "en": "",
-  "status": "todo",
+  "en": "Angry",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16855,8 +16855,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16871,8 +16871,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "苦しみ",
-  "en": "",
-  "status": "todo",
+  "en": "In Pain",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16888,8 +16888,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16904,8 +16904,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "頬染め",
-  "en": "",
-  "status": "todo",
+  "en": "Blushing",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16921,8 +16921,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16937,8 +16937,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "困惑",
-  "en": "",
-  "status": "todo",
+  "en": "Flustered",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -16954,8 +16954,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -16970,8 +16970,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "特殊",
-  "en": "",
-  "status": "todo",
+  "en": "Special",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  }

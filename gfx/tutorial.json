@@ -1,0 +1,48 @@
+{
+  "t_line": {"size": 16.5, "min": 9, "wdth": 95, "xmin": 0.75, "weight": 600, "fill": "#0d0d0d"},
+  "t_line_off": {"like": "t_line", "fill": "#7c766c"},
+  "t_faint": {"like": "t_line", "fill": "#a8a29c"},
+  "t_value": {"like": "t_line", "size": 18},
+  "t_costume": {"like": "t_line", "fill": "#1c18e0"},
+  "t_choice": {"like": "t_line", "size": 21, "min": 13},
+  "t_menu": {"like": "t_line", "size": 18, "strokes": [[1, "#ffffffb0"]]},
+  "t_fight": {"like": "t_line", "size": 17.5},
+  "t_card": {"size": 15.5, "min": 10, "wdth": 85, "xmin": 0.75, "weight": 700, "fill": "#0a0a0a"},
+  "t_side": {"size": 12, "min": 8, "wdth": 85, "xmin": 0.72, "weight": 700, "fill": "#14100c", "rot": -90, "line": 1.2},
+  "t_hit": {"size": 14, "min": 9, "wdth": 90, "weight": 700, "fill": "#ffffff"},
+  "t_range": {"size": 14, "min": 9, "wdth": 75, "xmin": 0.75, "weight": 700, "fill": "#ff9a2e"},
+
+  "t_res1": {"size": 20, "min": 11, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": ["#ecae02", "#d27804", "#b63c05"], "strokes": [[2.3, "#fffe7f"], [1.2, "#532d04"]], "line": 0.95},
+  "t_res2": {"like": "t_res1", "size": 23, "fill": ["#ff7018", "#e0400e", "#a01c05"], "strokes": [[2.3, "#ffb3bf"], [1.2, "#532d04"]]},
+  "t_res3": {"like": "t_res1", "size": 28, "fill": ["#01e038", "#1cc45a", "#5c8a9e"], "strokes": [[2.5, "#e3ffbc"], [1.2, "#532d04"]]},
+  "t_res4": {"like": "t_res1", "size": 25, "fill": ["#38281c", "#14386c", "#024aa0"], "strokes": [[2.3, "#a9dafe"], [1.2, "#532d04"]]},
+  "t_res5": {"like": "t_res1", "size": 20, "fill": ["#54261b", "#6c2058", "#b123b2"], "strokes": [[2.3, "#ea91a8"], [1.2, "#532d04"]]},
+
+  "t_cal": {"size": 13, "min": 8, "wdth": 85, "weight": 700, "fill": "#0a0a0a", "strokes": [[1.3, "#ffffff"]]},
+  "t_cal_small": {"like": "t_cal", "size": 10.5, "min": 7},
+  "t_sun": {"size": 14, "min": 9, "wdth": 85, "xmin": 0.75, "weight": 700, "fill": "#dc1414"},
+
+  "t_ribbon": {"size": 15.5, "min": 10, "wdth": 90, "weight": 700, "fill": "#140c00", "strokes": [[1, "#ffffffa0"]], "rot": -29},
+  "t_ward": {"size": 30, "min": 16, "wdth": 100, "weight": 700, "fill": ["#20307c", "#4c2a62"], "strokes": [[2.3, "#ffffff"], [0.9, "#463a78"]]},
+  "t_label": {"size": 15.5, "min": 9, "wdth": 95, "xmin": 0.8, "weight": 700, "fill": "#0a0a0a", "strokes": [[1.7, "#ffffff"], [0.9, "#392020"]], "same": true},
+
+  "t_title": {"size": 16.5, "min": 10, "wdth": 95, "xmin": 0.8, "weight": 600, "fill": "#ffffff", "strokes": [[1.3, "#2d2142"]]},
+  "t_tab": {"size": 15, "min": 9, "wdth": 90, "xmin": 0.75, "weight": 700, "fill": "#342818", "strokes": [[1.4, "#fffbe4"], [1.1, "#342818"]], "line": 0.95},
+  "t_tab_off": {"like": "t_tab", "fill": "#272727", "strokes": [[1.4, "#a19b97"], [1.1, "#2d2d2d"]]},
+  "t_tab_pink": {"like": "t_tab", "fill": "#360c21", "strokes": [[1.4, "#ffffff"], [1.1, "#360c21"]]},
+  "t_status": {"size": 17.5, "min": 11, "wdth": 95, "tracking": 0.4, "weight": 700, "fill": "#481f1f", "strokes": [[1.1, "#ffffff"], [1.3, "#481f1f"]]},
+  "t_field": {"size": 17.5, "min": 11, "wdth": 95, "weight": 700, "fill": "#0a0a0a", "strokes": [[2.2, "#ffffff"]], "shadow": [0.8, 1.1, "#00000070", 0.9]},
+
+  "t_atk": {"size": 15.5, "min": 10, "wdth": 90, "xmin": 0.78, "weight": 700, "fill": "#b40d0d", "strokes": [[1.5, "#ffffff"]], "shadow": [0.9, 1.4, "#1e2638b0", 0.6]},
+  "t_def": {"like": "t_atk", "fill": "#654a02"},
+  "t_mag": {"like": "t_atk", "fill": "#82138c"},
+  "t_res": {"like": "t_atk", "fill": "#03672b"},
+  "t_spd": {"like": "t_atk", "fill": "#175ea7"},
+
+  "t_help": {"size": 13.5, "min": 9, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": "#0a0a0a", "strokes": [[1.3, "#ffffff"]]},
+  "t_big": {"size": 36, "min": 24, "wdth": 100, "weight": 700, "fill": "#342818", "strokes": [[2.8, "#fffbe4"], [1.8, "#342818"]], "shadow": [1, 1.8, "#00000060", 1]},
+  "t_allset": {"size": 18.5, "min": 12, "wdth": 95, "weight": 700, "fill": "#1e6cd0", "strokes": [[1.8, "#ffffff"]]},
+  "t_stat_up": {"size": 19, "min": 12, "wdth": 95, "weight": 600, "fill": "#0d0d0d"},
+  "t_sign": {"size": 24, "min": 14, "wdth": 100, "weight": 700, "line": 1.0, "fill": ["#fbe070", "#f8864a"], "strokes": [[2.2, "#080202"]]},
+  "t_orb": {"size": 13, "min": 9, "wdth": 80, "xmin": 0.8, "weight": 700, "fill": "#010101"}
+}

@@ -1,0 +1,19 @@
+{
+  "stat": {"size": 19, "min": 12, "wdth": 90, "xmin": 0.78, "weight": 700, "fill": "#0a0a0a", "strokes": [[2, "#ffffff"]], "shadow": [1.2, 2, "#1e2638b0", 0.8]},
+  "stat_atk": {"like": "stat", "fill": "#b40d0d"},
+  "stat_def": {"like": "stat", "fill": "#654a02"},
+  "stat_mag": {"like": "stat", "fill": "#82138c"},
+  "stat_res": {"like": "stat", "fill": "#03672b"},
+  "stat_spd": {"like": "stat", "fill": "#175ea7"},
+  "stat_card": {"size": 19, "min": 12, "wdth": 90, "weight": 700, "fill": "#0a0a0a"},
+  "hp_card": {"size": 19, "min": 12, "wdth": 90, "weight": 700, "fill": "#9f5e14", "strokes": [[2, "#fffae6"]]},
+  "row": {"like": "stat", "size": 17},
+  "row_blue": {"size": 17, "min": 12, "wdth": 90, "xmin": 0.78, "weight": 700, "fill": "#28427f", "strokes": [[1.5, "#ffffff"]]},
+  "gauge": {"size": 17, "min": 12, "wdth": 90, "xmin": 0.8, "weight": 600, "fill": "#ffffff"},
+  "title": {"size": 24, "min": 14, "wdth": 95, "tracking": 1.5, "weight": 700, "fill": "#481f1f", "strokes": [[1.6, "#ffffff"], [1.8, "#481f1f"]]},
+  "tab_on": {"size": 20, "min": 14, "wdth": 90, "xmin": 0.78, "weight": 700, "fill": "#342818", "strokes": [[1.8, "#fffbe4"], [1.8, "#342818"]]},
+  "tab_off": {"like": "tab_on", "fill": "#272727", "strokes": [[1.8, "#a19b97"], [1.8, "#272727"]]},
+  "mark_suit": {"size": 17, "min": 12, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": "#7b95d5"},
+  "mark_own": {"size": 17, "min": 12, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": "#cfbc7a", "rot": -29},
+  "mark_special": {"size": 17, "min": 12, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": "#bf645d"}
+}

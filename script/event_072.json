@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、マスター。#nおはようございます",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, Master. Good morning.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あふうぅ",
-  "en": "",
-  "status": "todo",
+  "en": "Fwaaaah...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -45,8 +45,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、ごめんなさい",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I'm sorry.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -62,8 +62,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスターは昨日の夜中に目が#n覚めたりしませんでした？",
-  "en": "",
-  "status": "todo",
+  "en": "Um, you didn't happen to wake up in the middle of last night, did you, Master?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -79,8 +79,8 @@
   "op": 211,
   "box": "choice",
   "jp": "覚めた",
-  "en": "",
-  "status": "todo",
+  "en": "I did",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,8 +95,8 @@
   "op": 211,
   "box": "choice",
   "jp": "気づかなかった",
-  "en": "",
-  "status": "todo",
+  "en": "I didn't notice a thing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,6]ああ、やっぱり…#n昨日ピヨちゃんとレイアが#n新発売のゲームをやってて",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,6]Oh, I thought so... Piyo-chan and Rayre were playing a brand-new game last night...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -128,8 +128,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]大騒ぎだったんですよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]They made such a racket.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -145,8 +145,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]ふふ、それは良かったです。#n昨日はピヨちゃんとレイアが#n大騒ぎしてたんですよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Hehe, I'm glad to hear it. Piyo-chan and Rayre were making a huge racket last night.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -162,8 +162,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]私は目が覚めちゃって…#nあふぅ",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]It woke me right up... Fwaah...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -179,8 +179,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それで、その時ピヨちゃんが#n割っちゃった花瓶を買いに#n赤槍に行くんですけど…",
-  "en": "",
-  "status": "todo",
+  "en": "So, um, Piyo-chan broke a vase while they were at it, and I'm going to the Red Spear to buy a new one...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -196,8 +196,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、その…い、一緒に",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, um... W-Would you... with me...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -213,8 +213,8 @@
   "op": 211,
   "box": "choice",
   "jp": "一緒に行くよ",
-  "en": "",
-  "status": "todo",
+  "en": "I'll go with you",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "op": 211,
   "box": "choice",
   "jp": "ピヨに行かせれば？",
-  "en": "",
-  "status": "todo",
+  "en": "Why not make Piyo go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,8 +245,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]あ、ありがとうございます！　#n一人で行くのも寂しいなぁって#n思ってたんです！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Th-Thank you so much! I was just thinking how lonely it'd be to go by myself!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -262,8 +262,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]さあ、早速行きましょう",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Come on, let's get going!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -279,8 +279,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]ふふふ、今ピヨちゃんは#nセレナさんとレイアに#n叱られてるところなんです",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Hehehe, right now Piyo-chan is busy getting scolded by Selena-san and Rayre.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -296,8 +296,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]その間、ずっとバケツじゃ#nお花が可愛そうだから買って#n来ようと思って",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]I'd feel sorry for the flowers, stuck in a bucket all that time, so I thought I'd go and buy one.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -313,8 +313,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "だから、一緒にその…#nお買い物に行きませんか？",
-  "en": "",
-  "status": "todo",
+  "en": "So, um... would you please come shopping with me?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -330,8 +330,8 @@
   "op": 211,
   "box": "choice",
   "jp": "行く",
-  "en": "",
-  "status": "todo",
+  "en": "Go",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "op": 211,
   "box": "choice",
   "jp": "行かない",
-  "en": "",
-  "status": "todo",
+  "en": "Don't go",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そ、そうですか…#nじゃあ、一人で行ってきます",
-  "en": "",
-  "status": "todo",
+  "en": "O-Oh, I see... I'll just go by myself, then.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -379,8 +379,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]ああ、晴れてて良かった！　#nいいお天気だと気持ち良い#nですね",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Oh, I'm so glad it's sunny! Nice weather feels wonderful, doesn't it?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -396,8 +396,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]あ、ふふ…まずお天気の#n話なんて我ながら普通ですよね",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Oh, hehe... Starting with the weather. That's just so normal of me, isn't it?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -413,8 +413,8 @@
   "op": 211,
   "box": "choice",
   "jp": "普通だね",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, that's normal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,8 +429,8 @@
   "op": 211,
   "box": "choice",
   "jp": "そうでもない",
-  "en": "",
-  "status": "todo",
+  "en": "Not really",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,8 +445,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…もう、気にしてるのに～",
-  "en": "",
-  "status": "todo",
+  "en": "...Oh, you! I'm sensitive about that~",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -462,8 +462,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、ごめんなさい。#nマスターに対して気安く#n言い過ぎました",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I'm sorry. That was much too familiar of me, Master.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -479,8 +479,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ありがとうございます。#nでも、よくレイア達から#n普通って言われてるんです",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Master. But Rayre and the others call me normal all the time.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -496,8 +496,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、レイア達には悪気は#n無いんだと思うんです！　#n私もそうだと思いますし！",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I'm sure Rayre and the others don't mean any harm! I mean, I think so too!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -513,8 +513,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "でも、なんとかしなきゃとも#n思ってて…じゃないと…#nマスターの…",
-  "en": "",
-  "status": "todo",
+  "en": "But I feel like I have to do something about it... or else I'll never be your...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -530,8 +530,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あッ…な、なんでもない！#nなんでもないです！",
-  "en": "",
-  "status": "todo",
+  "en": "Ah... N-Nothing! It's nothing at all!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -547,8 +547,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "こうしてお買い物に行くの#n久しぶり…",
-  "en": "",
-  "status": "todo",
+  "en": "It's been so long since we went shopping like this...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -564,8 +564,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あなたがマスターになってから#n色々あって、昔みたいに二人で#n居る事が少なくなって",
-  "en": "",
-  "status": "todo",
+  "en": "So much has happened since you became Master. It's hardly ever just the two of us now, like it used to be.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -581,8 +581,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "その…",
-  "en": "",
-  "status": "todo",
+  "en": "Um...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -598,8 +598,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "寂しかっ",
-  "en": "",
-  "status": "todo",
+  "en": "I've been so lone--",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -615,8 +615,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,8 +631,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あら？　#nどうしたの二人して？",
-  "en": "",
-  "status": "todo",
+  "en": "Oh? What are you two up to?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -648,8 +648,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]!?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -665,8 +665,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[0,11]な、なんでもない！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[0,11]N-Nothing!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -682,8 +682,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]私、花瓶買ってくるから！　#nじゃ、じゃあね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]I'm going to go buy that vase! S-So, bye!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -699,8 +699,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,8 +715,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,6]な、なんなの・・・？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,6]Wh-What was that about...?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -732,8 +732,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]あ、ご、ゴメン…ね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Oh, uh, s-sorry... I guess?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },

@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]マスター、様子を見に来て#n頂けたんですね。#nありがとうございます…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Master, you came to see how I'm doing. Thank you so much...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]大丈夫です、全然調子が良くて#nその…コホコホ！　#nあ、その…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]I'm fine. I feel perfectly well, so... Koff, koff! Ah, um...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -45,8 +45,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ほ、本当ですよ？",
-  "en": "",
-  "status": "todo",
+  "en": "I-I really do, okay?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },

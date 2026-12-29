@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これより我が軍は、#nシブヤ区に侵攻します！",
-  "en": "",
-  "status": "todo",
+  "en": "Our army will now invade Shibuya Ward!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "敵のマスターは#nキャッツ・ルゥ！　#nみんな気を引き締めて！",
-  "en": "",
-  "status": "todo",
+  "en": "The enemy Master is Cats Ruu! Stay sharp, everyone!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "（ルゥちゃん…）",
-  "en": "",
-  "status": "todo",
+  "en": "(Ruu-chan...)",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ルゥ様、レッドランス軍が#n我が区に攻めてきます！",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu-sama! The Red Lance Army is marching on our ward!",
+  "status": "done",
   "notes": "",
   "speaker": "兵士"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ええ、わかりましたわ！　#nみんなに戦闘に備えるように#n伝えなさいですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "Understood! Tell everyone to prepare for battle, if you please!",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -112,8 +112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はっ…",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, ma'am...",
+  "status": "done",
   "notes": "",
   "speaker": "兵士"
  },
@@ -129,8 +129,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "レッドランス…ピヨ…#nあなたもくるのね…",
-  "en": "",
-  "status": "todo",
+  "en": "Red Lance... Piyo... So you're coming, too...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -146,8 +146,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ルゥ",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,8 +162,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ねぇルゥちゃん…今日はなんか#n元気ないけど、どうしたの？　#nおなかでもいたいの？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Ruu-chan... You're kinda down today. What's wrong? Does your tummy hurt?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -195,8 +195,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…うん…#n実は今日は大切なお話が#nあるのですわ…",
-  "en": "",
-  "status": "todo",
+  "en": "...Well... The truth is, I have something very important to tell you today...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -212,8 +212,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "大切なお話？",
-  "en": "",
-  "status": "todo",
+  "en": "Something important?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -229,8 +229,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ピヨ…あなたも知っての通り#nこの世界はもうすぐ戦いに#nなりますわ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo... As you know, this world will be at war very soon.",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -246,8 +246,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "最近、エリアごとに戦いが#n始まってるってヤツだね…",
-  "en": "",
-  "status": "todo",
+  "en": "You mean how all the areas have started fighting each other lately...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -263,8 +263,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あなたはミナト区出身…。#n私はシブヤ区出身でこの#nエリアを治める家柄の娘…",
-  "en": "",
-  "status": "todo",
+  "en": "You come from Minato Ward... I come from Shibuya Ward, from the family that rules this area...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -280,8 +280,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "知ってるけど…#nそれがどうしたの？",
-  "en": "",
-  "status": "todo",
+  "en": "I know that, but... what about it?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -297,8 +297,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "私…シブヤ区のマスターに#n選ばれたの…",
-  "en": "",
-  "status": "todo",
+  "en": "I... have been chosen as the Master of Shibuya Ward...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -314,8 +314,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]んえええええ～！　#nほんとぉ～！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Whaaaaaat!? For reeeal!?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -347,8 +347,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]そう。これからエリアごとの#n戦いが始まるわ…。だから#nミナト区のあなたとは",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Yes. The areas are about to go to war with each other... And so you, being from Minato Ward, and I...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -364,8 +364,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "すっご～い！　ルゥちゃんが#nマスターだなんて！　#nかっこいいー！",
-  "en": "",
-  "status": "todo",
+  "en": "Wooow! Ruu-chan's gonna be a Master! That's so cool!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -397,8 +397,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ルゥ",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,14]いや、ありがとう！　#nえへへ…じゃなくて！　#nどういうことかわかってんの！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,14]Oh, why, thank you! Hee hee... No, not that! Do you even understand what this means!?",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -430,8 +430,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ほぇ？ えらくなったって#n事じゃないの？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Hweh? Doesn't it mean you're a big shot now?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -463,8 +463,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ルゥ",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,8 +479,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,10]え、いや、そうなんだけど、#n私の言ってることはそういう#nことじゃなくて",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,10]Er, well, yes, it does, but that is simply not what I'm talking about. What I mean is...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -496,8 +496,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]じゃなくて？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]You mean...?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -513,8 +513,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ルゥ",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -529,8 +529,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "もうあなたとは会えないって#nことですわ！！",
-  "en": "",
-  "status": "todo",
+  "en": "I mean that I can't see you anymore!!",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -546,8 +546,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なんでー？",
-  "en": "",
-  "status": "todo",
+  "en": "How come?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -563,8 +563,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なんでって当たり前じゃない！",
-  "en": "",
-  "status": "todo",
+  "en": "How come!? Isn't it obvious!?",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -580,8 +580,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "私はシブヤ区のマスターに#nなるのよ！　#nあなたはミナト区の人間！",
-  "en": "",
-  "status": "todo",
+  "en": "I'm going to be the Master of Shibuya Ward! And you belong to Minato Ward!",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -597,8 +597,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これからは敵になるん#nですのよ！！",
-  "en": "",
-  "status": "todo",
+  "en": "From now on, we shall be enemies!!",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -614,8 +614,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "敵？",
-  "en": "",
-  "status": "todo",
+  "en": "Enemies?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -631,8 +631,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ルゥ",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -647,8 +647,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そう、あなたとは敵…#nだから会うのも今日で最後…",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, you and I are enemies... So today is the last time we can meet...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -664,8 +664,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,8 +680,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]えー！　なんでー！#nおかしいよそれ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Whaaat!? How come!? That's just weird!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -697,8 +697,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]おかしくてもなんでも仕方が#nありませんわ！　これは…#n決まったことなのですから…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Weird or not, it simply can't be helped! This has... already been decided...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -714,8 +714,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,8 +730,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -747,8 +747,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -764,8 +764,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ルゥ様、ここにおられましたか#nもうすぐルゥ様のマスター#n任命式が始まります！",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu-sama, there you are! Your inauguration as Master is about to begin!",
+  "status": "done",
   "notes": "",
   "speaker": "兵士"
  },
@@ -781,8 +781,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さ、こちらへ…",
-  "en": "",
-  "status": "todo",
+  "en": "Please, come this way...",
+  "status": "done",
   "notes": "",
   "speaker": "兵士"
  },
@@ -798,8 +798,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ルゥちゃん…",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu-chan...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -831,8 +831,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ルゥ",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,8 +847,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さよならですわ…",
-  "en": "",
-  "status": "todo",
+  "en": "This is farewell...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -864,8 +864,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ルゥちゃ～ん！！",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu-chaaan!!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -881,8 +881,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "て、敵になっても…#n私達はお友達なんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "E-Even if we're enemies... you and me are still friends!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -898,8 +898,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ピヨ…さ、さよならですわ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo... F-Farewell!!",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -915,8 +915,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -932,8 +932,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ルゥ様、ところで今月の…",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu-sama, by the way, about this month's...",
+  "status": "done",
   "notes": "",
   "speaker": "兵士"
  },
@@ -949,8 +949,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,14]解っています！　#nそれはミナト区を占領出来れば#n解決ですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,14]I know that! If we can just occupy Minato Ward, that will simply solve itself!",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -966,8 +966,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]はっ！　失礼しました！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Yes, ma'am! My apologies!",
+  "status": "done",
   "notes": "",
   "speaker": "兵士"
  },
@@ -983,8 +983,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ピヨ…",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -1000,8 +1000,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]レッドランス軍、#n私が相手ですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Red Lance Army, I shall be your opponent!",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -1017,8 +1017,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ルゥちゃん！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Ruu-chan!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1034,8 +1034,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ピヨ…",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo...",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -1051,8 +1051,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1068,8 +1068,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ピヨちゃん…余計なことは#n考えてはダメよ…。#nこれは戦いなのだから…",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo-chan... You must put everything else out of your mind... This is a battle...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -1085,8 +1085,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "うん…",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1102,8 +1102,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ホワイトテール軍マスター、#nキャッツ・ルゥ…覚悟して#nいただきます…",
-  "en": "",
-  "status": "todo",
+  "en": "Cats Ruu, Master of the White Tail Army... I must ask you to prepare yourself...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1119,8 +1119,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "フン！　 飛んで日にいる#n夏みかんですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "Hmph! You're like summer oranges to the flame!",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -1136,8 +1136,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]！！　夏みかん！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]!! Summer oranges!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1153,8 +1153,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]日にいる？　夏みかん？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]To the flame? Summer oranges?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -1170,8 +1170,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "い、意味がわからないわ…",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That makes no sense at all...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1187,8 +1187,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さすがルゥちゃん！　#n難しいことわざを#n引用するなんて！",
-  "en": "",
-  "status": "todo",
+  "en": "That's Ruu-chan for you! She can quote such hard proverbs!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1204,8 +1204,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "言葉の意味はわからないけど#n私は負けないわ！！",
-  "en": "",
-  "status": "todo",
+  "en": "I dunno what the words mean, but I'm not gonna lose!!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1221,8 +1221,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ことわざじゃないけど…",
-  "en": "",
-  "status": "todo",
+  "en": "That isn't a proverb, though...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -1238,8 +1238,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,14]返り討ちですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,14]I shall simply turn the tables on you!",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -1255,8 +1255,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]行くよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Here I come!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  }

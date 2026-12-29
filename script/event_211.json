@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ！　これルゥちゃんが欲しいって#n言ってたやつだ～♪",
-  "en": "",
-  "status": "todo",
+  "en": "Oh! This is the one Ruu-chan said she wanted♪",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ルゥちゃん喜ぶかな～",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder if it'll make Ruu-chan happy~",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -45,8 +45,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]うぉーぴっく#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]War Pick#Color[0]'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さあ！　ミナトのマスター！！#nこちらへ行きますわよ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Now then! Master of Minato!! We shall be going this way!!",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ここは…物置のようですわね。",
-  "en": "",
-  "status": "todo",
+  "en": "This place... would appear to be a storeroom.",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "こっ…これは！？#nか、かわいいですわ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is...!? It's s-simply adorable!!",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -112,8 +112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター！#n今度の戦闘からこれが使えますわ。#nよく覚えておきなさいですわ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Master! I can use this from our next battle on. Do be so good as to remember that!!",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -129,8 +129,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]うぉーぴっく#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]War Pick#Color[0]'.",
+  "status": "done",
   "notes": ""
  }
 ]

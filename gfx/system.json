@@ -1,0 +1,55 @@
+{
+  "watermark": {"size": 46, "min": 30, "wdth": 100, "weight": 700, "fill": "#fcf266e6", "line": 0.95, "cap": 1.2},
+  "gallery_mark": {"size": 60, "min": 40, "wdth": 100, "weight": 700, "fill": "#ffb440", "strokes": [[3.2, "#ffe09e"]], "rot": -47, "cap": 1.15},
+
+  "bar_green": {"size": 29, "min": 18, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": "#0b3e00", "strokes": [[3, "#d6feeb"], [2, "#157713"]]},
+  "bar_red": {"like": "bar_green", "fill": "#3e0000", "strokes": [[3, "#ffddee"], [2, "#7c0268"]]},
+  "bar_blue": {"like": "bar_green", "fill": "#01043d", "strokes": [[3, "#def5ff"], [2, "#233277"]]},
+  "bar_purple": {"like": "bar_green", "fill": "#37003e", "strokes": [[3, "#f3ddff"], [2, "#562390"]]},
+
+  "roulette_button": {"size": 21, "min": 14, "wdth": 100, "weight": 600, "fill": "#010101"},
+  "orb": {"size": 16, "min": 12, "wdth": 90, "xmin": 0.85, "weight": 700, "fill": "#010101"},
+  "roulette_piece": {"size": 27.5, "min": 16, "wdth": 85, "xmin": 0.8, "weight": 700, "fill": "#ffffff", "strokes": [[1.8, "#7b7b7b"]], "same": true},
+
+  "opt_title": {"size": 30, "min": 18, "wdth": 100, "weight": 600, "fill": "#2c4440", "rot": -3},
+  "opt_pink": {"size": 20, "min": 14, "wdth": 95, "weight": 600, "fill": "#ffb9df", "shadow": [1, 1.2, "#1c3222a0", 0.6]},
+  "opt_yellow": {"like": "opt_pink", "fill": "#ecefaf"},
+  "opt_blue": {"like": "opt_pink", "fill": "#b9daf7"},
+  "opt_button": {"size": 21, "min": 14, "wdth": 95, "weight": 700, "fill": "#0a4b54"},
+  "opt_button_red": {"like": "opt_button", "fill": "#570003"},
+  "opt_value": {"size": 18.5, "min": 12, "wdth": 95, "weight": 600, "fill": "#ffffff", "strokes": [[0.7, "#01010150"]]},
+  "opt_end": {"size": 14, "min": 10, "wdth": 85, "xmin": 0.8, "weight": 700, "fill": "#ffffff", "strokes": [[1.4, "#010101"], [0.6, "#909090"]]},
+  "opt_end_big": {"like": "opt_end", "size": 17},
+
+  "gal_orange": {"size": 30, "min": 18, "wdth": 95, "weight": 700, "fill": "#f1501b", "strokes": [[2.6, "#ffffff"], [2.6, "#f1501b"]], "cap": 1.3},
+  "gal_blue": {"like": "gal_orange", "fill": "#54a0ec", "strokes": [[2.6, "#ffffff"], [2.6, "#54a0ec"]]},
+  "gal_green": {"like": "gal_orange", "fill": "#16c670", "strokes": [[2.6, "#ffffff"], [2.6, "#16c670"]]},
+  "gal_small_green": {"size": 22, "min": 14, "wdth": 95, "weight": 700, "fill": "#13bd53", "strokes": [[2, "#ffffff"], [1.5, "#4fb96c"]]},
+  "gal_small_blue": {"like": "gal_small_green", "fill": "#54a0ec", "strokes": [[2, "#ffffff"], [1.5, "#54a0ec"]]},
+  "completion": {"size": 26, "min": 18, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": "#e40064", "strokes": [[3, "#fff29a"]], "rot": -12, "cap": 1.35},
+
+  "gameover": {"size": 78, "min": 50, "wdth": 95, "xmin": 0.8, "weight": 700, "fill": ["#fdeeee", "#fcc4c0", "#ff6a5a", "#e81818"], "strokes": [[3.2, "#010101"], [3, "#fffad6"]]},
+
+  "save": {"size": 36, "min": 24, "wdth": 100, "weight": 600, "fill": "#000e76", "strokes": [[4.5, "#ffffff"]], "shadow": [1.2, 1.8, "#212a35b0", 1]},
+  "load": {"like": "save", "fill": "#5b1f37"},
+
+  "days": {"size": 23, "min": 16, "wdth": 95, "xmin": 0.8, "weight": 700, "fill": ["#d0fbdf", "#a9f0bc"], "strokes": [[3, "#15422a"]], "cap": 1.2, "rot": -6},
+  "note": {"size": 21, "min": 13, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": "#0a0a0a", "strokes": [[2.8, "#ffffff"]], "shadow": [0.8, 1, "#00000050", 0.6]},
+
+  "name_title": {"size": 21, "min": 14, "wdth": 95, "weight": 700, "fill": "#ffffff", "strokes": [[1.9, "#000000"], [1.6, "#ffffff"]], "shadow": [0.6, 1.4, "#00000070", 0.7]},
+  "name_field": {"like": "name_title", "size": 17, "min": 12},
+
+  "army": {"size": 33, "min": 22, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": "#340001", "strokes": [[4, "#fbd3ca"], [1.8, "#340001"]], "shadow": [1.5, 2, "#00000070", 1], "cap": 1.25},
+  "chalk_date": {"size": 17, "min": 10, "weight": 500, "fill": "#e4eee4"},
+  "chalk_red": {"size": 17, "min": 10, "wdth": 90, "weight": 500, "fill": "#b59678b0", "rot": -3},
+  "chalk_faint": {"size": 15, "min": 9, "wdth": 90, "weight": 500, "fill": "#a9c6ae90", "rot": -10},
+
+  "hit": {"size": 17, "min": 11, "wdth": 90, "weight": 700, "fill": "#ffffff", "strokes": [[1.7, "#0a0a0a"]]},
+  "levelup": {"size": 22, "min": 14, "wdth": 80, "xmin": 0.8, "weight": 600, "fill": ["#b8faff", "#79f7ff", "#f0ffff"], "strokes": [[1.6, "#234ae1"], [1.2, "#4c9ceed0", 0.7]], "shear": 0.12},
+
+  "result1": {"size": 46, "min": 30, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": ["#ecae02", "#d27804", "#b63c05"], "strokes": [[5.5, "#fffe7f"], [2.2, "#532d04"]], "line": 0.9},
+  "result2": {"like": "result1", "size": 66, "wdth": 75, "xmin": 0.75, "fill": ["#ff7018", "#e0400e", "#a01c05"], "strokes": [[5.5, "#ffb3bf"], [2.2, "#532d04"]]},
+  "result3": {"like": "result1", "size": 80, "wdth": 85, "fill": ["#01e038", "#1cc45a", "#5c8a9e"], "strokes": [[6, "#e3ffbc"], [2.2, "#532d04"]]},
+  "result4": {"like": "result1", "size": 66, "wdth": 75, "xmin": 0.75,"fill": ["#38281c", "#14386c", "#024aa0"], "strokes": [[5.5, "#a9dafe"], [2.2, "#532d04"]]},
+  "result5": {"like": "result1", "fill": ["#54261b", "#6c2058", "#b123b2"], "strokes": [[5.5, "#ea91a8"], [2.2, "#532d04"]]}
+}

@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ここにいては危険にゃ！　#nたしかこの森の奥には、#nロストヴィレッジがあったはず",
-  "en": "",
-  "status": "todo",
+  "en": "It's dangerous to stay here, nya! If I remember right, the Lost Village is deep in this forest.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ひとまずそこで姿を隠すにゃ！",
-  "en": "",
-  "status": "todo",
+  "en": "We'll go and hide there for now, nya!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ロストヴィレッジって#n前セレナさんが言ってた…？",
-  "en": "",
-  "status": "todo",
+  "en": "The Lost Village... Isn't that the one Selena-san told us about?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "大昔に滅んじゃってそのままに#nなっている村よ！",
-  "en": "",
-  "status": "todo",
+  "en": "It's the village that was destroyed ages ago and left just as it was!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "人からも魔族からも見向きも#nされてないから隠れるのに#n都合が良いわ！",
-  "en": "",
-  "status": "todo",
+  "en": "Humans and demons both ignore it, so it's the perfect place to hide!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -112,8 +112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "わかった！　#nじゃあマスター！　#n急ぐわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Got it! Come on, Master! Let's move!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -129,8 +129,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]！　レイア！　敵よ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Ah! Rayre! Enemies!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -162,8 +162,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]くっザンビ軍！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Kh, the Zambi Army!?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -371,8 +371,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ふぅ…",
-  "en": "",
-  "status": "todo",
+  "en": "Phew...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -388,8 +388,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]レイア！　#n怪我は大丈夫かにゃ！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Rayre! Are you hurt? Are you okay, nya!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -421,8 +421,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]うん、大丈夫よ！　#nロストヴィレッジまで急ぎ#nましょう！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Yeah, I'm fine! Let's hurry on to the Lost Village!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  }

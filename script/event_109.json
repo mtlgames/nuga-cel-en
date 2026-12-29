@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "………",
-  "en": "",
-  "status": "todo",
+  "en": ".........",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "………",
-  "en": "",
-  "status": "todo",
+  "en": ".........",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "………",
-  "en": "",
-  "status": "todo",
+  "en": ".........",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,0]…はっ！　すみませんマスター、#n転んで気を失ってしまっていた#nようで…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,0]...Ah! I'm sorry, Master. It seems I fell over and passed out...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]本当にすみません…今日の#n所はこれで…まだフラフラして#nお話できなさそうです…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]I'm really sorry... Could we leave it here for today...? I'm still too dizzy to talk...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },

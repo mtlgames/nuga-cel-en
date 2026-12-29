@@ -1,0 +1,240 @@
+# Every texture with Japanese text (survey: docs/re/graphics.md). state: draw = redraw in gfx/<group>.tsv, keep = stays, reason.
+# key	state	group: Japanese
+minku_101_101_generalfont01	draw	menu: 支配者 建物 支配力 迷宮 強さ 戦利品 経験値 収入 ボーナス
+minku_101_100_generalwindow	draw	menu: round range icons 近 中 遠 特
+minku_101_102_generalicon	draw	menu: range icons 近 中 遠 特
+minku_101_103_generalbar	draw	menu: これでOK!
+minku_101_104_menunumber	draw	menu: 月火水木金土日 スカ
+minku_101_105_help	draw	menu: 15 button prompts
+minku_102_100_startnumber	draw	menu: 月日開始! 終了!
+minku_103_101_title	draw	menu: 7 screen headers
+minku_103_102_tag	draw	menu: 試着 体力 キャラ 疲労 体力/疲労
+minku_104_101_trywindow	draw	menu: 試着
+minku_108_100_sort	draw	menu: 6 sort orders
+minku_115_102_recruitfont	draw	menu: 3 recruiting headlines
+minku_128_100_menucalendar02	draw	menu: 年 月 日
+minku_128_103_menufont	draw	menu: 15 menu items
+fuzzy_102_menufont	draw	menu: 15 menu items, dark
+minku_128_104_menutitle	draw	menu: 14 menu titles
+minku_129_100_titlebg	draw	menu: 長谷見沙貴 in the copyright line
+minku_129_101_titlefont	draw	menu: はじめから つづきから ぎゃらりー
+minku_12_fiction	draw	menu: disclaimer
+minku_105_100_l12	draw	status: 体力 疲労 武器 装備 攻防魔魔防速
+minku_105_101_s03	draw	status: 自動スキル 戦闘スキル 服スキル 固有スキル
+minku_105_102_s04	draw	status: 自動スキル 戦闘スキル 服スキル 固有スキル 必殺技
+minku_106_100_r01	draw	status: コスチュームステータス 攻防魔魔防速
+minku_106_101_r02	draw	status: コスチュームステータス 攻防魔魔防速
+minku_106_102_s01	draw	status: 自動スキル 戦闘スキル
+minku_106_103_s02	draw	status: 自動スキル 戦闘スキル
+minku_106_104_s11	draw	status: 自動スキル 戦闘スキル
+minku_106_105_s12	draw	status: 自動スキル 戦闘スキル
+minku_110_102_formationwindo	draw	status: 体攻魔防魔防速
+minku_117_100_r05	draw	status: 体力 疲労 武器 攻防魔魔防速
+minku_127_100_r08	draw	status: コスチュームステータス 攻防魔魔防速
+minku_133_103_s13	draw	status: 体力 疲労
+minku_107_100_l09	draw	equip: 装備を整える 武器 装備 キャラ
+minku_108_101_l10	draw	equip: 装備を整える 武器 装備 コスチューム 武器
+minku_108_102_l11	draw	equip: 装備を整える 武器 装備 コスチューム 武器
+minku_109_100_l03	draw	equip: コスチューム アイテム 資金
+minku_109_101_l04	draw	equip: コスチューム アイテム 資金
+minku_113_100_l13	draw	equip: 買う 売る 資金 体力
+minku_113_101_l14	draw	equip: 買う 売る 資金 疲労
+minku_114_101_l19	draw	equip: 必要資金 資金
+minku_134_100_l17	draw	equip: 試着して買う 武器 装備 キャラ
+minku_135_100_l18	draw	equip: 試着して買う 装備中 コスチューム 資金
+minku_115_101_r06	draw	synth: chalk date 〇月×日(か), vertical
+minku_115_100_l16	draw	synth: どんな見出しで募集しますか?
+minku_116_100_l07	draw	synth: 応募者がやってきました! 資金
+minku_118_100_l05	draw	synth: 誰と別れますか? キャラ
+minku_119_100_l20	draw	synth: 服を繕う 装備してる人 コスチューム 資金
+minku_120_101_s05	draw	synth: レシピ合成 手動合成 素材 合成結果
+minku_120_102_s06	draw	synth: レシピ合成 手動合成 素材 合成結果
+minku_120_103_s07	draw	synth: レシピ合成 手動合成 素材 合成結果
+minku_120_104_s08	draw	synth: レシピ合成 手動合成 素材 合成結果
+minku_121_101_l06	draw	synth: 服の合成 コスチューム 装備してる人
+minku_122_101_s10	draw	synth: 素材 合成結果
+minku_122_102_s09	draw	synth: コスチューム
+minku_123_100_l08	draw	synth: 服の合成 合成確認 これでOK!
+minku_126_100_l15	draw	synth: 誰に会いに行きますか? キャラ 体力 疲労
+minku_133_100_l21	draw	synth: 何を使いますか? アイテム
+minku_7_back01	draw	system: watermark 戦闘編成
+minku_110_101_formationbar	draw	system: 探索! 侵攻! 防衛! 決戦!
+minku_124_101_roulette02	draw	system: スタート!! ストップ!! 攻防魔魔防速 UPステータス
+minku_124_102_roulette03	draw	system: 攻防魔魔防速がUP
+minku_130_100_optionback	draw	system: おぷしょん 文字速度 振動 サウンド
+minku_130_101_optionicon	draw	system: 大 初期化 決定 おそい ふつう はやい あり なし ステレオ モノラル
+minku_131_101_galleryparts	draw	system: コスチューム 一枚絵 エンディング ミニキャラを見る CGを見る
+minku_131_102_gallerynumber	draw	system: 達成率!!
+minku_131_103_galleryback	draw	system: watermark ぎゃらりー
+minku_553_102_gameover01c	draw	system: ゲ~ムオ~バ~
+memory_1_100_obj	draw	system: セーブ ロード
+fuzzy_112_backwindow02	draw	system: 経過日数 日 エース 占領した区 区 収入 G
+fuzzy_113_backwindow03	draw	system: 主人公の名前を決めて下さい 姓 名
+fuzzy_115_backwindow05	draw	system: レッドランス VS, chalk 〇月×日(△)
+fuzzy_116_backwindow06	draw	system: キャラの名前を決めて下さい 名
+taka_10_101_battleattack	draw	system: 命中
+taka_10_102_battlebar02	draw	system: レベルアップ
+taka_20_result01	draw	system: 圧勝
+taka_21_result02	draw	system: 勝利
+taka_22_result03	draw	system: 引き分け
+taka_23_result04	draw	system: 敗北
+taka_24_result05	draw	system: 惨敗
+cg_3601_3601	draw	names: ward, dungeon or army name
+cg_3602_3602	draw	names: ward, dungeon or army name
+cg_3603_3603	draw	names: ward, dungeon or army name
+cg_3604_3604	draw	names: ward, dungeon or army name
+cg_3605_3605	draw	names: ward, dungeon or army name
+cg_3606_3606	draw	names: ward, dungeon or army name
+cg_3607_3607	draw	names: ward, dungeon or army name
+cg_3608_3608	draw	names: ward, dungeon or army name
+cg_3609_3609	draw	names: ward, dungeon or army name
+cg_3610_3610	draw	names: ward, dungeon or army name
+cg_3611_3611	draw	names: ward, dungeon or army name
+cg_3612_3612	draw	names: ward, dungeon or army name
+cg_3613_3613	draw	names: ward, dungeon or army name
+cg_3614_3614	draw	names: ward, dungeon or army name
+cg_3615_3615	draw	names: ward, dungeon or army name
+cg_3616_3616	draw	names: ward, dungeon or army name
+cg_3617_3617	draw	names: ward, dungeon or army name
+cg_3618_3618	draw	names: ward, dungeon or army name
+cg_3619_3619	draw	names: ward, dungeon or army name
+cg_3620_3620	draw	names: ward, dungeon or army name
+cg_3621_3621	draw	names: ward, dungeon or army name
+cg_3622_3622	draw	names: ward, dungeon or army name
+cg_3623_3623	draw	names: ward, dungeon or army name
+cg_3624_3624	draw	names: ward, dungeon or army name
+fuzzy_209_enemyname09	draw	names: ward, dungeon or army name
+fuzzy_210_enemyname10	draw	names: ward, dungeon or army name
+fuzzy_211_enemyname11	draw	names: ward, dungeon or army name
+fuzzy_212_enemyname12	draw	names: ward, dungeon or army name
+fuzzy_213_enemyname13	draw	names: ward, dungeon or army name
+fuzzy_214_enemyname14	draw	names: ward, dungeon or army name
+fuzzy_215_enemyname15	draw	names: ward, dungeon or army name
+fuzzy_216_enemyname16	draw	names: ward, dungeon or army name
+fuzzy_217_enemyname17	draw	names: ward, dungeon or army name
+fuzzy_218_enemyname18	draw	names: ward, dungeon or army name
+fuzzy_219_enemyname19	draw	names: ward, dungeon or army name
+fuzzy_220_enemyname20	draw	names: ward, dungeon or army name
+fuzzy_221_enemyname21	draw	names: ward, dungeon or army name
+fuzzy_222_enemyname22	draw	names: ward, dungeon or army name
+fuzzy_223_enemyname23	draw	names: ward, dungeon or army name
+fuzzy_224_enemyname24	draw	names: ward, dungeon or army name
+fuzzy_225_enemyname25	draw	names: ward, dungeon or army name
+minku_111_101_dungeonfont01	draw	names: ward, dungeon or army name
+minku_250_formationfont0	draw	names: ward, dungeon or army name
+minku_251_formationfont0	draw	names: ward, dungeon or army name
+minku_252_formationfont0	draw	names: ward, dungeon or army name
+minku_253_formationfont0	draw	names: ward, dungeon or army name
+minku_254_formationfont0	draw	names: ward, dungeon or army name
+minku_255_formationfont0	draw	names: ward, dungeon or army name
+minku_256_formationfont0	draw	names: ward, dungeon or army name
+minku_257_formationfont0	draw	names: ward, dungeon or army name
+minku_259_formationfont0	draw	names: ward, dungeon or army name
+minku_260_formationfont1	draw	names: ward, dungeon or army name
+minku_261_formationfont1	draw	names: ward, dungeon or army name
+minku_262_formationfont1	draw	names: ward, dungeon or army name
+minku_263_formationfont1	draw	names: ward, dungeon or army name
+minku_264_formationfont1	draw	names: ward, dungeon or army name
+minku_265_formationfont1	draw	names: ward, dungeon or army name
+minku_266_formationfont1	draw	names: ward, dungeon or army name
+minku_267_formationfont1	draw	names: ward, dungeon or army name
+minku_268_formationfont1	draw	names: ward, dungeon or army name
+minku_269_formationfont1	draw	names: ward, dungeon or army name
+minku_270_formationfont2	draw	names: ward, dungeon or army name
+minku_271_formationfont2	draw	names: ward, dungeon or army name
+minku_272_formationfont2	draw	names: ward, dungeon or army name
+minku_273_formationfont2	draw	names: ward, dungeon or army name
+minku_274_formationfont2	draw	names: ward, dungeon or army name
+minku_275_formationfont2	draw	names: ward, dungeon or army name
+minku_276_formationfont2	draw	names: ward, dungeon or army name
+minku_277_formationfont2	draw	names: ward, dungeon or army name
+minku_278_formationfont2	draw	names: ward, dungeon or army name
+minku_279_formationfont2	draw	names: ward, dungeon or army name
+minku_280_formationfont3	draw	names: ward, dungeon or army name
+minku_281_formationfont3	draw	names: ward, dungeon or army name
+minku_282_formationfont3	draw	names: ward, dungeon or army name
+taka_10_103_battlefont01	draw	names: ward, dungeon or army name
+taka_10_104_battlefont02	draw	names: ward, dungeon or army name
+cg_3625_3625	draw	signs: なんでも屋 赤槍
+cg_3626_3626	draw	signs: 合成場
+cg_3627_3627	draw	signs: ミナト診療所
+cg_3628_3628	draw	signs: なんでも屋 白槍
+fuzzy_104_armyfont	draw	signs: 7 army names
+fuzzy_201_enemyname01	draw	signs: ザンビ軍
+fuzzy_202_enemyname01	draw	signs: ホワイトテール
+fuzzy_203_enemyname03	draw	signs: グリーンシーズ
+fuzzy_204_enemyname04	draw	signs: ブルーセイル
+fuzzy_205_enemyname05	draw	signs: オレンジネイル
+fuzzy_207_enemyname07	draw	signs: パープルメイス
+cg_3917_3917	draw	tutorial: screenshot page
+cg_3918_3918	draw	tutorial: screenshot page
+cg_3919_3919	draw	tutorial: screenshot page
+cg_3920_3920	draw	tutorial: screenshot page
+cg_3921_3921	draw	tutorial: screenshot page
+cg_3929_3929	draw	tutorial: screenshot page
+cg_3930_3930	draw	tutorial: screenshot page
+cg_3931_3931	draw	tutorial: screenshot page
+cg_3932_3932	draw	tutorial: screenshot page
+cg_3933_3933	draw	tutorial: screenshot page
+cg_3934_3934	draw	tutorial: screenshot page
+cg_3935_3935	draw	tutorial: screenshot page
+cg_3936_3936	draw	tutorial: screenshot page
+cg_3937_3937	draw	tutorial: screenshot page
+cg_3938_3938	draw	tutorial: screenshot page
+cg_3939_3939	draw	tutorial: screenshot page
+cg_3940_3940	draw	tutorial: screenshot page
+cg_3203_3203	draw	scenery: ぴよこまんじゅう on the stall sign, ぴよこま.. on the banner at the right
+cg_3301_3301	draw	scenery: chalk マスター under the umbrella
+cg_3308_3308	draw	scenery: 世界制覇 banner
+cg_3314_3314	draw	scenery: road sign はらじゅく / どっか, sign at the right edge まも..
+cg_3315_3315	draw	scenery: road sign はらじゅく / どっか, sign at the right edge, 危 on the red light
+cg_3319_3319	draw	scenery: 健康第一 on the clinic wall
+cg_3324_3324	keep	ruined road sign: scribbles, no readable text
+cg_3329_3329	draw	scenery: road sign, sign at the right edge (sepia)
+cg_3340_3340	draw	scenery: road sign, わた.. on the green stall (night)
+model_1_101_testtx2	draw	scenery: ミナトタワー on the red sign
+model_13_100_testtx2	draw	scenery: ミナトタワー on the red sign (ruined)
+model_5_103_q	keep	wooden plaque, 10 x 27 pixels: about four characters too blurred to read
+model_5_104_d	draw	scenery: 萌 crest on the door
+model_7_101_k	draw	scenery: motorway signs, turned 90 degrees
+model_7_104_Zganban	draw	scenery: この先、ミナトタワーまで渋滞10KM, twice
+model_8_104_opm	keep	ornament like 普, cut out of the metal as part of the shape
+model_8_106_g	keep	shop window already says Fancy Shop; the poster is scribbles
+model_8_109_d	draw	scenery: ジュエル over the door
+model_9_103_bh1jq	draw	scenery: rusty sign あなたとふれあう？ / ブンキョウ商店街？ (partly hidden), road sign 100m
+11effect_1_115_hitmoji	draw	effects: sound effect
+11effect_2_116_hitmoji	draw	effects: sound effect
+11effect_3_110_hitmoji	draw	effects: sound effect
+11effect_6_108_do	draw	effects: sound effect
+11effect_7_114_hitmoji	draw	effects: sound effect
+11effect_7_115_hitmoji1	draw	effects: sound effect
+11effect_7_116	draw	effects: sound effect
+11effect_7_117	draw	effects: sound effect
+11effect_8_113_gogogo	draw	effects: sound effect
+11effect_8_114_hitmoji04	draw	effects: sound effect
+11effect_9_109_hitmoji	draw	effects: sound effect
+11effect_12_105	draw	effects: sound effect
+11effect_12_106	draw	effects: sound effect
+11effect_12_107	draw	effects: sound effect
+11effect_12_108	draw	effects: sound effect
+11effect_14_106	draw	effects: sound effect
+11effect_16_103_onomatopoeia	draw	effects: sound effect
+11effect_17_102_onomatopoeia	draw	effects: sound effect
+11effect_18_105_hitmoji	draw	effects: sound effect
+11effect_19_111_hitmoji	draw	effects: sound effect
+11effect_20_102_onomatopoeia01	draw	effects: sound effect
+11effect_20_103_onomatopoeia02	draw	effects: sound effect
+11effect_20_104_onomatopoeia03	draw	effects: sound effect
+11effect_21_104_onomatopoeia	draw	effects: sound effect
+11effect_21_105_onomatopoeia02	draw	effects: sound effect
+11effect_22_103_onomatopoeia	draw	effects: sound effect
+11effect_23_106_onomatopoeia	draw	effects: sound effect
+11effect_25_105_onomatopoeia	draw	effects: sound effect
+11effect_26_105_onomatopoeia	draw	effects: sound effect
+11effect_27_103_onomatopoeia	draw	effects: sound effect
+11effect_28_108_onomatopoeia	draw	effects: sound effect
+11effect_100_101_sumoji	draw	effects: sound effect
+11effect_100_102_kamoji	draw	effects: sound effect
+11effect_104_101_hitmoji	draw	effects: sound effect
+11effect_105_101_hitmoji	draw	effects: sound effect
+11effect_106_101_hitmoji	draw	effects: sound effect

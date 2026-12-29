@@ -14,8 +14,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "う～ん。#nここには何にも無いですね。#n先に進みましょう。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. There doesn't seem to be anything here. Let's keep going.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  }

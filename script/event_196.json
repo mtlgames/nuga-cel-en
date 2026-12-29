@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ナレーション",
-  "en": "",
-  "status": "todo",
+  "en": "Narrator",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "数ヵ月後",
-  "en": "",
-  "status": "todo",
+  "en": "A few months later",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -44,8 +44,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター…",
-  "en": "",
-  "status": "todo",
+  "en": "Master...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -77,8 +77,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター起きて下さい…",
-  "en": "",
-  "status": "todo",
+  "en": "Master, please wake up...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -110,8 +110,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]おはようございます♪#nマスター",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Good morning, Master♪",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -127,8 +127,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]#Kn[2,2]あ、そうか…二人の時は#nマスターじゃなくて…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]#Kn[2,2]Oh, that's right... When it's just the two of us, it's not 'Master', it's...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -144,8 +144,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]#Kn[2,2]あ、あなた…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]#Kn[2,2]D-Dear...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -161,8 +161,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]#Kn[2,2]ま、まだ慣れなくて…その…#nごめんなさい",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]#Kn[2,2]I-I'm still not used to it... um... I'm sorry.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -178,8 +178,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]#Kn[2,2]…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]#Kn[2,2]...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -195,8 +195,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]#Kn[2,2]昨日の夜も今も、なんだか#n夢みたい…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]#Kn[2,2]Last night and right now, it all feels like a dream somehow...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -212,8 +212,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]#Kn[2,2]私を選んでくれて#nありがとうございます…#nあなた…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]#Kn[2,2]Thank you for choosing me... dear...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -229,8 +229,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]これ以上の幸せはありません…#n愛しています…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]I couldn't be any happier than this... I love you...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -246,8 +246,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]マスターおっはよー#nマヤちゃん知らな…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]Master, good mooorning! Do you know where Maya-chan...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -263,8 +263,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,0]きゃあああああああ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,0]Kyaaaaaah!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -280,8 +280,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]う、うわわわっ！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Wh-Whoaaa!?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -297,8 +297,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]な、なに！？　何事！？　#nっと、うわっ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Wh-What!? What's going on!? Oh, whoa!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -314,8 +314,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]いやぁー",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Nooo!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -331,8 +331,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あらあら…#n布団に潜り込んじゃって…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh dear... She has gone and burrowed under the futon...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -348,8 +348,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -365,8 +365,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "な、なんかよりヤバイ感じの#n絵面になってるわよ？",
-  "en": "",
-  "status": "todo",
+  "en": "Th-That kinda makes it look even worse, you know?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -382,8 +382,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "う、うう…",
-  "en": "",
-  "status": "todo",
+  "en": "U-Uuu...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -415,8 +415,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "な、なんで私はいつもこんな#n感じなんだろ…",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Why does it always turn out like this for me...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -432,8 +432,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "まあ、#nらしくて良いんじゃない？",
-  "en": "",
-  "status": "todo",
+  "en": "Well, it's very you. Isn't that good enough?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -449,8 +449,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -465,8 +465,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "もう、いいから#n出て行ってよーーーーー！！",
-  "en": "",
-  "status": "todo",
+  "en": "That's enough, just get ouuuuut!!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  }

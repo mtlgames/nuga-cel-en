@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ナレーション",
-  "en": "",
-  "status": "todo",
+  "en": "Narrator",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "数ヵ月後",
-  "en": "",
-  "status": "todo",
+  "en": "A few months later",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -44,8 +44,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]マスター！　マスター！　#n遊びにいこ～！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Master! Master! Let's go play~!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -77,8 +77,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]っと、そうだオシトヤカに#nしないと…えー…と",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Oh, wait! I gotta be all lady-likey... Ummm... Let's see...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -110,8 +110,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ま、マスターぁん#n私とあ・そ・び・ま・しょ？",
-  "en": "",
-  "status": "todo",
+  "en": "M-Masterrr, shall we go and p-l-a-y?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -127,8 +127,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "………",
-  "en": "",
-  "status": "todo",
+  "en": ".........",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -144,8 +144,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,6]あれぇ？　なんか違った？　#nおかしいなぁ、ルゥちゃんから#n教えてもらったのに…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,6]Huuuh? Did I get it wrong? That's funny. It's just how Ruu-chan taught me...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -177,8 +177,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]まあいいや！　#nお外いこ！　お外！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Oh well! Let's go outside! Outside!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -210,8 +210,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,6]う～…あ～…あ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,6]Ummm... Uhhh... Oh!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -243,8 +243,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]あのね！　ピヨ最近凄い背が#n伸びてるんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Guess what! Piyo's been getting super tall lately!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -260,8 +260,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "きっとすぐにセレナちゃん#nみたいになるよ！",
-  "en": "",
-  "status": "todo",
+  "en": "I bet I'll be just like Selena-chan in no time!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -277,8 +277,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "え、えっと…それでね！　#nお勉強もしてるの！",
-  "en": "",
-  "status": "todo",
+  "en": "A-And, um... guess what else! I've been studying, too!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -294,8 +294,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "セレナちゃんに凄く自由な#nはっそうをするって#nほめられるんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Selena-chan says my 'magination runs wild! That's a compliment!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -311,8 +311,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "……",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -328,8 +328,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、あはは…#nなんだかピヨ変だよね？",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, ahaha... Piyo's being kinda weird, huh?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -361,8 +361,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "実は…ルゥちゃんがね…ピヨが#nステキなレディになれないと",
-  "en": "",
-  "status": "todo",
+  "en": "See... Ruu-chan told me... if Piyo doesn't turn into a lovely lady...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -378,8 +378,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスターがヨソの人と#n結婚しちゃって…#nピヨと遊んでくれなくなるって",
-  "en": "",
-  "status": "todo",
+  "en": "you'll go and marry somebody else, Master... and then you won't play with Piyo anymore.",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -395,8 +395,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そんなのイヤだから…#nピヨ頑張るんだ！",
-  "en": "",
-  "status": "todo",
+  "en": "I don't want that... so Piyo's gonna try really hard!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -412,8 +412,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]見ててね？　すぐマスターが#nゾッコンになるようなレディに#nなるから！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Just you watch, okay? Real soon I'll be the kind of lady Master falls head over heels for!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -429,8 +429,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,8 +445,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]あ！？　ピヨコ饅頭の新味だ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Ah!? A new Piyoko Manju flavor!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -462,8 +462,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -478,8 +478,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ピヨ買ってくるから#n待っててね！",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo's gonna go buy some, so wait right here!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  }

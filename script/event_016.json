@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]気持ちいい～♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]This feels so good~♪",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -44,8 +44,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]たまにはこうしてのんびり#nするのもいいものよね…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]It's nice to just kick back like this once in a while...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -77,8 +77,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ルゥ",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それ！",
-  "en": "",
-  "status": "todo",
+  "en": "Take that!",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -110,8 +110,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,8 +126,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]うひゃあ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Hyaah!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -143,8 +143,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]ところで今日はなんでこうして#n遊んでますの？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]By the way, why exactly are we out here playing today?",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -160,8 +160,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]え？　#nああ、サービス回だよきっと！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]Huh? Oh, it's the service episode, for sure!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -177,8 +177,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]はぁ？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]I beg your pardon?",
+  "status": "done",
   "notes": "",
   "speaker": "ルゥ"
  },
@@ -194,8 +194,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -210,8 +210,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]みなさん楽しそうですね",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]Everyone looks like they're having fun.",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -227,8 +227,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -243,8 +243,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]あなたは入らないの？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Are you staying out of the water?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -260,8 +260,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "え？　私は…その…こうして#n休んでいるのが好きだから…#nあはは…",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? I... um... I like just resting here like this... Ahaha...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -277,8 +277,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,8 +293,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "泳げないのね",
-  "en": "",
-  "status": "todo",
+  "en": "You can't swim, can you.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -310,8 +310,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "泳げないのね",
-  "en": "",
-  "status": "todo",
+  "en": "You can't swim, can you.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -327,8 +327,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]ふぅ…気持ちよかったわ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]Whew... That felt wonderful...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -360,8 +360,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,8 +376,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]お疲れ様です♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Welcome back♪",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -393,8 +393,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -409,8 +409,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -426,8 +426,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,8 +442,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "どうしたの？",
-  "en": "",
-  "status": "todo",
+  "en": "What's the matter?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -459,8 +459,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -491,8 +491,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "セレナさん…",
-  "en": "",
-  "status": "todo",
+  "en": "Selena-san...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -508,8 +508,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,8 +524,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "？",
-  "en": "",
-  "status": "todo",
+  "en": "?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -541,8 +541,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "前から聞きたかったんですが…#nどうすればそんな見事なプロ#nポーションになれるんですか？",
-  "en": "",
-  "status": "todo",
+  "en": "I've been meaning to ask... How can I get an amazing figure like yours?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -558,8 +558,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "え？　別に意識してるわけでは#nないけど…自然というか…",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? I do nothing special... I suppose it just comes naturally...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -575,8 +575,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -591,8 +591,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -608,8 +608,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,8 +624,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "私の胸は…うぅ…セレナさんと#n比べると…",
-  "en": "",
-  "status": "todo",
+  "en": "My chest is... ugh... next to Selena-san's, it's...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -641,8 +641,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -657,8 +657,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はぁ…うらやましいわ…",
-  "en": "",
-  "status": "todo",
+  "en": "Haah... I'm so jealous...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -674,8 +674,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "私なんか好きな食べ物を#n我慢してもぜんぜんスリムに#nならないし…",
-  "en": "",
-  "status": "todo",
+  "en": "I even give up my favorite foods, and I still don't get any slimmer...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -691,8 +691,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -707,8 +707,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]そんなことないよ、#nレイアだって十分ステキな#nプロポーションよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]That's not true. You've got a perfectly lovely figure, Rayre!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -724,8 +724,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,8 +740,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]ほんとに？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]You mean it?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -757,8 +757,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -773,8 +773,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ぷに…",
-  "en": "",
-  "status": "todo",
+  "en": "Squish...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -790,8 +790,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ぷに？",
-  "en": "",
-  "status": "todo",
+  "en": "Squish?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -807,8 +807,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -823,8 +823,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]レイアちゃんのお腹#nつまんじゃった♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]I pinched Rayre-chan's tummy♪",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -840,8 +840,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -856,8 +856,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,14]…あっちで遊んでろ～！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,14]...Go play over THERE!!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -873,8 +873,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -889,8 +889,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ひゃー！　#nレイアちゃんが怒ったー！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Eeek! Rayre-chan got mad!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -906,8 +906,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -922,8 +922,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,6]そりゃ怒るわよ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,6]Well, of course she did...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -939,8 +939,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -955,8 +955,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]そりゃ怒るわよ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Well, of course she did...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -972,8 +972,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -988,8 +988,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "プロポーションなんてそんな#n気にすることじゃないわよ",
-  "en": "",
-  "status": "todo",
+  "en": "There is no need to worry so much about your figure, you know.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1005,8 +1005,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1021,8 +1021,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,2]でも…#n好きな人の前ではすこしでも…#nその…綺麗でいたいというか…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,2]But... in front of someone you like, you want to look... um... at least a little prettier...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -1038,8 +1038,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]あら？#nマヤはそういった人がいるの？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Oh? Do you have someone like that, Maya?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1055,8 +1055,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1071,8 +1071,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "え！？　いや！　#nそのっ、私は例えで…",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!? No! I, um, I was only giving an example...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -1088,8 +1088,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1104,8 +1104,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1121,8 +1121,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1137,8 +1137,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,6]ど、どうしたのレイア…はは…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,6]W-What is it, Rayre...? Haha...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -1154,8 +1154,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]怪しいわ…#nマヤの好きな人って誰なの？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]That's suspicious... So who is it you like, Maya?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1171,8 +1171,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,8]え？　ちょっと#nいきなりなんの話？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,8]Huh? Wait, where is this coming from?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -1188,8 +1188,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]ねぇ…誰？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Come on... Who?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1205,8 +1205,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そ、それは…",
-  "en": "",
-  "status": "todo",
+  "en": "W-Well, um...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -1222,8 +1222,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1239,8 +1239,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,6]…と、特にい、いないよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,6]...N-Nobody in p-particular!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -1256,8 +1256,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]ほんとにぃ～？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Reeeally~?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1273,8 +1273,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ほ、ほんとよ。#nそ、そういうレイアは#nどうなのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "R-Really. A-And what about you, Rayre!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -1290,8 +1290,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1306,8 +1306,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "え？　私？　私は",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Me? I like...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1323,8 +1323,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,8 +1339,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]レイアちゃんは#nマスターだよね！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]Rayre-chan likes Master, right!!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1356,8 +1356,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1372,8 +1372,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,14]ピ～ヨ～！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,14]PIIIYOOO!!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1389,8 +1389,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1405,8 +1405,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ひゃあああ！　#nほんとのこと言っただけ#nなのに～～～～～っ！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Eeeeek! But I only told the truuuuuuth!!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1422,8 +1422,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "って、ばか～！　#nまちなさ～～～～～いッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Wha- You idiot! Get back heeeeeere!!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1439,8 +1439,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1455,8 +1455,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "若いっていいわね、フフ",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, to be young. Hee hee.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1472,8 +1472,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1488,8 +1488,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あんただってまだ若いでしょ",
-  "en": "",
-  "status": "todo",
+  "en": "You're still young yourself, you know.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1505,8 +1505,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1521,8 +1521,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "好きな…人か…#n私もマスターのような…",
-  "en": "",
-  "status": "todo",
+  "en": "Someone I like... Maybe someone like the Master, for me too...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -1538,8 +1538,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1554,8 +1554,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "？　どうしたのムラサキ、#n顔を赤らめて。#n熱でも出たの？",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? What is it, Murasaki? Your face is all red. Do you have a fever?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1571,8 +1571,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1587,8 +1587,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]あ、ち、違うんです！　#nこれは…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Oh, n-no, it's not that! This is just...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -1604,8 +1604,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]わ、私、顔を洗ってきます！　#nって、きゃあ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]I-I'll go and wash my face! Wh- Eek!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -1621,8 +1621,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1637,8 +1637,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あらあら…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh dear...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1654,8 +1654,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "千代",
-  "en": "",
-  "status": "todo",
+  "en": "Chiyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1670,8 +1670,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "大丈夫ですか？",
-  "en": "",
-  "status": "todo",
+  "en": "Are you all right?",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -1687,8 +1687,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1703,8 +1703,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "は、はい…",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -1720,8 +1720,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "千代",
-  "en": "",
-  "status": "todo",
+  "en": "Chiyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1736,8 +1736,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]よいしょ！　#nわ、わわわっ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Up we go! Wh- Whoa, whoaaa!",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -1753,8 +1753,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1769,8 +1769,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]きゃ",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Eep!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -1786,8 +1786,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "千代",
-  "en": "",
-  "status": "todo",
+  "en": "Chiyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,8 +1802,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ごめんなさい！　#n私までコケちゃって！",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so sorry! Now I've gone and fallen over, too!",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -1819,8 +1819,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1835,8 +1835,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いいえ、私こそ…",
-  "en": "",
-  "status": "todo",
+  "en": "No, no, it was my fault...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -1852,8 +1852,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1868,8 +1868,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]おお！　これだよこれ！　#nこういうシチュエーションが#n大切なんだよね",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]Ooh! This is it! This right here! Situations like this are super important!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1885,8 +1885,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[1,4]期待に応えるっていうか、#nうんうん",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[1,4]It's like, giving the people what they want. Yup, yup.",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1902,8 +1902,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1918,8 +1918,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]あんた、何わけのわからない#nこと言ってるの…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]What kind of nonsense are you babbling about now...?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1935,8 +1935,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "千代",
-  "en": "",
-  "status": "todo",
+  "en": "Chiyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1951,8 +1951,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]それで、あまりにもおかしく#nって私、おなかが痛くなる#nぐらい笑っちゃったんです！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]And it was just so funny, I laughed until my tummy hurt!",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -1968,8 +1968,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1984,8 +1984,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,4]はは…千代さん、笑うのが#n大好きなんですね",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,4]Haha... You really love to laugh, don't you, Chiyo-san?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -2001,8 +2001,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,4]はい！　笑顔ってとっても#nステキだと思うんです！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,4]Yes! I think smiles are such a lovely thing!",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -2018,8 +2018,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]笑顔のある生活って…#nすばらしいと思いませんか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]A life filled with smiles... Wouldn't that be wonderful?",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -2035,8 +2035,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "千代さん…私もそう思います。#nそういう世界になったら#nいいなって",
-  "en": "",
-  "status": "todo",
+  "en": "Chiyo-san... I think so, too. It would be nice... if the world turned out like that.",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -2052,8 +2052,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "だから私、早くそんな世界が#nこないかって望んでいるんです#nあたたかい笑顔の世界が",
-  "en": "",
-  "status": "todo",
+  "en": "That's why I'm hoping such a world will come soon. A world of warm smiles.",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -2069,8 +2069,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]千代さん…すばらしいです！　#n私もその意見に大賛成です！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]Chiyo-san... That's wonderful! I'm all for it, too!!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -2086,8 +2086,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ムラサキさん…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Murasaki-san...",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -2103,8 +2103,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ムラサキさん、よければ…#nその、お友達になって#nくれませんか？",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki-san, if you'd like... um, won't you be my friend?",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -2120,8 +2120,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "え？　…はい。#n私でよければ",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? ...Yes. If you'll have me.",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -2137,8 +2137,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ありがとうムラサキさん！　#n私…いろいろあったせいで#nお友達がほとんどいなくて…",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, Murasaki-san! I... Well, a lot has happened, so I have hardly any friends...",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -2154,8 +2154,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]だから…うれしいんです",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]So... this makes me happy.",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -2171,8 +2171,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]今日はたくさんステキなことが#n出来て…良かった",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]So many lovely things happened today... I'm glad.",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -2188,8 +2188,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2204,8 +2204,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]ムラサキと千代さん、#nすごく気があってるみたいね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]Murasaki and Chiyo-san really seem to have hit it off!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2221,8 +2221,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2237,8 +2237,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]それはいいとして私達なんで#n隠れてコソコソ覗かないと#nいけないのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]That's great and all, but why do we have to hide and spy on them!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2254,8 +2254,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2270,8 +2270,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ちっちっち！　わかってない#nなぁレイアちゃんは…",
-  "en": "",
-  "status": "todo",
+  "en": "Tsk, tsk, tsk! You just don't get it, Rayre-chan...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2287,8 +2287,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2303,8 +2303,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なにがよ？",
-  "en": "",
-  "status": "todo",
+  "en": "Get what?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2320,8 +2320,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2336,8 +2336,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ステキだと思わない？",
-  "en": "",
-  "status": "todo",
+  "en": "Don't you think it's lovely?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2353,8 +2353,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "へ？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2370,8 +2370,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "乙女と乙女が手をつないで#n仲良くして…ああ！　#nもうステキだわ！",
-  "en": "",
-  "status": "todo",
+  "en": "Two maidens, hand in hand, getting along so well... Ahh! It's just too lovely!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2387,8 +2387,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2403,8 +2403,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "だからジャマしちゃダメ！　#nこれからもっとすごいことが#nあるかもしれないから！",
-  "en": "",
-  "status": "todo",
+  "en": "So no butting in! Something even more amazing might happen next!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2420,8 +2420,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2436,8 +2436,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,2]す、すごいことって…#nな、なに？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,2]M-More amazing...? L-Like what?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2453,8 +2453,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2469,8 +2469,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,4]それは言いたいけど、言ったら#n怒られるからヒ・ミ・ツ♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,4]I wanna say it, but I'd get in trouble, so it's a S-E-C-R-E-T♪",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2486,8 +2486,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2502,8 +2502,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,0]怒られるって…誰に？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,0]In trouble...? With who?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2519,8 +2519,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]しかし何だね！　#nこのまま戦闘がなく物語りが#n進みそうだね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]But hey, y'know what! Looks like the story's gonna move along without any battles!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2536,8 +2536,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2552,8 +2552,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あー、#nそうは行かないみたいよ…",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, um... I don't think we're getting off that easy...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2569,8 +2569,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2585,8 +2585,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2601,8 +2601,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]パレット！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Palette!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2618,8 +2618,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]...",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -2635,8 +2635,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2651,8 +2651,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]シンジュク軍がなんでここに！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]What's the Shinjuku Army doing here!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2668,8 +2668,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]...",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -2685,8 +2685,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2701,8 +2701,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]意味もなくピヨ達と闘う？　#n…はっ！　ま、まさか！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Fighting Piyo and friends for no reason at all? ...Gasp! C-Could it be!?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2718,8 +2718,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]...",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -2735,8 +2735,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "見えない意思で#n水着シーンを出すために#n登場させられたのね！",
-  "en": "",
-  "status": "todo",
+  "en": "An unseen will made you show up, just to get a swimsuit scene out of you!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2752,8 +2752,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2768,8 +2768,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なんじゃそりゃ",
-  "en": "",
-  "status": "todo",
+  "en": "What the heck is that?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2785,8 +2785,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2801,8 +2801,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さっきからどうしたんだろう…",
-  "en": "",
-  "status": "todo",
+  "en": "I wonder what's been up with her...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2818,8 +2818,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -2835,8 +2835,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2851,8 +2851,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,14]ちょっとあなた！　#nさっきから何だまってるのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,14]Hey, you! Why haven't you said a word this whole time!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2868,8 +2868,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]う、うるさい！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]S-Shut up!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -2885,8 +2885,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2901,8 +2901,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]あ～！　わかったぁ～♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]Ohhh! I get iiit~♪",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2918,8 +2918,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2934,8 +2934,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,0]ぎくぅ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,0]Urk!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -2951,8 +2951,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,4]水着姿が恥ずかしいんでしょ！　",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,4]You're embarrassed to be seen in a swimsuit! ",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2968,8 +2968,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2984,8 +2984,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,10]な！　なに言ってるのよ！　#n恥ずかしいわけないでしょ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,10]Wha-! What are you talking about! Of course I'm not embarrassed!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3001,8 +3001,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]みなさい！　#nこのキュートなボディをっ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Feast your eyes on this cute body of mine!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3018,8 +3018,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "一同",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3034,8 +3034,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "一同"
  },
@@ -3051,8 +3051,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3067,8 +3067,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "な、なによ！",
-  "en": "",
-  "status": "todo",
+  "en": "W-What!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3084,8 +3084,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3100,8 +3100,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ちっちゃいわね…",
-  "en": "",
-  "status": "todo",
+  "en": "They're tiny...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -3117,8 +3117,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3133,8 +3133,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ええ…",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -3150,8 +3150,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3166,8 +3166,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "私よりも…",
-  "en": "",
-  "status": "todo",
+  "en": "Even tinier than mine...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -3183,8 +3183,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なっ！",
-  "en": "",
-  "status": "todo",
+  "en": "Wha-!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3200,8 +3200,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なにが言いたいのよッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "What are you trying to say!!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3217,8 +3217,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "一同",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3233,8 +3233,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ぺったんこ",
-  "en": "",
-  "status": "todo",
+  "en": "Flat.",
+  "status": "done",
   "notes": "",
   "speaker": "一同"
  },
@@ -3250,8 +3250,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ひゃあ～！",
-  "en": "",
-  "status": "todo",
+  "en": "Hyaaah~!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3267,8 +3267,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3283,8 +3283,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "どうしたのみんな…っ！？　#nシンジュク軍のパレット！",
-  "en": "",
-  "status": "todo",
+  "en": "What happened, every- ...!? Palette of the Shinjuku Army!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -3300,8 +3300,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3316,8 +3316,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]うぅ…で、デカイ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Ugh... T-They're HUGE!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3333,8 +3333,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3349,8 +3349,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]あうぅぅ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Awuuu...",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3366,8 +3366,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あうう？",
-  "en": "",
-  "status": "todo",
+  "en": "Awuu?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -3383,8 +3383,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "うわあああああああん！",
-  "en": "",
-  "status": "todo",
+  "en": "Waaaaaaaaah!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3400,8 +3400,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3416,8 +3416,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あちゃあ～、#n泣いちゃったよこのコ",
-  "en": "",
-  "status": "todo",
+  "en": "Oh boy. Now she's crying...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -3433,8 +3433,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3449,8 +3449,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "セレナちゃんの胸がとどめね",
-  "en": "",
-  "status": "todo",
+  "en": "Selena-chan's chest was the final blow.",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -3466,8 +3466,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ひっく…",
-  "en": "",
-  "status": "todo",
+  "en": "Sniffle...",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3483,8 +3483,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3499,8 +3499,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "大丈夫よパレットちゃん！",
-  "en": "",
-  "status": "todo",
+  "en": "It's okay, Palette-chan!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -3516,8 +3516,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あう？",
-  "en": "",
-  "status": "todo",
+  "en": "Awu?",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3533,8 +3533,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "世の中にはぺたんこ大好き人間#nがたぁ～くさんいるんだから！",
-  "en": "",
-  "status": "todo",
+  "en": "There are looots and lots of people who think flat is best!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -3550,8 +3550,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3566,8 +3566,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ああ、なぜかわからないけど、#n凄い問題発言な気がするわ…",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, I don't know why, but that feels like a terribly problematic thing to say...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -3583,8 +3583,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3599,8 +3599,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3615,8 +3615,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…ほんと？",
-  "en": "",
-  "status": "todo",
+  "en": "...Really?",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3632,8 +3632,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ほんとよ！！　#nだからそのペタンコな胸に#n自信を持つのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Really!! So be proud of that flat chest of yours!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -3649,8 +3649,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3665,8 +3665,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]うんっ！　私もう泣かない！　#nぺたんこの魅力でかんばる！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]Okay! I won't cry anymore! I'll show everyone how cute flat can be!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3682,8 +3682,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]...",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3699,8 +3699,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "……",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3716,8 +3716,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "………",
-  "en": "",
-  "status": "todo",
+  "en": ".........",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3733,8 +3733,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3749,8 +3749,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ブチ？",
-  "en": "",
-  "status": "todo",
+  "en": "Snap?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -3766,8 +3766,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3782,8 +3782,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,14]くわあああああああッ！！！　#nてめぇら、全員生きて帰れると#nおもうなよッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,14]RAAAAGH!!! Don't think you punks are getting home alive!!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3799,8 +3799,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3815,8 +3815,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,0]ひゃああ！　おこったぁー！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,0]Eeeek! She got maaad!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -3832,8 +3832,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]でかい乳はみんな#n消えうせろぉぉぉぉぉ！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]BIG BOOBS CAN ALL JUST DISAPPEEEEEAR!!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3849,8 +3849,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3865,8 +3865,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ああ、なんか違うノリの#nゲームになってきたわ…",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, this is starting to feel like a whole different kind of game...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -3882,8 +3882,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3898,8 +3898,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]ぺたんこの負け！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]Flat loses!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -3915,8 +3915,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3931,8 +3931,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]キィ～ッ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Grrrrr!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -3948,8 +3948,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3964,8 +3964,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あんたもぺたんこだろ…",
-  "en": "",
-  "status": "todo",
+  "en": "You're flat too, you know...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -3981,8 +3981,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3997,8 +3997,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,14]なによなによ！　#nこれで勝ったと思うなよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,14]Oh yeah, oh yeah!? Don't think this means you've won!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -4014,8 +4014,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[0,14]ぺたんこパワーをみせて#nやるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[0,14]I'll show you my flat power!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -4031,8 +4031,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4047,8 +4047,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]開き直った！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Now she's owning it!?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -4064,8 +4064,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4080,8 +4080,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "フフフ！　ぺたんこパワーの#n力、思い知ったか！　#nあはははは！！　満足満足♪",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh! Now you know the might of flat power! Ahahahaha!! Ahh, that hit the spot♪",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -4097,8 +4097,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4113,8 +4113,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "自分の胸を認めて、#n行ってしまった…",
-  "en": "",
-  "status": "todo",
+  "en": "She made peace with her chest... and left...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -4130,8 +4130,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4146,8 +4146,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "むむむ…#n恐るべし、ぺたんこパワー…",
-  "en": "",
-  "status": "todo",
+  "en": "Hmmm... Flat power is a fearsome thing...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -4163,8 +4163,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4179,8 +4179,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "す、凄く意味の無い#n戦いをした気がするわ…",
-  "en": "",
-  "status": "todo",
+  "en": "I-I feel like that was an incredibly pointless battle...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -4196,8 +4196,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4212,8 +4212,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]みんな！　どうしたの！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Everyone! What happened!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -4229,8 +4229,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4245,8 +4245,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]大丈夫よ！　#nあなたのいない間にぺたんこ#n星人は追い払ったわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]It's okay! We chased off the flat alien while you were gone!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -4262,8 +4262,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4278,8 +4278,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ぺたんこ星人…ですか？",
-  "en": "",
-  "status": "todo",
+  "en": "The flat... alien?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -4295,8 +4295,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4311,8 +4311,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あはははは",
-  "en": "",
-  "status": "todo",
+  "en": "Ahahahaha.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  }

@@ -61,6 +61,8 @@ All player-visible text lives in **four** uncompressed locations (100% of `.UNI`
   - **Pointer formats (verified):** The 359 literals have 201 direct pointer sites and 345 MIPS instruction pairs. Some pairs span a matching `sq`/`lq` stack spill (e.g. `0x1DFA54..0x1DFA60`). No reference found by these patterns points inside a literal. Exclude the font bitmap, which contains two false hits for `0x38F000`. Verify relocation and signed low halves in the marker build.
   - **Name-entry character tables (verified):**
     - `0x0037D310`: 50 records of 32 bytes, each with a 16-byte variants/selector field at +4, including `英字`, `数字`, `第二水準`.
+      Record (verified by disassembly of `0x223A40`, `0x2248C0`, `0x224BE0`): +0 `s32` kind (0 = the variants listed here, 2 = Latin page, 3 = number page, 4 = punctuation variants, 5 = kanji range), +4 up to 8 two-byte characters, +0x14 `s32` number of variants, +0x18 `s32` first Shift-JIS code of the kanji that follow, +0x1C `s32` how many. Cell n of the grid opens record n, so grid and records can be rewritten together without code.
+    - The grid drawer `0x224500` reads two-byte characters up to a NUL: five per row, 25 per half, 40 px apart. The chosen character is a 16-bit code at `0x01983F78`; the page is `0x01983F7C`. Up to three two-byte characters fit a name half.
     - `0x0037D950`: Hiragana grid + mode labels `英数`, `記`, `難`
     - `0x0037D9C0`: Full-width Latin grid `ａ..ｚ`, `．・’＠`, `Ａ..Ｚ` (both lowercase and uppercase already exist!)
     - `0x0037DA40`: Full-width digits `１..０`, circled numbers, Roman numerals, formal kanji numerals.

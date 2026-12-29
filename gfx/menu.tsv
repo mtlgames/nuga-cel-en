@@ -1,0 +1,131 @@
+minku_128_103_menufont	0,0,256,256	clear	-	-	c	-
+minku_128_103_menufont	-	keep	2,0,124,24	menu	c	Move
+minku_128_103_menufont	-	keep	2,24,124,24	menu	c	Shop
+minku_128_103_menufont	-	keep	2,48,124,24	menu	c	Party
+minku_128_103_menufont	-	keep	2,72,124,24	menu	c	Info
+minku_128_103_menufont	-	keep	2,96,124,24	menu	c	End
+minku_128_103_menufont	-	keep	2,120,124,24	menu	c	Back
+minku_128_103_menufont	-	keep	2,144,124,24	menu	c	Save
+minku_128_103_menufont	-	keep	2,168,124,24	menu	c	Load
+minku_128_103_menufont	-	keep	2,192,124,24	menu	c	System
+minku_128_103_menufont	-	keep	2,216,124,24	menu	c	Options
+minku_128_103_menufont	-	keep	130,0,124,24	menu	c	Status
+minku_128_103_menufont	-	keep	130,24,124,24	menu	c	Heal
+minku_128_103_menufont	-	keep	130,48,124,24	menu	c	Recruit
+minku_128_103_menufont	-	keep	130,72,124,24	menu	c	Dismiss
+minku_128_103_menufont	-	keep	130,96,124,24	menu	c	Equip
+fuzzy_102_menufont	0,0,256,256	clear	-	-	c	-
+fuzzy_102_menufont	-	keep	2,0,124,24	menu_flat	c	Move
+fuzzy_102_menufont	-	keep	2,24,124,24	menu_flat	c	Shop
+fuzzy_102_menufont	-	keep	2,48,124,24	menu_flat	c	Party
+fuzzy_102_menufont	-	keep	2,72,124,24	menu_flat	c	Info
+fuzzy_102_menufont	-	keep	2,96,124,24	menu_flat	c	End
+fuzzy_102_menufont	-	keep	2,120,124,24	menu_flat	c	Back
+fuzzy_102_menufont	-	keep	2,144,124,24	menu_flat	c	Save
+fuzzy_102_menufont	-	keep	2,168,124,24	menu_flat	c	Load
+fuzzy_102_menufont	-	keep	2,192,124,24	menu_flat	c	System
+fuzzy_102_menufont	-	keep	2,216,124,24	menu_flat	c	Options
+fuzzy_102_menufont	-	keep	130,0,124,24	menu_flat	c	Status
+fuzzy_102_menufont	-	keep	130,24,124,24	menu_flat	c	Heal
+fuzzy_102_menufont	-	keep	130,48,124,24	menu_flat	c	Recruit
+fuzzy_102_menufont	-	keep	130,72,124,24	menu_flat	c	Dismiss
+fuzzy_102_menufont	-	keep	130,96,124,24	menu_flat	c	Equip
+minku_128_104_menutitle	84,2,136,24	rows	44,1,206,25	bar	c	Main Menu
+minku_128_104_menutitle	340,2,136,24	rows	300,1,206,25	bar	c	System
+minku_128_104_menutitle	84,37,136,24	rows	44,36,206,25	bar	c	Move
+minku_128_104_menutitle	340,37,136,24	rows	300,36,206,25	bar	c	Shop
+minku_128_104_menutitle	84,72,136,24	rows	44,71,206,25	bar	c	Build
+minku_128_104_menutitle	340,72,136,24	rows	300,71,206,25	bar	c	Synthesis Workshop
+minku_128_104_menutitle	84,107,136,24	rows	44,106,206,25	bar	c	Demolish Building
+minku_128_104_menutitle	340,107,136,24	rows	300,106,206,25	bar	c	Party
+minku_128_104_menutitle	84,142,136,24	rows	44,141,206,25	bar	c	Invest
+minku_128_104_menutitle	340,142,136,24	rows	300,141,206,25	bar	c	Heal
+minku_128_104_menutitle	84,177,136,24	rows	44,176,206,25	bar	c	Restore Control
+minku_128_104_menutitle	340,177,136,24	rows	300,176,206,25	bar	c	Recruit
+minku_128_104_menutitle	84,212,136,24	rows	44,211,206,25	bar	c	Defend
+minku_128_104_menutitle	340,212,136,24	rows	300,211,206,25	bar	c	Info
+minku_101_101_generalfont01	0,0,140,128	clear	-	-	c	-
+minku_101_101_generalfont01	140,28,44,30	clear	-	-	c	-
+minku_101_101_generalfont01	-	keep	0,0,68,27	map_label	l	Ruler
+minku_101_101_generalfont01	-	keep	70,0,68,27	map_label	l	Building
+minku_101_101_generalfont01	-	keep	0,28,68,27	map_label	l	Control
+minku_101_101_generalfont01	-	keep	70,28,68,27	map_label	l	Dungeon
+minku_101_101_generalfont01	-	keep	0,56,68,27	map_label	l	Spoils
+minku_101_101_generalfont01	-	keep	70,56,68,27	map_label	l	EXP
+minku_101_101_generalfont01	-	keep	0,84,68,27	map_label	l	Income
+minku_101_101_generalfont01	-	keep	70,84,68,27	map_label	l	Bonus
+minku_101_101_generalfont01	-	keep	140,28,44,27	map_label	l	Power
+minku_101_105_help	0,0,256,128	clear	-	-	c	-
+minku_101_105_help	-	keep	32,0,32,16	help	c	OK
+minku_101_105_help	-	keep	32,16,32,16	help	c	Back
+minku_101_105_help	-	keep	32,32,32,16	help	c	End
+minku_101_105_help	-	keep	32,48,32,16	help	c	Play
+minku_101_105_help	-	keep	32,64,32,16	help	c	Zoom
+minku_101_105_help	-	keep	22,80,56,16	help	c	Menu
+minku_101_105_help	-	keep	22,96,56,16	help	c	Random
+minku_101_105_help	-	keep	22,112,56,16	help	c	Done
+minku_101_105_help	-	keep	109,0,72,16	help	c	Skill Info
+minku_101_105_help	-	keep	109,16,72,16	help	c	Details
+minku_101_105_help	-	keep	109,32,72,16	help	c	Erase Letter
+minku_101_105_help	-	keep	109,48,72,16	help	c	Item Info
+minku_101_105_help	-	keep	109,64,72,16	help	c	Hide Help
+minku_101_105_help	-	keep	109,80,72,16	help	c	Character
+minku_101_105_help	-	keep	109,96,72,16	help	c	Sort
+minku_102_100_startnumber	0,106,256,150	clear	-	-	c	-
+minku_102_100_startnumber	-	keep	2,108,46,50	start	c	/
+minku_102_100_startnumber	-	keep	108,108,106,50	start	c	Start
+minku_102_100_startnumber	-	keep	216,108,28,50	start	c	!
+minku_102_100_startnumber	-	keep	108,164,106,50	start	c	End
+minku_102_100_startnumber	-	keep	216,164,28,50	start	c	!
+minku_103_101_title	0,46,130,170	clear	-	-	c	-
+minku_103_101_title	-	keep	0,48,120,24	header	c	Item Synthesis
+minku_103_101_title	-	keep	0,72,120,24	header	c	Costume Synthesis
+minku_103_101_title	-	keep	0,96,120,24	header	c	Try On and Buy
+minku_103_101_title	-	keep	0,120,120,24	header	c	Mend Clothes
+minku_103_101_title	-	keep	0,144,120,24	header	c	Buy
+minku_103_101_title	-	keep	0,168,120,24	header	c	Sell
+minku_103_101_title	-	keep	0,192,120,24	header	c	Status
+minku_103_102_tag	18,13,42,24	lift:#3a2c1c,#fff8e0	11,13,70,23	tab	c	Try On
+minku_103_102_tag	124,12,46,25	lift:#3a2c1c,#fff8e0	108,12,86,24	tab	c	HP
+minku_103_102_tag	17,55,60,24	lift:#3a2c1c,#fff8e0	11,55,70,23	tab	c	Character
+minku_103_102_tag	124,54,46,25	lift:#3a2c1c,#fff8e0	108,54,86,24	tab	c	Fatigue
+minku_103_102_tag	29,96,97,25	lift:#3a2c1c,#fff8e0	14,97,130,23	tab	c	HP / Fatigue
+minku_104_101_trywindow	12,6,54,33	lift:#fffebd=#1e5f2b	12,8,51,28	try_on	c	Try On
+minku_108_100_sort	0,0,128,128	clear	-	-	c	-
+minku_108_100_sort	-	keep	0,0,76,20	sort_black	l	Default
+minku_108_100_sort	-	keep	0,20,76,20	sort_red	l	Attack
+minku_108_100_sort	-	keep	0,40,76,20	sort_gold	l	Defense
+minku_108_100_sort	-	keep	0,60,76,20	sort_purple	l	Magic
+minku_108_100_sort	-	keep	0,80,76,20	sort_green	l	Resistance
+minku_108_100_sort	-	keep	0,100,76,20	sort_blue	l	Speed
+minku_115_102_recruitfont	0,120,256,74	clear	-	-	c	-
+minku_115_102_recruitfont	-	keep	4,120,232,23	headline	c	Must Work 6 Days a Week!!
+minku_115_102_recruitfont	-	keep	4,144,232,23	headline	c	Got Stamina? Join Us!!
+minku_115_102_recruitfont	-	keep	4,168,232,23	headline	c	No Experience Needed!!
+minku_128_100_menucalendar02	210,0,20,60	clear	-	-	c	-
+minku_128_100_menucalendar02	-	keep	210,0,20,20	calendar	c	Yr
+minku_128_100_menucalendar02	-	keep	210,20,20,20	calendar	c	Mo
+minku_128_100_menucalendar02	-	keep	210,40,20,20	calendar	c	Day
+minku_101_102_generalicon	191,34,32,28	clear	191,34,26,26	range	c	Near
+minku_101_102_generalicon	223,34,32,28	clear	223,34,26,26	range	c	Mid
+minku_101_102_generalicon	0,67,32,28	clear	0,67,26,26	range	c	Far
+minku_101_102_generalicon	32,67,32,28	clear	32,67,26,26	range	c	SP
+minku_101_100_generalwindow	200,197,18,16	fill:#000000	197,193,24,24	range_small	c	Near
+minku_101_100_generalwindow	228,197,18,16	fill:#000000	225,193,24,24	range_small	c	Mid
+minku_101_100_generalwindow	144,225,18,16	fill:#000000	141,221,24,24	range_small	c	Far
+minku_101_100_generalwindow	172,225,18,16	fill:#000000	169,221,24,24	range_small	c	SP
+minku_101_104_menunumber	0,80,29,28	clear	1,80,27,28	day	c	Mon
+minku_101_104_menunumber	28,80,29,28	clear	29,80,27,28	day	c	Tue
+minku_101_104_menunumber	57,80,29,28	clear	58,80,27,28	day	c	Wed
+minku_101_104_menunumber	85,80,29,28	clear	86,80,27,28	day	c	Thu
+minku_101_104_menunumber	114,80,29,28	clear	115,80,27,28	day	c	Fri
+minku_101_104_menunumber	142,80,29,28	clear	143,80,27,28	day	c	Sat
+minku_101_104_menunumber	170,80,29,28	clear	171,80,27,28	day_sunday	c	Sun
+minku_101_104_menunumber	252,62,56,34	clear	252,64,24,28	miss	r	Mi
+minku_101_104_menunumber	-	keep	276,64,24,28	miss	l	ss
+minku_101_103_generalbar	368,158,96,26	cv	362,157,108,28	all_set	c	All Set!
+minku_129_101_titlefont	30,3,117,46	lift:#8c0a1e=#ffdfd3	26,7,122,36	button_new	c	New Game
+minku_129_101_titlefont	26,64,122,42	lift:#044ace=#dae8fe	24,68,124,36	button_continue	c	Continue
+minku_129_101_titlefont	35,126,110,41	lift:#006a08=#e4ffd9	34,129,112,37	button_gallery	c	Gallery
+minku_129_100_titlebg	291,415,70,21	rows	291,415,82,21	copyright	l	SAKI HASEMI
+minku_12_fiction	56,184,404,78	lift:#120a68+6	56,186,400,70	fiction	c	This game is a work of fiction.|It has no connection to any real|places, people, groups or other entities.

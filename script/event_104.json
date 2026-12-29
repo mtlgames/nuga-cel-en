@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "う！　マ…うぐぐ…",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh! Mas... Urrrgh...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "う、うぅ…#nぐぐ…",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, uuugh... Nnngh...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -45,8 +45,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "っけほけほっ！！　#nああ…お饅頭に殺されるところ#nだったよぉ…",
-  "en": "",
-  "status": "todo",
+  "en": "Koff, koff, koff!! Aaah... That manju almost killed me...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -62,8 +62,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター、気をつけて！　#nピヨコ饅頭は一度に５つまで#nしか食べたら駄目だよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Be careful, Master! You can't eat more than five Piyoko Manju at a time!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },

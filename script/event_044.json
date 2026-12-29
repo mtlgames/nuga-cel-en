@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ここにいては危険にゃ！　#nたしかこの森の奥には、#nロストヴィレッジがあったはず",
-  "en": "",
-  "status": "todo",
+  "en": "It's dangerous to stay here, nya! If I remember right, the Lost Village is deep in this forest.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ひとまずそこで姿を隠すにゃ！",
-  "en": "",
-  "status": "todo",
+  "en": "We'll go and hide there for now, nya!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ロストヴィレッジ？",
-  "en": "",
-  "status": "todo",
+  "en": "The Lost Village?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "大昔に滅んじゃって#nそのままになっている村よ！",
-  "en": "",
-  "status": "todo",
+  "en": "It's the village that was destroyed ages ago and left just as it was!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "人からも魔族からも見向きも#nされてないから隠れるのに#n都合が良いわ！",
-  "en": "",
-  "status": "todo",
+  "en": "Humans and demons both ignore it, so it's the perfect place to hide!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -112,8 +112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "おお、なるほど！　#nじゃあマスター、いこっ！",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, I get it! Then let's go, Master!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -129,8 +129,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]！　ピヨ！　敵よ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Ah! Piyo! Enemies!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -162,8 +162,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ええ！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Whaaat!?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -371,8 +371,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ふうぅぅ…",
-  "en": "",
-  "status": "todo",
+  "en": "Pheeeew...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -388,8 +388,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,8 +404,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]ピヨ！　#n怪我は大丈夫かにゃ！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Piyo! You're hurt! Are you okay, nya!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -421,8 +421,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]うん、大丈夫！　#n急ごう！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Yeah, I'm fine! Let's hurry!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  }

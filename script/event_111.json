@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あら、ミナトのマスター。#nいらっしゃい歓迎しますわ",
-  "en": "",
-  "status": "todo",
+  "en": "Why, if it isn't the Master of Minato. Come in, you are most welcome.",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それでは私が焼いたスコーン#nでも召し上がれ",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, do have one of the scones I baked.",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },

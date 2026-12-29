@@ -16,8 +16,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]アイテムを手に入れたわよ！#Kn[0,9999]",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]Hey, I got us an item!#Kn[0,9999]",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  }

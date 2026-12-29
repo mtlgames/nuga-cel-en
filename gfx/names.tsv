@@ -1,0 +1,122 @@
+minku_250_formationfont0	0,0,256,64	clear	4,8,248,48	formation	c	Minato
+minku_251_formationfont0	0,0,256,64	clear	4,8,248,48	formation	c	Shibuya
+minku_252_formationfont0	0,0,256,64	clear	4,8,248,48	formation	c	Toshima
+minku_253_formationfont0	0,0,256,64	clear	4,8,248,48	formation	c	Ota
+minku_254_formationfont0	0,0,256,64	clear	4,8,248,48	formation	c	Chiyoda
+minku_255_formationfont0	0,0,256,64	clear	4,8,248,48	formation	c	Chuo
+minku_256_formationfont0	0,0,256,64	clear	4,8,248,48	formation	c	Shinjuku
+minku_257_formationfont0	0,0,256,64	clear	4,8,248,48	formation	c	Setagaya
+minku_259_formationfont0	0,0,256,64	clear	4,8,248,48	formation	c	Suginami
+minku_260_formationfont1	0,0,256,64	clear	4,8,248,48	formation	c	Nerima
+minku_261_formationfont1	0,0,256,64	clear	4,8,248,48	formation	c	Itabashi
+minku_262_formationfont1	0,0,256,64	clear	4,8,248,48	formation	c	Adachi
+minku_263_formationfont1	0,0,256,64	clear	4,8,248,48	formation	c	Kita
+minku_264_formationfont1	0,0,256,64	clear	4,8,248,48	formation	c	Katsushika
+minku_265_formationfont1	0,0,256,64	clear	4,8,248,48	formation	c	Edogawa
+minku_266_formationfont1	0,0,256,64	clear	4,8,248,48	formation	c	Koto
+minku_267_formationfont1	0,0,256,64	clear	4,8,248,48	formation	c	Sumida
+minku_268_formationfont1	0,0,256,64	clear	4,8,248,48	formation	c	Arakawa
+minku_269_formationfont1	0,0,256,64	clear	4,8,248,48	formation	c	Taito
+minku_270_formationfont2	0,0,256,64	clear	4,8,248,48	formation	c	Bunkyo
+minku_271_formationfont2	0,0,256,64	clear	4,8,248,48	formation	c	Nakano
+minku_272_formationfont2	0,0,256,64	clear	4,8,248,48	formation	c	Meguro
+minku_273_formationfont2	0,0,256,64	clear	4,8,248,48	formation	c	Shinagawa
+minku_274_formationfont2	0,0,256,64	clear	4,8,248,48	formation_lost	c	Lost Village
+minku_275_formationfont2	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Minato Tower Storage
+minku_276_formationfont2	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Central Street
+minku_277_formationfont2	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Sun Building Mall
+minku_278_formationfont2	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Great Windmill Bunker
+minku_279_formationfont2	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Royal Shelter
+minku_280_formationfont3	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Grand Ginza
+minku_281_formationfont3	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Shinjuku Station
+minku_282_formationfont3	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Ancient Labyrinth
+cg_3601_3601	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Minato
+cg_3602_3602	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Shibuya
+cg_3603_3603	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Toshima
+cg_3604_3604	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Ota
+cg_3605_3605	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Chiyoda
+cg_3606_3606	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Chuo
+cg_3607_3607	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Shinjuku
+cg_3608_3608	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Saitama
+cg_3609_3609	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Setagaya
+cg_3610_3610	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Suginami
+cg_3611_3611	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Nerima
+cg_3612_3612	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Itabashi
+cg_3613_3613	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Adachi
+cg_3614_3614	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Kita
+cg_3615_3615	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Katsushika
+cg_3616_3616	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Edogawa
+cg_3617_3617	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Koto
+cg_3618_3618	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Sumida
+cg_3619_3619	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Arakawa
+cg_3620_3620	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Taito
+cg_3621_3621	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Bunkyo
+cg_3622_3622	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Nakano
+cg_3623_3623	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Meguro
+cg_3624_3624	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Shinagawa
+fuzzy_209_enemyname09	0,0,256,84	clear	6,4,244,72	army_plate	c	Setagaya Army
+fuzzy_210_enemyname10	0,0,256,84	clear	6,4,244,72	army_plate	c	Meguro Army
+fuzzy_211_enemyname11	0,0,256,84	clear	6,4,244,72	army_plate	c	Shinagawa Army
+fuzzy_212_enemyname12	0,0,256,84	clear	6,4,244,72	army_plate	c	Suginami Army
+fuzzy_213_enemyname13	0,0,256,84	clear	6,4,244,72	army_plate	c	Nerima Army
+fuzzy_214_enemyname14	0,0,256,84	clear	6,4,244,72	army_plate	c	Nakano Army
+fuzzy_215_enemyname15	0,0,256,84	clear	6,4,244,72	army_plate	c	Itabashi Army
+fuzzy_216_enemyname16	0,0,256,84	clear	6,4,244,72	army_plate	c	Kita Army
+fuzzy_217_enemyname17	0,0,256,84	clear	6,4,244,72	army_plate	c	Adachi Army
+fuzzy_218_enemyname18	0,0,256,84	clear	6,4,244,72	army_plate	c	Arakawa Army
+fuzzy_219_enemyname19	0,0,256,84	clear	6,4,244,72	army_plate	c	Taito Army
+fuzzy_220_enemyname20	0,0,256,84	clear	6,4,244,72	army_plate	c	Katsushika Army
+fuzzy_221_enemyname21	0,0,256,84	clear	6,4,244,72	army_plate	c	Edogawa Army
+fuzzy_222_enemyname22	0,0,256,84	clear	6,4,244,72	army_plate	c	Koto Army
+fuzzy_223_enemyname23	0,0,256,84	clear	6,4,244,72	army_plate	c	Sumida Army
+fuzzy_224_enemyname24	0,0,256,84	clear	6,4,244,72	army_plate	c	Chuo Army
+fuzzy_225_enemyname25	0,0,256,84	clear	6,4,244,72	army_plate	c	Bunkyo Army
+taka_10_104_battlefont02	0,0,256,256	clear	-	-	c	-
+taka_10_104_battlefont02	-	keep	2,1,82,30	battle_ward_red	c	Minato
+taka_10_104_battlefont02	-	keep	87,1,82,30	battle_ward	c	Shibuya
+taka_10_104_battlefont02	-	keep	172,1,82,30	battle_ward_green	c	Toshima
+taka_10_104_battlefont02	-	keep	2,33,82,30	battle_ward_blue	c	Ota
+taka_10_104_battlefont02	-	keep	87,33,82,30	battle_ward_orange	c	Chiyoda
+taka_10_104_battlefont02	-	keep	172,33,82,30	battle_ward_grey	c	Chuo
+taka_10_104_battlefont02	-	keep	2,65,82,30	battle_ward_purple	c	Shinjuku
+taka_10_104_battlefont02	-	keep	87,65,82,30	battle_ward	c	Zambi
+taka_10_104_battlefont02	-	keep	172,65,82,30	battle_ward	c	Setagaya
+taka_10_104_battlefont02	-	keep	2,97,82,30	battle_ward	c	Suginami
+taka_10_104_battlefont02	-	keep	87,97,82,30	battle_ward	c	Nerima
+taka_10_104_battlefont02	-	keep	172,97,82,30	battle_ward	c	Itabashi
+taka_10_104_battlefont02	-	keep	2,129,82,30	battle_ward	c	Adachi
+taka_10_104_battlefont02	-	keep	87,129,82,30	battle_ward	c	Kita
+taka_10_104_battlefont02	-	keep	172,129,82,30	battle_ward	c	Katsushika
+taka_10_104_battlefont02	-	keep	2,161,82,30	battle_ward	c	Edogawa
+taka_10_104_battlefont02	-	keep	87,161,82,30	battle_ward	c	Koto
+taka_10_104_battlefont02	-	keep	172,161,82,30	battle_ward	c	Sumida
+taka_10_104_battlefont02	-	keep	2,193,82,30	battle_ward	c	Arakawa
+taka_10_104_battlefont02	-	keep	87,193,82,30	battle_ward	c	Taito
+taka_10_104_battlefont02	-	keep	172,193,82,30	battle_ward	c	Bunkyo
+taka_10_104_battlefont02	-	keep	2,225,82,30	battle_ward	c	Nakano
+taka_10_104_battlefont02	-	keep	87,225,82,30	battle_ward	c	Meguro
+taka_10_104_battlefont02	-	keep	172,225,82,30	battle_ward	c	Shinagawa
+taka_10_103_battlefont01	0,0,256,256	clear	-	-	c	-
+taka_10_103_battlefont01	-	keep	3,5,122,56	battle_army	l	Red Lance
+taka_10_103_battlefont01	-	keep	131,5,122,56	battle_army	l	Orange Nail
+taka_10_103_battlefont01	-	keep	3,69,122,56	battle_army	l	White Tail
+taka_10_103_battlefont01	-	keep	3,133,122,56	battle_army	l	Green Seeds
+taka_10_103_battlefont01	-	keep	131,133,122,56	battle_army	l	Purple Mace
+taka_10_103_battlefont01	-	keep	3,197,122,56	battle_army	l	Blue Sail
+taka_10_103_battlefont01	-	keep	131,197,122,56	battle_army	l	Zambi Army
+minku_111_101_dungeonfont01	0,0,512,256	clear	-	-	c	-
+minku_111_101_dungeonfont01	-	keep	1,0,252,32	dungeon	l	Minato Tower Storage
+minku_111_101_dungeonfont01	-	keep	1,32,252,32	dungeon	l	Central Street
+minku_111_101_dungeonfont01	-	keep	1,64,252,32	dungeon	l	Sun Building Mall
+minku_111_101_dungeonfont01	-	keep	1,96,252,32	dungeon	l	Great Windmill Bunker
+minku_111_101_dungeonfont01	-	keep	1,128,252,32	dungeon	l	Royal Shelter
+minku_111_101_dungeonfont01	-	keep	1,160,252,32	dungeon	l	Grand Ginza
+minku_111_101_dungeonfont01	-	keep	1,192,252,32	dungeon	l	Shinjuku Station
+minku_111_101_dungeonfont01	-	keep	1,224,252,32	dungeon	l	Ancient Labyrinth
+minku_111_101_dungeonfont01	-	keep	257,0,252,32	dungeon	l	Chocolate
+minku_111_101_dungeonfont01	-	keep	257,32,252,32	dungeon	l	Screw
+minku_111_101_dungeonfont01	-	keep	257,64,252,32	dungeon	l	Diamond
+minku_111_101_dungeonfont01	-	keep	257,96,252,32	dungeon	l	X
+minku_111_101_dungeonfont01	-	keep	257,128,252,32	dungeon	l	Ramen
+minku_111_101_dungeonfont01	-	keep	257,160,252,32	dungeon	l	Question
+minku_111_101_dungeonfont01	-	keep	257,192,252,32	dungeon	l	Super Dungeon

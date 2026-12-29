@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これは…杖ですね",
-  "en": "",
-  "status": "todo",
+  "en": "This is... a staff, isn't it?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "多分セレナさんが使えると思うので#n私が持っておきますね。",
-  "en": "",
-  "status": "todo",
+  "en": "I think Selena-san can probably use it, so I'll hold on to it for her.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -45,8 +45,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]いやされない杖#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Unhealing Staff#Color[0]'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あら？#nこれは…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh? This is...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…どうやら私専用武器のようですね。#n今度からはこれも装備できます。#nいつでもお申し付けください。",
-  "en": "",
-  "status": "todo",
+  "en": "...It appears to be a weapon made just for me. I can equip this as well from now on. Do ask at any time.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "（お姉さま…）",
-  "en": "",
-  "status": "todo",
+  "en": "(Onee-sama...)",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -112,8 +112,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]いやされない杖#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Unhealing Staff#Color[0]'.",
+  "status": "done",
   "notes": ""
  }
 ]

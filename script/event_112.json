@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,0]ぬあッ！　こ、これは…#n噂をすれば蜂が刺すという#nやつですわね",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,0]Nwah! Th-This must be what they call 'speak of the devil and a bee will sting'...",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]実は…丁度あなたの話をメイド#n達としていたところですの",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]As it happens... I was just talking about you with the maids.",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -45,8 +45,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "どんな話をしていたか#n知りたい？　…ふふん#nひ・み・つ・ですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "You want to know what we were saying? ...Heh heh. That is a se-cret!",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },

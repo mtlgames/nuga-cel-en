@@ -14,8 +14,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…ここには何もないようです。#n先に進みましょう。",
-  "en": "",
-  "status": "todo",
+  "en": "...There appears to be nothing here. Let us move on.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  }

@@ -1,0 +1,20 @@
+{
+  "banner": {"size": 40, "min": 20, "wdth": 100, "xmin": 0.75, "weight": 700, "line": 0.94, "fill": "#050505", "strokes": [[1.3, "#050505"]]},
+  "chalk": {"size": 16, "min": 9, "wdth": 100, "xmin": 0.75, "weight": 600, "fill": "#d6a89c"},
+  "piyo_big": {"size": 46, "min": 24, "wdth": 100, "xmin": 0.75, "weight": 700, "fill": "#885024", "strokes": [[1.4, "#885024"]]},
+  "piyo_small": {"size": 30, "min": 18, "wdth": 100, "xmin": 0.75, "weight": 700, "fill": ["#a4641c", "#c48c38"], "strokes": [[0.7, ["#a4641c", "#c48c38"]]]},
+  "piyo_flag": {"size": 21, "min": 12, "wdth": 100, "xmin": 0.75, "weight": 700, "fill": "#a8641c"},
+  "road": {"size": 14, "min": 8, "wdth": 95, "xmin": 0.75, "weight": 600, "line": 0.95, "fill": "#e8e6f4"},
+  "drive": {"size": 19, "min": 11, "wdth": 95, "xmin": 0.75, "weight": 600, "fill": "#e8e6f4"},
+  "danger": {"size": 17, "min": 10, "wdth": 100, "weight": 700, "fill": "#f4a060"},
+  "health": {"size": 52, "min": 30, "wdth": 100, "xmin": 0.75, "weight": 700, "tracking": 1.5, "fill": "#ffffff", "strokes": [[0.5, "#ffffff"], [2, "#fce070"]]},
+  "cotton": {"size": 24, "min": 14, "wdth": 100, "weight": 700, "fill": "#0c0818", "strokes": [[0.6, "#0c0818"]]},
+  "tower": {"size": 13.5, "min": 9, "wdth": 95, "xmin": 0.75, "weight": 700, "fill": "#ffffff", "shadow": [0.6, 0.8, "#70102880", 0.4]},
+  "moe": {"size": 12.5, "min": 8, "wdth": 90, "xmin": 0.75, "weight": 700, "fill": "#342008"},
+  "way_blue": {"size": 11, "min": 7, "wdth": 85, "xmin": 0.75, "weight": 700, "fill": "#0a62c8"},
+  "way_white": {"size": 13.5, "min": 7, "wdth": 90, "xmin": 0.75, "weight": 700, "fill": "#ffffff"},
+  "jewel": {"size": 16, "min": 9, "wdth": 100, "xmin": 0.75, "weight": 700, "fill": "#e3e490", "shadow": [0.8, 0.9, "#3c4420e0", 0.2]},
+  "amber": {"size": 12, "min": 8, "wdth": 80, "xmin": 0.75, "weight": 700, "fill": "#e8a838"},
+  "rusty": {"size": 14, "min": 8, "wdth": 95, "xmin": 0.75, "weight": 700, "fill": "#e4e4dc", "shadow": [0.7, 0.8, "#403838c0", 0.3]},
+  "rusty_small": {"like": "rusty", "size": 10.5, "weight": 600}
+}

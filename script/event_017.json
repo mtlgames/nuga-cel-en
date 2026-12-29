@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、千代さんからのメール…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, a message from Chiyo-san...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -28,8 +28,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "千代",
-  "en": "",
-  "status": "todo",
+  "en": "Chiyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "近くまで来ましたので一緒に#nお買い物でも如何ですか？",
-  "en": "",
-  "status": "todo",
+  "en": "I'm in the neighborhood, so would you like to go shopping together?",
+  "status": "done",
   "notes": "",
   "speaker": "千代"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]わあぁ…#nええ、良いですよ、っと",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]Oh, wow... \"Yes, I'd love to.\" And... send.",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]出かけるってクレットに言って#nこよう…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]I'd better go tell Kurette I'm heading out...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  }

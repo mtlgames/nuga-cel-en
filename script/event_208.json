@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "おお？！　この槍は？！",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh!? This spear is...!?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "怒りんぼのレイアちゃんにぴったり！#n持って行ってあ～げよっと♪",
-  "en": "",
-  "status": "todo",
+  "en": "It's perfect for hotheaded Rayre-chan! Piyo's gonna give it to her♪",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -45,8 +45,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]火炎槍#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Flame Spear#Color[0]'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "えーっと…確かここら辺に…#nあった！！",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see... It should be right around here... Found it!!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…うん、まだ使えそうね。",
-  "en": "",
-  "status": "todo",
+  "en": "...Yep, looks like it's still good to go.",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -95,8 +95,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]火炎槍#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Flame Spear#Color[0]'.",
+  "status": "done",
   "notes": ""
  }
 ]

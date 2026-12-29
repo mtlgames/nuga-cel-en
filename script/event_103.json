@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,2]おお、丁度良かった！　#n今からマスターの部屋に#n行こうと思ってたんだ～",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,2]Ooh, perfect timing! I was just about to go to your room, Master!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]ピヨコ饅頭一緒に食べよ～？　#nこの味、美味しいんだぁ…#nはい、どうぞ",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Wanna eat Piyoko Manju together? This flavor's sooo yummy... Here you go!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },

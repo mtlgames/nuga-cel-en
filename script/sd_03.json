@@ -7,8 +7,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "献身",
-  "en": "",
-  "status": "todo",
+  "en": "Devotion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "味方にエールを送って疲労度#nを回復。",
-  "en": "",
-  "status": "todo",
+  "en": "Cheers on an ally to ease her Fatigue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "デレ",
-  "en": "",
-  "status": "todo",
+  "en": "Dere",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "ふとした切欠でデレて#n防御力ＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "The smallest thing can bring out her lovey-dovey side. Defense Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "注意散漫",
-  "en": "",
-  "status": "todo",
+  "en": "Scatterbrain",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "攻撃時に他の物が気になり#n1ターンの間動けなくなる。",
-  "en": "",
-  "status": "todo",
+  "en": "Gets distracted by something else while attacking and can't move for 1 turn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "看護魂",
-  "en": "",
-  "status": "todo",
+  "en": "Nurse's Spirit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "味方を看病し、#nＨＰを回復します。",
-  "en": "",
-  "status": "todo",
+  "en": "Tends to an ally and restores HP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "病の天才",
-  "en": "",
-  "status": "todo",
+  "en": "Genius at Being Sick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "体力の無さを補う為に#n攻撃する一瞬だけ#nステータスをＵＰさせる。",
-  "en": "",
-  "status": "todo",
+  "en": "Makes up for low HP by raising her stats just for the instant she attacks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "超大振り",
-  "en": "",
-  "status": "todo",
+  "en": "Mega Swing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "敵を倒すことのみに#nすべてをかけて攻撃力をＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Stakes everything on taking down the enemy. Attack Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "超全力",
-  "en": "",
-  "status": "todo",
+  "en": "Mega Effort",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "気合をいれて#n全ステータスを小ＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Gets fired up. All stats slightly Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "魔強化薬",
-  "en": "",
-  "status": "todo",
+  "en": "Magic Booster",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "３ターンの間ステータスが#nＵＰ。その後、ステータス#nＤＯＷＮ",
-  "en": "",
-  "status": "todo",
+  "en": "Stats Up for 3 turns. After that, stats Down",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "追加投薬",
-  "en": "",
-  "status": "todo",
+  "en": "Extra Dose",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "防御を捨てて攻撃のみを#n強化する。",
-  "en": "",
-  "status": "todo",
+  "en": "Abandons defense to strengthen attack alone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "調整ミス",
-  "en": "",
-  "status": "todo",
+  "en": "Tuning Error",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "エラーが発生して１ターン行動不能",
-  "en": "",
-  "status": "todo",
+  "en": "An error occurs. Can't act for 1 turn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "自己治癒",
-  "en": "",
-  "status": "todo",
+  "en": "Self-Healing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "数ターン毎に自身の傷を#n回復する。",
-  "en": "",
-  "status": "todo",
+  "en": "Heals her own wounds every few turns.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "暴走",
-  "en": "",
-  "status": "todo",
+  "en": "Berserk",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "ＨＰが減る毎にどんどん#nステータスがＵＰする。",
-  "en": "",
-  "status": "todo",
+  "en": "The lower her HP gets, the higher her stats climb.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "守護方円",
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Circle",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "３ターンの間だけ防御力を#n大幅ＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Major Defense Up for 3 turns",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "炎氷結界",
-  "en": "",
-  "status": "todo",
+  "en": "Fire & Ice Field",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "３ターンの間、敵全体の#n全ステータスをＤＯＷＮ",
-  "en": "",
-  "status": "todo",
+  "en": "All stats Down for all enemies for 3 turns",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "自己陶酔",
-  "en": "",
-  "status": "todo",
+  "en": "Self-Absorbed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "全ステータスを３ターン#nだけ大幅にＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Major boost to all stats for 3 turns",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "心眼",
-  "en": "",
-  "status": "todo",
+  "en": "Mind's Eye",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "悟りの境地の一種#n全ステータスが小ＵＰ。#n見切った！！",
-  "en": "",
-  "status": "todo",
+  "en": "A kind of spiritual enlightenment. All stats slightly Up.#nI see right through you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "Ｓ",
-  "en": "",
-  "status": "todo",
+  "en": "S Type",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "攻撃力が小ＵＰ#n攻撃最高！",
-  "en": "",
-  "status": "todo",
+  "en": "Attack slightly Up#nAttacking is the best!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,8 +439,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "Ｍ",
-  "en": "",
-  "status": "todo",
+  "en": "M Type",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "防御力が小ＵＰ#nもっと殴って！",
-  "en": "",
-  "status": "todo",
+  "en": "Defense slightly Up#nHit me more!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "委員長系",
-  "en": "",
-  "status": "todo",
+  "en": "Class President Type",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "魔法攻撃力が小ＵＰ#n魔法があればそれでいい。",
-  "en": "",
-  "status": "todo",
+  "en": "Magic slightly Up#nAll I need is magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "霊感",
-  "en": "",
-  "status": "todo",
+  "en": "Sixth Sense",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "何かが守ってくれる？#n魔法防御力が小ＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Is something watching over her?#nResistance slightly Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "チキン",
-  "en": "",
-  "status": "todo",
+  "en": "Chicken",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "常に逃げ腰でどんな時でも#n素早く動けるスキル。#n速さが小ＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Always ready to run, so she can move fast at any time.#nSpeed slightly Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "アイドル",
-  "en": "",
-  "status": "todo",
+  "en": "Idol",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "どんな時も隙を見せない。#n全ステータスＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Never lets her guard down, no matter what.#nAll stats Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "ヤンデレ",
-  "en": "",
-  "status": "todo",
+  "en": "Yandere",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "ちょっと危ない思考で恐怖#nを与える恋する乙女。#n攻撃力ＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "A maiden in love whose slightly dangerous ideas strike fear.#nAttack Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "ガチムチ",
-  "en": "",
-  "status": "todo",
+  "en": "Beefcake",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,8 +595,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "頭の中まで筋肉が詰まって#nそうな暑苦しい人達。#n防御力ＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Sweaty, overbearing people who seem to have muscle for brains.#nDefense Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -607,8 +607,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "明鏡止水",
-  "en": "",
-  "status": "todo",
+  "en": "Clear and Serene",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "これが出来るとなぜか体が#n金色に光り輝きます。#n魔法攻撃力ＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Master this and your body shines gold for some reason.#nMagic Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,8 +631,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "スルー",
-  "en": "",
-  "status": "todo",
+  "en": "Let It Slide",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,8 +643,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "スルーがうまいと色々と#n得をします…羨ましい。#n魔法防御力ＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Knowing what to ignore really pays off... So jealous.#nResistance Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,8 +655,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "スパイ",
-  "en": "",
-  "status": "todo",
+  "en": "Spy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,8 +667,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "一流スパイ直伝の技術で#n確実に任務を遂行する。#n速さＵＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Never fails a mission, thanks to skills learned from a top spy.#nSpeed Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,8 +679,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "電波？",
-  "en": "",
-  "status": "todo",
+  "en": "Cosmic Signals?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -691,8 +691,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "どこかから電波を受信して、#n攻撃をすべて回避。",
-  "en": "",
-  "status": "todo",
+  "en": "Picks up signals from somewhere and dodges every attack.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,8 +703,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "オーレ！",
-  "en": "",
-  "status": "todo",
+  "en": "Ole!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,8 +715,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "マタドール顔負けの回避を#n可能にするスキル。",
-  "en": "",
-  "status": "todo",
+  "en": "Makes it possible to dodge in ways that would put a matador to shame.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -727,8 +727,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "応急処置",
-  "en": "",
-  "status": "todo",
+  "en": "First Aid",
+  "status": "done",
   "notes": ""
  },
  {
@@ -739,8 +739,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "適切な処置で手当てをして#nＨＰを小回復。",
-  "en": "",
-  "status": "todo",
+  "en": "Treats wounds properly to restore a little HP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,8 +751,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "鼓舞",
-  "en": "",
-  "status": "todo",
+  "en": "Pep Talk",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,8 +763,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "味方を叱咤激励し、ＨＰを#n回復します。",
-  "en": "",
-  "status": "todo",
+  "en": "Fires up allies with a pep talk to restore their HP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "突破",
-  "en": "",
-  "status": "todo",
+  "en": "Breakthrough",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,8 +787,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "己の限界を突破して#n疲労度が回復する。",
-  "en": "",
-  "status": "todo",
+  "en": "Breaks through her own limits to ease Fatigue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -799,8 +799,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "癒しの歌",
-  "en": "",
-  "status": "todo",
+  "en": "Healing Song",
+  "status": "done",
   "notes": ""
  },
  {
@@ -811,8 +811,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "心安らぐ歌で味方全員の#n疲労度を回復。",
-  "en": "",
-  "status": "todo",
+  "en": "Eases the Fatigue of all allies with a soothing song.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -823,8 +823,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "ずっこけ",
-  "en": "",
-  "status": "todo",
+  "en": "Pratfall",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,8 +835,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "あきれて転んでしまう#nスキル。発動すると#n１ターン行動不能。",
-  "en": "",
-  "status": "todo",
+  "en": "So dumbfounded that she falls over. Can't act for 1 turn when it triggers.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,8 +847,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "鷹の目",
-  "en": "",
-  "status": "todo",
+  "en": "Hawk Eye",
+  "status": "done",
   "notes": ""
  },
  {
@@ -859,8 +859,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "獲物を逃がさない鋭い目で#n攻撃を必ずヒットさせる技",
-  "en": "",
-  "status": "todo",
+  "en": "With eyes that sharp, no prey escapes. Attacks always hit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,8 +871,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "努力家",
-  "en": "",
-  "status": "todo",
+  "en": "Hard Worker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -883,8 +883,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "同じ経験でも人より多く#nの事を学べます。",
-  "en": "",
-  "status": "todo",
+  "en": "Learns more than others do from the same experience.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -895,8 +895,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "天然",
-  "en": "",
-  "status": "todo",
+  "en": "Airhead",
+  "status": "done",
   "notes": ""
  },
  {
@@ -907,8 +907,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "狙った敵と違う敵を、距離を#n無視して攻撃する。",
-  "en": "",
-  "status": "todo",
+  "en": "Attacks a different enemy from the one she aimed at, whatever the distance.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -919,8 +919,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "猪突",
-  "en": "",
-  "status": "todo",
+  "en": "Headlong Rush",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "大ダメージを与えた後、#n自分にもダメージ。",
-  "en": "",
-  "status": "todo",
+  "en": "Deals heavy damage, then takes damage herself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -943,8 +943,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "寂しがり",
-  "en": "",
-  "status": "todo",
+  "en": "Lonely Heart",
+  "status": "done",
   "notes": ""
  },
  {
@@ -955,8 +955,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "味方が倒されると怒って#n攻撃する。",
-  "en": "",
-  "status": "todo",
+  "en": "Gets angry and attacks when an ally is defeated.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -967,8 +967,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "ビビリ",
-  "en": "",
-  "status": "todo",
+  "en": "Scaredy-Cat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -979,8 +979,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "危険に敏感になり、敵からの#nダメージを軽減します。",
-  "en": "",
-  "status": "todo",
+  "en": "Grows sensitive to danger and takes less damage from enemies.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -991,8 +991,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "せっかち",
-  "en": "",
-  "status": "todo",
+  "en": "Impatient",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1003,8 +1003,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "なんでも急ぎたがる人。#n速度が大幅ＵＰ！",
-  "en": "",
-  "status": "todo",
+  "en": "Always in a hurry.#nMajor Speed Up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,8 +1015,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "ツン",
-  "en": "",
-  "status": "todo",
+  "en": "Tsun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1027,8 +1027,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "テレ隠しで必死に攻撃し、#n攻撃力ＵＰ。",
-  "en": "",
-  "status": "todo",
+  "en": "Attacks like mad to hide her embarrassment. Attack Up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1039,8 +1039,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "露出狂",
-  "en": "",
-  "status": "todo",
+  "en": "Exhibitionist",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1051,8 +1051,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "なぜか服を脱いでしまう。",
-  "en": "",
-  "status": "todo",
+  "en": "Takes off her clothes for some reason.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1063,8 +1063,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "もち肌",
-  "en": "",
-  "status": "todo",
+  "en": "Mochi Skin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1075,8 +1075,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "こまめ手入れのおかげか#nすぐに疲労度が回復する。",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe it's all that diligent skin care? Fatigue eases right away.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "共感覚",
-  "en": "",
-  "status": "todo",
+  "en": "Synesthesia",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1099,8 +1099,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "ＨＰが回復しなくなる。#n変わりに攻撃力がＵＰ。",
-  "en": "",
-  "status": "todo",
+  "en": "HP can no longer be restored. In exchange, Attack Up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1111,8 +1111,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "虚弱体質",
-  "en": "",
-  "status": "todo",
+  "en": "Frail Body",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1123,8 +1123,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "あまり体力が回復しません。",
-  "en": "",
-  "status": "todo",
+  "en": "Doesn't recover much HP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1135,8 +1135,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "着せ替え",
-  "en": "",
-  "status": "todo",
+  "en": "Dress-Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1147,8 +1147,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "服をかってに着替えます。",
-  "en": "",
-  "status": "todo",
+  "en": "Changes her clothes without asking.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,8 +1159,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "超回復",
-  "en": "",
-  "status": "todo",
+  "en": "Super Recovery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,8 +1171,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "傷ついたぶんだけ疲労度が#n多く回復します。",
-  "en": "",
-  "status": "todo",
+  "en": "The more she's hurt, the more her Fatigue eases.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1183,8 +1183,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "超回復",
-  "en": "",
-  "status": "todo",
+  "en": "Super Recovery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1195,8 +1195,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "傷ついたぶんだけ疲労度が#n多く回復します。",
-  "en": "",
-  "status": "todo",
+  "en": "The more she's hurt, the more her Fatigue eases.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1207,8 +1207,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "衝動買い",
-  "en": "",
-  "status": "todo",
+  "en": "Impulse Buyer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1219,8 +1219,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "勝手にアイテムを買ってきて#nしまいます。",
-  "en": "",
-  "status": "todo",
+  "en": "Goes and buys items without asking.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,8 +1231,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "金の亡者",
-  "en": "",
-  "status": "todo",
+  "en": "Money-Grubber",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,8 +1243,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "お金を手に入れてきます。#n出所は不明。",
-  "en": "",
-  "status": "todo",
+  "en": "Brings in money. Source unknown.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1255,8 +1255,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "商才",
-  "en": "",
-  "status": "todo",
+  "en": "Business Sense",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,8 +1267,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "商才のおかげで収入がＵＰ#nします。",
-  "en": "",
-  "status": "todo",
+  "en": "Her head for business raises your income.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1279,8 +1279,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "元気印",
-  "en": "",
-  "status": "todo",
+  "en": "Ball of Energy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1291,8 +1291,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "疲労度が少し多めに回復#nします。",
-  "en": "",
-  "status": "todo",
+  "en": "Fatigue eases a little more than usual.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1303,8 +1303,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "魔性",
-  "en": "",
-  "status": "todo",
+  "en": "Bewitching",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1315,8 +1315,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "たまにどこかからアイテムを#n入手してきます。#n出所不明。",
-  "en": "",
-  "status": "todo",
+  "en": "Sometimes gets an item from somewhere. Source unknown.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1327,8 +1327,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "浪費癖",
-  "en": "",
-  "status": "todo",
+  "en": "Spendthrift",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,8 +1339,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "このスキルがつくと毎日#nお金を持っていかれます。",
-  "en": "",
-  "status": "todo",
+  "en": "With this trait, she makes off with some of your money every day.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,8 +1351,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "カリスマ",
-  "en": "",
-  "status": "todo",
+  "en": "Charisma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1363,8 +1363,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "支配エリアの支配力を異常な#nカリスマで回復させる。",
-  "en": "",
-  "status": "todo",
+  "en": "Her extraordinary charisma restores Control in your wards.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1375,8 +1375,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "修繕",
-  "en": "",
-  "status": "todo",
+  "en": "Mending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1387,8 +1387,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "着ている服の耐久度を繕って#n回復します。",
-  "en": "",
-  "status": "todo",
+  "en": "Mends the outfit she's wearing to restore Durability.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,8 +1399,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "超☆修繕",
-  "en": "",
-  "status": "todo",
+  "en": "Super☆Mending",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1411,8 +1411,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "研ぎ澄まされた技術により#n服の耐久度を大回復する。",
-  "en": "",
-  "status": "todo",
+  "en": "Finely honed skill restores a lot of the outfit's Durability.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1423,8 +1423,8 @@
   "field": 0,
   "box": "OriginSkillAuto_name",
   "jp": "大富豪",
-  "en": "",
-  "status": "todo",
+  "en": "Tycoon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1435,8 +1435,8 @@
   "field": 16,
   "box": "OriginSkillAuto_description",
   "jp": "金の元に金は集まるの原理で#n収入が大幅にＵＰ。",
-  "en": "",
-  "status": "todo",
+  "en": "Money attracts money. Your income goes way up!",
+  "status": "done",
   "notes": ""
  }
 ]

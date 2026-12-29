@@ -3,7 +3,8 @@
 All `ART2` UI/menu/battle/memory/banner/tutorial assets were statically extracted, deduplicated by pixel+CLUT SHA-1 (`work/re/gfx_manifest.tsv`, `work/re/gfx_dups.tsv`), and visually inspected on contact sheets. All 5 `.SFD` movies were probed with `ffprobe` and visually inspected via frame contact sheets.
 
 - **Format (verified):** Every UI graphic is an uncompressed `ART2` texture (4bpp linear CLUT or 8bpp PS2 CSM1-swizzled CLUT; see `docs/re/containers.md`). Re-importing is direct in-place `ART2` replacement with identical dimensions/bpp.
-- **No Japanese text in:** `04_MODEL.UNI`, `11EFFECT.UNI` (313 particle/effect textures — English/abstract only), `CG_STAND.UNI` (2,911 standing character sprites), `DOT.UNI` (944 chibi sprite packs), `CG.UNI` `1..3406`, `3701..3802`, and `3901..3959` 4bpp red highlight overlays.
+- **No Japanese text in:** `CG_STAND.UNI` (2,911 standing character sprites), `DOT.UNI` (944 chibi sprite packs), `CG.UNI` `1..2601`, `3701..3802`, and `3901..3959` 4bpp red highlight overlays. The first survey also cleared the event pictures, battle stages and effects; that was wrong, see section 7.
+- **The complete list** of textures with Japanese is `gfx/todo.tsv` (key, draw or keep, group and reading). `tools/gfx.py --check` fails until each has its English.
 - **Already English (no redraw needed):** `01_MINKU:4` (`CRI`), `01_MINKU:129.102` (`title_logo`: `NUGA-CEL! Nurture Garment Celebration TM`), `01_MINKU:136.101` (`now loading`), `01_MINKU:553/gameover02.ar2` (`Game Over...`), `DATA/MOVIE/0000/0001.SFD` (Idea Factory / Lupinus logos).
 
 ## 1. `UNION/01_MINKU.UNI` — Main UI, menus, shops, dungeon, gallery, game over
@@ -119,4 +120,21 @@ All 5 movies are 640×448, 59.94 fps MPEG-1 video + CRI ADX audio (`ffprobe` ver
 | `0004.SFD` | 52.9 MB | 100.0 s | **Good/Normal ending credits** — scrolling Japanese cast & staff roll on left over CG slideshow (D3: English credits) |
 | `0005.SFD` | 22.7 MB | 100.0 s | **Bad ending credits** — scrolling Japanese cast & staff roll on left over dark scene (D3: English credits) |
 
-> **Architecture note for phases 5–7:** Re-encoding `.SFD` videos directly would add >100 MB of carried FMV data to the xdelta patch (violating `patchaudit.py`'s 16 MB limit). Because the EE movie player (`CRI_PlayMovie` / `MovieTex` at `0x0038CD60`) blits decoded video frames through the GS, phase 5–7 should hook the movie render loop to draw real-time English subtitle overlays (`0003.SFD`, masking the bottom JP subtitle strip) and English credits overlays (`0004.SFD`/`0005.SFD`, masking the left JP credits strip, and `0002.SFD` OP cards if feasible) — keeping the patch tiny and clean!
+The movies are not re-encoded: that would put over 100 MB of carried video into the patch. The game draws the English over them while they play (verified on all four movies, `tools/movies.py --shots`).
+
+- **Text:** `script/movies.tsv` (kind, first and last frame, position, Japanese, English); `tools/movies.py` turns it into lists of rectangles and letters. Prologue: a black bar over the subtitle strip, plus filled speech bubbles. Staff roll: a panel in the background colour that fades out to the right, scrolled with the picture (row on screen = roll row − frame × 14/9). Opening: the lettering is part of the drawn cards, so it stays with an English caption beside it.
+- **Player:** `0x18AE00`, called every frame, returns at `0x18B8DC`; that `jr ra` now jumps to `movie` in `tools/english.asm`. Work area `0x01068F00`: +0 flags, +8 state (`0x1E` = playing), +0x38 path (digit at +0x4B), +0x5504 picture pointer, +0x5524 picture number at 29.97 per second. The picture pointer is 0 on every second frame, when the last picture is shown again: draw then too, with the last number, or the text flickers away.
+- **Layers:** 0x200 lists, walked from 0x1FF (back) to 0 (front), but the movie's 1,120 tiles are on 0x1FE and only text added later to the same list showed up on top of it.
+- **Sprite calls:** `0x1AB630(tex0,1,1)` bind, `0x1AB8B0()` normal blend, `0x1ABD70(x,y,layer,w,h)`, `0x1AC640(u,v,w,h)`, `0x1ABAC0(r,g,b,a)` with 0x80 = full, `0x1AC730()` flush. A texture's TEX0 is at +0x28 of its 48-byte row, found by `0x1B7FD0(name,id)`.
+
+## 7. Second survey: event pictures, battle stages, sound effects
+
+Found by looking at the built game: the first survey had cleared these archives without viewing them. All textures of `CG.UNI` 3001–3802, `04_MODEL`, `06_TAKA` and `11EFFECT` were viewed as contact sheets.
+
+| Where | Japanese | Group in `gfx/` |
+|---|---|---|
+| `CG.UNI` 3203, 3301, 3308, 3314, 3315, 3319, 3324, 3329, 3340 | stall sign, chalk マスター, 世界制覇 banner, 健康第一 wall, road signs | `scenery` |
+| `04_MODEL` 1, 5, 7, 8, 9, 13 | ミナトタワー sign, 萌 crest, motorway signs, rusty signs | `scenery` |
+| `11EFFECT` `hit_moji`, `onomatopoeia*`, `gogogo`, ド, ガ, ズ, バ, ゴ, `su_moji`, `ka_moji` | 36 hit sounds (ズバッ, ザシュッ, ボッ, スカ); some are stored mirrored because the game shows them mirrored | `effects` |
+
+These archives hold `ART2` blocks between other data, not in the `CLC2` list: `art2.textures()` falls back to a scan.

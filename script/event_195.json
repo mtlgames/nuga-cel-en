@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はい時間切れー！#n爆破しちゃって～",
-  "en": "",
-  "status": "todo",
+  "en": "Aaand time's up! Go ahead and blow it up~!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -28,8 +28,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はい！",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, ma'am!",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  }

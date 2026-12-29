@@ -1,0 +1,14 @@
+{
+  "synth_title": {"like": "header", "size": 22.5},
+  "synth_ask": {"size": 19, "min": 13, "wdth": 95, "weight": 700, "fill": "#0a0a0a"},
+  "synth_tab": {"size": 21, "min": 12, "wdth": 95, "xmin": 0.8, "weight": 700, "fill": "#342818", "strokes": [[2, "#fffbe4"], [1.6, "#342818"]]},
+  "synth_tab_pink": {"like": "synth_tab", "fill": "#360c21", "strokes": [[2, "#ffffff"], [1.6, "#360c21"]]},
+  "synth_tab_two": {"like": "synth_tab", "size": 14.5, "min": 11, "line": 0.95},
+  "synth_tab_off": {"like": "synth_tab_two", "fill": "#272727", "strokes": [[2, "#a19b97"], [1.6, "#2d2d2d"]]},
+  "synth_field": {"size": 21, "min": 12, "wdth": 95, "weight": 700, "fill": "#0a0a0a", "strokes": [[3, "#ffffff"]], "shadow": [1, 1.5, "#00000070", 1.2]},
+  "synth_ok": {"size": 22, "min": 14, "wdth": 95, "weight": 700, "fill": "#952b55", "strokes": [[2.4, "#ffffff"]]},
+  "synth_hp": {"size": 20, "min": 13, "wdth": 95, "weight": 700, "fill": "#720050", "strokes": [[2.4, "#ffffff"]], "shadow": [1, 1.5, "#72005060", 1]},
+  "synth_fatigue": {"size": 15, "min": 10, "wdth": 90, "xmin": 0.85, "weight": 600, "fill": "#ffffff"},
+  "synth_big": {"size": 42, "min": 24, "wdth": 100, "weight": 700, "fill": "#342818", "strokes": [[4, "#fffbe4"], [2.6, "#342818"]], "shadow": [1.5, 2.5, "#00000060", 1.5]},
+  "synth_chalk": {"size": 14, "min": 10, "wdth": 90, "xmin": 0.8, "weight": 500, "fill": "#cbd8cd", "line": 1.7}
+}

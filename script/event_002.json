@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "基礎の基礎の訓練をしたけど、#n実戦となるとやっぱりまだまだ#n不安ね…",
-  "en": "",
-  "status": "todo",
+  "en": "We've drilled them in the very basics, but I'm still worried about how they'll do in a real battle...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター、彼女達に稽古を#nつけてやって来ますね。#nチュートリアルってやつです",
-  "en": "",
-  "status": "todo",
+  "en": "Master, I'll just go and put the girls through their paces. It's what you call a tutorial.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -77,8 +77,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "と、いう訳でこれからあなた達#nに戦闘のイロハを教えるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "So! I'm now going to teach you all the ABCs of combat!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -110,8 +110,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はい、お願いします",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, please do.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -127,8 +127,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "最後にサーを付けんか！",
-  "en": "",
-  "status": "todo",
+  "en": "You will end that with a 'sir'!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -144,8 +144,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "一同",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "サー、イエッサー！！",
-  "en": "",
-  "status": "todo",
+  "en": "Sir, yes, sir!!",
+  "status": "done",
   "notes": "",
   "speaker": "一同"
  },
@@ -177,8 +177,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はい、サー",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, sir!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -194,8 +194,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "宜しい、では始めるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "Very good! Then let's begin!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -211,8 +211,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]勝ちました！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]We won!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -228,8 +228,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]やったー！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Yaaay!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -245,8 +245,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "まあ、ざっとこんなものね",
-  "en": "",
-  "status": "todo",
+  "en": "Well, that's about what you'd expect from us.",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -262,8 +262,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]ニャニャニャ！？　#nあたしが負けるなんて！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Nya-nya-nya!? I actually lost!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -295,8 +295,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]あ、有り得ないわ！　#n…まさか２周目？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Th-That's impossible! ...Don't tell me this is your second playthrough?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -328,8 +328,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そっちがその気ならこっちも#n本気出すわよ。#n後で覚えてらっしゃい…",
-  "en": "",
-  "status": "todo",
+  "en": "If that's how you want to play it, then I'm getting serious, too. Just you wait...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -345,8 +345,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレットさん？　#n何をブツブツ言ってるんです？",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette-san? What are you muttering about over there?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -362,8 +362,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,8 +378,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ニャ！？　#nなんでもないわよ？　#nうふふふぅ…",
-  "en": "",
-  "status": "todo",
+  "en": "Nya!? Oh, nothing at all! Hee hee heee...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -395,8 +395,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なんだか怖い…",
-  "en": "",
-  "status": "todo",
+  "en": "That's a little scary...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -412,8 +412,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ま、負けちゃった…",
-  "en": "",
-  "status": "todo",
+  "en": "W-We lost...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -429,8 +429,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "えらく…強いわねこのネコ…",
-  "en": "",
-  "status": "todo",
+  "en": "This cat is... ridiculously strong...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -446,8 +446,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "勝てる気がしません…",
-  "en": "",
-  "status": "todo",
+  "en": "I don't feel like we could ever win...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -463,8 +463,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,8 +479,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "まだまだねぇ、あなた達。#nコスチュームを装備しても#nその程度なの？",
-  "en": "",
-  "status": "todo",
+  "en": "You girls have a long way to go. You've got costumes on, and that's the best you can do?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -496,8 +496,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "でも…このコスチューム#nそんなに強くないよ？",
-  "en": "",
-  "status": "todo",
+  "en": "But... these costumes aren't really all that strong, you know?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -513,8 +513,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -529,8 +529,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]なにいってるの！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]What are you talking about!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -546,8 +546,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -562,8 +562,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]最高級の素材を使って、#n職人が丹精込めて作った#n特注品なのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]They're custom-made! Only the very finest materials, with a craftsman's heart and soul in every stitch!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -579,8 +579,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そんな宣伝文句に騙された、#nとか？　",
-  "en": "",
-  "status": "todo",
+  "en": "So you fell for a sales pitch like that, or what? ",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -596,8 +596,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "よくある手ですね…#n５点セットでさらにお得に！　#nとか",
-  "en": "",
-  "status": "todo",
+  "en": "It is a common trick... 'Buy the set of five and save even more!' and so forth.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -613,8 +613,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレット…",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -630,8 +630,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -646,8 +646,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]ああ！　#n何よそのやっちゃったね、#nでも気にしてないよ？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Aah! What's with that 'Oh, you really blew it, but don't worry, we're not mad at you'",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -663,8 +663,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]みたいな目は！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]kind of look!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -680,8 +680,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ちなみにおいくらでした？",
-  "en": "",
-  "status": "todo",
+  "en": "Incidentally, how much were they?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -697,8 +697,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -713,8 +713,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…………",
-  "en": "",
-  "status": "todo",
+  "en": "............",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -730,8 +730,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレット～？",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette~?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -747,8 +747,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "１００００Ｇ…",
-  "en": "",
-  "status": "todo",
+  "en": "10,000G...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -764,8 +764,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…５着で、ですよね？",
-  "en": "",
-  "status": "todo",
+  "en": "...For all five, I trust?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -781,8 +781,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "………………",
-  "en": "",
-  "status": "todo",
+  "en": "..................",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -798,8 +798,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレット…？",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette...?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -815,8 +815,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "い、１着で…",
-  "en": "",
-  "status": "todo",
+  "en": "F-For one...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -832,8 +832,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "たかッ！！　#nどこの王族の服よ！",
-  "en": "",
-  "status": "todo",
+  "en": "That's insane!! What royal family are we dressing for!?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -849,8 +849,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ど、どうしよう…#nもったいなくて着れないよ",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What do we do...? They're too expensive to wear!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -866,8 +866,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ムラサキちゃん、#n１００００Ｇってどれぐらい？",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki-chan, how much is 10,000G?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -883,8 +883,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ピヨコ饅頭を１０年間食べ続け#nられるぐらい…",
-  "en": "",
-  "status": "todo",
+  "en": "Enough to keep eating Piyoko Manju for ten years...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -900,8 +900,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ええッ！？　#nピヨコ饅頭の方がいい～！",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? I'd rather have the Piyoko Manju!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -917,8 +917,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -933,8 +933,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,14]うるさい、うるさ～い！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,14]Shut up, shut uuup!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -950,8 +950,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]素材は良いもの使ってるん#nだから、きっと強くなるわよ！　#n文句いわずにこの…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]They're made of good stuff, so I'm sure they'll get stronger! Now quit complaining and take these...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -967,8 +967,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレットさん、#nこのコスチュームの代金は#nどこから持ってきたんですか？",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette-san, where exactly did you get the money to pay for these costumes?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -984,8 +984,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1000,8 +1000,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それは勿論レッドランスの",
-  "en": "",
-  "status": "todo",
+  "en": "Well, of course it came from Red Lance's...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1017,8 +1017,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "………",
-  "en": "",
-  "status": "todo",
+  "en": ".........",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1034,8 +1034,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,8 +1050,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "こ、国庫から…",
-  "en": "",
-  "status": "todo",
+  "en": "...t-treasury...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1067,8 +1067,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "来るべき戦いに備えて倹約に#n倹約を重ねてきた区の予算が",
-  "en": "",
-  "status": "todo",
+  "en": "We had been so careful with the ward's money, saving every G we could for the battles ahead...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1084,8 +1084,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "泥棒にでも入られたかと#n思うほど、ごっそり減ったのは#nこういう訳でしたか…",
-  "en": "",
-  "status": "todo",
+  "en": "And then so much of it vanished that I thought we had been robbed. So this is the reason...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1101,8 +1101,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1117,8 +1117,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "た、たた戦うには良い#nコスチュームが必要#nじゃない！？",
-  "en": "",
-  "status": "todo",
+  "en": "B-But you need good costumes if you're going to fight, don't you!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1134,8 +1134,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "だ、だから気を利かせて！",
-  "en": "",
-  "status": "todo",
+  "en": "S-So I was just being thoughtful!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1151,8 +1151,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレットさん、良い仕事を#n紹介しますわ",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette-san, allow me to introduce you to a very good job.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1168,8 +1168,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレットさんは毛並みが#n申し分ないので良い仕事が#nできると思いますよ",
-  "en": "",
-  "status": "todo",
+  "en": "Your fur is simply impeccable, Kurette-san, so I believe you will do very good work there.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1185,8 +1185,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1201,8 +1201,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "な、何？　その手は？　#nちょ、ま、にゃーーーー！",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What? What are you doing with those hands? Hey, wai-- Nyaaaaaah!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1218,8 +1218,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…止めないんですか？",
-  "en": "",
-  "status": "todo",
+  "en": "...Um, aren't you going to stop her?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -1235,8 +1235,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "良い薬よ。#n確かに良い生地っぽいけど#n１００００Ｇは無いわ",
-  "en": "",
-  "status": "todo",
+  "en": "It'll teach her a lesson. Sure, it does feel like nice fabric, but 10,000G? No way.",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -1252,8 +1252,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "お饅頭…",
-  "en": "",
-  "status": "todo",
+  "en": "My manju...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -1269,8 +1269,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ケホケホ…",
-  "en": "",
-  "status": "todo",
+  "en": "Koff, koff...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -1286,8 +1286,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1302,8 +1302,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ニャーーーーーー！！",
-  "en": "",
-  "status": "todo",
+  "en": "Nyaaaaaah!!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1335,8 +1335,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]割と長くなるから#n#X[-20]面倒なら説明を飛ばせるわよ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]This gets pretty long, so if you can't be bothered,#n#X[-20]you can skip the explanation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,8 +1351,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]だけど、あたし、同じこと#n#X[-20]話すの嫌いだから",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]But I hate having to say#n#X[-20]the same thing twice,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1367,8 +1367,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]後から見たくなっても#n#X[-20]知らないわよ？",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]so if you decide you want to see it later,#n#X[-20]that's not my problem, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1383,8 +1383,8 @@
   "op": 211,
   "box": "choice",
   "jp": "見る",
-  "en": "",
-  "status": "todo",
+  "en": "Watch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,8 +1399,8 @@
   "op": 211,
   "box": "choice",
   "jp": "見ない",
-  "en": "",
-  "status": "todo",
+  "en": "Don't watch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1415,8 +1415,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]まず、戦闘前の編成から！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]First up, your formation before a battle!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1431,8 +1431,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]戦闘には最大３人まで#n#X[-20]参加できるわ。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Up to three girls#n#X[-20]can take part in a battle.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1447,8 +1447,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]上の列から順に#n#X[-20]１人目、２人目、３人目#n#X[-20]と並ぶの",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]They line up in order from the top lane down:#n#X[-20]first member, second member,#n#X[-20]third member.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1463,8 +1463,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]だから上の列に３人固まったりだとか#n#X[-20]はできないわよ。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]So you can't do things like#n#X[-20]cram all three of them into the top lane.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1479,8 +1479,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]左端が敵に一番近い前列",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]The far left is the front row, closest to the enemy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1495,8 +1495,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]真ん中が中列",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]The center is the middle row.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1511,8 +1511,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]右端が後列ね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]And the far right is the back row.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1527,8 +1527,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]では、マヤを一番上の前列に配置してみて",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Now, try putting Maya in the top lane, front row.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1543,8 +1543,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]今回はマヤを一番上の前列に配置して下さい。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]This time, please put Maya in the top lane, front row.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1559,8 +1559,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]じゃあ、次はレイアを真ん中の中列に配置してみて",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Okay, next, try putting Rayre in the middle lane, middle row.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1575,8 +1575,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]今回はレイアを真ん中の中列に配置して下さい。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]This time, please put Rayre in the middle lane, middle row.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1591,8 +1591,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]最後はムラサキを一番下の後列に配置してちょうだい",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Last of all, put Murasaki in the bottom lane, back row.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1607,8 +1607,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]今回はムラサキを一番下の後列に配置して下さい。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]This time, please put Murasaki in the bottom lane, back row.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1623,8 +1623,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]さて、攻撃範囲の説明に移るわよ。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Now, let's move on to attack range.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1639,8 +1639,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここが選んだ子の攻撃範囲を#n#X[-20]現してるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]This here shows the attack range#n#X[-20]of the girl you've picked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1655,8 +1655,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]近は前列に居て目の前の敵#n#X[-20]しか攻撃できないわ！#n#X[-20]ちょっと使い難いわね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]A Near attacker needs the front row#n#X[-20]and can only hit the foe facing her!#n#X[-20]It's a little tricky to use.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1671,8 +1671,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]でも、この距離の武器は#n#X[-20]戦闘スキルに攻撃力が#n#X[-20]高いものが多いの",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]But a lot of the weapons with this range#n#X[-20]have battle skills#n#X[-20]with high attack power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1687,8 +1687,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]今のメンバーの中では#n#X[-20]マヤがそうね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Out of our current members,#n#X[-20]that would be Maya.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1703,8 +1703,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]中は中距離攻撃！#n#X[-20]１マス離れた敵にも#n#X[-20]攻撃できるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Mid means mid-range!#n#X[-20]You can even hit enemies#n#X[-20]across a one-space gap!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1719,8 +1719,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]中列に置いて近距離攻撃#n#X[-20]の届かないところから#n#X[-20]攻撃してもよし",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]You can put her in the middle row#n#X[-20]and attack from a spot#n#X[-20]that close-range attacks can't reach,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1735,8 +1735,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]前列に置いて中列の#n#X[-20]敵を狙ってもいいわ！#n#X[-20]レイア、ピヨがこれね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]or put her in the front row#n#X[-20]and go for enemies in the middle row!#n#X[-20]That's Rayre and Piyo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1751,8 +1751,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]遠は遠距離攻撃！#n#X[-20]自分の配置に関係なく#n#X[-20]どこに居る敵にも攻撃できるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Far is a long-range attack!#n#X[-20]No matter where she's standing,#n#X[-20]she can hit any enemy, anywhere!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1767,8 +1767,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]凄く使いやすいけど#n#X[-20]戦闘スキルの威力は低めね#n#X[-20]セレナ、ムラサキがこれよ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]It's super easy to use,#n#X[-20]but the battle skills are on the weak side.#n#X[-20]That's Selena and Murasaki.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1783,8 +1783,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]さて、長くなっちゃったわね。#n#X[-20]今回はあたしがちゃっちゃと#n#X[-20]選んじゃうから次行きましょう",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Well, this has gotten long, hasn't it?#n#X[-20]I'll just go ahead and pick for you this time,#n#X[-20]so let's move on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1815,8 +1815,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]さあ、遠慮はいらないわ。#n#X[-20]かかってきなさい！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Now, don't hold back.#n#X[-20]Come and get me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1831,8 +1831,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]とまぁ、自由にやってもいいんだけど、#n#X[-20]説明しなきゃね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]I mean, you're free to do whatever you like,#n#X[-20]but I do have to explain things.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1847,8 +1847,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]軽く説明しておくわ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]I'll just run through it quickly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1863,8 +1863,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]まずは体力！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]First, HP!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1879,8 +1879,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]これが０になると戦闘不能よ。#n#X[-20]戦闘中に復活できるような#n#X[-20]アイテムも魔法も無いから",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]When this hits 0, you're out of the fight.#n#X[-20]There aren't any items or spells#n#X[-20]that can revive you in the middle of a battle,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1895,8 +1895,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]０にならないように気をつけてね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]so be careful not to let it hit 0.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1911,8 +1911,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ちなみに戦闘が終わっても#n#X[-20]全快したりしないわよ？#n#X[-20]注意してね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]By the way, it doesn't fully recover#n#X[-20]just because the battle's over, okay?#n#X[-20]Watch out for that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1927,8 +1927,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]あ、今回は特別に回復してあげるから#n#X[-20]心配しないで",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Oh, I'll heal you this time as a special favor,#n#X[-20]so don't worry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1943,8 +1943,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]次は疲労度！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Next, Fatigue!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1959,8 +1959,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]基本的に戦闘スキルや必殺技を使うと溜まるの",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Basically, using battle skills or special moves builds it up.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1975,8 +1975,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]疲労度に余裕が無いと、#n#X[-20]いざという時に大技が撃てないから#n#X[-20]気をつけてね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]If your Fatigue gets too high,#n#X[-20]you can't pull off a big move#n#X[-20]when it counts, so be careful!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1991,8 +1991,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]これも戦闘が終わっても#n#X[-20]全快したりしないわ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]This doesn't fully recover#n#X[-20]after a battle, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2007,8 +2007,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]基本的に体力と疲労度は#n#X[-20]一日毎にある程度#n#X[-20]回復するから",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Basically, HP and Fatigue#n#X[-20]both recover to some extent#n#X[-20]every day,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,8 +2023,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]無理をさせなければ大丈夫",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]so as long as you don't overwork them, you'll be fine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2039,8 +2039,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]さて、じゃあ基本の「たたかう」！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Now then, the basic of basics: 'Fight'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2055,8 +2055,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]自分の持ってる武器で#n#X[-20]攻撃範囲の敵を攻撃できるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]You use the weapon you've got#n#X[-20]to attack an enemy within your range!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2071,8 +2071,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]じゃあ、実際にやってみるわね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]All right, let's actually try it out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2087,8 +2087,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここにどれだけダメージを#n#X[-20]与えることができるか、と#n#X[-20]命中率が出るわ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]This is where you'll see#n#X[-20]how much damage you can deal,#n#X[-20]plus your hit rate.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2103,8 +2103,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]攻撃する前に確かめてね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Make sure to check it before you attack.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2119,8 +2119,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]それと、ここの数字が戦闘時の行動できる#n#X[-20]順番を表しているから注意してね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Also, these numbers show the turn order,#n#X[-20]so keep an eye on them.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2135,8 +2135,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]さて、そろそろウンザリ#n#X[-20]してきたかしら？",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]So, are you starting to get#n#X[-20]sick of this yet?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2151,8 +2151,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]最後に大事な事を#n#X[-20]話すわね！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Last of all, I'm going to tell you#n#X[-20]something important!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2167,8 +2167,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ここ！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Right here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2183,8 +2183,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]あなた達は着てる服の力で#n#X[-20]凄い力を得てるんだけど",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]You girls get your incredible strength#n#X[-20]from the power of the clothes you wear,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2199,8 +2199,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]それの耐久度を表しているのが#n#X[-20]このアイコンよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]and what shows you their Durability#n#X[-20]is this icon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2215,8 +2215,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]攻撃を受ける毎に赤くなっていって、#n#X[-20]真っ赤になると脱げてしまうの！#n#X[-20]特に弱点を突かれると致命的ね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]It gets redder every time you're hit,#n#X[-20]and once it's bright red, your clothes come off!#n#X[-20]Getting hit in a weak point is especially deadly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2231,8 +2231,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]そうなると装備が無いあなた達は#n#X[-20]凄く弱くなっちゃって大ピンチ！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Then you've got no equipment, which makes you#n#X[-20]super weak, and you're in big, big trouble!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2247,8 +2247,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]でも敵にも同じことが言えるから#n#X[-20]こっちの服を壊されないように、#n#X[-20]相手の服を壊す！　これが鉄則よ！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]But the same goes for the enemy!#n#X[-20]Wreck their clothes and protect ours!#n#X[-20]That's the golden rule!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2263,8 +2263,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]まあ、壊れそうになったら戦闘コマンドの『着替え』で#n#X[-20]先に違う服に着替えておくのもいいわね。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]If your outfit's about to fall apart,#n#X[-20]use 'Change Clothes' in battle to switch outfits first.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2279,8 +2279,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]さらに、#n#X[-20]このアイコンには重要な役目があるの！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]And on top of that,#n#X[-20]this icon has another important role!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2295,8 +2295,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]それはコスチュームパワー！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]And that's Costume Power!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2311,8 +2311,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]一般兵は撃てないけど",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Regular soldiers can't use it, but",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2327,8 +2327,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]あなた達はコスチューム（服）の力を溜め、開放することで#n#X[-20]#Scale[1.5]#Color[1]必殺技#Scale[1.0]#Color[0]を使う事ができるの！！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]you girls can store up the power of your costumes (clothes),#n#X[-20]then let it loose to use a #Scale[1.5]#Color[1]special move#Scale[1.0]#Color[0]!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2343,8 +2343,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]凄く強いんだけど、#n#X[-20]パワーの溜め方が特殊なの",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Special moves are incredibly powerful,#n#X[-20]but the power builds up in an unusual way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,8 +2359,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]ターン毎に自動で溜まっていくんだけど、#n#X[-20]壊れかけた服の方が早く溜まるらしいわ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]It builds up automatically every turn,#n#X[-20]but apparently it's faster in clothes that are falling apart.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2375,8 +2375,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]必殺技が撃てるようになったら凄い勢いで光るから、#n#X[-20]それで察してね",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]When a special move is ready, it'll flash like crazy,#n#X[-20]so take the hint.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2391,8 +2391,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]勿論それ以外にも必要な疲労度が残っていないと#n#X[-20]撃てないわよ？",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Of course, you still need enough room#n#X[-20]on your Fatigue gauge to use one!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2407,8 +2407,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]あと…なんていうか",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Also... how do I put this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2423,8 +2423,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]訓練が足りなかったのか、あなた達は必殺技を撃つと#n#X[-20]普通とは違った感じになるみたい",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Maybe you girls didn't train enough...#n#X[-20]You seem a little different when you use a special move.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2439,8 +2439,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]まあ、それは撃ってみてのお楽しみってね！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Well, you'll just have to use one and find out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2455,8 +2455,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]あ、ごめん、もう一つ大事な事があったわ！#n#X[-20]「戦闘結果」についてよ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Oh, sorry, there was one more important thing!#n#X[-20]It's about 'battle results'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2471,8 +2471,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]まず、この時計マークの数字は#n#X[-20]制限ターン数を示しているの。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]First, the number by this clock mark#n#X[-20]shows the turn limit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2487,8 +2487,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]イベント戦闘と迷宮内の戦闘は無制限だけど、#n#X[-20]通常は戦闘が終わるターン数が出てるの",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Event battles and dungeon battles have no limit,#n#X[-20]but normally it shows the turns until the battle ends.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2503,8 +2503,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]これが０になると戦闘終了！#n#X[-20]それまでの戦闘内容で戦闘結果が表示されるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]When this hits 0, the battle's over!#n#X[-20]You'll see a result based on how you fought up to then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2519,8 +2519,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]戦闘結果には#n#X[-20]圧勝、勝利、引き分け、敗北、惨敗の５種類あるの",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]There are five kinds of battle result: Total Victory,#n#X[-20]Victory, Draw, Defeat and Crushing Defeat.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2535,8 +2535,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]圧勝、勝利ならその区の支配力が私達の勢力に傾いて、#n#X[-20]敗北、惨敗ならその逆よ",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Total Victory and Victory tip the ward's Control our way,#n#X[-20]and Defeat and Crushing Defeat do the opposite.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2551,8 +2551,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]より大きく勝った方が支配力を大きく得る事ができるから#n#X[-20]狙うなら圧勝ね！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]The bigger you win, the more Control you get,#n#X[-20]so if you're aiming for something, make it Total Victory!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2567,8 +2567,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]勝利を重ねてその区の支配力を完全に掌握すれば、#n#X[-20]その区を完全掌握ってことになるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Keep winning until you've seized all of a ward's Control,#n#X[-20]and that ward is completely ours!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2583,8 +2583,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]途中からノってきちゃって話しすぎたわね…#n#X[-20]そろそろ普通に戦いましょうか！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]I got into it partway through and talked too much...#n#X[-20]It's about time we had a normal fight!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2599,8 +2599,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]さあ！#n#X[-20]始めるわよ！！",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]All right!#n#X[-20]Let's begin!!",
+  "status": "done",
   "notes": ""
  }
 ]

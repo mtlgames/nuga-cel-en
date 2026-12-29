@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ザンビ軍が攻めて来ました！",
-  "en": "",
-  "status": "todo",
+  "en": "The Zambi Army is attacking!",
+  "status": "done",
   "notes": "",
   "speaker": "兵士"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ザンビ軍！　負けないわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "The Zambi Army! We won't lose!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -45,8 +45,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター達が帰るまでここを#n死守します",
-  "en": "",
-  "status": "todo",
+  "en": "We'll defend this place to the death until the Master and the others get back.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -62,8 +62,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "私達は負けるわけには#nいかないのですから！",
-  "en": "",
-  "status": "todo",
+  "en": "After all... we can't afford to lose!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -79,8 +79,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "うん！　負けない！",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah! We won't lose!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  }

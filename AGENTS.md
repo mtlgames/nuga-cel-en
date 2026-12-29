@@ -12,6 +12,10 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `python -X utf8 tools/doctor_check.py` (repo wiring, guard, smoke boot of the original dump)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Text:     `python -X utf8 tools/batches.py fix FILE.tsv --since none` (id, English), then `lint`; reviews: `tools/review.py story --jobs 7`, `tools/findings.py`
+- Graphics: `python -X utf8 tools/gfx.py GROUP` draws `gfx/GROUP.tsv` (if `gfx/mk/GROUP.py` exists, edit and run that instead of the table) with a comparison sheet, `--check` all; after a change in `tools/art2.py`: `tools/art2.py dump`
+- Movies:   `python -X utf8 tools/movies.py --shots` plays the build's movies and shoots the English over them (`script/movies.tsv`)
+- Phase 6:  `python -X utf8 tools/phase6_check.py` (text, story verdicts, graphics, movies)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 
 ## Paths

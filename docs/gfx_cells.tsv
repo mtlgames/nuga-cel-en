@@ -1,0 +1,275 @@
+texture	u,v,w,h	drawn	scenes
+PictureView	0,0,512,448	640x448	fiction
+TEX00	1,1,46,52	36x39 36x40 36x42	dungeon
+TEX00	1,1,62,126	159x1 159x10 159x11	formation
+TEX00	1,1,174,122	173x117 173x118 173x119	gameover_light
+TEX00	433,1,78,94	92x80	gameover_light
+TEX00	11,11,42,40	42x16 42x28 42x30	ev_dialogue ev_ending_bad ev_ending_good ev_prologue
+TEX00	1,53,46,26	36x18 36x19 36x20	dungeon
+TEX00	193,97,126,110	120x109 120x98 124x100	gameover_light
+TEX00	321,97,126,110	120x108 120x98 124x100	gameover_light
+TEX00	1,123,174,68	173x65 173x66 173x68	gameover_light
+TEX00	1,193,94,62	49x71 49x72 49x73	gameover_light
+TEX00	97,193,78,62	78x61 82x55 86x49	gameover_light
+TEX01	1,1,62,22	80x28 81x29	formation
+TEX01	65,1,62,22	80x28 81x29	formation
+TEX01	129,1,62,22	80x28 81x29	formation
+TEX01	193,1,62,22	80x28 81x29	formation
+TEX01	1,25,62,102	80x132 80x133 81x133	formation
+TEX01	65,25,62,102	80x132 80x133 81x133	formation
+TEX01	129,25,62,102	80x132 80x133 81x133	formation
+TEX01	193,25,62,102	80x132 81x133 82x133	formation
+area_window	0,64,128,64	127x63 64x32	map_move party_recruit system_save world_map
+battle_bar02	10,10,3,3	650x0 650x13 650x19	battle
+battle_bar02	110,10,3,3	650x0 650x13 650x19	battle
+battle_bar02	97,40,156,16	156x16	battle_result
+battle_bar02	20,50,1,1	640x448	battle battle_result
+battle_bar02	1,85,58,46	81x64	battle battle_skill
+battle_bar02	0,132,60,72	60x72	battle battle_skill
+battle_command	1,3,197,22	197x22	battle battle_skill
+battle_command	7,29,185,10	185x125 185x170	battle battle_skill
+battle_command	1,59,236,22	236x22	battle_result
+battle_command	7,85,224,10	224x192	battle_result
+battle_font01	0,0,128,64	128x64	battle
+battle_number	0,0,54,65	33x40	battle battle_skill
+battle_number	0,0,56,80	56x80	battle
+battle_number	56,0,56,80	56x80	battle
+battle_number	57,0,54,65	54x65	battle battle_skill
+battle_number	112,0,56,80	56x80	battle
+battle_number	114,0,54,65	33x40	battle battle_skill
+battle_number	168,0,56,80	56x80	battle
+battle_number	171,0,54,65	33x40	battle battle_skill
+battle_number	0,80,56,80	56x80	battle
+battle_number	56,80,56,80	56x80	battle
+battle_number	0,85,54,65	54x65	battle battle_skill
+battle_number	57,85,54,65	33x40	battle battle_skill
+battle_number	120,201,24,32	24x32	battle battle_skill
+ene_0b	0,0,128,128	128x128	battle battle_skill
+ene_0s	0,0,64,64	64x64	battle
+ene_1s	0,0,64,64	64x64	battle battle_skill
+ene_2s	0,0,64,64	64x64	battle battle_skill
+event_bar01	0,0,512,128	640x128	ev_choice ev_dialogue ev_ending_bad ev_ending_good
+event_parts01	16,0,2,16	650x16	ev_choice ev_ending_bad ev_ending_good ev_tutorial
+event_parts01	89,0,147,46	147x46	ev_choice ev_dialogue ev_ending_bad ev_ending_good
+event_parts01	2,2,2,50	640x50	ev_choice ev_dialogue ev_ending_bad ev_ending_good
+event_parts01	16,16,2,16	650x75	ev_choice ev_ending_bad ev_ending_good ev_tutorial
+event_parts01	16,32,2,16	650x16	ev_choice ev_ending_bad ev_ending_good ev_tutorial
+event_window01	0,0,511,127	512x170	ev_dialogue ev_prologue
+gallery_back	0,0,512,448	640x448	gallery
+gallery_number	300,0,100,200	100x200	gallery
+gallery_number	400,200,101,200	101x200	gallery
+gallery_number	149,400,55,57	55x57	gallery
+gallery_number	0,405,151,83	151x83	gallery
+gallery_parts	0,0,352,80	352x80	gallery
+gallery_parts	352,0,160,112	160x112	gallery
+gallery_parts	0,80,352,80	352x80	gallery
+gallery_parts	352,112,160,128	160x128	gallery
+gallery_parts	0,160,352,80	352x80	gallery
+gallery_parts	0,240,224,48	224x48	gallery
+gallery_parts	464,240,48,48	48x48	gallery
+gallery_parts	400,288,112,64	112x64	gallery
+gallery_parts	32,352,32,32	32x32	gallery
+gameover01_b	0,0,512,448	640x448	gameover_light
+gameover01_c	0,0,512,128	449x173 451x173 453x171	gameover_light
+gameover02	0,0,512,448	640x448	gameover_dark
+general_balloon	16,14,18,103	18x103	party_heal shop_menu world_map
+general_balloon	34,14,10,103	312x103	party_heal shop_menu world_map
+general_balloon	48,14,59,103	59x103	party_heal shop_menu world_map
+general_bar	0,0,23,98	23x98	battle battle_skill
+general_bar	254,2,162,31	162x31	world_map
+general_bar	438,6,16,24	16x26 16x30	map_move name_entry party_heal shop_menu
+general_bar	454,6,12,24	10x30 216x26 248x30	map_move name_entry party_heal shop_menu
+general_bar	479,6,16,24	16x26 16x30	map_move name_entry party_heal shop_menu
+general_bar	92,36,23,62	23x62 62x23	battle battle_skill formation party_status
+general_bar	264,36,143,20	143x20	battle battle_skill
+general_bar	420,36,24,24	24x24	map_move party_heal shop_menu
+general_bar	115,45,23,53	22x53 23x53	battle battle_skill formation
+general_bar	138,54,23,44	44x23	party_dismiss
+general_bar	444,58,28,28	28x28	dungeon
+general_bar	472,58,6,28	136x28	dungeon
+general_bar	478,58,28,28	28x28	dungeon
+general_bar	416,60,30,36	30x36	party_dismiss party_equip shop_buy shop_sell
+general_bar	161,63,23,35	23x35	battle battle_skill
+general_bar	230,81,23,17	17x23	party_recruit
+general_bar	2,107,158,1	158x2	battle_skill
+general_bar	2,107,214,2	214x2	battle_result
+general_bar	2,107,278,2	278x2 2x278	map_move
+general_bar	2,115,1,1	167x3	battle_skill
+general_bar	2,115,30,3	302x4	map_move party_heal shop_menu
+general_bar	0,180,32,28	32x24 32x29 32x30	debug_menu dungeon ev_choice formation
+general_bar	31,180,1,28	123x24 142x24 148x24	debug_menu dungeon ev_choice formation
+general_bar	32,180,30,28	30x24 30x29 30x30	debug_menu dungeon ev_choice formation
+general_bar	1,212,70,26	70x26 70x28	party_status
+general_bar	71,212,9,26	2x26 84x28	party_status
+general_bar	80,212,9,26	9x26 9x28	party_status
+general_bar	0,244,512,4	640x4	world_map
+general_font01	0,0,70,28	70x28	map_move
+general_font01	70,0,70,28	70x28	map_move
+general_font01	0,28,64,27	64x27	battle_result
+general_font01	0,28,70,28	70x28	map_move
+general_font01	70,28,70,28	70x28	map_move
+general_font01	0,56,64,27	64x27	battle_result
+general_font01	0,84,70,28	70x28	map_move
+general_icon	51,0,25,32	12x16 25x32	map_move party_recruit system_save world_map
+general_icon	0,4,26,26	30x30	map_move
+general_icon	52,4,26,26	30x30	map_move
+general_icon	103,4,26,26	30x30	map_move
+general_icon	154,4,26,26	30x30	map_move
+general_icon	180,4,26,26	30x30	map_move
+general_icon	230,4,26,26	30x30	map_move
+general_icon	96,96,34,34	34x34	synth_costume
+general_icon	113,131,13,20	13x20	map_move
+general_icon	120,152,20,20	20x20	battle_skill
+general_icon	200,154,26,19	32x23 33x24 36x26	battle battle_skill formation party_equip
+general_icon	0,172,26,26	26x26	name_entry
+general_icon	26,172,26,26	26x26	name_entry
+general_icon	78,172,26,26	26x26	name_entry
+general_icon	0,173,26,26	26x26	battle dungeon formation gallery
+general_icon	26,173,26,26	26x26	battle dungeon formation gallery
+general_icon	52,173,26,26	26x26	party_dismiss party_equip party_recruit party_status
+general_icon	53,173,24,24	24x24	battle_skill
+general_icon	79,173,24,24	24x24	battle
+general_icon	167,173,23,12	23x12	synth_item
+general_icon	190,173,23,12	23x12	shop_tryon synth_costume synth_item
+general_icon	167,185,23,12	23x12	synth_costume synth_item
+general_icon	190,185,23,12	23x12	shop_tryon synth_costume synth_item
+general_icon	0,200,40,30	40x30	name_entry
+general_icon	40,200,40,30	40x30	name_entry
+general_icon	39,201,43,31	43x31	party_equip shop_tryon
+general_window	0,0,36,36	36x36	battle
+general_window	37,0,1,36	56x36	battle
+general_window	37,0,36,36	36x36	battle
+general_window	76,0,4,12	640x12	world_map
+general_window	78,0,2,16	641x16 660x16	ev_choice ev_synth_tut
+general_window	113,0,2,16	292x16 302x16	shop_buy shop_sell synth_item
+general_window	1,1,32,32	32x32	battle battle_skill load_menu map_move
+general_window	32,1,6,32	56x32	battle battle_skill
+general_window	35,1,2,32	208x32 512x32	load_menu map_move system_save
+general_window	39,1,32,32	32x32	battle battle_skill load_menu map_move
+general_window	161,7,2,2	650x91	formation
+general_window	160,8,4,4	640x448	party_dismiss party_equip party_heal party_recruit
+general_window	78,16,2,16	641x22 660x52	ev_choice ev_synth_tut
+general_window	113,16,2,16	292x63 302x62	shop_buy shop_sell synth_item
+general_window	76,17,4,12	640x72	world_map
+general_window	125,30,115,22	115x22	map_move
+general_window	220,30,20,22	172x22	map_move
+general_window	78,32,2,16	641x16 660x16	ev_choice ev_synth_tut
+general_window	113,32,2,16	292x16 302x16	shop_buy shop_sell synth_item
+general_window	1,33,32,6	32x139	battle battle_skill
+general_window	32,33,6,6	56x139	battle battle_skill
+general_window	39,33,32,6	32x139	battle battle_skill
+general_window	1,35,32,2	32x40 32x46	load_menu map_move system_save
+general_window	35,35,2,2	208x46 512x40	load_menu map_move system_save
+general_window	39,35,32,2	32x40 32x46	load_menu map_move system_save
+general_window	76,36,4,12	640x12	world_map
+general_window	0,37,36,1	36x139	battle
+general_window	0,37,36,36	36x36	battle
+general_window	37,37,1,1	56x139	battle
+general_window	37,37,1,36	56x36	battle
+general_window	37,37,36,1	36x139	battle
+general_window	37,37,36,36	36x36	battle
+general_window	1,39,32,32	32x32	battle battle_skill load_menu map_move
+general_window	32,39,6,32	56x32	battle battle_skill
+general_window	35,39,2,32	208x32 512x32	load_menu map_move system_save
+general_window	39,39,32,32	32x32	battle battle_skill load_menu map_move
+general_window	1,74,23,86	23x86	battle formation
+general_window	121,74,23,86	23x86	battle
+general_window	2,75,21,84	21x84	battle battle_skill
+general_window	220,80,16,72	16x190 16x195 16x201	map_move party_heal shop_menu
+general_window	232,80,8,72	272x190 272x195 272x201	map_move party_heal shop_menu
+general_window	236,80,16,72	16x190 16x195 16x201	map_move party_heal shop_menu
+general_window	220,87,12,2	12x147	dungeon
+general_window	232,87,8,2	155x147	dungeon
+general_window	240,87,12,2	12x147	dungeon
+general_window	111,163,28,28	29x29	party_recruit
+general_window	139,163,28,28	29x29	party_equip party_status shop_tryon
+general_window	167,163,28,28	29x29	shop_tryon
+general_window	195,163,28,28	29x29	shop_tryon
+general_window	139,191,28,28	29x29	shop_tryon
+general_window	167,191,28,28	29x29	party_dismiss party_recruit shop_tryon
+general_window	195,191,28,28	29x29 51x51	formation party_equip party_status shop_tryon
+general_window	223,191,28,28	29x29 51x51	formation shop_tryon
+general_window	139,219,28,28	29x29	party_dismiss shop_tryon
+help	32,0,32,16	32x16	dungeon formation gallery party_dismiss
+help	32,16,32,16	32x16	battle dungeon formation gallery
+help	32,48,32,16	32x16	gallery
+help	109,81,72,16	72x16	party_equip shop_tryon
+help	107,128,77,16	77x16	party_dismiss party_equip party_recruit party_status
+menu_area_title	0,0,512,128	127x513 145x507 231x475	info_menu map_move party_heal shop_menu
+menu_bar	0,0,512,128	640x128	info_menu map_move party_dismiss party_equip
+menu_bar02	0,0,512,64	640x64	shop_buy shop_menu shop_sell shop_tryon
+menu_calendar02	0,0,138,128	138x128	system_options world_map
+menu_calendar02	140,0,70,70	70x70	system_options world_map
+menu_calendar02	210,0,20,20	20x20	system_options world_map
+menu_calendar02	210,20,20,20	20x20	system_options world_map
+menu_calendar02	210,40,20,20	20x20	system_options world_map
+menu_calendar02	140,70,70,60	70x60	system_options world_map
+menu_calendar02	0,130,80,70	0x106 100x30 100x32	system_options world_map
+menu_calendar02	80,130,160,80	160x80	system_options world_map
+menu_font	0,0,128,24	128x24	world_map
+menu_font	0,24,128,24	128x24	world_map
+menu_font	0,48,128,24	128x24	world_map
+menu_font	0,72,128,24	128x24	world_map
+menu_font	0,96,128,24	128x24	world_map
+menu_font	0,192,128,24	128x24	world_map
+menu_number	0,0,16,21	16x21	info_menu map_move party_recruit party_status
+menu_number	16,0,16,21	14x18 16x21	battle battle_skill info_menu party_dismiss
+menu_number	32,0,16,21	16x21	party_dismiss party_status
+menu_number	48,0,16,21	14x18 16x21	battle battle_skill info_menu map_move
+menu_number	64,0,16,21	16x21	party_dismiss party_status
+menu_number	80,0,16,21	16x21	party_dismiss party_recruit party_status shop_buy
+menu_number	112,0,16,21	16x21	party_dismiss
+menu_number	128,0,16,21	14x18 16x21	battle battle_skill party_dismiss party_status
+menu_number	144,0,16,21	16x21	party_recruit party_status shop_buy shop_menu
+menu_number	160,0,16,19	16x19	battle
+menu_number	176,0,16,21	16x21	map_move shop_buy shop_menu shop_sell
+menu_number	256,0,16,21	14x18 16x21	battle battle_skill formation info_menu
+menu_number	272,0,16,21	14x18 16x21	battle battle_skill formation shop_buy
+menu_number	288,0,16,21	14x18 16x21	battle battle_skill formation party_equip
+menu_number	304,0,16,21	14x18 16x21	battle battle_skill formation party_equip
+menu_number	320,0,16,21	14x18 16x21	battle formation party_equip shop_buy
+menu_number	336,0,16,21	14x18 16x21	battle battle_skill formation party_equip
+menu_number	352,0,16,21	14x18	battle battle_skill formation
+menu_number	368,0,16,21	14x18 16x21	battle battle_skill formation shop_buy
+menu_number	384,0,16,21	14x18 16x21	battle formation shop_buy shop_tryon
+menu_number	400,0,16,21	14x18	battle battle_skill formation
+menu_number	0,22,23,29	23x29	system_options world_map
+menu_number	43,22,22,29	22x29	system_options world_map
+menu_number	65,22,21,29	21x29	system_options world_map
+menu_number	150,22,21,29	21x29	system_options world_map
+menu_number	142,80,29,28	29x28	system_options world_map
+menu_number	44,163,41,55	41x55	system_options world_map
+menu_number	0,219,24,37	24x37	party_recruit
+menu_number	28,219,15,37	15x37	party_dismiss party_status
+menu_title	0,0,256,35	217x139	world_map
+menu_title	256,0,256,35	217x139	system_options
+menu_title	0,35,256,35	217x139	map_move
+menu_title	256,35,256,35	217x139	shop_buy shop_menu shop_sell shop_tryon
+menu_title	256,70,256,35	217x139	synth_costume synth_item
+menu_title	256,105,256,35	217x139	party_dismiss party_equip party_status
+menu_title	256,140,256,35	217x139	party_heal
+menu_title	256,175,256,35	217x139	party_recruit
+menu_title	256,210,256,35	217x139	info_menu
+name_input_base	52,12,412,96	412x96	name_entry
+name_key_base	0,0,512,288	512x288	name_entry
+obj	320,224,32,32	32x32	load_menu system_save
+obj	192,256,160,32	160x32	system_save
+obj	352,256,160,32	160x32	load_menu
+obj	192,288,160,32	160x32	system_save
+obj	352,288,160,32	160x32	load_menu
+obj	0,304,112,48	112x48	system_save
+obj	0,352,112,48	112x48	load_menu
+obj	0,400,384,32	384x32	load_menu
+obj	0,448,174,16	174x16	load_menu
+obj	176,448,16,16	16x16	load_menu
+obj	336,448,20,20	20x20	load_menu
+party_0s	0,0,64,64	64x64	battle battle_skill
+party_1s	0,0,64,64	64x64	battle battle_skill
+party_2b	0,0,128,128	128x128	battle battle_skill
+party_2s	0,0,64,64	64x64	battle
+result	0,0,256,256	256x256	battle_result
+title_bg	0,0,512,448	640x448	title
+title_font	0,0,176,56	169x54 171x54 171x55	title
+title_font	0,60,176,56	167x53 169x53 169x54	title
+title_font	0,120,176,56	167x53 169x53 169x54	title
+title_logo	0,0,512,128	507x126 507x127 509x127	title

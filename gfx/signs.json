@@ -1,0 +1,22 @@
+{
+  "tag_red": {"size": 17, "min": 11, "wdth": 90, "xmin": 0.75, "weight": 700, "rot": 9, "fill": "#ffae3c", "strokes": [[3.2, "#6e2420"], [1.6, "#010101"]]},
+  "tag_white": {"like": "tag_red", "fill": "#40e0f8", "strokes": [[3.2, "#201b54"], [1.6, "#010101"]]},
+  "spear_red": {"size": 38, "min": 24, "wdth": 100, "weight": 700, "fill": ["#ffaad8", "#f46c40"], "strokes": [[3.4, "#5c1c1c"], [1.8, "#010101"]]},
+  "spear_white": {"like": "spear_red", "fill": ["#ffffff", "#d4d8ee"], "strokes": [[3.4, "#1d375b"], [1.8, "#010101"]]},
+  "clinic_small": {"size": 23, "min": 14, "wdth": 90, "weight": 700, "fill": ["#c4f0c8", "#66bcf4"], "strokes": [[2.6, "#1a4b2d"], [1.4, "#010101"]]},
+  "clinic_big": {"like": "clinic_small", "size": 48, "min": 26, "wdth": 100, "strokes": [[3.4, "#1a4b2d"], [1.6, "#010101"]]},
+  "synthesis": {"size": 29, "min": 16, "wdth": 100, "weight": 700, "line": 1.0, "fill": ["#fbe070", "#f8864a"], "strokes": [[2.6, "#080202"]]},
+  "army_grey": {"size": 29, "min": 16, "wdth": 100, "weight": 700, "fill": "#5b5f5f", "strokes": [[2.2, "#f2f2f2"], [1.3, "#323232"]]},
+  "army_green": {"like": "army_grey", "fill": "#01330e", "strokes": [[2.2, "#f2f2f2"], [1.3, "#354228"]]},
+  "army_blue": {"like": "army_grey", "fill": "#06154e", "strokes": [[2.2, "#f2f2f2"], [1.3, "#293842"]]},
+  "army_orange": {"like": "army_grey", "fill": "#5a3205", "strokes": [[2.2, "#f2f2f2"], [1.3, "#432828"]]},
+  "army_black": {"like": "army_grey", "fill": "#1f1f1f"},
+  "army_purple": {"like": "army_grey", "fill": "#200034", "strokes": [[2.2, "#f2f2f2"], [1.3, "#2e2843"]]},
+  "army_red": {"like": "army_grey", "fill": "#340000", "strokes": [[2.2, "#f2f2f2"], [1.3, "#432828"]]},
+  "plate_zambi": {"size": 33, "min": 18, "wdth": 90, "xmin": 0.75, "weight": 700, "cap": 1.4, "fill": ["#f6ecf8", "#d890e4"], "strokes": [[3.6, "#4a2c4c"], [1.3, "#72166a"]], "shadow": [1.5, 2.5, "#00000090", 1.2]},
+  "plate_white": {"like": "plate_zambi", "fill": "#04141d", "strokes": [[3.6, "#ececec"], [1.3, "#151515"]]},
+  "plate_green": {"like": "plate_zambi", "fill": "#06332a", "strokes": [[3.6, "#e2ebda"], [1.3, "#17452e"]]},
+  "plate_blue": {"like": "plate_zambi", "fill": "#040c3c", "strokes": [[3.6, ["#f8fcfe", "#b4dcf4"]], [1.3, "#202e50"]]},
+  "plate_orange": {"like": "plate_zambi", "fill": ["#7c3404", "#4c1e02"], "strokes": [[3.6, ["#fefaf4", "#f6d3a3"]], [1.3, "#4c2c14"]]},
+  "plate_purple": {"like": "plate_zambi", "fill": "#26023c", "strokes": [[3.6, ["#f2ecfa", "#c8ace2"]], [1.3, "#69317f"]]}
+}

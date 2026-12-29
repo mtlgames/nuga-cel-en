@@ -11,8 +11,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "ゲームスタート",
-  "en": "",
-  "status": "todo",
+  "en": "Start Game",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "スクリプト起動",
-  "en": "",
-  "status": "todo",
+  "en": "Run Script",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "イベント立ちえチェック",
-  "en": "",
-  "status": "todo",
+  "en": "Event Sprite Check",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,8 +59,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "選んでバトル",
-  "en": "",
-  "status": "todo",
+  "en": "Choose and Battle",
+  "status": "done",
   "notes": ""
  },
  {
@@ -75,8 +75,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "いきなりワーるドマップ",
-  "en": "",
-  "status": "todo",
+  "en": "Straight to the World Map",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "編成する※服自動追加されます",
-  "en": "",
-  "status": "todo",
+  "en": "Set Formation * Clothes added for you",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "ロード",
-  "en": "",
-  "status": "todo",
+  "en": "Load",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,8 +123,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "朝",
-  "en": "",
-  "status": "todo",
+  "en": "Morning",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "昼",
-  "en": "",
-  "status": "todo",
+  "en": "Noon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,8 +155,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "夜",
-  "en": "",
-  "status": "todo",
+  "en": "Night",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "背景",
-  "en": "",
-  "status": "todo",
+  "en": "Background",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "敵勢力",
-  "en": "",
-  "status": "todo",
+  "en": "Enemy Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "敵配置",
-  "en": "",
-  "status": "todo",
+  "en": "Enemy Formation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "ターン",
-  "en": "",
-  "status": "todo",
+  "en": "Turn",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "戻る",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,8 +251,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "背景 ",
-  "en": "",
-  "status": "todo",
+  "en": "Background ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,8 +267,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "戻る",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "キャラクター ",
-  "en": "",
-  "status": "todo",
+  "en": "Character ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -299,8 +299,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "戻る",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,8 +315,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "服 ",
-  "en": "",
-  "status": "todo",
+  "en": "Clothes ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "戻る",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "表情 ",
-  "en": "",
-  "status": "todo",
+  "en": "Expression ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "以降左に出す",
-  "en": "",
-  "status": "todo",
+  "en": "Show on Left from Here On",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "以降右に出す",
-  "en": "",
-  "status": "todo",
+  "en": "Show on Right from Here On",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,8 +395,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "以降中央に出す",
-  "en": "",
-  "status": "todo",
+  "en": "Show in Center from Here On",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "クリア",
-  "en": "",
-  "status": "todo",
+  "en": "Clear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,8 +443,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "#Kn[0,4]#Kn[1,4]#Kn[2,4]キャラクター ",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]#Kn[1,4]#Kn[2,4]Character ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -459,8 +459,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "#n服 ",
-  "en": "",
-  "status": "todo",
+  "en": "#nClothes ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": "#n表情 ",
-  "en": "",
-  "status": "todo",
+  "en": "#nExpression ",
+  "status": "done",
   "notes": ""
  },
  {
@@ -539,8 +539,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "戻る",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -555,8 +555,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "01_Minku",
-  "en": "",
-  "status": "todo",
+  "en": "01_Minku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "02_SD",
-  "en": "",
-  "status": "todo",
+  "en": "02_SD",
+  "status": "done",
   "notes": ""
  },
  {
@@ -587,8 +587,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "03_CG",
-  "en": "",
-  "status": "todo",
+  "en": "03_CG",
+  "status": "done",
   "notes": ""
  },
  {
@@ -603,8 +603,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "04_Model",
-  "en": "",
-  "status": "todo",
+  "en": "04_Model",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "05_Event",
-  "en": "",
-  "status": "todo",
+  "en": "05_Event",
+  "status": "done",
   "notes": ""
  },
  {
@@ -635,8 +635,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "06_Taka",
-  "en": "",
-  "status": "todo",
+  "en": "06_Taka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,8 +651,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "07_Fuzzy",
-  "en": "",
-  "status": "todo",
+  "en": "07_Fuzzy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,8 +667,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "08_cg_stand",
-  "en": "",
-  "status": "todo",
+  "en": "08_cg_stand",
+  "status": "done",
   "notes": ""
  },
  {
@@ -683,8 +683,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "10_dot",
-  "en": "",
-  "status": "todo",
+  "en": "10_dot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,8 +699,8 @@
   "op": 185,
   "box": "debug_option",
   "jp": "戻る",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -731,8 +731,8 @@
   "op": 188,
   "box": "debug_label",
   "jp": " Byte",
-  "en": "",
-  "status": "todo",
+  "en": " Byte",
+  "status": "done",
   "notes": ""
  }
 ]

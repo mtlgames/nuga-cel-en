@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "このひよこのついた凶器は…#n…まあ確実にあの子の武器よね？#n仕方ない、持って行ってあげましょう",
-  "en": "",
-  "status": "todo",
+  "en": "This lethal weapon with a little chick on it... Yeah, it's got to be hers, right? Fine, I'll take it to her.",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -28,8 +28,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]まさかり#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Battle-axe#Color[0]'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ん？",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あっ！？　これピヨのだ！！#nなんでここにあるんだろう？",
-  "en": "",
-  "status": "todo",
+  "en": "Oh!? This is Piyo's!! What's it doing in here?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "まっいっか！#nもって帰ろう♪",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, well! Piyo's taking it home♪",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -95,8 +95,8 @@
   "op": 249,
   "box": "narration",
   "jp": "#X[-20]『#Color[3]まさかり#Color[0]』を手に入れました。",
-  "en": "",
-  "status": "todo",
+  "en": "#X[-20]Obtained the '#Color[3]Battle-axe#Color[0]'.",
+  "status": "done",
   "notes": ""
  }
 ]

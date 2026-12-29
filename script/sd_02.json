@@ -7,8 +7,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "レッドランス",
-  "en": "",
-  "status": "todo",
+  "en": "Red Lance",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "これが出たらバグ～",
-  "en": "",
-  "status": "todo",
+  "en": "See this? It's a bug~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "ホワイトテール",
-  "en": "",
-  "status": "todo",
+  "en": "White Tail",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "ルゥ",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "グリーンシーズ",
-  "en": "",
-  "status": "todo",
+  "en": "Green Seeds",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "ブルーセイル",
-  "en": "",
-  "status": "todo",
+  "en": "Blue Sail",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "リール",
-  "en": "",
-  "status": "todo",
+  "en": "Riel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "オレンジネイル",
-  "en": "",
-  "status": "todo",
+  "en": "Orange Nail",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "ブラックロック",
-  "en": "",
-  "status": "todo",
+  "en": "Black Rock",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "これが出たらバグ～",
-  "en": "",
-  "status": "todo",
+  "en": "See this? It's a bug~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "パープルメイス",
-  "en": "",
-  "status": "todo",
+  "en": "Purple Mace",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "ウェル",
-  "en": "",
-  "status": "todo",
+  "en": "Wel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "ザンビ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Zambi Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "セタガヤ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Setagaya Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "セタガヤ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Setagaya Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "メグロ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Meguro Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "メグロ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Meguro Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "シナガワ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Shinagawa Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "シナガワ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Shinagawa Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "スギナミ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Suginami Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "スギナミ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Suginami Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "ネリマ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Nerima Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "ネリマ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Nerima Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "ナカノ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Nakano Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "ナカノ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Nakano Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "イタバシ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Itabashi Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "イタバシ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Itabashi Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "キタ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Kita Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "キタ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Kita Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "アダチ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Adachi Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "アダチ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Adachi Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,8 +439,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "アラカワ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Arakawa Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "アラカワ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Arakawa Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "タイトウ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Taito Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "タイトウ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Taito Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "カツシカ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Katsushika Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "カツシカ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Katsushika Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "エドガワ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Edogawa Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "エドガワ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Edogawa Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "コウトウ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Koto Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "コウトウ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Koto Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "スミダ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Sumida Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "スミダ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Sumida Ward Mayor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "field": 0,
   "box": "OriginArmy_name",
   "jp": "チュウオウ軍",
-  "en": "",
-  "status": "todo",
+  "en": "Chuo Army",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,8 +595,8 @@
   "field": 36,
   "box": "OriginArmy_note",
   "jp": "チュウオウ区長",
-  "en": "",
-  "status": "todo",
+  "en": "Chuo Ward Mayor",
+  "status": "done",
   "notes": ""
  }
 ]

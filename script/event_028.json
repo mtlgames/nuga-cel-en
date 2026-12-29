@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]や、やりましたっ！　#nこれでミナトタワーへの砲撃が#n止みます！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]W-We did it! Now they'll stop shelling Minato Tower!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]う、うん、そうね…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Y-Yeah, I guess they will...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -45,8 +45,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これで主だった勢力は全て#n制圧した事になるわね！　#nレッドランスの天下よ！",
-  "en": "",
-  "status": "todo",
+  "en": "That means we've conquered every major power! The world belongs to Red Lance!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あらあら…これまでですか…#n残念",
-  "en": "",
-  "status": "todo",
+  "en": "Oh my... So this is as far as I go... A pity.",
+  "status": "done",
   "notes": "",
   "speaker": "ウェル"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あなたには聞きたい事が#n沢山あります。#nミナトまでお付き合い下さいね",
-  "en": "",
-  "status": "todo",
+  "en": "There are a great many things I wish to ask you. Please do accompany us to Minato.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -112,8 +112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "尋問ですか？　#n怖いですわぁ…",
-  "en": "",
-  "status": "todo",
+  "en": "An interrogation? Goodness, how scary...",
+  "status": "done",
   "notes": "",
   "speaker": "ウェル"
  },
@@ -129,8 +129,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,6]き、緊張感の無い…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,6]S-She has no sense of danger at all...",
+  "status": "done",
   "notes": "",
   "speaker": "ルール"
  },
@@ -146,8 +146,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]やっぱりこの人、#nセレナさんの予想通り…？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]So she really is... just as Selena-san guessed...?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -163,8 +163,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "……",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  }

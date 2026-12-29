@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あら、マスター。#nわざわざお越し頂かなくても#n御用ならば呼んで頂ければ…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh my, Master. You need not come all this way. If you need me, you have only to call...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…それとも、二人っきりが#nお望みでしたでしょうか？　#nふふ…",
-  "en": "",
-  "status": "todo",
+  "en": "...Or could it be that you wished to be alone, just the two of us? Hee hee...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },

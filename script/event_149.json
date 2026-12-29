@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]きゃっ！？　#nな、なに？！#Kn[0,9999]",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Eek!? Wh-What was that!?#Kn[0,9999]",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "トラップによりＨＰが#n減少しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The trap reduced HP.",
+  "status": "done",
   "notes": "",
   "speaker": ""
  }

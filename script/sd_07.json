@@ -7,8 +7,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "ミナト",
-  "en": "",
-  "status": "todo",
+  "en": "Minato",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "シブヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Shibuya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "トシマ",
-  "en": "",
-  "status": "todo",
+  "en": "Toshima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "オオタ",
-  "en": "",
-  "status": "todo",
+  "en": "Ota",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "チヨダ",
-  "en": "",
-  "status": "todo",
+  "en": "Chiyoda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "チュウオウ",
-  "en": "",
-  "status": "todo",
+  "en": "Chuo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "シンジュク",
-  "en": "",
-  "status": "todo",
+  "en": "Shinjuku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "サイタマ",
-  "en": "",
-  "status": "todo",
+  "en": "Saitama",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "セタガヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Setagaya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "スギナミ",
-  "en": "",
-  "status": "todo",
+  "en": "Suginami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "ネリマ",
-  "en": "",
-  "status": "todo",
+  "en": "Nerima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "イタバシ",
-  "en": "",
-  "status": "todo",
+  "en": "Itabashi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "アダチ",
-  "en": "",
-  "status": "todo",
+  "en": "Adachi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "キタ",
-  "en": "",
-  "status": "todo",
+  "en": "Kita",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "カツシカ",
-  "en": "",
-  "status": "todo",
+  "en": "Katsushika",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "エドガワ",
-  "en": "",
-  "status": "todo",
+  "en": "Edogawa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "コウトウ",
-  "en": "",
-  "status": "todo",
+  "en": "Koto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "スミダ",
-  "en": "",
-  "status": "todo",
+  "en": "Sumida",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "アラカワ",
-  "en": "",
-  "status": "todo",
+  "en": "Arakawa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "タイトウ",
-  "en": "",
-  "status": "todo",
+  "en": "Taito",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "ブンキョウ",
-  "en": "",
-  "status": "todo",
+  "en": "Bunkyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "ナカノ",
-  "en": "",
-  "status": "todo",
+  "en": "Nakano",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "メグロ",
-  "en": "",
-  "status": "todo",
+  "en": "Meguro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "field": 0,
   "box": "OriginArea_name",
   "jp": "シナガワ",
-  "en": "",
-  "status": "todo",
+  "en": "Shinagawa",
+  "status": "done",
   "notes": ""
  }
 ]

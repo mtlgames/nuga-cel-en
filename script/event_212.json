@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ふっふっふっふっふ",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh heh heh.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "どうしたのクレット？",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Kurette?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -61,8 +61,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,14]あなたたち！#nよくもチュートリアルで#nタコ殴りにしてくれたわね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,14]You girls! How dare you gang up and beat me to a pulp in the tutorial!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -94,8 +94,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,0]ええ！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,0]Whaaat!?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -111,8 +111,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[1,6]い、以外に執念深いのね…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[1,6]Y-You really know how to hold a grudge, don't you...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -128,8 +128,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]今度は本気で相手を#nしてあげるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]This time, I'm taking you on for real!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -145,8 +145,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,8 +161,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ふっふっふ。#nこの姿になった私は手加減#nできないわよ",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh. Now that I've taken this form, there's no way I can go easy on you.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -178,8 +178,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]えー！？#nちょっと待ってクレット！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Whaaat!? Kurette, wait a minute!!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -195,8 +195,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]問答無用！　ちなみに負けたら#nＧＡＭＥＯＶＥＲだから！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]No more talk! And by the way, if you lose, it's GAME OVER!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -228,8 +228,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,8 +244,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そ、そんな…#nこの姿でも負けるなんて…#n奴らは化け物か！",
-  "en": "",
-  "status": "todo",
+  "en": "N-No way... I lost, even in this form... Are they monsters!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -261,8 +261,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "突然襲い掛かってきた癖に#nずいぶんな言い方ですね？",
-  "en": "",
-  "status": "todo",
+  "en": "That is quite a thing to say, considering that you are the one who suddenly attacked us.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -278,8 +278,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,10]にゃっ！？　こ、これは…#nそう！#nちょっとしたサプライズよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,10]Nya!? Th-This was, um... That's it! It was just a little surprise!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -311,8 +311,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]その割にはかなりの殺気が#nこもってましたが？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]That was quite a lot of bloodlust for a little surprise, was it not?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -328,8 +328,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,6]セ、セレナ？　#nそ、その手はまさか…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,6]S-Selena? Th-That hand... You don't mean...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -345,8 +345,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]さあ、行きましょうかクレット？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Now, shall we be going, Kurette?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -362,8 +362,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,8 +378,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ちょまっ、いやーーーー！！",
-  "en": "",
-  "status": "todo",
+  "en": "Wai-- Noooooo!!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -395,8 +395,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ほんと懲りないわねー",
-  "en": "",
-  "status": "todo",
+  "en": "She really never learns, does she?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -412,8 +412,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あはははは…",
-  "en": "",
-  "status": "todo",
+  "en": "Ahahahaha...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  }

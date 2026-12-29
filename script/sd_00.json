@@ -7,8 +7,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "レイア",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ピヨ",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ムラサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ルール",
-  "en": "",
-  "status": "todo",
+  "en": "Rule",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ルゥ",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "リール",
-  "en": "",
-  "status": "todo",
+  "en": "Riel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "千代",
-  "en": "",
-  "status": "todo",
+  "en": "Chiyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "メナ",
-  "en": "",
-  "status": "todo",
+  "en": "Mena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ウェル",
-  "en": "",
-  "status": "todo",
+  "en": "Wel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "アン",
-  "en": "",
-  "status": "todo",
+  "en": "Ann",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ザンビ",
-  "en": "",
-  "status": "todo",
+  "en": "Zambi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "リール",
-  "en": "",
-  "status": "todo",
+  "en": "Riel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ウェル",
-  "en": "",
-  "status": "todo",
+  "en": "Wel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "パイモン",
-  "en": "",
-  "status": "todo",
+  "en": "Paimon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ボティス",
-  "en": "",
-  "status": "todo",
+  "en": "Botis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ブネ",
-  "en": "",
-  "status": "todo",
+  "en": "Bune",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ウィネ",
-  "en": "",
-  "status": "todo",
+  "en": "Vine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "セーレ",
-  "en": "",
-  "status": "todo",
+  "en": "Seere",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "キマレス",
-  "en": "",
-  "status": "todo",
+  "en": "Kimaris",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "プエル",
-  "en": "",
-  "status": "todo",
+  "en": "Buer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ストラス",
-  "en": "",
-  "status": "todo",
+  "en": "Stolas",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "レイム",
-  "en": "",
-  "status": "todo",
+  "en": "Raum",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,8 +439,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "アミー",
-  "en": "",
-  "status": "todo",
+  "en": "Amy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "マスター",
-  "en": "",
-  "status": "todo",
+  "en": "Master",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "兵士",
-  "en": "",
-  "status": "todo",
+  "en": "Soldier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "兵士",
-  "en": "",
-  "status": "todo",
+  "en": "Soldier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "兵士",
-  "en": "",
-  "status": "todo",
+  "en": "Soldier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "兵士",
-  "en": "",
-  "status": "todo",
+  "en": "Soldier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "兵士",
-  "en": "",
-  "status": "todo",
+  "en": "Soldier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "兵士",
-  "en": "",
-  "status": "todo",
+  "en": "Soldier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "兵士",
-  "en": "",
-  "status": "todo",
+  "en": "Soldier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "店員",
-  "en": "",
-  "status": "todo",
+  "en": "Shopkeeper",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "透明",
-  "en": "",
-  "status": "todo",
+  "en": "Invisible",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,8 +595,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -607,8 +607,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "エマ",
-  "en": "",
-  "status": "todo",
+  "en": "Emma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "シャーリー",
-  "en": "",
-  "status": "todo",
+  "en": "Shirley",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,8 +631,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "アニー",
-  "en": "",
-  "status": "todo",
+  "en": "Annie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,8 +643,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "アデーレ",
-  "en": "",
-  "status": "todo",
+  "en": "Adele",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,8 +655,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ターシャ",
-  "en": "",
-  "status": "todo",
+  "en": "Tasha",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,8 +667,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ポリー",
-  "en": "",
-  "status": "todo",
+  "en": "Polly",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,8 +679,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "アルマ",
-  "en": "",
-  "status": "todo",
+  "en": "Alma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -691,8 +691,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "エピィ",
-  "en": "",
-  "status": "todo",
+  "en": "Eppie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,8 +703,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "コレット",
-  "en": "",
-  "status": "todo",
+  "en": "Colette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,8 +715,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "悦子",
-  "en": "",
-  "status": "todo",
+  "en": "Etsuko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -727,8 +727,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "律子",
-  "en": "",
-  "status": "todo",
+  "en": "Ritsuko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -739,8 +739,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "規子",
-  "en": "",
-  "status": "todo",
+  "en": "Noriko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,8 +751,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "典子",
-  "en": "",
-  "status": "todo",
+  "en": "Noriko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,8 +763,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "法子",
-  "en": "",
-  "status": "todo",
+  "en": "Noriko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "徳子",
-  "en": "",
-  "status": "todo",
+  "en": "Noriko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,8 +787,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "則子",
-  "en": "",
-  "status": "todo",
+  "en": "Noriko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -799,8 +799,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "範子",
-  "en": "",
-  "status": "todo",
+  "en": "Noriko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -811,8 +811,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "節子",
-  "en": "",
-  "status": "todo",
+  "en": "Setsuko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -823,8 +823,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "和子",
-  "en": "",
-  "status": "todo",
+  "en": "Kazuko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,8 +835,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "靖子",
-  "en": "",
-  "status": "todo",
+  "en": "Yasuko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,8 +847,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "姫輝",
-  "en": "",
-  "status": "todo",
+  "en": "Himeki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -859,8 +859,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "美結",
-  "en": "",
-  "status": "todo",
+  "en": "Miyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,8 +871,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "凛花",
-  "en": "",
-  "status": "todo",
+  "en": "Rinka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -883,8 +883,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "恋星",
-  "en": "",
-  "status": "todo",
+  "en": "Koboshi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -895,8 +895,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "優美",
-  "en": "",
-  "status": "todo",
+  "en": "Yumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -907,8 +907,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "二愛",
-  "en": "",
-  "status": "todo",
+  "en": "Nia",
+  "status": "done",
   "notes": ""
  },
  {
@@ -919,8 +919,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "アケミ",
-  "en": "",
-  "status": "todo",
+  "en": "Akemi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "キャサリン",
-  "en": "",
-  "status": "todo",
+  "en": "Catherine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -943,8 +943,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ミレイ",
-  "en": "",
-  "status": "todo",
+  "en": "Mirei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -955,8 +955,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "レイカ",
-  "en": "",
-  "status": "todo",
+  "en": "Reika",
+  "status": "done",
   "notes": ""
  },
  {
@@ -967,8 +967,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "楓",
-  "en": "",
-  "status": "todo",
+  "en": "Kaede",
+  "status": "done",
   "notes": ""
  },
  {
@@ -979,8 +979,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "紅葉",
-  "en": "",
-  "status": "todo",
+  "en": "Momiji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -991,8 +991,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "風音",
-  "en": "",
-  "status": "todo",
+  "en": "Kazane",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1003,8 +1003,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "桔梗",
-  "en": "",
-  "status": "todo",
+  "en": "Kikyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,8 +1015,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "山椒",
-  "en": "",
-  "status": "todo",
+  "en": "Sansho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1027,8 +1027,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "銀杏",
-  "en": "",
-  "status": "todo",
+  "en": "Icho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1039,8 +1039,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "松枝",
-  "en": "",
-  "status": "todo",
+  "en": "Matsue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1051,8 +1051,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "小梅",
-  "en": "",
-  "status": "todo",
+  "en": "Koume",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1063,8 +1063,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "竹",
-  "en": "",
-  "status": "todo",
+  "en": "Take",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1075,8 +1075,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "天照",
-  "en": "",
-  "status": "todo",
+  "en": "Amaterasu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＤＸー４９",
-  "en": "",
-  "status": "todo",
+  "en": "DX-49",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1099,8 +1099,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＬＴＦ０８",
-  "en": "",
-  "status": "todo",
+  "en": "LTF08",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1111,8 +1111,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＳＡＭ１３",
-  "en": "",
-  "status": "todo",
+  "en": "SAM13",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1123,8 +1123,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＲＰＧ０７",
-  "en": "",
-  "status": "todo",
+  "en": "RPG07",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1135,8 +1135,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＥＲー７３",
-  "en": "",
-  "status": "todo",
+  "en": "ER-73",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1147,8 +1147,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＡＱー５９",
-  "en": "",
-  "status": "todo",
+  "en": "AQ-59",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,8 +1159,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＫＹー０７",
-  "en": "",
-  "status": "todo",
+  "en": "KY-07",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,8 +1171,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＭＮー９１",
-  "en": "",
-  "status": "todo",
+  "en": "MN-91",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1183,8 +1183,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＰＳ２３３",
-  "en": "",
-  "status": "todo",
+  "en": "PS233",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1195,8 +1195,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＸＹＺ００",
-  "en": "",
-  "status": "todo",
+  "en": "XYZ00",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1207,8 +1207,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ジェーン",
-  "en": "",
-  "status": "todo",
+  "en": "Jane",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1219,8 +1219,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "キャシー",
-  "en": "",
-  "status": "todo",
+  "en": "Cathy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,8 +1231,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "パワー",
-  "en": "",
-  "status": "todo",
+  "en": "Power",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,8 +1243,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "グレイス",
-  "en": "",
-  "status": "todo",
+  "en": "Grace",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1255,8 +1255,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ブラフ",
-  "en": "",
-  "status": "todo",
+  "en": "Bluff",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,8 +1267,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ドローン",
-  "en": "",
-  "status": "todo",
+  "en": "Drone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1279,8 +1279,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダイク",
-  "en": "",
-  "status": "todo",
+  "en": "Dike",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1291,8 +1291,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ザリア",
-  "en": "",
-  "status": "todo",
+  "en": "Zaria",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1303,8 +1303,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "銃子",
-  "en": "",
-  "status": "todo",
+  "en": "Gunilla",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1315,8 +1315,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ガリィ",
-  "en": "",
-  "status": "todo",
+  "en": "Gally",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1327,8 +1327,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "藍子",
-  "en": "",
-  "status": "todo",
+  "en": "Aiko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,8 +1339,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "平子",
-  "en": "",
-  "status": "todo",
+  "en": "Hirako",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,8 +1351,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ブリギット",
-  "en": "",
-  "status": "todo",
+  "en": "Brigitte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1363,8 +1363,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "フレイヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Freya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1375,8 +1375,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "リリ",
-  "en": "",
-  "status": "todo",
+  "en": "Lili",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1387,8 +1387,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ララ",
-  "en": "",
-  "status": "todo",
+  "en": "Lala",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,8 +1399,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "吉味",
-  "en": "",
-  "status": "todo",
+  "en": "Yoshimi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1411,8 +1411,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "一舟",
-  "en": "",
-  "status": "todo",
+  "en": "Isshu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1423,8 +1423,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "華麗",
-  "en": "",
-  "status": "todo",
+  "en": "Karei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1435,8 +1435,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "緑淵",
-  "en": "",
-  "status": "todo",
+  "en": "Ryokuen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1447,8 +1447,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "綱子",
-  "en": "",
-  "status": "todo",
+  "en": "Tsunako",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1459,8 +1459,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "理沙",
-  "en": "",
-  "status": "todo",
+  "en": "Risa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1471,8 +1471,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "英子",
-  "en": "",
-  "status": "todo",
+  "en": "Eiko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1483,8 +1483,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "まひる",
-  "en": "",
-  "status": "todo",
+  "en": "Mahiru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1495,8 +1495,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "真由子",
-  "en": "",
-  "status": "todo",
+  "en": "Mayuko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1507,8 +1507,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "パティ",
-  "en": "",
-  "status": "todo",
+  "en": "Patty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1519,8 +1519,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "加奈",
-  "en": "",
-  "status": "todo",
+  "en": "Kana",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1531,8 +1531,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "悠凪",
-  "en": "",
-  "status": "todo",
+  "en": "Yuna",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1543,8 +1543,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＢＡ０１",
-  "en": "",
-  "status": "todo",
+  "en": "BA01",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1555,8 +1555,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "陽子",
-  "en": "",
-  "status": "todo",
+  "en": "Yoko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,8 +1567,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "凶子",
-  "en": "",
-  "status": "todo",
+  "en": "Malice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1579,8 +1579,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "まりや",
-  "en": "",
-  "status": "todo",
+  "en": "Mariya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1591,8 +1591,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "さなえ",
-  "en": "",
-  "status": "todo",
+  "en": "Sanae",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1603,8 +1603,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "イリス",
-  "en": "",
-  "status": "todo",
+  "en": "Iris",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1615,8 +1615,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "キャラ",
-  "en": "",
-  "status": "todo",
+  "en": "Chara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1627,8 +1627,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ジジ",
-  "en": "",
-  "status": "todo",
+  "en": "Gigi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1639,8 +1639,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＺＡ１９",
-  "en": "",
-  "status": "todo",
+  "en": "ZA19",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1651,8 +1651,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "鶺鴒",
-  "en": "",
-  "status": "todo",
+  "en": "Sekirei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1663,8 +1663,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "胡蝶",
-  "en": "",
-  "status": "todo",
+  "en": "Kocho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1675,8 +1675,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ノエル",
-  "en": "",
-  "status": "todo",
+  "en": "Noelle",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1687,8 +1687,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "クロム",
-  "en": "",
-  "status": "todo",
+  "en": "Chrome",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1699,8 +1699,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "アイン",
-  "en": "",
-  "status": "todo",
+  "en": "Ein",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1711,8 +1711,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "アリス",
-  "en": "",
-  "status": "todo",
+  "en": "Alice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1723,8 +1723,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ツヴァイ",
-  "en": "",
-  "status": "todo",
+  "en": "Zwei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1735,8 +1735,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ドライ",
-  "en": "",
-  "status": "todo",
+  "en": "Drei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1747,8 +1747,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ミーナ",
-  "en": "",
-  "status": "todo",
+  "en": "Mina",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1759,8 +1759,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "サラ",
-  "en": "",
-  "status": "todo",
+  "en": "Sara",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1771,8 +1771,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "エリー",
-  "en": "",
-  "status": "todo",
+  "en": "Ellie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1783,8 +1783,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ミリア",
-  "en": "",
-  "status": "todo",
+  "en": "Millia",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1795,8 +1795,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "フュリー",
-  "en": "",
-  "status": "todo",
+  "en": "Fury",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1807,8 +1807,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "キャロ",
-  "en": "",
-  "status": "todo",
+  "en": "Caro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1819,8 +1819,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "リドリー",
-  "en": "",
-  "status": "todo",
+  "en": "Ridley",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1831,8 +1831,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "リーリン",
-  "en": "",
-  "status": "todo",
+  "en": "Leerin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1843,8 +1843,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "フェリ",
-  "en": "",
-  "status": "todo",
+  "en": "Felli",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1855,8 +1855,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "アンネ",
-  "en": "",
-  "status": "todo",
+  "en": "Anne",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,8 +1867,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ミント",
-  "en": "",
-  "status": "todo",
+  "en": "Mint",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1879,8 +1879,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "エリス",
-  "en": "",
-  "status": "todo",
+  "en": "Eris",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1891,8 +1891,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "フィオ",
-  "en": "",
-  "status": "todo",
+  "en": "Fio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1903,8 +1903,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ピア",
-  "en": "",
-  "status": "todo",
+  "en": "Pia",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1915,8 +1915,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "エステラ",
-  "en": "",
-  "status": "todo",
+  "en": "Estella",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1927,8 +1927,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1939,8 +1939,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1951,8 +1951,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1963,8 +1963,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1975,8 +1975,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1987,8 +1987,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1999,8 +1999,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2011,8 +2011,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,8 +2023,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2035,8 +2035,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2047,8 +2047,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2059,8 +2059,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2071,8 +2071,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2083,8 +2083,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2095,8 +2095,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2107,8 +2107,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2119,8 +2119,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2131,8 +2131,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2143,8 +2143,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2155,8 +2155,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2167,8 +2167,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2179,8 +2179,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2191,8 +2191,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2203,8 +2203,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2215,8 +2215,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2227,8 +2227,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2239,8 +2239,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2251,8 +2251,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2263,8 +2263,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2275,8 +2275,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2287,8 +2287,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2299,8 +2299,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2311,8 +2311,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2323,8 +2323,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2335,8 +2335,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2347,8 +2347,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,8 +2359,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2371,8 +2371,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2383,8 +2383,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2395,8 +2395,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2407,8 +2407,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "突撃ひよこ",
-  "en": "",
-  "status": "todo",
+  "en": "Raid Chick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2419,8 +2419,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "逆三角さん",
-  "en": "",
-  "status": "todo",
+  "en": "Mr. Wedge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2431,8 +2431,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "プリティ",
-  "en": "",
-  "status": "todo",
+  "en": "Pretty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2443,8 +2443,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "水女",
-  "en": "",
-  "status": "todo",
+  "en": "Aqua Lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2455,8 +2455,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "水の妖精",
-  "en": "",
-  "status": "todo",
+  "en": "Aqua Fairy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2467,8 +2467,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "みいら",
-  "en": "",
-  "status": "todo",
+  "en": "Mummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2479,8 +2479,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ふてぶて犬",
-  "en": "",
-  "status": "todo",
+  "en": "Smug Mutt",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2491,8 +2491,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "突貫ひよこ",
-  "en": "",
-  "status": "todo",
+  "en": "Rush Chick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2503,8 +2503,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ホーセン",
-  "en": "",
-  "status": "todo",
+  "en": "Fengxian",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2515,8 +2515,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "闇追い人",
-  "en": "",
-  "status": "todo",
+  "en": "Darkseeker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,8 +2527,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ウンディネ",
-  "en": "",
-  "status": "todo",
+  "en": "Undine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2539,8 +2539,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ザ・ハンド",
-  "en": "",
-  "status": "todo",
+  "en": "The Hand",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2551,8 +2551,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "棒ナス",
-  "en": "",
-  "status": "todo",
+  "en": "Eggs-tra",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2563,8 +2563,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "Ｃフクロウ",
-  "en": "",
-  "status": "todo",
+  "en": "C-Owl",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2575,8 +2575,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ダーティ",
-  "en": "",
-  "status": "todo",
+  "en": "Dirty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2587,8 +2587,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "火女",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2599,8 +2599,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "マッチ魔女",
-  "en": "",
-  "status": "todo",
+  "en": "Matchwitch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2611,8 +2611,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "サラマンダ",
-  "en": "",
-  "status": "todo",
+  "en": "Salamander",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2623,8 +2623,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ねむパンダ",
-  "en": "",
-  "status": "todo",
+  "en": "Sleepanda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2635,8 +2635,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "オリヅル号",
-  "en": "",
-  "status": "todo",
+  "en": "SS Origami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2647,8 +2647,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "火の妖精",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Fairy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2659,8 +2659,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "雷女",
-  "en": "",
-  "status": "todo",
+  "en": "Volt Lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2671,8 +2671,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "雷の妖精",
-  "en": "",
-  "status": "todo",
+  "en": "Volt Fairy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2683,8 +2683,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "かんおけ",
-  "en": "",
-  "status": "todo",
+  "en": "Coffin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2695,8 +2695,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "隊長ひよこ",
-  "en": "",
-  "status": "todo",
+  "en": "Head Chick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2707,8 +2707,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "鉛筆ロケト",
-  "en": "",
-  "status": "todo",
+  "en": "Pen Rocket",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2719,8 +2719,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "お椀ガッパ",
-  "en": "",
-  "status": "todo",
+  "en": "Bowl Kappa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2731,8 +2731,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "らいじゅー",
-  "en": "",
-  "status": "todo",
+  "en": "Raiju",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2743,8 +2743,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ワン入道",
-  "en": "",
-  "status": "todo",
+  "en": "Woof Wheel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2755,8 +2755,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "棺オケ",
-  "en": "",
-  "status": "todo",
+  "en": "Casket",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2767,8 +2767,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "雪女",
-  "en": "",
-  "status": "todo",
+  "en": "Snow Lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2779,8 +2779,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "桃三郎",
-  "en": "",
-  "status": "todo",
+  "en": "Momosaburo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2791,8 +2791,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "インドラ",
-  "en": "",
-  "status": "todo",
+  "en": "Indra",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2803,8 +2803,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ポセイどん",
-  "en": "",
-  "status": "todo",
+  "en": "Posei-Don",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2815,8 +2815,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ひよこ総統",
-  "en": "",
-  "status": "todo",
+  "en": "Czar Chick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2827,8 +2827,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "草ダン号",
-  "en": "",
-  "status": "todo",
+  "en": "SS Dango",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2839,8 +2839,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "妖精タン",
-  "en": "",
-  "status": "todo",
+  "en": "Fairy-tan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2851,8 +2851,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "雷わっぱ",
-  "en": "",
-  "status": "todo",
+  "en": "Volt Brat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2863,8 +2863,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ちぇんそー",
-  "en": "",
-  "status": "todo",
+  "en": "Chainsaw",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2875,8 +2875,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "封印柱",
-  "en": "",
-  "status": "todo",
+  "en": "Seal Post",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2887,8 +2887,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "番兵ひよこ",
-  "en": "",
-  "status": "todo",
+  "en": "Gate Chick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2899,8 +2899,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "キュー公",
-  "en": "",
-  "status": "todo",
+  "en": "K-9-ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2911,8 +2911,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "風車王",
-  "en": "",
-  "status": "todo",
+  "en": "Mill King",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2923,8 +2923,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ブクロウ",
-  "en": "",
-  "status": "todo",
+  "en": "Bukurowl",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2935,8 +2935,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "パリピリ",
-  "en": "",
-  "status": "todo",
+  "en": "Snap-Zap",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2947,8 +2947,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ＸＹＸ",
-  "en": "",
-  "status": "todo",
+  "en": "XYX",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2959,8 +2959,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ナンバβ",
-  "en": "",
-  "status": "todo",
+  "en": "No. Beta",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2971,8 +2971,8 @@
   "field": 0,
   "box": "OriginChara_name",
   "jp": "ナンバγ",
-  "en": "",
-  "status": "todo",
+  "en": "No. Gamma",
+  "status": "done",
   "notes": ""
  }
 ]

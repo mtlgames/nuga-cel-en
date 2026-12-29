@@ -19,8 +19,8 @@
   "record": 1,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]色々な場所に#n移動します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll travel to all sorts of places.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "record": 2,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]仲間の装備を整えたり#n回復したりできます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can equip everyone, heal them and so on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "record": 3,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]雑貨屋さん「赤槍」#nに移動します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll go to the general store, the Red Spear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "record": 4,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]全体の情報を#n見ることができます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can look at all of our information.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "record": 5,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブとロードを#nするところです",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This is where you save and load.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "record": 6,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]何もせずに過ごし、#n明日を迎えます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll spend the day doing nothing and wait for tomorrow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "record": 7,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]何か異常がないか#n見て回るわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We're going around to check that nothing's wrong!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "record": 8,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]仲間の装備、回復#n徴兵が行えるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Equip the party, heal them or draft soldiers here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "record": 9,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]「赤槍」で装備を#n整えられるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can get geared up at the Red Spear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "record": 10,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]自軍の情報を#nみれるわよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can check on our own army here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "record": 11,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]セーブ、ロードが#nできるところよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Here's where you can save and load.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "record": 12,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]ちょっと！#n何もしないつもり！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Hey! You're just gonna#nsit there and do nothing!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "record": 13,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]どこまで行けるか#n探検しよー？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Let's go exploring and see how far we get!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "record": 14,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]みんなの装備とか#nを変えるところー",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This is where you change everybody's gear and stuff!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "record": 15,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]「赤槍」に遊びに#nいくよー",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We're going to the Red Spear to play!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "record": 16,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]いろいろなじょうほう#nがみれます…かな",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can see lots of in-for-ma-tion... I think.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "record": 17,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブとロードって#nいうのができるよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can do these things called save and load.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "record": 18,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]何もしないのって#n贅沢だよね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Doing nothing is such a treat, huh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "record": 19,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]各地区の事件の解決#n内政を行います",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We resolve incidents in each ward and see to domestic affairs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "record": 20,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]仲間達の装備の変更#n等を行えます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You may change our companions' equipment and more.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "record": 21,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]「赤槍」さんで服や#nアイテムを購入します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We purchase clothes and items from the Red Spear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "record": 22,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]レッドランスの様々な#n情報を閲覧できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You may view all manner of information on Red Lance.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "record": 23,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブ、ロードや#n各種設定ができます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You may save, load and adjust various settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "record": 24,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]一日を終了します#n問題ありませんか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This will end the day. Is that all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "record": 25,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]移動して、内政を#n#Speed[2.0]…ゴホゴホッ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]We travel, and govern the wards... #Speed[2.0]Koff, koff!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "record": 26,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]みなの着替えや#nちょ#Speed[2.0]…ゴホッ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]We can change clothes#nand recru#Speed[2.0]... Koff!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "record": 27,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]買い物をしま…#n#Speed[2.0]ゴホゴホッ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]We do our shopp... #Speed[2.0]Koff, koff!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "record": 28,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]自軍の情報を見…#n#Speed[2.0]ゴホゴホッ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]We look at our army's inform... #Speed[2.0]Koff, koff!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "record": 29,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]セーブやロードを#nッ…します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This is to save and... nngh... load.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "record": 30,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]無理をせずに#n休みましょう？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]Shall we rest, and not push ourselves...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "record": 31,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]さあ！巡回に出発よ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Now then! Off on patrol we go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "record": 32,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]着替えたりする#nところですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]This is where one changes clothes and such!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "record": 33,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]「赤槍」で買い物を#nするんですわね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]So you wish to go shopping at the Red Spear?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "record": 34,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]情報を見れるけど、#n別に重要でもないわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can view information, but it's hardly important!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "record": 35,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]セーブとロードが#nできますわよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]One can save and load here, I'll have you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,8 +439,8 @@
   "record": 36,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]まさか…#n何もしないつもり？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Don't tell me... you intend to do nothing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "record": 37,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]仲間のステータスを#n見れます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can see everyone's stats.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "record": 38,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]色々な服に着替え#nることができます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can change into all sorts of outfits.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "record": 39,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]一緒に戦ってくれる#n人を募集します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll look for people to fight alongside us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "record": 40,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]悲しいけど、これ#n戦争なのよ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Sad, but this is war...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "record": 41,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]仲間の体力や#n服を回復できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can restore everyone's HP#nand repair their clothes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "record": 42,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]前のメニューに#nもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This returns to the previous menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "record": 43,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]仲間の状態を#n確認できるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can check how everyone's doing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "record": 44,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]有利な服に着替え#nさせてよ？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Let us change into something that gives us an edge, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "record": 45,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]人材を募集するわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We're recruiting new talent.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "record": 46,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]部屋の数は有限なの！#n心を鬼にするのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We only have so many rooms! You've got to harden your heart!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "record": 47,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]お金をつかって#n色々回復できるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Spend some money and you can restore all sorts of things.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "record": 48,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]前のメニューに#nもどるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We're going back to the previous menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,8 +595,8 @@
   "record": 49,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]みんながどんな人か#nわかるよー",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can find out what everybody's like!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -607,8 +607,8 @@
   "record": 50,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]おっ着替え～♪#nおっ着替え～♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Changing clo-othes♪#nChanging clo-othes♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "record": 51,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お友達を#n増やすんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We're gonna make more friends!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,8 +631,8 @@
   "record": 52,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お別れなの…？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Is this goodbye...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,8 +643,8 @@
   "record": 53,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]回復するところ！#n面白いよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This is where you get all better! It's fun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,8 +655,8 @@
   "record": 54,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]前のメニューに#nもどるよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Back to the last menu!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,8 +667,8 @@
   "record": 55,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]仲間の状態を確認し、#n策を練りましょう",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Let us check on our companions and devise a plan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,8 +679,8 @@
   "record": 56,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]着替えをして、#n戦力を調整します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We change clothes to adjust our fighting strength.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -691,8 +691,8 @@
   "record": 57,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]戦力が足りない場合は#nここで補充しましょう",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]If we are short of troops,#nlet us recruit more here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,8 +703,8 @@
   "record": 58,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]残念なことですが、#n戦力外の方とはここで",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Regrettably, this is where we part with those unfit to fight...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,8 +715,8 @@
   "record": 59,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お金を払えば、体力#n疲労等を回復できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]For a fee, we can restore HP#nand reduce Fatigue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -727,8 +727,8 @@
   "record": 60,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]メインメニューに#nもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This returns to the main menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -739,8 +739,8 @@
   "record": 61,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]みんなのステータスを#n見…#Speed[2.0]ゴホゴホッ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]You can look at everyone's sta... #Speed[2.0]Koff, koff!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,8 +751,8 @@
   "record": 62,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]着替えることが#nでき…#Speed[2.0]ゴホゴホッ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]You can change your clo... #Speed[2.0]Koff, koff!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,8 +763,8 @@
   "record": 63,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]新しい人員を募集#n…ッします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]We recruit new... nngh... members.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "record": 64,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]だれかと別れること#nが出来…ゴホ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]You can part ways with someone... Koff.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,8 +787,8 @@
   "record": 65,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]いつもお世話になって#nいます。回復できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]They're always taking care of me... You can heal here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -799,8 +799,8 @@
   "record": 66,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]前のメニューに#nもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This goes back to the previous menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -811,8 +811,8 @@
   "record": 67,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]仲間の装備やらを#n見るところですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]This is where you look at everyone's gear and whatnot!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -823,8 +823,8 @@
   "record": 68,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]服を着替える#nことができますわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]One can change clothes here, I'll have you know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,8 +835,8 @@
   "record": 69,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]新人を連れてきますわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I shall fetch some new recruits!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,8 +847,8 @@
   "record": 70,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]つかえない奴を#nリストラよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Downsize anyone who's useless!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -859,8 +859,8 @@
   "record": 71,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]ダメージを受けすぎた#n時はここですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]If you've taken too much damage, this is simply the place!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,8 +871,8 @@
   "record": 72,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]前のメニューに#n戻りますわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Back to the previous menu#nwe shall go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -883,8 +883,8 @@
   "record": 73,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]移動します…#nマスター大丈夫かな…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll travel...#nI hope the Master is all right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -895,8 +895,8 @@
   "record": 74,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]仲間の装備を整え#n回復します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll get everyone equipped and healed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -907,8 +907,8 @@
   "record": 75,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]雑貨屋さん「白槍」#nに移動します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll go to the general store, the White Spear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -919,8 +919,8 @@
   "record": 76,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]全体の情報を#n見ることができます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can look at all of our information.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "record": 77,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブとロードを#nします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll save and load.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -943,8 +943,8 @@
   "record": 78,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お休みして#n明日を迎えます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll get some rest and wait for tomorrow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -955,8 +955,8 @@
   "record": 79,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]色々な地区に移動#nするわね",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We're heading out to the wards, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -967,8 +967,8 @@
   "record": 80,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]仲間の装備、回復#n徴兵を行うわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We'll equip the party, heal them and draft soldiers.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -979,8 +979,8 @@
   "record": 81,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]「白槍」で装備を#n整えられるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can get geared up at the White Spear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -991,8 +991,8 @@
   "record": 82,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]自軍の情報を#nみれるわよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can check on our own army here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1003,8 +1003,8 @@
   "record": 83,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]セーブ、ロードを#nするわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We're saving and loading.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,8 +1015,8 @@
   "record": 84,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]マスター…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Master...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1027,8 +1027,8 @@
   "record": 85,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]うう、マスター#nどこいっちゃんだろう…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Uuu... Where did the Master go...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1039,8 +1039,8 @@
   "record": 86,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]みんなの装備とか#nを変えようかな…？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Maybe I'll change everybody's gear and stuff...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1051,8 +1051,8 @@
   "record": 87,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]「白槍」にいくね",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I'm going to the White Spear, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1063,8 +1063,8 @@
   "record": 88,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]いろいろなじょうほう#nがみれます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can see lots of in-for-ma-tion.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1075,8 +1075,8 @@
   "record": 89,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブとロードって#nいうのができるよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can do these things called save and load.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "record": 90,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]明日また頑張ろう！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Let's try hard again tomorrow!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1099,8 +1099,8 @@
   "record": 91,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]各地区の事件の解決#n内政を行います",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We resolve incidents in each ward and see to domestic affairs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1111,8 +1111,8 @@
   "record": 92,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]仲間達の装備の変更#n等を行えます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You may change our companions' equipment and more.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1123,8 +1123,8 @@
   "record": 93,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]「白槍」さんで服や#nアイテムを購入します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We purchase clothes and items from the White Spear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1135,8 +1135,8 @@
   "record": 94,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]レッドランスの様々な#n情報を閲覧できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You may view all manner of information on Red Lance.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1147,8 +1147,8 @@
   "record": 95,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブ、ロードをします#n慎重に…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We shall save and load. With great care...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,8 +1159,8 @@
   "record": 96,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]本日はここまでとし#n明日に備えましょう",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Let us stop here for today and prepare for tomorrow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,8 +1171,8 @@
   "record": 97,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]移動して、内政を#n行いましょう",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]Let's travel, and govern the wards...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1183,8 +1183,8 @@
   "record": 98,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]みなの着替え等#nができます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]Everyone can change clothes and so on here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1195,8 +1195,8 @@
   "record": 99,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]買い物をします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]We do our shopping.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1207,8 +1207,8 @@
   "record": 100,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]自軍の情報を見ます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]We look at our army's information.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1219,8 +1219,8 @@
   "record": 101,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]セーブやロードを#します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This is to save and load.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,8 +1231,8 @@
   "record": 102,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]明日こそはマスター#nと合流しましょう",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]Tomorrow, for sure...#nlet's rejoin the Master.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,8 +1243,8 @@
   "record": 103,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]さあ！行きますわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Now then! Off we go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1255,8 +1255,8 @@
   "record": 104,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]着替えをしますわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I shall change clothes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,8 +1267,8 @@
   "record": 105,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]「白槍」で買い物よ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Time to shop at the White Spear!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1279,8 +1279,8 @@
   "record": 106,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]情報を見れるけど、#n別に重要でもないわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can view information, but it's hardly important!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1291,8 +1291,8 @@
   "record": 107,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]セーブとロードを#nしますわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We shall save and load!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1303,8 +1303,8 @@
   "record": 108,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]むむ…早く合流したい#nところですわね…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Hmm... I should very much like to be reunited soon...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1315,8 +1315,8 @@
   "record": 109,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]仲間のステータスを#n見ます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll look at everyone's stats.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1327,8 +1327,8 @@
   "record": 110,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]色々な服に着替え#nます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll change into all sorts of outfits.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,8 +1339,8 @@
   "record": 111,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]一緒に戦ってくれる#n人を募集します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll look for people to fight alongside us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,8 +1351,8 @@
   "record": 112,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]悲しいけど、これ#n戦争なのよ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Sad, but this is war...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1363,8 +1363,8 @@
   "record": 113,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]仲間の体力や#n服を回復します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll restore everyone's HP#nand repair their clothes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1375,8 +1375,8 @@
   "record": 114,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]前のメニューに#nもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This returns to the previous menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1387,8 +1387,8 @@
   "record": 115,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]仲間の状態を#n確認するわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I'll check how everyone's doing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,8 +1399,8 @@
   "record": 116,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]着替えて戦闘を#n有利にするわよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We'll change clothes and get an edge in battle.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1411,8 +1411,8 @@
   "record": 117,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]人材を募集するわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We're recruiting new talent.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1423,8 +1423,8 @@
   "record": 118,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]部屋の数は有限なの！#n仕方ないのよ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We only have so many rooms! It can't be helped...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1435,8 +1435,8 @@
   "record": 119,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]回復しようかな…#n悩むわ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Should we heal up...? I can't decide...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1447,8 +1447,8 @@
   "record": 120,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]前のメニューに#nもどるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We're going back to the previous menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1459,8 +1459,8 @@
   "record": 121,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]みんながどんな人か#nみようかな",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Maybe I'll see what everybody's like.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1471,8 +1471,8 @@
   "record": 122,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]おっ着替え～♪#nおっ着替え～♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Changing clo-othes♪#nChanging clo-othes♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1483,8 +1483,8 @@
   "record": 123,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お友達を#n増やそうかな…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Maybe I'll make more friends...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1495,8 +1495,8 @@
   "record": 124,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お別れなの…？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Is this goodbye...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1507,8 +1507,8 @@
   "record": 125,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]回復しようかな！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Maybe I'll go get all better!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1519,8 +1519,8 @@
   "record": 126,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]前のメニューに#nもどるよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Back to the last menu!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1531,8 +1531,8 @@
   "record": 127,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]仲間の状態を確認し、#n策を練りましょう",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Let us check on our companions and devise a plan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1543,8 +1543,8 @@
   "record": 128,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]着替えをして、#n戦力を調整します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We change clothes to adjust our fighting strength.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1555,8 +1555,8 @@
   "record": 129,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]戦力が足りない場合は#nここで補充しましょう",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]If we are short of troops,#nlet us recruit more here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,8 +1567,8 @@
   "record": 130,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]残念なことですが、#n戦力外の方とはここで",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Regrettably, this is where we part with those unfit to fight...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1579,8 +1579,8 @@
   "record": 131,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お金を払えば、体力#n疲労等を回復できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]For a fee, we can restore HP#nand reduce Fatigue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1591,8 +1591,8 @@
   "record": 132,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]メインメニューに#nもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This returns to the main menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1603,8 +1603,8 @@
   "record": 133,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]みんなのステータスを#n見ます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]We look at everyone's stats.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1615,8 +1615,8 @@
   "record": 134,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]着替えることが#nできます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]You can change your clothes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1627,8 +1627,8 @@
   "record": 135,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]新しい人員を募集#nします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]We recruit new members.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1639,8 +1639,8 @@
   "record": 136,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]だれかと別れること#nが出来ます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]You can part ways with someone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1651,8 +1651,8 @@
   "record": 137,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]お金を払って#n回復できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]You can pay money to heal.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1663,8 +1663,8 @@
   "record": 138,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]前のメニューに#nもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This goes back to the previous menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1675,8 +1675,8 @@
   "record": 139,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]仲間の装備やらを#n見るところ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]The place to look at everyone's gear and whatnot!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1687,8 +1687,8 @@
   "record": 140,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]服を着替える#nことができるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]One can change clothes here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1699,8 +1699,8 @@
   "record": 141,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]新人を連れてくるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I'll fetch some new recruits!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1711,8 +1711,8 @@
   "record": 142,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]つかえない奴を#nリストラよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Downsize anyone who's useless!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1723,8 +1723,8 @@
   "record": 143,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]ダメージを受けすぎた#n時はここよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]If you've taken too much damage, this is the place!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1735,8 +1735,8 @@
   "record": 144,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]前のメニューに戻るわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We're going back to the previous menu!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1747,8 +1747,8 @@
   "record": 145,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]むむむ…こう、かな？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Hmmm... Like this, maybe?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1759,8 +1759,8 @@
   "record": 146,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]えっと…えっと…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Um... Um...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1771,8 +1771,8 @@
   "record": 147,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]あっ！？#n当て布はどこ！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Oh!? Where did the patch go!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1783,8 +1783,8 @@
   "record": 148,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]よし、なんだかコツが…#nん？あれ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Okay, I think I'm getting the hang of... Hm? Huh...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1795,8 +1795,8 @@
   "record": 149,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]えいっ…よし、#nこれなら…あ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]There... Okay, this should do... Oh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1807,8 +1807,8 @@
   "record": 150,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]っ！？危なかった…#n大丈夫、大丈夫…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]...!? That was close... It's okay, it's okay...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1819,8 +1819,8 @@
   "record": 151,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]もう任せて下さい！#nはっ…やぁっ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Please, leave it to me now! Hah... Yah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1831,8 +1831,8 @@
   "record": 152,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]よしっと、こうして…#nうん、良い感じ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]There we go, now like this... Yes, looking good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1843,8 +1843,8 @@
   "record": 153,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]～♪#n縫い止めはタワーの形です♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]~♪#nThe last stitch is a tower♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1855,8 +1855,8 @@
   "record": 154,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]ええと…あれ？#nこういう時って…あれ？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Um... Huh? What do you do when this happens... Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,8 +1867,8 @@
   "record": 155,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]これで…良い…よね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]This is... fine... right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1879,8 +1879,8 @@
   "record": 156,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]うわわっ！？穴が！#nこ、こうして塞いで…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Whoa!? There's a hole! I-I'll just close it up like so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1891,8 +1891,8 @@
   "record": 157,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]よっと…よし…#nくっついたよ…ね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]There... Okay... It's on there... right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1903,8 +1903,8 @@
   "record": 158,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]うん、これで良いはず#n…このまま…このまま…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Yeah, this should be fine... Steady... Steady...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1915,8 +1915,8 @@
   "record": 159,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]お、私もやればできる#nじゃない…はは…ん？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Hey, I can do it when I try... Haha... Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1927,8 +1927,8 @@
   "record": 160,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]ちょいちょいっと…#nよし、これでＯＫよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]A little of this, a little of that... There, all good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1939,8 +1939,8 @@
   "record": 161,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]ふふん…任せてよ！#nこういうのはこう…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Heh... Leave it to me! With this sort of thing, you just...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1951,8 +1951,8 @@
   "record": 162,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]私も慣れたものよね…#nうん、完璧！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I've really gotten used to this... Yep, perfect!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1963,8 +1963,8 @@
   "record": 163,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]えいっ！#nくっついたから良いよね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Hiyah! It stuck, so it's all good, right!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1975,8 +1975,8 @@
   "record": 164,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]あれ、袖が３つ…？#n切っとこ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Huh, three sleeves...?#nSnip, snip...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1987,8 +1987,8 @@
   "record": 165,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]うわわっ！頭が出ない！#n…これ面白いかも",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Waaah! My head won't come out! ...This is kinda fun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1999,8 +1999,8 @@
   "record": 166,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]む！…むむ？#nおお！なんか出来た！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Hm! ...Hmmm? Ooh! I made some kinda thing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2011,8 +2011,8 @@
   "record": 167,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]ふっふふ～ん♪#nこれで最強！あ、とれた",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Hum-de-dum♪ Now it's super strong! Oh, it fell off.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,8 +2023,8 @@
   "record": 168,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]完璧！#n前だけだけどね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Perfect!#nBut only the front!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2035,8 +2035,8 @@
   "record": 169,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]ええ！？なんだか…#n普通にできちゃった",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Whaaat!? It kinda... came out normal.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2047,8 +2047,8 @@
   "record": 170,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]あれれ？なんでだろ…#nどこも取れないや",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Huuuh? How come...?#nNothing's falling off.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2059,8 +2059,8 @@
   "record": 171,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]おお！凄いよ！#n一回も糸切らずに出来た！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Ooh! Wow! I did it without snapping the thread even once!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2071,8 +2071,8 @@
   "record": 172,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]私、お裁縫得意なんです#nあら？針がどこかに…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I am very good at sewing. Oh my? Where did the needle go...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2083,8 +2083,8 @@
   "record": 173,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]はい、これで完成…え？#nなんでバラバラに…？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]There, all finished... Hm? Why is it in pieces...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2095,8 +2095,8 @@
   "record": 174,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]うーーん…針が通り難い#nので金槌を使いますね",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Hmmm... The needle will not go through, so I shall use a hammer.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2107,8 +2107,8 @@
   "record": 175,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]やりました！今回は糸を#n２リールで作業終了です",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I did it! This time it took only two reels of thread.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2119,8 +2119,8 @@
   "record": 176,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]できたんですが…#n布が余ってしまいました",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]It is finished, but... there seems to be cloth left over.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2131,8 +2131,8 @@
   "record": 177,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]塞いでも塞いでも…#nなんで次々と穴が…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I keep patching the holes... Why do new ones keep appearing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2143,8 +2143,8 @@
   "record": 178,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]あら、アレンジした所が#nわからなく…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Oh my, I can no longer tell where I added my own touch...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2155,8 +2155,8 @@
   "record": 179,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]なんだか普通に#nできてしまいました…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Somehow it has turned out perfectly normal...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2167,8 +2167,8 @@
   "record": 180,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]最近無難に完成して#nつまらないですね…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Lately they all turn out without a hitch. How dull...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2179,8 +2179,8 @@
   "record": 181,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]頑張ります！あっ！？#n指を刺しちゃいました…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]I'll do my best! Ah!?#nI pricked my finger...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2191,8 +2191,8 @@
   "record": 182,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]な、なんとか…あっ！？#nボタンが…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]I-I think I can... Ah!?#nThe button...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2203,8 +2203,8 @@
   "record": 183,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]よいしょ…あっ！？#n袖が塞がっちゃいました…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]And there... Ah!?#nI sewed the sleeve shut...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2215,8 +2215,8 @@
   "record": 184,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]あっ！？だ、大丈夫！#nまだ大丈夫です！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]Ah!? I-It's fine!#nIt's still fine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2227,8 +2227,8 @@
   "record": 185,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]あっ！？こ、これ…#n付け足せばなんとか…！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]Ah!? Th-This... Maybe if I add a piece here...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2239,8 +2239,8 @@
   "record": 186,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]あっ！？………#nお金は私が出します…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]Ah!? .........#nI'll pay for it myself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2251,8 +2251,8 @@
   "record": 187,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]どうにか…あっ！？#nまたやっちゃいました…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]Somehow, I... Ah!?#nI did it again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2263,8 +2263,8 @@
   "record": 188,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]上手く…できそう…#nあっ！？うう…そんな…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]I think... it's going well...#nAh!? Ugh... Oh no...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2275,8 +2275,8 @@
   "record": 189,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]え！？あれ？…#nできちゃいました…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]Huh!? Wait... It actually worked...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2287,8 +2287,8 @@
   "record": 190,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]なんで私がこんな…#nブツブツ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Why must I do such a... Grumble, grumble...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2299,8 +2299,8 @@
   "record": 191,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]こ、こうかしら？#nむむ…キーーーーー！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]L-Like this, perhaps?#nNggh... GRAAAAAH!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2311,8 +2311,8 @@
   "record": 192,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]ああ、もう……#nうぐ…解けちゃった…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Oh, for goodness'... Urgh... It came undone...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2323,8 +2323,8 @@
   "record": 193,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]ふふ…ここをこう…#nほら！出来、て…ない…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Heh heh... Just like so...#nThere! All done... or... not...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2335,8 +2335,8 @@
   "record": 194,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]おかしいですわ！こんなに#nガッチリ縫ってるのに！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]This is absurd! I've sewn it up so very tightly!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2347,8 +2347,8 @@
   "record": 195,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]やっ！ふんっ！そりゃ！#nよし！失敗ですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Yah! Hmph! Take that!#nThere! A complete failure!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,8 +2359,8 @@
   "record": 196,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]うぬ…むむ…#nあ、できた？できましたわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Nggh... Hmm... Oh, did I do it? Why, I did!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2371,8 +2371,8 @@
   "record": 197,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]よし！よーーーし！#nできましたわーーー！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Yes! Yeeeees!#nI've done iiiiit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2383,8 +2383,8 @@
   "record": 198,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]この程度、おちゃのこ#n茶飯ですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]This is easy as pie and tea, I'll have you know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2395,8 +2395,8 @@
   "record": 199,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]普通にお買い物をして#n頂けます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can do your shopping here in the usual way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2407,8 +2407,8 @@
   "record": 200,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]性能を確かめてから#nお買い上げ頂けます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can check the stats before you buy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2419,8 +2419,8 @@
   "record": 201,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]不要なもの#nを買取りいたしますよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll gladly buy anything you no longer need.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2431,8 +2431,8 @@
   "record": 202,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お客さん自身が#nコスチュームを作ります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You, the customer, make the costume yourself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2443,8 +2443,8 @@
   "record": 203,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]破れたコスチュームを#n直すサービスです",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This is our mending service for torn costumes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2455,8 +2455,8 @@
   "record": 204,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]一人一人丁寧に#n直…治します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]One by one, I'll carefully mend... I mean, heal you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2467,8 +2467,8 @@
   "record": 205,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]怪我をしている人#n全員を一気に治します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I'll heal everyone who's injured, all in one go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2479,8 +2479,8 @@
   "record": 206,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]疲れが吹っ飛ぶ良い#n薬があるの…ふふふ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I have a nice drug that blows fatigue away... Hee hee hee.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2491,8 +2491,8 @@
   "record": 207,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]色々考えるのが面倒な#n方はこれで決まりです",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]If thinking is too much bother, this is the one for you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2503,8 +2503,8 @@
   "record": 208,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]毎度ありがとうございます#nふふふ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Thank you for your business, as always. Hee hee hee...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2515,8 +2515,8 @@
   "record": 209,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お金が無いんですか？#n貧乏なことで…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You have no money?#nMy, how poor you are...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,8 +2527,8 @@
   "record": 210,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]皆元気じゃないですか…#nつまんない…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]But you're all perfectly healthy... How boring...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2539,8 +2539,8 @@
   "record": 211,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]普通にお買い物をして#n頂けます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can do your shopping here in the usual way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2551,8 +2551,8 @@
   "record": 212,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]性能を確かめてから#nお買い上げ頂けます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can check the stats before you buy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2563,8 +2563,8 @@
   "record": 213,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]不要なもの#nを買取りいたしますよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll gladly buy anything you no longer need.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2575,8 +2575,8 @@
   "record": 214,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お客さん自身が#nコスチュームを作ります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You, the customer, make the costume yourself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2587,8 +2587,8 @@
   "record": 215,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]破れたコスチュームを#n直すサービスです",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This is our mending service for torn costumes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2599,8 +2599,8 @@
   "record": 216,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]このイベントを発生させますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Would you like to start this event?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2611,8 +2611,8 @@
   "record": 217,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]このダンジョンを探索しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Would you like to explore this dungeon?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2623,8 +2623,8 @@
   "record": 218,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]攻撃をしかけますよ？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're going to attack, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2635,8 +2635,8 @@
   "record": 219,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]防衛に出ます…よね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're going out to defend... right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2647,8 +2647,8 @@
   "record": 220,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]進行状況をセーブします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This saves your progress.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2659,8 +2659,8 @@
   "record": 221,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブしてあるデータを#nロードします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This loads your saved data.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2671,8 +2671,8 @@
   "record": 222,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]色々な設定を変更できる#n…はずです",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can change all sorts of settings... I think.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2683,8 +2683,8 @@
   "record": 223,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]一つ前のメニューに#nもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This goes back one menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2695,8 +2695,8 @@
   "record": 224,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]持っている服を合成して#n強くできます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can synthesize the clothes you have to make them stronger.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2707,8 +2707,8 @@
   "record": 225,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]色々なアイテムを合成で#n作ります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll make all sorts of items through synthesis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2719,8 +2719,8 @@
   "record": 226,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]イベントを発生させるわね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]I'll start the event, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2731,8 +2731,8 @@
   "record": 227,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この迷宮を探索するわよ？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're exploring this dungeon, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2743,8 +2743,8 @@
   "record": 228,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区に攻め込むのね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]So we're invading this ward?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2755,8 +2755,8 @@
   "record": 229,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]防衛に出るわよね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're going out to defend, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2767,8 +2767,8 @@
   "record": 230,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]セーブができるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can save here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2779,8 +2779,8 @@
   "record": 231,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]やっちゃった時は#nここでロードね",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]When you've messed up, load here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2791,8 +2791,8 @@
   "record": 232,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]色々環境設定できるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can change all kinds of settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2803,8 +2803,8 @@
   "record": 233,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]前の画面に戻るわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We're going back a screen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2815,8 +2815,8 @@
   "record": 234,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]服を合成して#nパワーアップよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Synthesize clothes and power them up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2827,8 +2827,8 @@
   "record": 235,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]有効なアイテムを#n作りましょうね",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Let's make some useful items, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2839,8 +2839,8 @@
   "record": 236,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]ここに移動するね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're going here, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2851,8 +2851,8 @@
   "record": 237,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]おお！ここを探検だね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Ooh! We're exploring here, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2863,8 +2863,8 @@
   "record": 238,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]攻撃するんだね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're attacking, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2875,8 +2875,8 @@
   "record": 239,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]うわ！？防御しなきゃ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Uwah!? We gotta defend!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2887,8 +2887,8 @@
   "record": 240,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブっていうのが#nできるみたいだよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Looks like you can do this thing called saving!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2899,8 +2899,8 @@
   "record": 241,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]ロードができます…#nだって",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can load...#nThat's what they say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2911,8 +2911,8 @@
   "record": 242,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]変更できるらしいけど#nやらなくても大丈夫だよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]They say you can change stuff, but it's okay if you don't!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2923,8 +2923,8 @@
   "record": 243,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]前にもどるね",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I'm going back, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2935,8 +2935,8 @@
   "record": 244,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お裁縫で服を#nパワーアップだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]Power up your clothes with sewing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2947,8 +2947,8 @@
   "record": 245,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]アイテムを作るの#nこれ好きなんだ～♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This is for making items. I love doing this~♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2959,8 +2959,8 @@
   "record": 246,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]このイベントを発生させますね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]I shall start this event, if I may?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2971,8 +2971,8 @@
   "record": 247,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この迷宮を探索しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Shall we explore this dungeon?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2983,8 +2983,8 @@
   "record": 248,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]戦闘準備致しますね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]I shall prepare for battle, if I may?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2995,8 +2995,8 @@
   "record": 249,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]防衛準備を致しますね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]I shall prepare our defenses, if I may?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3007,8 +3007,8 @@
   "record": 250,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブができます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You may save here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3019,8 +3019,8 @@
   "record": 251,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]ロードができます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You may load here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3031,8 +3031,8 @@
   "record": 252,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]各種設定が可能です",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You may adjust various settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3043,8 +3043,8 @@
   "record": 253,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]前のメニューに#nもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This returns to the previous menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3055,8 +3055,8 @@
   "record": 254,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]服を強化します#n私得意なんですよ♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This strengthens clothes. I am very good at it, you know♪",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3067,8 +3067,8 @@
   "record": 255,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]アイテムを合成し#n新しい物を作り出します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We synthesize items to create something new.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3079,8 +3079,8 @@
   "record": 256,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]これを発生させますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Shall we start this one...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3091,8 +3091,8 @@
   "record": 257,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]ここを探索しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Shall we explore here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3103,8 +3103,8 @@
   "record": 258,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区を攻めますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Shall we attack this ward...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3115,8 +3115,8 @@
   "record": 259,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]防衛しますよね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're defending it, aren't we...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3127,8 +3127,8 @@
   "record": 260,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]セーブします#nしないと大変です",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This saves.#nIt's awful if you don't...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3139,8 +3139,8 @@
   "record": 261,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]ロードします#n失敗したらこっちです",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This loads your save.#nUse it if things go wrong...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3151,8 +3151,8 @@
   "record": 262,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]設定変更できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]You can change the settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3163,8 +3163,8 @@
   "record": 263,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]前のメニューに#n戻ることができます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]You can go back to the previous menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3175,8 +3175,8 @@
   "record": 264,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]服を合成します#n強くなるはずです",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This synthesizes clothes. They should get stronger...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3187,8 +3187,8 @@
   "record": 265,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]アイテムを合成します#n良い物が出来るといいな…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This synthesizes items. I hope something good comes out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3199,8 +3199,8 @@
   "record": 266,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]さあ！行きますわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Now then! Off we go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3211,8 +3211,8 @@
   "record": 267,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]探索開始ですわね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]So the exploration begins, does it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3223,8 +3223,8 @@
   "record": 268,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]攻撃をしかけるんですの？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You mean to launch an attack?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3235,8 +3235,8 @@
   "record": 269,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]もちろん防衛しますわよね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We shall defend it, of course, shan't we?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3247,8 +3247,8 @@
   "record": 270,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]セーブしますわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I shall save!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3259,8 +3259,8 @@
   "record": 271,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]ロードができますわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]One can load here, I'll have you know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3271,8 +3271,8 @@
   "record": 272,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]なんだか色々設定#nできるようですわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]It seems one can change all manner of settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3283,8 +3283,8 @@
   "record": 273,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]前にもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]This goes back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3295,8 +3295,8 @@
   "record": 274,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]服を強化しますわ#nまあ、なんとかなるでしょ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I shall strengthen the clothes. Oh, it'll work out somehow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3307,8 +3307,8 @@
   "record": 275,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]アイテムをちゃちゃっと#n作りますわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I'll simply whip up some items.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3319,8 +3319,8 @@
   "record": 276,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]イベントを見ますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Would you like to see the event?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3331,8 +3331,8 @@
   "record": 277,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]探索を始めますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Shall we start exploring?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3343,8 +3343,8 @@
   "record": 278,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]攻撃をしかけます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're going to attack.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3355,8 +3355,8 @@
   "record": 279,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]防衛に出ますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Shall we go out to defend?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3367,8 +3367,8 @@
   "record": 280,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]進行状況をセーブします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This saves your progress.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3379,8 +3379,8 @@
   "record": 281,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブしてあるデータを#nロードします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This loads your saved data.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3391,8 +3391,8 @@
   "record": 282,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]設定を変更できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can change the settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3403,8 +3403,8 @@
   "record": 283,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]一つ前のメニューに#nもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This goes back one menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3415,8 +3415,8 @@
   "record": 284,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]持っている服を合成して#n強くできます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can synthesize the clothes you have to make them stronger.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3427,8 +3427,8 @@
   "record": 285,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]色々なアイテムを合成で#n作ります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We'll make all sorts of items through synthesis.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3439,8 +3439,8 @@
   "record": 286,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]イベントを発生させるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]I'll start the event.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3451,8 +3451,8 @@
   "record": 287,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この迷宮を探索するわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're exploring this dungeon.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3463,8 +3463,8 @@
   "record": 288,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区に攻め込むわね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're invading this ward, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3475,8 +3475,8 @@
   "record": 289,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]防衛に出るわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're going out to defend!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3487,8 +3487,8 @@
   "record": 290,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]セーブができるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can save here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3499,8 +3499,8 @@
   "record": 291,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]やっちゃった時は#nここでロードね",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]When you've messed up, load here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3511,8 +3511,8 @@
   "record": 292,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]色々環境設定できるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]You can change all kinds of settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3523,8 +3523,8 @@
   "record": 293,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]前の画面に戻るわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]We're going back a screen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3535,8 +3535,8 @@
   "record": 294,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]服を合成して#nパワーアップするわね",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I'll synthesize clothes and power them up, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3547,8 +3547,8 @@
   "record": 295,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]有効なアイテムを#n作りましょ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]Let's make some useful items...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3559,8 +3559,8 @@
   "record": 296,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]ここに移動するね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're going here, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3571,8 +3571,8 @@
   "record": 297,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]ここを探検だね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're exploring here, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3583,8 +3583,8 @@
   "record": 298,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]攻撃するんだね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're attacking, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3595,8 +3595,8 @@
   "record": 299,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]防御しなきゃ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We gotta defend!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3607,8 +3607,8 @@
   "record": 300,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブします…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I'm saving...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3619,8 +3619,8 @@
   "record": 301,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]ロードができます…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You can load...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3631,8 +3631,8 @@
   "record": 302,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]設定が#n変更できるらしいよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]They say you can change the settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3643,8 +3643,8 @@
   "record": 303,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]前にもどるね",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I'm going back, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3655,8 +3655,8 @@
   "record": 304,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]お裁縫で服を#nパワーアップするよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I'll do some sewing to power up our clothes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3667,8 +3667,8 @@
   "record": 305,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]アイテムを作るの#n…マスター…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This is for making items...#nMaster...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3679,8 +3679,8 @@
   "record": 306,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]イベントを発生させます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]I shall start the event.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3691,8 +3691,8 @@
   "record": 307,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この迷宮を探索します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We shall explore this dungeon.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3703,8 +3703,8 @@
   "record": 308,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]戦闘準備を開始します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]I shall begin preparing for battle.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3715,8 +3715,8 @@
   "record": 309,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]防衛準備を致します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]I shall prepare our defenses.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3727,8 +3727,8 @@
   "record": 310,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]セーブをします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I shall save.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3739,8 +3739,8 @@
   "record": 311,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]ロードをします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I shall load.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3751,8 +3751,8 @@
   "record": 312,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]各種設定が可能です",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]You may adjust various settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3763,8 +3763,8 @@
   "record": 313,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]前のメニューに#nもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]This returns to the previous menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3775,8 +3775,8 @@
   "record": 314,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]服を強化します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]I shall strengthen our clothes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3787,8 +3787,8 @@
   "record": 315,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[4.0]アイテムを合成し#n新しい物を作り出します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[4.0]We synthesize items to create something new.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3799,8 +3799,8 @@
   "record": 316,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]これを発生させますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Shall we start this one...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3811,8 +3811,8 @@
   "record": 317,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]ここを探索しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Shall we explore here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3823,8 +3823,8 @@
   "record": 318,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区を攻めますか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Shall we attack this ward...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3835,8 +3835,8 @@
   "record": 319,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]防衛します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We'll defend it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3847,8 +3847,8 @@
   "record": 320,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]セーブします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This saves.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3859,8 +3859,8 @@
   "record": 321,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]ロードします",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This loads.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3871,8 +3871,8 @@
   "record": 322,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]設定変更できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]You can change the settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3883,8 +3883,8 @@
   "record": 323,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]前のメニューに#n戻ることができます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]You can go back to the previous menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3895,8 +3895,8 @@
   "record": 324,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]服を合成します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This synthesizes clothes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3907,8 +3907,8 @@
   "record": 325,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[5.0]アイテムを合成します",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[5.0]This synthesizes items.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3919,8 +3919,8 @@
   "record": 326,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]さあ！行きますわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Now! Off we go!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3931,8 +3931,8 @@
   "record": 327,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]探索開始ですわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Let the exploration begin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3943,8 +3943,8 @@
   "record": 328,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]攻撃をしかけますわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We shall launch an attack!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3955,8 +3955,8 @@
   "record": 329,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]防衛しますわよね！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We are going to defend it, aren't we!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3967,8 +3967,8 @@
   "record": 330,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]セーブしますわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I shall save!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3979,8 +3979,8 @@
   "record": 331,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]ロードができますわ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]One can load here, I'll have you know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3991,8 +3991,8 @@
   "record": 332,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]なんだか色々設定#nできるようですわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]It seems one can change all manner of settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4003,8 +4003,8 @@
   "record": 333,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]前にもどります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]This goes back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4015,8 +4015,8 @@
   "record": 334,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]服を強化しますわ#nまあ、なんとかなるでしょう…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I shall strengthen the clothes. Oh, it'll work out somehow...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4027,8 +4027,8 @@
   "record": 335,
   "box": "tooltip",
   "jp": "#Scale[1.0]#Speed[3.0]アイテムをちゃちゃっと#n作りますわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[1.0]#Speed[3.0]I'll simply whip up some items.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4039,8 +4039,8 @@
   "record": 336,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]イベントを発生させます#n星がメインシナリオで#nハートが個別シナリオ#nだそうです",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]This starts an event. I'm told stars are the main story and hearts are personal stories.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4051,8 +4051,8 @@
   "record": 337,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区にある迷宮を#n探索できます#nアイテムが手に入ったり#nレベルアップできるかも…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You can explore the dungeon in this ward. We might find items or even level up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4063,8 +4063,8 @@
   "record": 338,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区で戦い#n支配力を奪う事ができます#n支配力が０になると#nその区を占領できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You can fight in this ward and take away its Control. When its Control hits 0, the ward is ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4075,8 +4075,8 @@
   "record": 339,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区にお金を使うことで#n収入を増やせます#n一日毎の収入が増える#nってことらしいです",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You can spend money on this ward to raise its income. That means we earn more every day, I hear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4087,8 +4087,8 @@
   "record": 340,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区の支配力をお金で#n回復する事ができます#n私達が占領している区のみ#nできる荒業…です",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You can restore this ward's Control with money. It's a, um, drastic move that only works in wards we hold.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4099,8 +4099,8 @@
   "record": 341,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできます#n色々な効果がありますよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]In wards without a cultural landmark, you can build or demolish buildings. They have all sorts of effects.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4111,8 +4111,8 @@
   "record": 342,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]イベントを発生させるわ#n星がメインシナリオで#nハートが個別シナリオ#nってことみたい",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]This starts an event. Looks like stars are the main story and hearts are personal stories.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4123,8 +4123,8 @@
   "record": 343,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区にある迷宮を#n探索できるわ#nアイテムが手に入れたり#n修行もできるわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You can explore the dungeon in this ward. You can pick up items and get some training in, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4135,8 +4135,8 @@
   "record": 344,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区で戦闘して#n私達の支配力を増やせるわ#n支配力が０になると#nその区を完全に占領できるの",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Fight in this ward and we gain more Control. Get theirs to 0 and the whole ward is ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4147,8 +4147,8 @@
   "record": 345,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区にお金で色々して#n収入を増やせるわ#n一日毎の収入が増える#nってことね",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Spend some money here and there in this ward to boost its income. That means we earn more every day.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4159,8 +4159,8 @@
   "record": 346,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区の支配力をお金で#n回復する事ができるわ#n私達が占領している区だけで#n実行可能なのよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You can restore this ward's Control with money. It only works in wards we hold, got it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4171,8 +4171,8 @@
   "record": 347,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできるの#n色々有利な事が起きるわよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]In wards without a cultural landmark, you can build or demolish buildings. It'll give us all sorts of perks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4183,8 +4183,8 @@
   "record": 348,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]イベントが発生するよ！#n星がメインシナリオで#nハートが個別シナリオ#nなんだって！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]An event's gonna happen! Stars are the main story and hearts are personal stories! That's what they say!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4195,8 +4195,8 @@
   "record": 349,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区にある迷宮を#n探検するよ！#nお宝を手に入れたり#nモンスターと戦うの！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We're gonna explore the dungeon in this ward! We'll find treasure and fight monsters!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4207,8 +4207,8 @@
   "record": 350,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区で戦って#nピヨ達の支配力を増やすの！#n支配力ゼロ！で#n完全に占領だよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Piyo and friends fight here to gain Control! Enemy Control hits zero! Then it's all ours!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4219,8 +4219,8 @@
   "record": 351,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区にお金を使って#n収入を増やせるの#n長い目でみるとお得…#nなんだって！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]Spend money on this ward and it makes more money! It's a good deal in the long run... They say!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4231,8 +4231,8 @@
   "record": 352,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]お金の力で支配力を#n回復できるんだよ！#nピヨ達の区だけで#nできる必殺技なんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You can get Control back with the power of money! It's a special move just for Piyo and friends' wards!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4243,8 +4243,8 @@
   "record": 353,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]有名なものが建って無い#n区に建物を建てたり壊したり#nできるんだよ！#n色々な効果があるんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]If a ward's got nothing famous in it, you can build stuff or smash stuff! It does all kinds of things!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4255,8 +4255,8 @@
   "record": 354,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]イベントを発生させます#n星がメインシナリオで#nハートが個別シナリオ#nになります",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]This starts an event. Stars indicate the main story, and hearts indicate personal stories.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4267,8 +4267,8 @@
   "record": 355,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区にある迷宮を#n探索します#nアイテムを入手できますし#nレベル上げも可能です",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We explore the dungeon in this ward. We may obtain items there, and gain levels as well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4279,8 +4279,8 @@
   "record": 356,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区で戦闘して#n自軍の支配力を増加させます#n支配力が０になると#nその区を完全に占領できます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We fight in this ward to increase our Control. Once theirs reaches 0, the ward is entirely ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4291,8 +4291,8 @@
   "record": 357,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区に投資して#n収入を増やす事ができます#n長期的に見て非常に#nお得ですよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We may invest in this ward to increase its income. In the long term, it is an excellent bargain.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4303,8 +4303,8 @@
   "record": 358,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区に根回しして#n支配力を回復します#n占領している区だけで#n実行可能です",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We pull a few strings in this ward to restore our Control. It is possible only in wards we occupy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4315,8 +4315,8 @@
   "record": 359,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできます#n色々有利な効果がありますよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]In wards without a cultural landmark, we may build or demolish buildings. They offer various advantages.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4327,8 +4327,8 @@
   "record": 360,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]イベントを発生させます#n星がメインシナリオで#nハートが個別シナリオ#nです",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]This starts an event. Stars are the main story... and hearts are personal stories.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4339,8 +4339,8 @@
   "record": 361,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区にある迷宮を#n探索可能です#nアイテムを入手したり#nできます",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You can explore the dungeon in this ward... and find items there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4351,8 +4351,8 @@
   "record": 362,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区で戦闘して#nこちらの支配力を増やします#n相手の支配力が０になると#n区を完全に占領したことに…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We fight here to gain Control. When the enemy's Control reaches 0, the whole ward is ours...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4363,8 +4363,8 @@
   "record": 363,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区に投資して#n収入を増やせます#n後々効いてきますよ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You can invest in this ward to raise its income... It pays off later on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4375,8 +4375,8 @@
   "record": 364,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区の支配力を#n回復する事ができます#nお金が必要です",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]You can restore this ward's Control. It does take money...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4387,8 +4387,8 @@
   "record": 365,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできるようです#n回復施設を…ケホッ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]In wards without a cultural landmark, it seems you can build or demolish buildings. A place to heal would... Koff.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4399,8 +4399,8 @@
   "record": 366,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]イベントが発生しますわ#n星がメインシナリオで#nハートが個別シナリオ#nらしいですわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]An event shall begin. It seems stars are the main story and hearts are personal stories.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4411,8 +4411,8 @@
   "record": 367,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区の迷宮を探検#nしますわ！#nアイテムをゲットしたり#nモンスターと戦うのです！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We shall explore this ward's dungeon! One simply picks up items and fights monsters!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4423,8 +4423,8 @@
   "record": 368,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区で戦闘して#n支配力を奪いますわ！#n相手の支配力が０になると#n区を完全に掌握できるのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We fight in this ward and seize its Control! Once the enemy's hits 0, the ward is entirely in our grasp!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4435,8 +4435,8 @@
   "record": 369,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区に投資して#n収入を増やす事ができますわ#nお金は大事ですわよ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]One can invest in this ward to raise its income. Money matters, I'll have you know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4447,8 +4447,8 @@
   "record": 370,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]この区の人間に働きかけて#n支配力を回復しますわ#n占領している区だけで#nできる技ですわ",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]We appeal to the people of this ward to restore our Control. The trick only works in wards we occupy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4459,8 +4459,8 @@
   "record": 371,
   "box": "tooltip",
   "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできますわ！#nシブヤには無理ってことね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Scale[0.75]#Speed[0]In wards without a cultural landmark, one can build or demolish buildings! So Shibuya is out of the question!",
+  "status": "done",
   "notes": ""
  },
  {

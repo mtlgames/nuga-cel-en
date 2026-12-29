@@ -14,8 +14,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]っ！？　…申し訳ありません#nどうやらトラップにかかって#nしまったようですね#Kn[0,9999]",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]...!? ...My apologies. It would appear that I have set off a trap.#Kn[0,9999]",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -34,8 +34,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "トラップにより服耐久度が#n減少しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The trap reduced costume Durability.",
+  "status": "done",
   "notes": "",
   "speaker": ""
  }

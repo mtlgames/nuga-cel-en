@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "早いものですね…#nあれから半年も経って…",
-  "en": "",
-  "status": "todo",
+  "en": "How quickly time flies... To think half a year has already passed...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "世情は概ね問題無し、#n復興も進んでタワーも元通り",
-  "en": "",
-  "status": "todo",
+  "en": "There are no real troubles to speak of. The rebuilding goes well, and the tower is as good as new.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -61,8 +61,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なんだか、気が抜けてしまい#nました…",
-  "en": "",
-  "status": "todo",
+  "en": "I'm afraid I feel a little at loose ends now...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -94,8 +94,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、駄目ですよね#n統一国家ミナトの王妃が#nこんな事言っては",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that won't do, will it? The queen of the unified nation of Minato mustn't say such things.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -111,8 +111,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "でも、私に寄り添う幸せを教え#nたのはあなたなんですから…",
-  "en": "",
-  "status": "todo",
+  "en": "But you're the one who taught me how happy it feels to nestle close to someone, dear...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -128,8 +128,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "その責任はとって下さいね？　#nふふ…#nさあ、胸を貸してください",
-  "en": "",
-  "status": "todo",
+  "en": "So take responsibility, won't you? Hee hee... Now, let me lean on you.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -145,8 +145,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "……",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -162,8 +162,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "うふ…暖かくて良い匂い…",
-  "en": "",
-  "status": "todo",
+  "en": "Hee hee... You're so warm, and you smell so nice...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -195,8 +195,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ずっとこうしていたいです",
-  "en": "",
-  "status": "todo",
+  "en": "I wish we could stay like this forever.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -212,8 +212,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "んん…",
-  "en": "",
-  "status": "todo",
+  "en": "Mmm...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -229,8 +229,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はぁ…",
-  "en": "",
-  "status": "todo",
+  "en": "Haah...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -246,8 +246,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…はい、おしまい！",
-  "en": "",
-  "status": "todo",
+  "en": "...There, all done!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -263,8 +263,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,8 +279,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さて、午後からの予定は#n商業区の視察と新興企業#n連盟の方との会談です",
-  "en": "",
-  "status": "todo",
+  "en": "Now then. This afternoon, you will inspect the commercial district and meet with the New Business League.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -296,8 +296,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "その後、シブヤ自治区の#nルゥさんの会食に招かれて#nいますので夕食はそちらで",
-  "en": "",
-  "status": "todo",
+  "en": "After that, Ruu-san of the Shibuya Autonomous Ward has invited us to dine, so we shall have supper there.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -313,8 +313,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それが終わり次第、オオタ区で#n建造予定の大型風力発電#nシステムの予算会議です",
-  "en": "",
-  "status": "todo",
+  "en": "Once that is over, there is a budget meeting on the large wind power system to be built in Ota Ward.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -330,8 +330,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "以上が本日の予定となって#nおります",
-  "en": "",
-  "status": "todo",
+  "en": "That concludes today's schedule.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -347,8 +347,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -363,8 +363,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、そうそう",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, and one more thing.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -380,8 +380,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "会議の後、私とらぶらぶする#nのもお忘れなく",
-  "en": "",
-  "status": "todo",
+  "en": "And after the meeting, do not forget our lovey-dovey time.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -397,8 +397,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "では、行きましょう。ふふ…",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, shall we go? Hee hee...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -414,8 +414,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "セレナ",
-  "en": "",
-  "status": "todo",
+  "en": "Selena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,8 +430,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "お姉さま…私は今幸せです。#n見守っていて下さい",
-  "en": "",
-  "status": "todo",
+  "en": "Onee-sama... I am happy now. Please keep watching over me.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  }

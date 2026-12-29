@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いらっしゃい、マスター…#n実は今面白い本を読んでて…#nええと、ここなんですけっ",
-  "en": "",
-  "status": "todo",
+  "en": "Welcome, Master... I'm reading such an interesting book right now... Um, it's this part he--",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "わわっ！！　あ、すいません！　#nうう…歩いてないのに転び#nかけるなんて恥ずかしい…",
-  "en": "",
-  "status": "todo",
+  "en": "Wah!! Oh, I'm sorry! Ugh... Nearly tripping when I'm not even walking... How embarrassing...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },

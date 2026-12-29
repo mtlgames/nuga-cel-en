@@ -14,8 +14,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "う～ん…何にも無いですね。#n次へ行きますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... There's nothing here... Shall we try the next one?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  }

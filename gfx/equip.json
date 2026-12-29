@@ -1,0 +1,9 @@
+{
+  "title": {"like": "header", "size": 21, "strokes": [[2.2, "#210a35"]]},
+  "tag_weapon": {"size": 15.5, "min": 11, "wdth": 90, "xmin": 0.8, "weight": 700, "fill": ["#fffef2", "#fff4b8"], "strokes": [[2.3, "#08461b"]], "rot": -6},
+  "tag_costume": {"like": "tag_weapon", "fill": ["#fcfdfd", "#b5fef1"], "rot": -3},
+  "tab": {"size": 16.5, "min": 12, "wdth": 95, "xmin": 0.8, "weight": 600, "fill": "#342818", "strokes": [[1.7, "#fffbe4"], [1.7, "#342818"]]},
+  "tab_off": {"like": "tab", "fill": "#352d2b", "strokes": [[1.7, "#a19b97"], [1.7, "#352d2b"]]},
+  "money": {"size": 18.5, "min": 13, "wdth": 95, "weight": 700, "fill": "#0a0a0a", "strokes": [[2.8, "#ffffff"]], "shadow": [1.5, 1.5, "#00000080", 1]},
+  "cost": {"size": 19.5, "min": 13, "wdth": 95, "weight": 700, "fill": "#050505"}
+}

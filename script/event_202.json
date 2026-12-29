@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "封印は解かれました…",
-  "en": "",
-  "status": "todo",
+  "en": "The seal has been broken...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いいですか、お前達…。#nマスターのお慈悲です。#n生かしておいてあげましょう",
-  "en": "",
-  "status": "todo",
+  "en": "Now hear me, all of you... By the Master's mercy, you shall be allowed to live.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "全ての勢力の頂点に立った#nマスターがこの世の覇者です",
-  "en": "",
-  "status": "todo",
+  "en": "The Master now stands above every power. He is the ruler of this world.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あなたたち人間はマスターの#n支配下のもとで生きるのです",
-  "en": "",
-  "status": "todo",
+  "en": "You humans shall live under the Master's dominion.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -95,8 +95,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これが…真の平和なのです！",
-  "en": "",
-  "status": "todo",
+  "en": "This... is true peace!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -128,8 +128,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "長かったですわ…マスター",
-  "en": "",
-  "status": "todo",
+  "en": "It has been so long... Master.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -161,8 +161,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "こうして直接触れて、温もりを#n感じながらお話が出来る日を#n幾度夢に見たか…",
-  "en": "",
-  "status": "todo",
+  "en": "How often I dreamed of the day I could touch you like this, and speak while feeling your warmth...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -178,8 +178,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "もう、お傍を離れません。#nあの日…#nあなたが封印された日…",
-  "en": "",
-  "status": "todo",
+  "en": "I will never leave your side again. That day... The day you were sealed away...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -195,8 +195,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あの時ほどお傍を離れた我が#n身を呪った事はありません#nでした",
-  "en": "",
-  "status": "todo",
+  "en": "Never have I cursed myself as I did then, for not being at your side.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -212,8 +212,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あんな思いを二度とせぬよう#nずっとこうしていましょうね…#nマスター…ザンビ様…",
-  "en": "",
-  "status": "todo",
+  "en": "I never want to feel that way again. Let us stay like this forever... Master... Zambi-sama...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -229,8 +229,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,14]こらーーー！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,14]Hey, youuuuu!!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -246,8 +246,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -262,8 +262,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,0]うわわっ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,0]Uwawah!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -279,8 +279,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,14]私だって凄く苦労したのに#nなんで一人だけイチャイチャ#nしてんのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,14]I worked super hard too, so how come you're the only one getting all lovey-dovey!?",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -296,8 +296,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,14]何が苦労よ！　予定通りに#n行ったのはオオタ区ぐらいな#nものじゃない！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,14]Hard work, my tail! Ota Ward was the only place things went according to plan!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -329,8 +329,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,14]それはあんたがしっかりと#n情報流さないからでしょ！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,14]That's because you didn't leak the info properly!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -346,8 +346,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,14]人のせいにするんじゃ#nないわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,14]Don't you go blaming me!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -363,8 +363,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[0,14]あんたの悪事がイマイチ地味#nだから、ミナト区のやつらを#n誘導するのに苦労したのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[0,14]Your evil deeds were so blah that I had a hard time leading that Minato bunch along!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -380,8 +380,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,14]言わせておけばーー！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,14]Now you're asking for iiit!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -397,8 +397,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,14]こっちのセリフよ！　#nこうなったら勝負よ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,14]That's my line! All right, we're settling this!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -414,8 +414,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]良いわ！　#nあんたとガチで殴りあうのも#nあの日の河原以来ね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Fine by me! You and me haven't had a real fistfight since that day on the riverbank!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -431,8 +431,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,8 +447,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ふふん！　っと、そうだ！　#n殴り合いも良いけど…#nゲームで勝負ってのはどう？",
-  "en": "",
-  "status": "todo",
+  "en": "Hmhm! Oh, wait, I know! A fistfight's fine, but... how about we settle it with a game?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -464,8 +464,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ゲーム？",
-  "en": "",
-  "status": "todo",
+  "en": "A game?",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -481,8 +481,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,8 +497,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そう、トーキョーをお互い#n半分づつ支配するの",
-  "en": "",
-  "status": "todo",
+  "en": "Right. We each rule one half of Tokyo.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -514,8 +514,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ふむふむ…",
-  "en": "",
-  "status": "todo",
+  "en": "Uh-huh, uh-huh...",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -531,8 +531,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それで５００年でどれだけ#n人間の数を増やせるか#n競うのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Then we compete to see who can increase the number of humans the most in 500 years!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -548,8 +548,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "もちろん健康状態その他も#nポイントになるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "Their health and so on count for points too, of course!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -565,8 +565,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,2]おお！　なんだか面白そう！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,2]Ooh! That sounds kinda fun!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  },
@@ -582,8 +582,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,8 +598,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]でしょう？　#nでは、マスター見てて下さいね",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Doesn't it? Well then, Master, please keep your eyes on us.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -615,8 +615,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "パレット",
-  "en": "",
-  "status": "todo",
+  "en": "Palette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,8 +631,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "よーし、頑張るぞー！",
-  "en": "",
-  "status": "todo",
+  "en": "Okey-dokey, I'm gonna do my best!",
+  "status": "done",
   "notes": "",
   "speaker": "パレット"
  }

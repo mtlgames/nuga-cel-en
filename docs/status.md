@@ -2,27 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (not started). `build/marker.iso` is a QA fixture. The default build is still the unedited Japanese game.
+- **Phase:** 7. Insert, fit, check (not started). `build/nuga_cel_en.iso` is the English game: text, font, labels, scenery, sound effects and movies.
 - **Done:**
-  - Phase 0: emulator (`pcsx2-headless` qa-2), BIOS and patch tools fetched; `tools/doctor_check.py` green; boot route reaches the title menu.
-  - Phase 1 (Research and recon): complete and verified in `docs/re/` (`disc.md`, `containers.md`, `text.md`, `font.md`, `graphics.md`).
-    - Disc: ISO9660+UDF 1.02, no hardcoded LBAs (`FC.DIR` + ISO paths), 32 MB `DUMMY.DAT` tail; ELF `SLPM_551.93` has unused `PH[1]` at `0x01985000` before `InitHeap` (`0x001001D0`).
-    - Containers: all uncompressed (`.UNI` 20-sector header, `CLC2`, `CL3L`, `STCM2L`, `SDL `, `TLL000`, `ART2` 4bpp/8bpp CSM1-swizzled, `CO2R`).
-    - Text in four sources including the debug menu in MINKU 1 and the Latin name-entry grid at `0x0037D9C0`. See phase 4 for the verified counts. All 14 `#...` control codes verified from `0x00203570..0x00204060`.
-    - Font: native 1-byte ASCII renderer via `HalfFont` (`01_MINKU.UNI:0`) + `0x0029FB20` lookup table, fixed 14 px advance at `0x002045D8` (clean 1-hook VWF target); embedded 904 KB SJIS font at `0x0029FCA0`.
-    - Graphics survey: all Japanese `ART2` textures mapped across `01_MINKU`, `06_TAKA`, `07_FUZZY`, `MEMORY`, and `CG` (28 area banners `3601..3628` + 17 tutorial screenshots `3917..3940`), with all 26 UI duplicate copies listed; all 5 `.SFD` movies cataloged (`0003.SFD` voiced prologue with burned-in JP subs; `0004`/`0005.SFD` credits).
-  - Phase 2 (Debug tool): complete and verified (`39/39 ok`, 36 cold-boot scenes + 3 edited PS2 memory card saves via `scene_states.py regen`).
-    - `tools/debug/warp.lua` + `tools/debug/scenes.tsv`: hooks `MainScript` load (`0x0012771C`), `g_SaveData` (`0x00393AB0` -> `0x003B1C80`), World Map state ptr (`0x00394218`), Name Entry (`0x00394208`), Gallery MC bypass (`0x00213A04`), Battle actors (`0x00712610`, stride `0x540`), and `GOD`/`NOENC`/`FAST` cheats; covers all 36 screens (boot/title/name-entry/gallery/load/debug-menu, World Map + all 15 submenus incl. shop/try-on/sell/item-synth/costume-synth/status/equip/recruit/dismiss/heal/info/options/save, formation, battle/skills/victory-result, dungeon, prologue/tutorial/dialogue/choice/synth-tutorial, good/bad endings, and both game overs).
-    - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tests/test_debug_save.py`: edits `BISLPM-55193FILE01/dat01.dat` (`0x13C5C` bytes, no in-file checksum) inside 8 MB `.ps2` memory cards with full PS2 16-byte page ECC recomputation; verified against `work/saves/{base,rich,late_day}.ps2` cold-booting through Title → Continue to World Map.
-    - `tools/debug/viewer.lua` + `tools/debug/viewer.py`: hooks `OP 0x00CD` (`0x001CCA00` / `0x001CCD44 -> 0x002032D0`) to display any string IDs through the game's own dialogue box (cold boot or `--state-in work/states/ev_dialogue.p2s`), logging `TEXT <id>` and saving shots/sheets.
-  - Phase 3 (Identity build) passed. `python -X utf8 tools/build.py --identity` rebuilds all 38 files, including 6,481 members of 11 UNI archives, and compares every byte before saving `build/identity.iso`. Keep this path independent of translation edits. See `docs/re/disc.md` for the ISO9660 short name fix.
-    - `python -X utf8 tools/check.py --slow` passed all 11 tests including the independent SHA-1 comparison. The default `build/nuga_cel_en.iso` matched `rom.sha1` and cold-booted to the title menu (`work/qa/smoke/final.png`).
-  - Phase 4 (Extract) passed. `python -X utf8 tools/extract.py --check` verified 8,989 rows in 184 banks against the original disc. `python -X utf8 tools/check.py --slow` passed all 17 tests. The dump command without `--check` only creates missing files.
-    - `script/` contains 6,203 event rows (6,265 nonempty physical strings + 16 empty speaker slots across 213 members), 83 MINKU rows, 1,912 SDL fields, 379 tooltip slots, 359 ELF literals and 53 name-entry records. See `docs/re/text.md` for the schema, coverage and exclusions.
-  - Phase 5 (Engine spike and marker build) passed. `python -X utf8 tools/marker.py --check` verified 8,491 unique marker IDs, 19,960 placements across 62 layouts, 36 cold-boot scenes plus submenu routes, printable ASCII, and zero problems from `boxes.py`. `python -X utf8 tools/check.py --slow` passed all 21 tests. See [marker notes](re/marker.md), [box measurements](boxes.tsv) and `work/qa/marker/index.tsv`.
-    - Keep native half-width spacing and the new punctuation and vertical-name code. `tools/insert.py` handles growth, duplicates and both heap pointers. The debug battle warp now follows the live context. The dialogue viewer preserves the game's positioning prefix.
-- **Next:** Phase 6. Prepare translation and graphics batches per the skill. Use `marker.protected` to skip 42 formatting rows in addition to the 456 protected rows. Use `windows.groups` and `docs/boxes.tsv` for measured widths. The JSON `max` is a hard limit for fixed SDL fields only. Adapt the four kana-grid selectors without breaking either Latin case. Preserve the independent identity build. Run independent reviews through `review_agent.py` with codex.
-- **Coverage limits:** The marker tour measures shared layouts. It does not exercise every ID, rare message, BIOS save title or runtime substitution. Verify those in the translated build. Graphics and movies still contain Japanese.
+  - Phases 0–5: setup, notes in `docs/re/`, debug tool (`tools/debug/`), identity build, extraction (8,989 rows in `script/`), marker build with measured boxes (`docs/boxes.tsv`). Details: git history of this file, `docs/re/README.md`.
+  - Phase 6 (Translate): `python -X utf8 tools/phase6_check.py` exits 0.
+    - Text: `batches.py lint` 0 problems on 8,989 rows. Batches reviewed by codex; three story rounds, last one 22 of 22 chapters `ok` without Critical or Important findings (`work/qa/story/`).
+    - Engine: proportional font, long strings in short records, English over the movies. One file: `tools/english.asm`; notes in `docs/re/font.md` and `docs/re/graphics.md` §6.
+    - Graphics: every row of `gfx/todo.tsv` drawn at build time from `gfx/*.tsv`. A second survey added event pictures, battle stages and sound effects that the first had missed (`docs/re/graphics.md` §7). The large tables are written by the generators in `gfx/mk/`.
+    - Seen in the emulator from a cold boot: 36 of 36 scenes (`work/qa/en/`) and all four movies (`work/qa/movies/`).
+- **Next (phase 7):**
+  1. Name entry (`0x37D310`–`0x37DA9C`, `docs/re/text.md`). The grid still opens on kana with 英 数 記 難, and a typed name holds three full-width letters per half. Everything on the page is data, so put A–Z with both cases, digits and signs on the first page. Then look at storing one-byte letters: the field holds 6 bytes, and random names already use six letters. Not a "technical limit" until the store at `0x223730` and its callers are read.
+  2. `docs/polish.md`: 54 open remarks of the last story round, all Minor. Apply or reject each, then tick it. An edit makes its chapter's verdict stale: re-run `batches.py chapters`, `qa_gate.py init` and `tools/review.py story --jobs 7` once at the end, or `phase6_check.py` fails.
+  3. `romdiff.py`-style check that nothing outside the allowed ranges is written; set the phase 7 check in `docs/status.json`.
+  4. Look at in the game: strings built from parts (`elf_38EEB0` synthesis line, `elf_383CF0` save title with surname and given name, events 204 and 205 with `#X[-20]`), result banners, roulette, and the sound effects not seen yet: `11effect_20` (SL / A / SH!, three pieces that must line up) and `11effect_12` (BAM, POW, THUD, WHAM, wider than the single letters they replace). Seen and right: SMASH, SLASH, STAB, BOOM, MISS, also from mirrored textures.
+- **Coverage limits:** 36 scenes and the movies were looked at, not every line. Rare messages, the save title in the BIOS browser and substituted names are for phase 8.
 - **Not tested:** typing on a real keyboard in the emulator window (`humanqa.py play`): unattended run, only scripted input was checked.
-- **Open bugs:** none.
-- **Waiting on the user:** nothing.
+- **Open bugs:** none known. With eight emulators at once, 2 of 36 cold boots (`battle`, `party_heal`) ended without a message; both passed 4 of 4 when repeated alone, so it is taken for an emulator failure. Use `--jobs 3`.
+- **Waiting on the user** (nothing blocks; sensible defaults are in place):
+  - Names follow the Latin spellings on the shirts in the opening movie (Rayre, Selena, Kurette).
+  - Readings of a few staff names are our best guess: Masahito Tochio, Konomi Mashimo, Dai Fukutani and others in `script/movies.tsv`. "Vi-vo" comes from a secondary source.
+  - Chiyo's surname is read Nagase; "Green Seeds" for グリーンシーズ; Selena says "Onee-sama".
+  - The hero's random names are at most six letters.
+  - Four scenery textures stay as they are because nothing on them can be read (`keep` rows in `gfx/todo.tsv`). "Close to You / Bunkyo Shops" on the rusty sign (`model_9_103`) is partly a guess: rust hides the Japanese.
+  - The name cards in the opening stay Japanese art with an English caption, because the lettering is part of the painted picture.

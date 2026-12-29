@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]も、もうダメ！　崩れる！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]I-It's no use! It's coming down!!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ああぁぁぁ！！！　#nミナトタワーがっ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Aaaaaah!!! Minato Tower!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  }

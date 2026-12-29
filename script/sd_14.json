@@ -7,8 +7,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "ショップが利用できるようになりました。",
-  "en": "",
-  "status": "todo",
+  "en": "The shop is now available.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "ショップに新アイテムが入荷されました。#nアイテムレシピが解放されました。",
-  "en": "",
-  "status": "todo",
+  "en": "New items have arrived at the shop.#nItem recipes have been unlocked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "ショップに新アイテムが入荷されました。#nアイテムレシピが解放されました。",
-  "en": "",
-  "status": "todo",
+  "en": "New items have arrived at the shop.#nItem recipes have been unlocked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "ショップに新アイテムが入荷されました。#nアイテムレシピが解放されました。",
-  "en": "",
-  "status": "todo",
+  "en": "New items have arrived at the shop.#nItem recipes have been unlocked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "ショップに新アイテムが入荷されました。#nアイテムレシピが解放されました。",
-  "en": "",
-  "status": "todo",
+  "en": "New items have arrived at the shop.#nItem recipes have been unlocked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "アイテムレシピが解放されました。",
-  "en": "",
-  "status": "todo",
+  "en": "Item recipes have been unlocked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "制圧した区が５区になりました。#nショップに新アイテムが入荷されました。",
-  "en": "",
-  "status": "todo",
+  "en": "You have conquered 5 wards.#nNew items have arrived at the shop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "制圧した区が１０区になりました。#nショップに新アイテムが入荷されました。",
-  "en": "",
-  "status": "todo",
+  "en": "You have conquered 10 wards.#nNew items have arrived at the shop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "制圧した区が１５区になりました。#nショップに新アイテムが入荷されました。",
-  "en": "",
-  "status": "todo",
+  "en": "You have conquered 15 wards.#nNew items have arrived at the shop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "制圧した区が２０区になりました。#nショップに新アイテムが入荷されました。#nアイテムレシピが解放されました。",
-  "en": "",
-  "status": "todo",
+  "en": "You have conquered 20 wards.#nNew items have arrived at the shop.#nItem recipes have been unlocked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "制圧区６以上＆建築済施設２種類以上達成。#nショップに新アイテムが入荷されました。#nアイテムレシピが解放されました。",
-  "en": "",
-  "status": "todo",
+  "en": "6+ wards and 2+ building types.#nNew items have arrived at the shop.#nItem recipes have been unlocked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "制圧区９以上＆建築済施設５種類以上達成。#nショップに新アイテムが入荷されました。",
-  "en": "",
-  "status": "todo",
+  "en": "9+ wards and 5+ building types.#nNew items have arrived at the shop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "制圧区１２以上＆建築済施設８種類以上達成。#nショップに新アイテムが入荷されました。",
-  "en": "",
-  "status": "todo",
+  "en": "12+ wards and 8+ building types.#nNew items have arrived at the shop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "制圧区１６以上＆建築済施設１１種類以上達成。#nショップに新アイテムが入荷されました。",
-  "en": "",
-  "status": "todo",
+  "en": "16+ wards and 11+ building types.#nNew items have arrived at the shop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "施設全種類制覇！#nショップに新アイテムが入荷されました。",
-  "en": "",
-  "status": "todo",
+  "en": "Every building type built!#nNew items have arrived at the shop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "２２区制覇！#nショップに新アイテムが入荷されました。",
-  "en": "",
-  "status": "todo",
+  "en": "22 wards conquered!#nNew items have arrived at the shop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "完全攻略！！#nショップに新アイテムが入荷されました。",
-  "en": "",
-  "status": "todo",
+  "en": "Total conquest!!#nNew items have arrived at the shop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "field": 0,
   "box": "OriginItemRelease_notice",
   "jp": "ショップに出さないアイテム用",
-  "en": "",
-  "status": "todo",
+  "en": "For items not sold in the shop",
+  "status": "done",
   "notes": ""
  }
 ]

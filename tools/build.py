@@ -63,6 +63,7 @@ def verify_identical(original: Path, rebuilt: Path) -> None:
 
 
 def build(output: Path, edits=None) -> None:
+    """edits: None rebuilds the original, a dict inserts marker text, a function changes the unpacked tree."""
     check_rom.check()
     output.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=output.parent) as temp:
@@ -73,6 +74,8 @@ def build(output: Path, edits=None) -> None:
                        cwd=work, check=True)
         if edits is None:
             repack_archives(work / "files/union")
+        elif callable(edits):
+            edits(work / "files")
         else:
             from insert import insert
             insert(work / "files", edits)
@@ -93,5 +96,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--identity", action="store_true", help="verify the unedited build separately")
     args = parser.parse_args()
-    name = "identity.iso" if args.identity else "nuga_cel_en.iso"
-    build_identity(ROOT / "build" / name)
+    if args.identity:
+        build_identity(ROOT / "build/identity.iso")
+    else:
+        import english
+        build(ROOT / "build/nuga_cel_en.iso", english.apply)

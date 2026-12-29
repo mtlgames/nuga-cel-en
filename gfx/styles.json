@@ -1,0 +1,11 @@
+{
+  "menu": {"size": 22, "wdth": 95, "weight": 600, "fill": "#0a0a0a", "strokes": [[1.6, "#ffffff"], [0.6, "#a6a6a6c0"]]},
+  "menu_flat": {"size": 22, "wdth": 95, "weight": 600, "fill": "#0a0a0a"},
+  "help": {"size": 15.5, "min": 11, "wdth": 95, "xmin": 0.85, "weight": 600, "fill": "#0a0a0a", "dy": -0.5},
+  "bar": {"size": 23, "wdth": 100, "weight": 600, "fill": "#101010"},
+  "label": {"size": 21, "min": 11, "wdth": 95, "weight": 700, "fill": "#0a0a0a", "strokes": [[2.2, "#ffffff"], [1.2, "#392020"]]},
+  "label_small": {"like": "label", "size": 16, "min": 9, "strokes": [[1.6, "#ffffff"], [0.9, "#392020"]]},
+  "header": {"size": 23, "min": 14, "wdth": 95, "weight": 600, "fill": "#ffffff", "strokes": [[2.2, "#2d2142"]]},
+  "plate": {"size": 34, "min": 16, "wdth": 100, "weight": 700, "fill": "#000000", "strokes": [[3, "#ffffff"], [1.6, "#101010"]]},
+  "place": {"size": 26, "min": 14, "wdth": 95, "weight": 600, "fill": "#ffffff", "strokes": [[3.2, "#0b57a5"], [1, "#0b57a580", 1]]}
+}

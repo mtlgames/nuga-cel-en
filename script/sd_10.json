@@ -7,8 +7,8 @@
   "field": 0,
   "box": "OriginDungeonPreset_name",
   "jp": "ダミー",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "field": 0,
   "box": "OriginDungeonPreset_name",
   "jp": "ミナトタワー物置",
-  "en": "",
-  "status": "todo",
+  "en": "Minato Tower Storage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "field": 0,
   "box": "OriginDungeonPreset_name",
   "jp": "セントラル街",
-  "en": "",
-  "status": "todo",
+  "en": "Central Street",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "field": 0,
   "box": "OriginDungeonPreset_name",
   "jp": "太陽ビル地下街",
-  "en": "",
-  "status": "todo",
+  "en": "Sun Building Mall",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "field": 0,
   "box": "OriginDungeonPreset_name",
   "jp": "大風車地下壕",
-  "en": "",
-  "status": "todo",
+  "en": "Great Windmill Bunker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "field": 0,
   "box": "OriginDungeonPreset_name",
   "jp": "王族用シェルター",
-  "en": "",
-  "status": "todo",
+  "en": "Royal Shelter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "field": 0,
   "box": "OriginDungeonPreset_name",
   "jp": "大いなる金座",
-  "en": "",
-  "status": "todo",
+  "en": "Grand Ginza",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "field": 0,
   "box": "OriginDungeonPreset_name",
   "jp": "シンジュク駅",
-  "en": "",
-  "status": "todo",
+  "en": "Shinjuku Station",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "field": 0,
   "box": "OriginDungeonPreset_name",
   "jp": "太古の迷宮",
-  "en": "",
-  "status": "todo",
+  "en": "Ancient Labyrinth",
+  "status": "done",
   "notes": ""
  }
 ]

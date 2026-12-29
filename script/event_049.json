@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ここにいては危険にゃ！　#nたしかこの森の奥には、#nロストヴィレッジがあったはず",
-  "en": "",
-  "status": "todo",
+  "en": "It's dangerous to stay here, nya! If I remember right, the Lost Village is deep in this forest.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ひとまずそこで姿を隠すにゃ！",
-  "en": "",
-  "status": "todo",
+  "en": "We'll go and hide there for now, nya!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ロストヴィレッジ…",
-  "en": "",
-  "status": "todo",
+  "en": "The Lost Village...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "大昔に滅んじゃって#nそのままになっている村よ！",
-  "en": "",
-  "status": "todo",
+  "en": "It's the village that was destroyed ages ago and left just as it was!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -95,8 +95,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "人からも魔族からも#n見向きもされてないから#n隠れるのに都合が良いわ！",
-  "en": "",
-  "status": "todo",
+  "en": "Humans and demons both ignore it, so it's the perfect place to hide!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -112,8 +112,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…わかりました。#nマスター、行きましょう",
-  "en": "",
-  "status": "todo",
+  "en": "...Understood. Master, shall we go?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -129,8 +129,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "！？　#nセレナ…この気配！？",
-  "en": "",
-  "status": "todo",
+  "en": "!? Selena... Do you feel that!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -162,8 +162,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,8 +178,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "せれなぁ……",
-  "en": "",
-  "status": "todo",
+  "en": "Seleeena......",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -195,8 +195,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "！？",
-  "en": "",
-  "status": "todo",
+  "en": "!?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -212,8 +212,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "せれなぁ…！",
-  "en": "",
-  "status": "todo",
+  "en": "Seleeena...!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -245,8 +245,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、ああ…お姉さま…？",
-  "en": "",
-  "status": "todo",
+  "en": "A-Ah... Onee-sama...?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -262,8 +262,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "おまえの匂いがしたんだ…#nふふ、姉妹だものねぇ？　#nそれぐらい解るさぁ",
-  "en": "",
-  "status": "todo",
+  "en": "Caught your scent, I did... Heheh, we're sisters, eh? 'Course I can tell that much.",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -279,8 +279,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "こ、これ魔医学の？　#n魔法攻撃で怪我してる#nみたい…",
-  "en": "",
-  "status": "todo",
+  "en": "I-Is this magimedicine? It looks like she's been hurt by a magic attack...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -312,8 +312,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "お姉さま？　#n私の言葉がわかりますか？　#nお姉さまは怪我をしてるんです",
-  "en": "",
-  "status": "todo",
+  "en": "Onee-sama? Can you understand what I am saying? You are hurt, Onee-sama.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -329,8 +329,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "早く手当てを…",
-  "en": "",
-  "status": "todo",
+  "en": "We must treat you at once...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -346,8 +346,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,8 +362,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "セレナァ！　おまえ！　#n心配するのワ私の役メだろお！　#nああああ！　腹立つねぇ！",
-  "en": "",
-  "status": "todo",
+  "en": "Selenaaa! You! I'm the one... s'posed to worry about you! Aaaaagh! Makes me so mad!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -379,8 +379,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "お姉さま…大丈夫、セレナは#n良い子に言いつけを守ります！　#nだから！",
-  "en": "",
-  "status": "todo",
+  "en": "Onee-sama... It's all right. Selena will be a good girl and do as she is told! So please!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -396,8 +396,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あああ！　お前がセレナだから#nこんなことになるんだよぉ。#nお前も私になるんだぁ！",
-  "en": "",
-  "status": "todo",
+  "en": "Aaagh! It's 'cause you're Selena that it all turned out like thiiis. You're gonna be me toooo!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -413,8 +413,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,8 +429,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "正気を失ってるみたいね…#nやるしかないわ、セレナ…",
-  "en": "",
-  "status": "todo",
+  "en": "She seems to have lost her mind... We'll have to fight her, Selena...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -446,8 +446,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "せぇぇれぇなああああ！",
-  "en": "",
-  "status": "todo",
+  "en": "Seeeleeenaaaaaa!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -463,8 +463,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "お姉さま！　",
-  "en": "",
-  "status": "todo",
+  "en": "Onee-sama! ",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -672,8 +672,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -688,8 +688,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "がッ！！　#nぐぅうぅぅ…！",
-  "en": "",
-  "status": "todo",
+  "en": "Gah!! Nngghhh...!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -705,8 +705,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "お姉さまっ！",
-  "en": "",
-  "status": "todo",
+  "en": "Onee-sama!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -722,8 +722,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -738,8 +738,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "待ちな…！　#nそれ以上寄るんじゃないよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Hold it...! Don't you come any closer!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -755,8 +755,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "お、お姉さま！？　#n正気に戻ったんですね！",
-  "en": "",
-  "status": "todo",
+  "en": "O-Onee-sama!? You have come back to your senses!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -772,8 +772,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はっ…もうどこからが正気で#nそうじゃなかったか#n判らなくなっちまったよ…",
-  "en": "",
-  "status": "todo",
+  "en": "Hah... Can't even tell when I was in my right mind anymore...",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -805,8 +805,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "今、手当てを…！",
-  "en": "",
-  "status": "todo",
+  "en": "I'll treat you right away...!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -822,8 +822,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -838,8 +838,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "だから近寄るんじゃないって#n言ってんだろッ！！　#n何度も言わせんじゃないよ！",
-  "en": "",
-  "status": "todo",
+  "en": "I told you to stay back!! How many times do I have to say it!?",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -855,8 +855,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ど、どうして…？",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Why...?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -872,8 +872,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -888,8 +888,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あんたが…大嫌いだからさ",
-  "en": "",
-  "status": "todo",
+  "en": "Because... I hate you, that's why.",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -905,8 +905,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -921,8 +921,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "（体が変異しきって、邪法の#n物質になっている…ラミュウ…#nあなたセレナを守るために…）",
-  "en": "",
-  "status": "todo",
+  "en": "(Her body's become the very stuff of the dark arts... Lamyu... To protect Selena, you...)",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -938,8 +938,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -954,8 +954,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "じゃあね…セレナ…",
-  "en": "",
-  "status": "todo",
+  "en": "So long... Selena...",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -971,8 +971,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ど、どこへ行くんです！？　#nお姉さま！！",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-Where are you going!? Onee-sama!!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -988,8 +988,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1004,8 +1004,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "どこへ行こうと#n私の勝手だ！",
-  "en": "",
-  "status": "todo",
+  "en": "Where I go is my own business!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1021,8 +1021,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "おまえは自分の道を#n行くんだろ！　#n道草食ってんじゃないよ！",
-  "en": "",
-  "status": "todo",
+  "en": "You've got your own road to walk, don't you!? Then don't go dawdling on it!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1038,8 +1038,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "！？",
-  "en": "",
-  "status": "todo",
+  "en": "!?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1055,8 +1055,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1071,8 +1071,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ふん……",
-  "en": "",
-  "status": "todo",
+  "en": "Hmph......",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1088,8 +1088,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "お姉さま…",
-  "en": "",
-  "status": "todo",
+  "en": "Onee-sama...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1105,8 +1105,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1121,8 +1121,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "セレナ、マスター#n急ぎましょう！",
-  "en": "",
-  "status": "todo",
+  "en": "Selena, Master, let's hurry!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1138,8 +1138,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ザンビ軍に騒ぎを聞きつけ#nられてるかもしれないわ！",
-  "en": "",
-  "status": "todo",
+  "en": "The Zambi Army might've heard all that racket!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1155,8 +1155,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "は、はい…",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yes...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1172,8 +1172,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1188,8 +1188,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ぐ、ぅぅ…#n情けないったら無いねぇ#nはは…",
-  "en": "",
-  "status": "todo",
+  "en": "Gh, nngh... What a sorry sight I am, eh? Haha...",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1205,8 +1205,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "喚いて叫んで負け続けて…",
-  "en": "",
-  "status": "todo",
+  "en": "Howling and screaming and losing, over and over...",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1222,8 +1222,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あたしは何が欲しかった…？　#nあたしは何がしたかった…？",
-  "en": "",
-  "status": "todo",
+  "en": "What was it I wanted...? What was it I was trying to do...?",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1239,8 +1239,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あたしは誰と…",
-  "en": "",
-  "status": "todo",
+  "en": "Who was it I wanted to be with...",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1256,8 +1256,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…！",
-  "en": "",
-  "status": "todo",
+  "en": "...!",
+  "status": "done",
   "notes": "",
   "speaker": "兵士"
  },
@@ -1273,8 +1273,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1289,8 +1289,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ふふっこれはこれは…、#n偉大なるザンビ様の#n下僕どもじゃないか…",
-  "en": "",
-  "status": "todo",
+  "en": "Heheh, well, well, well... If it isn't the great Zambi-sama's flunkies...",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1306,8 +1306,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "急いでるようだけど、#n悪いねぇ…#nここは通行止めだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Looks like you're in a hurry, but too bad for you... This road's closed!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1323,8 +1323,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "………",
-  "en": "",
-  "status": "todo",
+  "en": ".........",
+  "status": "done",
   "notes": "",
   "speaker": "兵士"
  },
@@ -1340,8 +1340,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1356,8 +1356,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はッ、この程度の人数で#nこの私とやろうってのかい？　#n笑わせんじゃないよッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Hah, you think you can take me on with a handful like this? Don't make me laugh!!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1373,8 +1373,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1389,8 +1389,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はあああああああッ！！！",
-  "en": "",
-  "status": "todo",
+  "en": "Haaaaaaah!!!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1406,8 +1406,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ラミュウ",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1422,8 +1422,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はあああああああッ！！！",
-  "en": "",
-  "status": "todo",
+  "en": "Haaaaaaah!!!",
+  "status": "done",
   "notes": "",
   "speaker": "ラミュウ"
  },
@@ -1439,8 +1439,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "この声！",
-  "en": "",
-  "status": "todo",
+  "en": "That voice!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1456,8 +1456,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1472,8 +1472,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "セレナ！　急いで！",
-  "en": "",
-  "status": "todo",
+  "en": "Selena! Hurry!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1489,8 +1489,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "………お姉さま…",
-  "en": "",
-  "status": "todo",
+  "en": "......Onee-sama...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  }

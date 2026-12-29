@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,2]あっマスターいらっしゃい～！　#n遊びにきたんだよね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,2]Oh, Master, hiya! You came to play, right?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]じゃあ、かくれんぼしよ！　#nマスターが鬼ね？　#nよーい、スタート！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Then let's play hide-and-seek! You're it, Master! Ready, set, go!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },

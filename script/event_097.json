@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "お疲れ様ですマスター",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for all your hard work, Master.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "今日は面白い事が#nあったんですよ。#nピヨちゃんが…",
-  "en": "",
-  "status": "todo",
+  "en": "Something funny happened today. You see, Piyo-chan was...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },

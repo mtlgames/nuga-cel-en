@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター、ようこそ…#n今新しいお香を試していた#nところなんです",
-  "en": "",
-  "status": "todo",
+  "en": "Welcome, Master... I was just trying out a new incense.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]なんでも、異性に対して積極的#nな気持ちになるお香だとか#n…ふふ、冗談です",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]They say it makes one feel rather bold toward the opposite sex... Hee hee, I am joking.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -45,8 +45,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]ほ、本当ですよ？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]I-I really am, you know?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },

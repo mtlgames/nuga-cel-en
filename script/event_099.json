@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,0]あ、あら突然どうしたんです？　#nなにか用事でも…？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,0]O-Oh, what's this all of a sudden? Did you need something...?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]いや、別に用が無くても来て#nくれていいんですからね？　#nどんどんガンガンと！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]I mean, it's not like you need a reason to come, okay? Drop by all you want! Again and again!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },

@@ -7,8 +7,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "無装備",
-  "en": "",
-  "status": "todo",
+  "en": "Unequipped",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "コスチュームを#n着ていない状態",
-  "en": "",
-  "status": "todo",
+  "en": "Not wearing any costume.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ブレザー",
-  "en": "",
-  "status": "todo",
+  "en": "Blazer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "お金だけは掛かっている#nマヤ専用服#n秘められた力がある…のか？",
-  "en": "",
-  "status": "todo",
+  "en": "Maya's exclusive outfit. It cost a lot, if nothing else. Does it hide some secret power...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "鉄壁セーラー",
-  "en": "",
-  "status": "todo",
+  "en": "Ironclad Sailor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "仕立てはやたら丁寧な#nレイア専用服#n凄みを感じたり感じる…？",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre's exclusive outfit, tailored with exquisite care. Is it intimidating or is it intimidating...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "チュニック",
-  "en": "",
-  "status": "todo",
+  "en": "Tunic",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "無駄に良い生地の#nピヨ専用服#n着心地は抜群",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo's exclusive outfit, made of needlessly good fabric. Superbly comfy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "アオザイ",
-  "en": "",
-  "status": "todo",
+  "en": "Ao Dai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "重厚な割りに能力は並な#nセレナ専用服#nん？オーラが…気のせい？",
-  "en": "",
-  "status": "todo",
+  "en": "Selena's exclusive outfit. Imposing, yet its stats are average. Hm? That aura... Just imagining it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "パジャマ",
-  "en": "",
-  "status": "todo",
+  "en": "Pajamas",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "着心地だけは抜群の#nムラサキ専用服#n快眠できるそうです",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki's exclusive outfit. Superbly comfy, and that's all. She says she sleeps very well in it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "魔女見習い服",
-  "en": "",
-  "status": "todo",
+  "en": "Witch Trainee Outfit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "クレットと同じ所で買った#nルール専用服#nこだわりが詰まった一品",
-  "en": "",
-  "status": "todo",
+  "en": "Rule's exclusive outfit, bought at the same place as Kurette's. A piece made with true devotion.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "特注ドレス",
-  "en": "",
-  "status": "todo",
+  "en": "Custom-Made Dress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ルゥ専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Ruu's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "妖艶スーツ",
-  "en": "",
-  "status": "todo",
+  "en": "Bewitching Suit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ラミュウ専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "将校専用制服",
-  "en": "",
-  "status": "todo",
+  "en": "Officer's Uniform",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "リール専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Riel's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "東陣織",
-  "en": "",
-  "status": "todo",
+  "en": "Higashijin Brocade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "流瀬千代専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Chiyo Nagase's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ミニチャイナ",
-  "en": "",
-  "status": "todo",
+  "en": "Mini China Dress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "メレナ専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Melena's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ディノプロテクタ",
-  "en": "",
-  "status": "todo",
+  "en": "Dino Protector",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ウェルディ専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Weldy's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "隠者のフード",
-  "en": "",
-  "status": "todo",
+  "en": "Hermit's Hood",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "アングレット専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Anglet's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "炎王衣",
-  "en": "",
-  "status": "todo",
+  "en": "Flame King's Robe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ザンビ・ザンバ専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Zambi Zamba's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ブレードドレス",
-  "en": "",
-  "status": "todo",
+  "en": "Blade Dress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "パレット専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Palette's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "巫女服",
-  "en": "",
-  "status": "todo",
+  "en": "Shrine Maiden Robe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ある意味基本形#n神秘的な力により#n魔力が強化されます",
-  "en": "",
-  "status": "todo",
+  "en": "In a sense, the basic form. Its mystical power strengthens your magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "大巫女服",
-  "en": "",
-  "status": "todo",
+  "en": "High Priestess Robe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "高級な巫女服#nおいそれと着れるものでは#nありませんよ？",
-  "en": "",
-  "status": "todo",
+  "en": "A high-class shrine maiden robe. Not something just anyone gets to wear, you know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,8 +439,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "巫女姫服",
-  "en": "",
-  "status": "todo",
+  "en": "Shrine Princess Robe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "フリフリパワーが注入され#n死角無しの巫女服#n魔力にも死角無し",
-  "en": "",
-  "status": "todo",
+  "en": "A shrine maiden robe infused with frilly power. It has no weak points, and neither does its magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "素鎧",
-  "en": "",
-  "status": "todo",
+  "en": "Plain Armor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "凄く強くなった気になる#n鎧セットです#nたぶん気のせい",
-  "en": "",
-  "status": "todo",
+  "en": "An armor set that makes you feel incredibly strong. It's probably your imagination.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "盾付き鎧",
-  "en": "",
-  "status": "todo",
+  "en": "Shielded Armor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "本当に強くなる鎧セット#n良い仕事しましたね",
-  "en": "",
-  "status": "todo",
+  "en": "An armor set that really does make you strong. Nice work, if I may say so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "角付き鎧",
-  "en": "",
-  "status": "todo",
+  "en": "Horned Armor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "角がついて#nさらに強化された鎧セット#n物理はこれでバッチリ",
-  "en": "",
-  "status": "todo",
+  "en": "An armor set made even stronger by adding horns. You're all set for physical combat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "下忍装束",
-  "en": "",
-  "status": "todo",
+  "en": "Genin Garb",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "素早く動ける上に攻撃力も#nあるステキ服#nだけど装甲は紙！",
-  "en": "",
-  "status": "todo",
+  "en": "A lovely outfit that lets you move fast and packs plenty of Attack. But its armor is paper-thin!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "中忍装束",
-  "en": "",
-  "status": "todo",
+  "en": "Chunin Garb",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "さらに攻撃的になった#n忍者服#n防御無用の貴方にこの一着",
-  "en": "",
-  "status": "todo",
+  "en": "A ninja outfit that's even more aggressive. The one for you, if you have no use for defense.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "上忍装束",
-  "en": "",
-  "status": "todo",
+  "en": "Jonin Garb",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,8 +595,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "マスターニンジャも太鼓判#nこれを着れば君も忍者！#nかもしれない",
-  "en": "",
-  "status": "todo",
+  "en": "Even master ninjas swear by it. Put this on and you're a ninja, too! Maybe.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -607,8 +607,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ポリ混合浴衣",
-  "en": "",
-  "status": "todo",
+  "en": "Poly-Blend Yukata",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "大人しいデザインの浴衣#nどこからこんな力が沸いて#nくるのかは謎",
-  "en": "",
-  "status": "todo",
+  "en": "A yukata with a modest design. Where all this power wells up from is a mystery.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,8 +631,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "麻混合浴衣",
-  "en": "",
-  "status": "todo",
+  "en": "Linen-Blend Yukata",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,8 +643,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "更に攻撃力が上がった浴衣#n短い裾がパワーの源に#nなっている…？",
-  "en": "",
-  "status": "todo",
+  "en": "A yukata with even more Attack. Could that short hem be the source of its power...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,8 +655,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "木綿浴衣",
-  "en": "",
-  "status": "todo",
+  "en": "Pure Cotton Yukata",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,8 +667,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "限界まで強化しました#n色々ギリギリです#nもうこれ以上は無理",
-  "en": "",
-  "status": "todo",
+  "en": "Strengthened to the limit. It's cutting it close in all sorts of ways. We can't go any further.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,8 +679,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "新スク水",
-  "en": "",
-  "status": "todo",
+  "en": "New School Swimsuit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -691,8 +691,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ロマンの力で防御力が上がる#n不思議な水着#n新しいデザインを採用",
-  "en": "",
-  "status": "todo",
+  "en": "A mysterious swimsuit whose Defense rises by the power of dreams. Features the new design.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,8 +703,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "旧スク水",
-  "en": "",
-  "status": "todo",
+  "en": "Old School Swimsuit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,8 +715,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "古のデザインに戻す事で#n更なるロマンを得た水着#n防御力もアップ",
-  "en": "",
-  "status": "todo",
+  "en": "Back to the ancient design! This swimsuit is even dreamier now. Defense is up, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -727,8 +727,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "旧スク水名札付",
-  "en": "",
-  "status": "todo",
+  "en": "Name Tag Swimsuit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -739,8 +739,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "胸に名札を追加する事で#n完成した最強水着#n至高のロマンを貴方に",
-  "en": "",
-  "status": "todo",
+  "en": "A name tag on the chest completes the ultimate swimsuit. A dream come true, just for you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,8 +751,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ストＹシャツ",
-  "en": "",
-  "status": "todo",
+  "en": "Dress Shirt & Stole",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,8 +763,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "布地が少ないから早い訳では#nありません#n本当だよ？",
-  "en": "",
-  "status": "todo",
+  "en": "It's not fast because there's so little fabric. Really, it's not.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "黒Ｙシャツ",
-  "en": "",
-  "status": "todo",
+  "en": "Black Dress Shirt",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,8 +787,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "黒くなる事で更に速度を得る#n事ができました#n強そうでしょ？",
-  "en": "",
-  "status": "todo",
+  "en": "Turning black has given it even more speed. Looks strong, doesn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -799,8 +799,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "Ｙシャツのみ",
-  "en": "",
-  "status": "todo",
+  "en": "Only a Dress Shirt",
+  "status": "done",
   "notes": ""
  },
  {
@@ -811,8 +811,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "付属品を少なくし素材の良さ#nを生かす事でついでに速度も#nアップ",
-  "en": "",
-  "status": "todo",
+  "en": "Fewer accessories let the quality of the material shine, and raised Speed along the way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -823,8 +823,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "セーラー夏",
-  "en": "",
-  "status": "todo",
+  "en": "Summer Sailor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,8 +835,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "お堅い雰囲気で何者も#n寄せ付けません#nぴっしり",
-  "en": "",
-  "status": "todo",
+  "en": "Its prim and proper air keeps everyone at bay. Crisp and neat.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,8 +847,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "セーラー冬",
-  "en": "",
-  "status": "todo",
+  "en": "Winter Sailor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -859,8 +859,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "さらにお堅くなりました#n長袖になり防寒対策も#nバッチリです",
-  "en": "",
-  "status": "todo",
+  "en": "Now even more prim and proper. With long sleeves, you're all set against the cold, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,8 +871,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "セーラー会長",
-  "en": "",
-  "status": "todo",
+  "en": "President Sailor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -883,8 +883,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "最強にお堅い会長の称号を#n得たセーラー服#nメガネで更に死角無し",
-  "en": "",
-  "status": "todo",
+  "en": "A sailor uniform that has earned the primmest title of all: president. Glasses cover any weak points.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -895,8 +895,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ナース",
-  "en": "",
-  "status": "todo",
+  "en": "Nurse",
+  "status": "done",
   "notes": ""
  },
  {
@@ -907,8 +907,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "優しげなオーラが守って#nくれます#n癒しの技が身につくかも？",
-  "en": "",
-  "status": "todo",
+  "en": "A gentle aura protects you. You might even pick up some healing skills?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -919,8 +919,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "天使ナース",
-  "en": "",
-  "status": "todo",
+  "en": "Angel Nurse",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "羽が付きましたが#n飛べません#n天使的な演出ってやつです",
-  "en": "",
-  "status": "todo",
+  "en": "It has wings now, but it can't fly. They're just there for that angelic look.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -943,8 +943,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ナイチンゲール",
-  "en": "",
-  "status": "todo",
+  "en": "Nightingale",
+  "status": "done",
   "notes": ""
  },
  {
@@ -955,8 +955,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "伝説の看護士の名前を冠した#n最高のナース服#nやだ、凄い守備力…",
-  "en": "",
-  "status": "todo",
+  "en": "The finest nurse outfit, named after a legendary nurse. Oh my, such amazing Defense...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -967,8 +967,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "質素メイド",
-  "en": "",
-  "status": "todo",
+  "en": "Plain Maid",
+  "status": "done",
   "notes": ""
  },
  {
@@ -979,8 +979,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "これが無ければ始まりません#n更なる高みへ！",
-  "en": "",
-  "status": "todo",
+  "en": "Nothing can begin without this one. Onward to greater heights!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -991,8 +991,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "リボンメイド",
-  "en": "",
-  "status": "todo",
+  "en": "Ribbon Maid",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1003,8 +1003,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "リボンの力で能力がアップ#nまだまだいけるね！",
-  "en": "",
-  "status": "todo",
+  "en": "The power of ribbons raises its stats. We can still go further!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,8 +1015,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ネコ耳メイド",
-  "en": "",
-  "status": "todo",
+  "en": "Cat-Ear Maid",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1027,8 +1027,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "最早なにも言うことは無い#n至高の一品です#nやり過ぎたかも…？",
-  "en": "",
-  "status": "todo",
+  "en": "A supreme masterpiece that leaves nothing more to be said. Did we go too far...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1039,8 +1039,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "一等兵",
-  "en": "",
-  "status": "todo",
+  "en": "Private First Class",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1051,8 +1051,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "まだまだ下っ端ですが#nそこそこ頑張れますよ？#n軍人だから",
-  "en": "",
-  "status": "todo",
+  "en": "Still at the bottom of the ladder, but I can pull my weight, you know? I'm a soldier.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1063,8 +1063,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "曹長",
-  "en": "",
-  "status": "todo",
+  "en": "Sergeant Major",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1075,8 +1075,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "鬼と付けたくなるかも#nしれないですが、あれは軍曹#nですからね？",
-  "en": "",
-  "status": "todo",
+  "en": "You may want to add \"drill\" to the name, but that's the plain old sergeant, all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "大佐",
-  "en": "",
-  "status": "todo",
+  "en": "Colonel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1099,8 +1099,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "着てる人と話す時は最初と#n最後にサーをつけないと#nいけません",
-  "en": "",
-  "status": "todo",
+  "en": "When you speak to the wearer, the first and last word out of your mouth must be \"sir.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1111,8 +1111,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "黒ボンテージ",
-  "en": "",
-  "status": "todo",
+  "en": "Black Bondage Suit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1123,8 +1123,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "形から入って攻撃力が上がり#nまくりです#n女王様とお呼び！",
-  "en": "",
-  "status": "todo",
+  "en": "Start by looking the part, and your Attack goes through the roof. Call me your queen!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1135,8 +1135,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "赤ボンテージ",
-  "en": "",
-  "status": "todo",
+  "en": "Red Bondage Suit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1147,8 +1147,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "赤になり速度が３倍に#nなりました#n残念ながら角はありません",
-  "en": "",
-  "status": "todo",
+  "en": "Now that it's red, it goes three times faster. Sadly, it doesn't come with a horn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,8 +1159,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "トゲボンテージ",
-  "en": "",
-  "status": "todo",
+  "en": "Spiky Bondage Suit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,8 +1171,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "トゲトゲが付いて攻撃力が#n上がったけど、着こなすのが#n難しい",
-  "en": "",
-  "status": "todo",
+  "en": "The spikes raised its Attack, but they also make it hard to pull off the look.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1183,8 +1183,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "カウボーイ",
-  "en": "",
-  "status": "todo",
+  "en": "Cowboy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1195,8 +1195,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "残念ながら銃は撃てませんが#n格好いいよ！　いいよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Sadly, you can't fire the guns, but you look cool! So cool!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1207,8 +1207,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ハットカウボーイ",
-  "en": "",
-  "status": "todo",
+  "en": "Hatted Cowboy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1219,8 +1219,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "帽子を被って気分も最高に#nノッてきます#n帽子の先で狙いを…？",
-  "en": "",
-  "status": "todo",
+  "en": "Put on the hat and you'll really get into the swing of it. Take aim with the tip of the brim...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,8 +1231,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "マントカウボーイ",
-  "en": "",
-  "status": "todo",
+  "en": "Caped Cowboy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,8 +1243,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "これで貴方も最強ガンマン！#nマントがボロいのはデザイン#nです",
-  "en": "",
-  "status": "todo",
+  "en": "Now you're the greatest gunman, too! The cape is ragged by design.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1255,8 +1255,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ドレス",
-  "en": "",
-  "status": "todo",
+  "en": "Dress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,8 +1267,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "いつもドレスで注目の的！#n華麗な足取りで速度も#n上がっちゃう？",
-  "en": "",
-  "status": "todo",
+  "en": "Always in a dress, always the center of attention! Will those graceful steps raise your Speed, too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1279,8 +1279,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ティアラドレス",
-  "en": "",
-  "status": "todo",
+  "en": "Tiara Dress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1291,8 +1291,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "キラキラ度がアップし、#n能力もアップしました#n冠がカギです",
-  "en": "",
-  "status": "todo",
+  "en": "More sparkle, and better stats as well. The crown is the key.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1303,8 +1303,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "フェアリードレス",
-  "en": "",
-  "status": "todo",
+  "en": "Fairy Dress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1315,8 +1315,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "最高に強まったドレス#n勢い余って羽まで#n付けちゃいました",
-  "en": "",
-  "status": "todo",
+  "en": "The dress at its most powerful. We got carried away and stuck wings on it, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1327,8 +1327,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "イエロースーツ",
-  "en": "",
-  "status": "todo",
+  "en": "Yellow Suit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,8 +1339,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "カレーが好きになりそうな#nスーツです#nでもそんなことはない",
-  "en": "",
-  "status": "todo",
+  "en": "A suit that looks like it would make you love curry. But it doesn't.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,8 +1351,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ブルースーツ",
-  "en": "",
-  "status": "todo",
+  "en": "Blue Suit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1363,8 +1363,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ヒーローっぽくなってきた#nステキスーツ#nスキの無い能力がステキ",
-  "en": "",
-  "status": "todo",
+  "en": "A lovely suit that's starting to look heroic. Its flawless stats are lovely, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1375,8 +1375,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "レッドスーツ",
-  "en": "",
-  "status": "todo",
+  "en": "Red Suit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1387,8 +1387,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "気分は主人公！#n色んな必殺技が使えそうで#n使えません",
-  "en": "",
-  "status": "todo",
+  "en": "Feel like the main character! You look ready to use all sorts of special moves, but you can't.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,8 +1399,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "モンスター",
-  "en": "",
-  "status": "todo",
+  "en": "Monster",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1411,8 +1411,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "もふもふと着込む事で#n防御力アップ！#n着心地も抜群らしいです",
-  "en": "",
-  "status": "todo",
+  "en": "Bundle up in all that fluff for more Defense! They say it's superbly comfy, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1423,8 +1423,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "強力モンスター",
-  "en": "",
-  "status": "todo",
+  "en": "Mighty Monster",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1435,8 +1435,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "綿を入れ直しパワーアップ#n色が変わっただけでは#nないんです！",
-  "en": "",
-  "status": "todo",
+  "en": "Restuffed with fresh cotton for more power. It's not just a new color, honest!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1447,8 +1447,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "怪獣王",
-  "en": "",
-  "status": "todo",
+  "en": "Kaiju King",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1459,8 +1459,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "王の名を冠する非常に強力な#n着ぐるみ#n強いですよ",
-  "en": "",
-  "status": "todo",
+  "en": "An extremely powerful costume that bears the name of king. It's strong, all right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1471,8 +1471,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ソードマスター",
-  "en": "",
-  "status": "todo",
+  "en": "Sword Master",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1483,8 +1483,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "まさかの進化を遂げた#nマヤ専用服#nクレットは鼻高々！？",
-  "en": "",
-  "status": "todo",
+  "en": "Maya's exclusive outfit, after an evolution no one saw coming. Is Kurette puffed up with pride!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1495,8 +1495,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ユニコーン",
-  "en": "",
-  "status": "todo",
+  "en": "Unicorn",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1507,8 +1507,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "誰もが予想しなかった#nビックリ進化#nレイア専用服です",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre's exclusive outfit. A shocking evolution that nobody expected.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1519,8 +1519,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "スピードスター",
-  "en": "",
-  "status": "todo",
+  "en": "Speedster",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1531,8 +1531,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "驚きの強化具合の#nピヨ専用服#n羽が付いてスピード最強！",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo's exclusive outfit, amazingly powered up. It has wings now, for the best Speed ever!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1543,8 +1543,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "アマテラス",
-  "en": "",
-  "status": "todo",
+  "en": "Amaterasu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1555,8 +1555,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "なんとも神々しくなった#nセレナ専用服#n神の如き魔力をゲット！",
-  "en": "",
-  "status": "todo",
+  "en": "Selena's exclusive outfit, now simply divine. You gain godlike Magic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,8 +1567,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "霞姫",
-  "en": "",
-  "status": "todo",
+  "en": "Mist Princess",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1579,8 +1579,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ステキ盾が付いた#n安心の寝巻き#n諸事情によりムラサキ専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Worry-free sleepwear with a lovely shield attached. For various reasons, it's exclusive to Murasaki.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1591,8 +1591,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ハイウィッチ",
-  "en": "",
-  "status": "todo",
+  "en": "High Witch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1603,8 +1603,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ウィッチと名前につくけど#n物理攻撃が得意な#nルール専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Rule's exclusive outfit. It has \"witch\" in its name, but its strong point is physical attacks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1615,8 +1615,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "敵ステ－補正服",
-  "en": "",
-  "status": "todo",
+  "en": "Enemy Stat Adjuster",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1627,8 +1627,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "服脱げると敵が強くなる",
-  "en": "",
-  "status": "todo",
+  "en": "The enemy gets stronger when this outfit comes off.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1639,8 +1639,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザコ服１",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt Outfit 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1651,8 +1651,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ホワイトテールザコ１服",
-  "en": "",
-  "status": "todo",
+  "en": "White Tail Grunt 1 outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1663,8 +1663,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザコ服２",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt Outfit 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1675,8 +1675,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ホワイトテールザコ２服",
-  "en": "",
-  "status": "todo",
+  "en": "White Tail Grunt 2 outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1687,8 +1687,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザコ服５",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt Outfit 5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1699,8 +1699,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ブルーセイルザコ１服",
-  "en": "",
-  "status": "todo",
+  "en": "Blue Sail Grunt 1 outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1711,8 +1711,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザコ服６",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt Outfit 6",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1723,8 +1723,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ブルーセイルザコ２服",
-  "en": "",
-  "status": "todo",
+  "en": "Blue Sail Grunt 2 outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1735,8 +1735,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザコ服３",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt Outfit 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1747,8 +1747,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "グリーンシーズザコ１服",
-  "en": "",
-  "status": "todo",
+  "en": "Green Seeds Grunt 1 outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1759,8 +1759,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザコ服４",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt Outfit 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1771,8 +1771,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "グリーンシーズザコ２服",
-  "en": "",
-  "status": "todo",
+  "en": "Green Seeds Grunt 2 outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1783,8 +1783,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザコ服７",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt Outfit 7",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1795,8 +1795,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "オレンジネイルザコ１服",
-  "en": "",
-  "status": "todo",
+  "en": "Orange Nail Grunt 1 outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1807,8 +1807,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザコ服８",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt Outfit 8",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1819,8 +1819,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "オレンジネイルザコ２服",
-  "en": "",
-  "status": "todo",
+  "en": "Orange Nail Grunt 2 outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1831,8 +1831,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザコ服１１",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt Outfit 11",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1843,8 +1843,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "パープルメイスザコ１服",
-  "en": "",
-  "status": "todo",
+  "en": "Purple Mace Grunt 1 outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1855,8 +1855,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザコ服１２",
-  "en": "",
-  "status": "todo",
+  "en": "Grunt Outfit 12",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,8 +1867,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "パープルメイスザコ２服",
-  "en": "",
-  "status": "todo",
+  "en": "Purple Mace Grunt 2 outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1879,8 +1879,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザンビ兵１",
-  "en": "",
-  "status": "todo",
+  "en": "Zambi Soldier 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1891,8 +1891,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ザンビ兵１",
-  "en": "",
-  "status": "todo",
+  "en": "Zambi Soldier 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1903,8 +1903,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザンビ兵２",
-  "en": "",
-  "status": "todo",
+  "en": "Zambi Soldier 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1915,8 +1915,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ザンビ兵２",
-  "en": "",
-  "status": "todo",
+  "en": "Zambi Soldier 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1927,8 +1927,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "予備３",
-  "en": "",
-  "status": "todo",
+  "en": "Spare 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1939,8 +1939,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "予備３",
-  "en": "",
-  "status": "todo",
+  "en": "Spare 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1951,8 +1951,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "予備４",
-  "en": "",
-  "status": "todo",
+  "en": "Spare 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1963,8 +1963,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "予備４",
-  "en": "",
-  "status": "todo",
+  "en": "Spare 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1975,8 +1975,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "予備５",
-  "en": "",
-  "status": "todo",
+  "en": "Spare 5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1987,8 +1987,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "予備５",
-  "en": "",
-  "status": "todo",
+  "en": "Spare 5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1999,8 +1999,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服１",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2011,8 +2011,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "チュートリアルクレット用",
-  "en": "",
-  "status": "todo",
+  "en": "For Kurette in the tutorial.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,8 +2023,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服２",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2047,8 +2047,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服３",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2059,8 +2059,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクE",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank E",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2071,8 +2071,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服４",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2083,8 +2083,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクE",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank E",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2095,8 +2095,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服５",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2107,8 +2107,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクD",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank D",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2119,8 +2119,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服６",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 6",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2131,8 +2131,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクD",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank D",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2143,8 +2143,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服７",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 7",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2155,8 +2155,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクC",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2167,8 +2167,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服８",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 8",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2179,8 +2179,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクC",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank C",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2191,8 +2191,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服９",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 9",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2203,8 +2203,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクB",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2215,8 +2215,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服１０",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 10",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2227,8 +2227,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクB",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2239,8 +2239,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服１１",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 11",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2251,8 +2251,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクA",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2263,8 +2263,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服１２",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 12",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2275,8 +2275,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクA",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2287,8 +2287,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服１３",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 13",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2299,8 +2299,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクS",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank S",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2311,8 +2311,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ステ調整服１４",
-  "en": "",
-  "status": "todo",
+  "en": "Stat Outfit 14",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2323,8 +2323,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "中立区ランクS",
-  "en": "",
-  "status": "todo",
+  "en": "Neutral ward, rank S",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2335,8 +2335,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "突撃ひよこ",
-  "en": "",
-  "status": "todo",
+  "en": "Raid Chick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2347,8 +2347,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン１の敵ミナト",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 1 enemy: Minato",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,8 +2359,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "逆三角さん",
-  "en": "",
-  "status": "todo",
+  "en": "Mr. Wedge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2371,8 +2371,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン１の敵ミナト",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 1 enemy: Minato",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2383,8 +2383,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "プリティ",
-  "en": "",
-  "status": "todo",
+  "en": "Pretty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2395,8 +2395,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン２の敵シブヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 2 enemy: Shibuya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2407,8 +2407,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "水女",
-  "en": "",
-  "status": "todo",
+  "en": "Aqua Lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2419,8 +2419,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン２の敵シブヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 2 enemy: Shibuya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2431,8 +2431,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "水の妖精",
-  "en": "",
-  "status": "todo",
+  "en": "Aqua Fairy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2443,8 +2443,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン２の敵シブヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 2 enemy: Shibuya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2455,8 +2455,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "みいら",
-  "en": "",
-  "status": "todo",
+  "en": "Mummy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2467,8 +2467,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン２の敵シブヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 2 enemy: Shibuya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2479,8 +2479,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ふてぶて犬",
-  "en": "",
-  "status": "todo",
+  "en": "Smug Mutt",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2491,8 +2491,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン２の敵シブヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 2 enemy: Shibuya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2503,8 +2503,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "突貫ひよこ",
-  "en": "",
-  "status": "todo",
+  "en": "Rush Chick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2515,8 +2515,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン３の敵オオタ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 3 enemy: Ota",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,8 +2527,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ホーセン",
-  "en": "",
-  "status": "todo",
+  "en": "Fengxian",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2539,8 +2539,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン３の敵オオタ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 3 enemy: Ota",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2551,8 +2551,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "闇追い人",
-  "en": "",
-  "status": "todo",
+  "en": "Darkseeker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2563,8 +2563,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン３の敵オオタ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 3 enemy: Ota",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2575,8 +2575,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ウンディネ",
-  "en": "",
-  "status": "todo",
+  "en": "Undine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2587,8 +2587,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン３の敵オオタ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 3 enemy: Ota",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2599,8 +2599,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ザ・ハンド",
-  "en": "",
-  "status": "todo",
+  "en": "The Hand",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2611,8 +2611,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン３の敵オオタ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 3 enemy: Ota",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2623,8 +2623,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "棒ナス",
-  "en": "",
-  "status": "todo",
+  "en": "Eggs-tra",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2635,8 +2635,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン３の敵オオタ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 3 enemy: Ota",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2647,8 +2647,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "Ｃフクロウ",
-  "en": "",
-  "status": "todo",
+  "en": "C-Owl",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2659,8 +2659,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン４の敵トシマ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 4 enemy: Toshima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2671,8 +2671,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ダーティ",
-  "en": "",
-  "status": "todo",
+  "en": "Dirty",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2683,8 +2683,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン４の敵トシマ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 4 enemy: Toshima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2695,8 +2695,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "火女",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2707,8 +2707,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン４の敵トシマ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 4 enemy: Toshima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2719,8 +2719,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "マッチ魔女",
-  "en": "",
-  "status": "todo",
+  "en": "Matchwitch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2731,8 +2731,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン４の敵トシマ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 4 enemy: Toshima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2743,8 +2743,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "サラマンダ",
-  "en": "",
-  "status": "todo",
+  "en": "Salamander",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2755,8 +2755,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン４の敵トシマ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 4 enemy: Toshima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2767,8 +2767,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ねむパンダ",
-  "en": "",
-  "status": "todo",
+  "en": "Sleepanda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2779,8 +2779,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン５の敵チヨダ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 5 enemy: Chiyoda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2791,8 +2791,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "オリヅル号",
-  "en": "",
-  "status": "todo",
+  "en": "SS Origami",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2803,8 +2803,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン５の敵チヨダ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 5 enemy: Chiyoda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2815,8 +2815,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "火の妖精",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Fairy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2827,8 +2827,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン５の敵チヨダ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 5 enemy: Chiyoda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2839,8 +2839,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "雷女",
-  "en": "",
-  "status": "todo",
+  "en": "Volt Lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2851,8 +2851,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン５の敵チヨダ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 5 enemy: Chiyoda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2863,8 +2863,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "雷の妖精",
-  "en": "",
-  "status": "todo",
+  "en": "Volt Fairy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2875,8 +2875,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン５の敵チヨダ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 5 enemy: Chiyoda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2887,8 +2887,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "かんおけ",
-  "en": "",
-  "status": "todo",
+  "en": "Coffin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2899,8 +2899,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン５の敵チヨダ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 5 enemy: Chiyoda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2911,8 +2911,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "隊長ひよこ",
-  "en": "",
-  "status": "todo",
+  "en": "Head Chick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2923,8 +2923,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン６の敵シンジュク",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 6 enemy: Shinjuku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2935,8 +2935,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "鉛筆ロケト",
-  "en": "",
-  "status": "todo",
+  "en": "Pen Rocket",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2947,8 +2947,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン６の敵シンジュク",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 6 enemy: Shinjuku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2959,8 +2959,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "お椀ガッパ",
-  "en": "",
-  "status": "todo",
+  "en": "Bowl Kappa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2971,8 +2971,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン６の敵シンジュク",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 6 enemy: Shinjuku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2983,8 +2983,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "らいじゅー",
-  "en": "",
-  "status": "todo",
+  "en": "Raiju",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2995,8 +2995,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン６の敵シンジュク",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 6 enemy: Shinjuku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3007,8 +3007,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ワン入道",
-  "en": "",
-  "status": "todo",
+  "en": "Woof Wheel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3019,8 +3019,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン６の敵シンジュク",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 6 enemy: Shinjuku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3031,8 +3031,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "棺オケ",
-  "en": "",
-  "status": "todo",
+  "en": "Casket",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3043,8 +3043,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン６の敵シンジュク",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 6 enemy: Shinjuku",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3055,8 +3055,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "雪女",
-  "en": "",
-  "status": "todo",
+  "en": "Snow Lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3067,8 +3067,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン７の敵チュウオウ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 7 enemy: Chuo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3079,8 +3079,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "イベント用服",
-  "en": "",
-  "status": "todo",
+  "en": "Event Outfit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3091,8 +3091,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "イベント用の服",
-  "en": "",
-  "status": "todo",
+  "en": "Outfit for events.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3103,8 +3103,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "桃三郎",
-  "en": "",
-  "status": "todo",
+  "en": "Momosaburo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3115,8 +3115,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン７の敵チュウオウ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 7 enemy: Chuo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3127,8 +3127,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "インドラ",
-  "en": "",
-  "status": "todo",
+  "en": "Indra",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3139,8 +3139,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン７の敵チュウオウ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 7 enemy: Chuo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3151,8 +3151,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ポセイどん",
-  "en": "",
-  "status": "todo",
+  "en": "Posei-Don",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3163,8 +3163,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン７の敵チュウオウ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 7 enemy: Chuo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3175,8 +3175,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ひよこ総統",
-  "en": "",
-  "status": "todo",
+  "en": "Czar Chick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3187,8 +3187,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン８の敵カツシカ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 8 enemy: Katsushika",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3199,8 +3199,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "草ダン号",
-  "en": "",
-  "status": "todo",
+  "en": "SS Dango",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3211,8 +3211,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン８の敵カツシカ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 8 enemy: Katsushika",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3223,8 +3223,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "妖精タン",
-  "en": "",
-  "status": "todo",
+  "en": "Fairy-tan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3235,8 +3235,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン８の敵カツシカ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 8 enemy: Katsushika",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3247,8 +3247,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "雷わっぱ",
-  "en": "",
-  "status": "todo",
+  "en": "Volt Brat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3259,8 +3259,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン８の敵カツシカ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 8 enemy: Katsushika",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3271,8 +3271,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ちぇんそー",
-  "en": "",
-  "status": "todo",
+  "en": "Chainsaw",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3283,8 +3283,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン８の敵カツシカ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 8 enemy: Katsushika",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3295,8 +3295,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "封印柱",
-  "en": "",
-  "status": "todo",
+  "en": "Seal Post",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3307,8 +3307,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ダンジョン８の敵カツシカ",
-  "en": "",
-  "status": "todo",
+  "en": "Dungeon 8 enemy: Katsushika",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3319,8 +3319,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "番兵ひよこ",
-  "en": "",
-  "status": "todo",
+  "en": "Gate Chick",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3331,8 +3331,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "番兵",
-  "en": "",
-  "status": "todo",
+  "en": "Sentry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3343,8 +3343,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "キュー公",
-  "en": "",
-  "status": "todo",
+  "en": "K-9-ko",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3355,8 +3355,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "番兵",
-  "en": "",
-  "status": "todo",
+  "en": "Sentry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3367,8 +3367,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ＢＩＧ",
-  "en": "",
-  "status": "todo",
+  "en": "BIG",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3379,8 +3379,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "番兵",
-  "en": "",
-  "status": "todo",
+  "en": "Sentry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3391,8 +3391,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ブクロウ",
-  "en": "",
-  "status": "todo",
+  "en": "Bukurowl",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3403,8 +3403,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "番兵",
-  "en": "",
-  "status": "todo",
+  "en": "Sentry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3415,8 +3415,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "パリピリ",
-  "en": "",
-  "status": "todo",
+  "en": "Snap-Zap",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3427,8 +3427,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "番兵",
-  "en": "",
-  "status": "todo",
+  "en": "Sentry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3439,8 +3439,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "XYX",
-  "en": "",
-  "status": "todo",
+  "en": "XYX",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3451,8 +3451,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "番兵",
-  "en": "",
-  "status": "todo",
+  "en": "Sentry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3463,8 +3463,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ナンバβ",
-  "en": "",
-  "status": "todo",
+  "en": "No. Beta",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3475,8 +3475,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "番兵",
-  "en": "",
-  "status": "todo",
+  "en": "Sentry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3487,8 +3487,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ナンバγ",
-  "en": "",
-  "status": "todo",
+  "en": "No. Gamma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3499,8 +3499,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "番兵",
-  "en": "",
-  "status": "todo",
+  "en": "Sentry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3511,8 +3511,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "クレットケープ",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette Cape",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3523,8 +3523,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "人型クレット専用",
-  "en": "",
-  "status": "todo",
+  "en": "Exclusive to human-form Kurette.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3535,8 +3535,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ブレードドレス",
-  "en": "",
-  "status": "todo",
+  "en": "Blade Dress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3547,8 +3547,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "パレット専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Palette's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3559,8 +3559,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ブレードドレス",
-  "en": "",
-  "status": "todo",
+  "en": "Blade Dress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3571,8 +3571,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "パレット専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Palette's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3583,8 +3583,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "ブレードドレス",
-  "en": "",
-  "status": "todo",
+  "en": "Blade Dress",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3595,8 +3595,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "パレット専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Palette's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3607,8 +3607,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "紅蓮",
-  "en": "",
-  "status": "todo",
+  "en": "Crimson Lotus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3619,8 +3619,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "クレット専用",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3631,8 +3631,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "青焔",
-  "en": "",
-  "status": "todo",
+  "en": "Blue Blaze",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3643,8 +3643,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "クレット専用",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3655,8 +3655,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "妖艶スーツ",
-  "en": "",
-  "status": "todo",
+  "en": "Bewitching Suit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3667,8 +3667,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ラミュウ専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3679,8 +3679,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "妖艶スーツ[壊]",
-  "en": "",
-  "status": "todo",
+  "en": "Torn Bewitching Suit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3691,8 +3691,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "ラミュウ専用服",
-  "en": "",
-  "status": "todo",
+  "en": "Lamyu's exclusive outfit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3703,8 +3703,8 @@
   "field": 0,
   "box": "OriginCostume_name",
   "jp": "八千代札",
-  "en": "",
-  "status": "todo",
+  "en": "Yachiyo Talisman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3715,8 +3715,8 @@
   "field": 32,
   "box": "OriginCostume_description",
   "jp": "チヨダマスター専用",
-  "en": "",
-  "status": "todo",
+  "en": "Exclusive to the Master of Chiyoda.",
+  "status": "done",
   "notes": ""
  }
 ]

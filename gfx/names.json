@@ -1,0 +1,16 @@
+{
+  "ward": {"size": 34, "min": 16, "wdth": 100, "weight": 700, "fill": ["#20307c", "#4c2a62"], "strokes": [[3, "#ffffff"], [1.1, "#463a78"]]},
+  "formation": {"size": 31, "min": 16, "wdth": 100, "weight": 600, "fill": "#010101", "strokes": [[2.6, "#ffffff"], [1.8, "#101010"]]},
+  "formation_dungeon": {"size": 29, "min": 16, "wdth": 95, "weight": 600, "fill": "#e9ffd8", "strokes": [[3.4, "#0c7a46"], [1, "#0c7a4680", 1]]},
+  "formation_lost": {"size": 31, "min": 16, "wdth": 100, "weight": 600, "fill": "#ff5a86", "strokes": [[3.4, "#4a0a14"], [1, "#4a0a1480", 1]]},
+  "army_plate": {"size": 34, "min": 15, "wdth": 90, "weight": 700, "cap": 1.4, "fill": "#0a0a0a", "strokes": [[3.2, "#ffffff"]], "shadow": [1.5, 2, "#00000090", 1]},
+  "battle_ward": {"size": 20, "min": 10, "wdth": 95, "xmin": 0.75, "weight": 600, "fill": "#101010", "strokes": [[2, "#f2f2f2"], [1.4, "#303030"]]},
+  "battle_ward_red": {"like": "battle_ward", "strokes": [[2, "#ff5a50"], [1.4, "#303030"]]},
+  "battle_ward_green": {"like": "battle_ward", "strokes": [[2, "#6df56b"], [1.4, "#303030"]]},
+  "battle_ward_blue": {"like": "battle_ward", "strokes": [[2, "#6fa8ff"], [1.4, "#303030"]]},
+  "battle_ward_orange": {"like": "battle_ward", "strokes": [[2, "#ffa040"], [1.4, "#303030"]]},
+  "battle_ward_grey": {"like": "battle_ward", "fill": "#f2f2f2", "strokes": [[2, "#3a3a3a"], [1.2, "#6b6b6b"]]},
+  "battle_ward_purple": {"like": "battle_ward", "strokes": [[2, "#d070ff"], [1.4, "#303030"]]},
+  "battle_army": {"size": 40, "min": 14, "wdth": 75, "xmin": 0.7, "weight": 600, "cap": 1.35, "fill": "#ffffff97"},
+  "dungeon": {"size": 26, "min": 12, "wdth": 95, "weight": 600, "fill": "#ffffff", "strokes": [[3.4, "#0f5fae"], [1, "#0f5fae80", 0.8]]}
+}

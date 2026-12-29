@@ -14,3 +14,9 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-30 | Specs and plans | need approval, pre-approved | Pre-approved: continue through every checkpoint. The run ends at a built, verified release zip; no publishing, no visibility change. |
 | D7 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py`. |
 | D8 | 2026-12-30 | Suggestive content (agent's call, not the user's) | - | The script was sampled first: swimsuit and embarrassment comedy, nothing explicit, no stated ages. Translate faithfully, never racier than the source; stop and note it here if a scene turns out otherwise. |
+| D9 | 2026-12-30 | Spelling of the heroines' names (agent's call under D2) | Hepburn, the opening movie | The shirts in the opening movie carry the official Latin names: Rayre, Selena, Kurette and the others in `glossary.md`. |
+| D10 | 2026-12-30 | English font (agent's call under D4) | native fixed 14 px letters, proportional font | Proportional: fixed letters gave 24 per bubble line, Fredoka with its own advances about 32. |
+| D11 | 2026-12-30 | Strings longer than the fixed 15 or 63 bytes (agent's call under D4) | shorten, code change | A small hook looks long strings up in a table, so no item or skill name is abbreviated. |
+| D12 | 2026-12-30 | Hero's random names (agent's call) | any length, 6 letters | At most 6 letters per half: they are typed into, and saved in, a 6-byte field. |
+| D13 | 2026-12-30 | Movies (agent's call under D3 and D5) | re-encode, draw over them | Drawn over them while they play: re-encoding would put over 100 MB of the original video in the patch. The name cards in the opening are part of the painted picture, so they stay and get an English caption. |
+| D14 | 2026-12-30 | Battle sound effects and signs in the scenery (agent's call under D5) | keep as art, redraw | Redrawn in English like every other label. |

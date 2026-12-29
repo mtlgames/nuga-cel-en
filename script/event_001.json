@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ベタなリアクションだねぇ…。#nあたしの名はクレット。#n見てのとおり喋るネコよ",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, what a textbook reaction... The name's Kurette. As you can see, I'm a talking cat.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ナレーション",
-  "en": "",
-  "status": "todo",
+  "en": "Narrator",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はぁ…。#nそのネコさんが私になにか#n御用でしょうか？",
-  "en": "",
-  "status": "todo",
+  "en": "Um... And what business might you have with me, Cat-san?",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -77,8 +77,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あんた、さっきからよくある#nゲームのようなシリアスな#n設定話してるけどさ",
-  "en": "",
-  "status": "todo",
+  "en": "You've been going on and on with this serious backstory, like in any old video game, right?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -94,8 +94,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ええ、それがなにか…",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, what about it...?",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -111,8 +111,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ぶっちゃけ言うと、#nこのゲームはそんなゲーム#nじゃないんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Let me be blunt. This isn't that kind of game!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -144,8 +144,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]え？ ええええええ！！？　",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Huh? WHAAAAAAT!!? ",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -161,8 +161,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]そんな…#nこのゲームはシリアスな#nゲームじゃないんですか！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]You can't mean... This game isn't a serious game!?",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -178,8 +178,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,8 +194,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "パッケージ見りゃ#nわかるじゃん…",
-  "en": "",
-  "status": "todo",
+  "en": "One look at the box would've told you that...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -211,8 +211,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "え？…",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?...",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -228,8 +228,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "な？",
-  "en": "",
-  "status": "todo",
+  "en": "See?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -245,8 +245,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "エロゲーですか？　これ？",
-  "en": "",
-  "status": "todo",
+  "en": "Is it an eroge? This thing?",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -262,8 +262,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,8 +278,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,14]ば、ばか！　#n何をいってるんだお前は！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,14]Y-You dummy! What in the world are you saying!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -295,8 +295,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,8 +311,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]滅多な事を言うんじゃない！　#nただでさえ色々厳しいんだ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Don't you go blurting out stuff like that! They're strict enough with us as it is!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -328,8 +328,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,8 +344,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "このゲームはこの世界を#n可愛い女の子達と統一する話",
-  "en": "",
-  "status": "todo",
+  "en": "This game is about unifying the world with a bunch of cute girls.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -361,8 +361,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -377,8 +377,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "以上！",
-  "en": "",
-  "status": "todo",
+  "en": "The end!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -394,8 +394,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]え？　女の子達？　男は？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Huh? Girls? What about the guys?",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -411,8 +411,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]男はまったく出てこない#n立ち絵的な意味で",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]There are no guys in it whatsoever. In terms of character art, I mean.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -444,8 +444,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,10]えええ！！　そうなんですか！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,10]Whaaat!! Is that so!?",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -461,8 +461,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -477,8 +477,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]今回はかっこいい男が、#nやれ攻めだ！　やれ受けだ！　#nとかやらないから♪",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]No hot guys fussing over who's seme and who's uke this time♪",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -494,8 +494,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はぁ…",
-  "en": "",
-  "status": "todo",
+  "en": "I see...",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -511,8 +511,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "（随分と極端な例えだなぁ…）",
-  "en": "",
-  "status": "todo",
+  "en": "(That's a rather extreme example...)",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -528,8 +528,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -544,8 +544,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "っというわけで、そろそろ#nまじめに本編に行かないとね♪",
-  "en": "",
-  "status": "todo",
+  "en": "So anyway, it's about time we got serious and moved on to the main story♪",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -561,8 +561,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ここらへんで本編スタート！",
-  "en": "",
-  "status": "todo",
+  "en": "And right about here, the main story starts!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -578,8 +578,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,10]あの、私の出番は！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,10]Um, what about my part!?",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -595,8 +595,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]ない",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]There isn't one.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -628,8 +628,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]そんな！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Oh, no!",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -645,8 +645,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]私、事務所からナレの仕事#n入ったからって、#n喜んできたんですよ～！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]But my agency said I'd landed a narration gig! I was so excited to come here!",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -662,8 +662,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -678,8 +678,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "む～、しょうがないなぁ。#nじゃあ、適当にしゃべって…#nヨロシク",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, fine, I guess. Just make something up... I'm counting on you!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -695,8 +695,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、いっちゃった…。#n本当に適当だな…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, she's gone... She really is making this up as she goes...",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -712,8 +712,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "えー…失礼しました。#nでは、大変お待たせしました。#nゲームの世界へどうぞ！",
-  "en": "",
-  "status": "todo",
+  "en": "Er... My apologies. Thank you so much for waiting. And now, step into the world of the game!",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -729,8 +729,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "（しかし、ギャラ、#nちゃんとでるんだろうな…）",
-  "en": "",
-  "status": "todo",
+  "en": "(But I am actually going to get paid for this, right...?)",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -746,8 +746,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,6]あの、いきなりスタート前から#nこんな調子で大丈夫なんで#nしょうか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,6]Um, we haven't even started yet, and it's already like this. Are we really going to be okay?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -763,8 +763,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]おもしろければいいんじゃ#nない？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]If it's funny, isn't that good enough?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -780,8 +780,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "わ、私はおふざけごとは#nごめんだわ！　#nあんた達と一緒にしないで！",
-  "en": "",
-  "status": "todo",
+  "en": "I-I want no part of this goofing around! Don't lump me in with you people!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -797,8 +797,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "私は…ごほごほ…",
-  "en": "",
-  "status": "todo",
+  "en": "I... koff, koff...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -814,8 +814,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "みんな少し、落ち着きなさい…#nこれはこれで一つの手法と#nいうやつです…ふふ",
-  "en": "",
-  "status": "todo",
+  "en": "Everyone, please calm down a little... This is, in its own way, a legitimate technique... Hee hee.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -831,8 +831,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "？　…で、では今度こそ#nオープニングスタートです！",
-  "en": "",
-  "status": "todo",
+  "en": "? ...W-Well then, let's roll the opening for real this time!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -848,8 +848,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "ナレーション",
-  "en": "",
-  "status": "todo",
+  "en": "Narrator",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,8 +864,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "トーキョー２３#n政治、治安、衣食住がカオスと#nなっているこの世界…",
-  "en": "",
-  "status": "todo",
+  "en": "Tokyo 23. A world where politics, public order, food, clothing and shelter have all fallen into chaos...",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -881,8 +881,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いや、むしろ文化など無いと#n言ってもいいかもしれない",
-  "en": "",
-  "status": "todo",
+  "en": "No, one might even say that it has no culture at all.",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -898,8 +898,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それぞれの地区のマスターが#n治める２３区は#n現在交戦状態にある",
-  "en": "",
-  "status": "todo",
+  "en": "The 23 wards, each ruled by its own Master, are now in a state of war.",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -915,8 +915,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "始まった戦いの決着はなかなか#nつかなかった",
-  "en": "",
-  "status": "todo",
+  "en": "The war dragged on, with no victor in sight.",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -932,8 +932,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そう、もはや戦いの意味など#nないように",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, as if the fighting no longer had any meaning.",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -949,8 +949,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そんな繰り返す日々の中、#n歴史を動かす出来事が起きた",
-  "en": "",
-  "status": "todo",
+  "en": "Then, amid those endlessly repeating days, something happened that would change history.",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -966,8 +966,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "『#Color[3]欠落たる異聞書#Color[0]』",
-  "en": "",
-  "status": "todo",
+  "en": "'#Color[3]Fragmented Apocrypha#Color[0]'",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -983,8 +983,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "世界に３つ隠されているという#nそれを集め、それに記載されて#nいる謎を解いたものが、",
-  "en": "",
-  "status": "todo",
+  "en": "They say three pieces lie hidden in the world. Whoever gathers them and solves the riddle within...",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -1000,8 +1000,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "世界の覇者になれるというのだ",
-  "en": "",
-  "status": "todo",
+  "en": "...can become the ruler of the world.",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -1017,8 +1017,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "誰が言ったのか？　#n誰があると保障したのか？　#nそんなことは誰もわからない…",
-  "en": "",
-  "status": "todo",
+  "en": "Who said so? Who guaranteed that it exists? That, nobody knows...",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -1034,8 +1034,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "だけど人々は信じた。#nいや、信ずるしかなかった…#nこのカオスを終わらすために…",
-  "en": "",
-  "status": "todo",
+  "en": "But the people believed. No, they had no choice but to believe... if they were to end this chaos...",
+  "status": "done",
   "notes": "",
   "speaker": "ナレーション"
  },
@@ -1051,8 +1051,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1067,8 +1067,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "おはようございますマスター。#nもう、お昼ですよ。#n今日はいかがなさいますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Good morning, Master. Well, it's already noon. What would you like to do today?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1084,8 +1084,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,10]お目覚めになられましたか#nマスター？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,10]Are you awake now, Master?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1101,8 +1101,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]どうしましたセレナ？　#n軍師がそんなに慌てて…。#n兵達が驚きますよ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]What's wrong, Selena? A strategist, in such a fluster... You'll alarm the troops!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1118,8 +1118,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,6]あら、怒られちゃった、#nごめんなさいね騒々しくて",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,6]Oh my, I have been scolded. Do forgive me for the commotion.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1135,8 +1135,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]で、用件は？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]So, what is it?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1152,8 +1152,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター現在我が軍の領土は、#n悲しき事にわずかでございます",
-  "en": "",
-  "status": "todo",
+  "en": "Master, the territory our army holds at present is, sad to say, very small.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1169,8 +1169,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "今までは資金温存、#n兵の訓練と守りの政策しか#nとれませんでしたが…",
-  "en": "",
-  "status": "todo",
+  "en": "Until now, all we could do was save our funds, train our soldiers and keep to a defensive policy...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1186,8 +1186,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "新しいコスチュームも#nクレットが手に入れ、ついに#n準備が整いました！",
-  "en": "",
-  "status": "todo",
+  "en": "But Kurette has obtained new costumes, and at last our preparations are complete!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1203,8 +1203,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これでいつでも攻勢に転じる#nことが出来ます",
-  "en": "",
-  "status": "todo",
+  "en": "We can now go on the offensive whenever we please.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1220,8 +1220,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "今までは守ることしか#n出来ませんでしたが、#nこれからは攻勢に出られます！",
-  "en": "",
-  "status": "todo",
+  "en": "Until now, we could do nothing but defend. From here on, we can attack!",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1237,8 +1237,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1253,8 +1253,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "にゃ！　やりましたねセレナ！　#nついにこの時が！　マスター！　#n早速攻撃の準備を！",
-  "en": "",
-  "status": "todo",
+  "en": "Nya! We did it, Selena! The time has come at last! Master! Let's get ready to attack right away!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1270,8 +1270,8 @@
   "op": 211,
   "box": "choice",
   "jp": "準備する",
-  "en": "",
-  "status": "todo",
+  "en": "Get ready",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1286,8 +1286,8 @@
   "op": 211,
   "box": "choice",
   "jp": "準備しない",
-  "en": "",
-  "status": "todo",
+  "en": "Don't get ready",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1302,8 +1302,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "流石マスター！　#n守ってばかりでは勝てない#nですからね！",
-  "en": "",
-  "status": "todo",
+  "en": "That's our Master! You can't win if all you do is defend, after all!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1319,8 +1319,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1335,8 +1335,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "世界を統一し、このカオスな#n時代に平和を！",
-  "en": "",
-  "status": "todo",
+  "en": "Let's unify the world and bring peace to this age of chaos!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1352,8 +1352,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はい、その理念はレッドランス#n軍全員が共感するところです",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. That is an ideal which every member of the Red Lance Army shares.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1369,8 +1369,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1385,8 +1385,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "えー、マスター…攻められる#n時に攻めちゃいましょうよー",
-  "en": "",
-  "status": "todo",
+  "en": "Awww, Master... Let's attack while the attacking's good, come ooon.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1402,8 +1402,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "平和な世界は一度世界統一でも#nしないと実現しませんって",
-  "en": "",
-  "status": "todo",
+  "en": "I'm telling you, there'll never be a peaceful world unless somebody unifies it first.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1419,8 +1419,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレットさん、マスターは徒に#n攻勢に出て余計な被害を#n避けたいのでは？",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette-san, perhaps the Master wishes to avoid the needless losses of a reckless offensive?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1436,8 +1436,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1452,8 +1452,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "それなら余計に統一を急ぐべき#nですよ！　マスターご決断を！",
-  "en": "",
-  "status": "todo",
+  "en": "Then that's all the more reason to hurry up and unify it! Master, your decision, please!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1469,8 +1469,8 @@
   "op": 211,
   "box": "choice",
   "jp": "攻める",
-  "en": "",
-  "status": "todo",
+  "en": "Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1485,8 +1485,8 @@
   "op": 211,
   "box": "choice",
   "jp": "攻めない",
-  "en": "",
-  "status": "todo",
+  "en": "Don't attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1501,8 +1501,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1517,8 +1517,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "やった！　ではセレナ、#n攻撃準備を通達して！",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! All right, Selena, send out the order to prepare for the attack!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1534,8 +1534,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はい、了解致しました",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, understood.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1551,8 +1551,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,8 +1567,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "またまたー、冗談ですよね？　#n改めて言ってみよー！",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, come on, you're joking, right? Let's take that again from the top!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1584,8 +1584,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ところで、一つお耳に入れたい#nことがあります",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, there is one more matter I would like to bring to your attention.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1601,8 +1601,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "３つ集めて謎を解けば世界の#n覇者になれるという",
-  "en": "",
-  "status": "todo",
+  "en": "It is said that whoever gathers three hidden pieces and solves their riddle can rule the world.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1618,8 +1618,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "『#Color[3]欠落たる異聞書#Color[0]』の情報を#n入手しました",
-  "en": "",
-  "status": "todo",
+  "en": "I have obtained information on that very '#Color[3]Fragmented Apocrypha#Color[0]'.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1635,8 +1635,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1651,8 +1651,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]にゃんとっ！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Nya-what!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1668,8 +1668,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]どうやらその話はうわさでは#nなく、実在する可能性が#nありそうです",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]It seems the story may be more than a rumor. There is a real possibility that it exists.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1685,8 +1685,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1701,8 +1701,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "にゃるほど…#n『#Color[3]欠落たる異聞書#Color[0]』か",
-  "en": "",
-  "status": "todo",
+  "en": "Nyow I see... The '#Color[3]Fragmented Apocrypha#Color[0]', huh?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1718,8 +1718,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスターこれは一応気にして#nおいたほうがよろしいですね！",
-  "en": "",
-  "status": "todo",
+  "en": "Master, I think we'd better keep this one in mind, just in case!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1735,8 +1735,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "セレナ、こっちの情報収集にも#n努めてください！",
-  "en": "",
-  "status": "todo",
+  "en": "Selena, do your best to gather information on this, too!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1752,8 +1752,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "了解しました",
-  "en": "",
-  "status": "todo",
+  "en": "Understood.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1769,8 +1769,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "では、私は兵達の士気を高める#nため、マスターのお言葉を#n伝えてまいります。失礼…",
-  "en": "",
-  "status": "todo",
+  "en": "Then, to raise the troops' morale, I shall go and pass on your words, Master. If you will excuse me...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1786,8 +1786,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、言い忘れました",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, I forgot to mention something.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1803,8 +1803,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター、寝起きの後は#nちゃんとお顔をお洗い#n下さいね♪",
-  "en": "",
-  "status": "todo",
+  "en": "Master, when you get out of bed, please do remember to wash your face♪",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -1820,8 +1820,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1836,8 +1836,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター！",
-  "en": "",
-  "status": "todo",
+  "en": "Master!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1853,8 +1853,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "早速ですがまずはシブヤ区の#nホワイトテールを攻めてみては#nいかがでしょうか？",
-  "en": "",
-  "status": "todo",
+  "en": "Let's get right to it! How about we start by attacking White Tail in Shibuya Ward?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1870,8 +1870,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ここは現在もっとも勢力の弱い#n地区です！　#n初陣を飾るのには適当かと！",
-  "en": "",
-  "status": "todo",
+  "en": "They're the weakest power around right now! Just the thing for our very first battle!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1887,8 +1887,8 @@
   "op": 211,
   "box": "choice",
   "jp": "そこにする",
-  "en": "",
-  "status": "todo",
+  "en": "Let's go there",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1903,8 +1903,8 @@
   "op": 211,
   "box": "choice",
   "jp": "違う所がいい",
-  "en": "",
-  "status": "todo",
+  "en": "Somewhere else",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1919,8 +1919,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "了解しました！　ではセレナに#n伝えてまいります！",
-  "en": "",
-  "status": "todo",
+  "en": "Understood! Then I'll go and let Selena know!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1936,8 +1936,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1952,8 +1952,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,0]にゃにゃ！　#n今シンジュクやチヨダに#n喧嘩売るのは危険です！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,0]Nya-nya! It's way too dangerous to pick a fight with Shinjuku or Chiyoda right now!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -1969,8 +1969,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1985,8 +1985,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]シブヤにしときましょ？　#nね？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Let's just stick with Shibuya, okay? Okay?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -2002,8 +2002,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "マヤ",
-  "en": "",
-  "status": "todo",
+  "en": "Maya",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2018,8 +2018,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター",
-  "en": "",
-  "status": "todo",
+  "en": "Master.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2035,8 +2035,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "セレナさんからお話は#n聞きました",
-  "en": "",
-  "status": "todo",
+  "en": "Selena-san told me everything.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2052,8 +2052,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "まもなく戦いが始まるの#nですね！",
-  "en": "",
-  "status": "todo",
+  "en": "The fighting is about to begin, isn't it?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2069,8 +2069,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "私…マスターのために一生懸命#nがんばります！",
-  "en": "",
-  "status": "todo",
+  "en": "I... I'll do my very best for you, Master!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2086,8 +2086,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "だからいつまでも子供扱い#nしないでくださいね！",
-  "en": "",
-  "status": "todo",
+  "en": "So please don't go on treating me like a child, okay?",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2103,8 +2103,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "こう見えてもこの数ヶ月、#n訓練をがんばったんですから！",
-  "en": "",
-  "status": "todo",
+  "en": "I may not look it, but I've been training really hard these past few months!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2120,8 +2120,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,4]あ、マヤちゃん！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,4]Oh, Maya-chan!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2137,8 +2137,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]ピヨちゃん？　#nそれにレイア",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Piyo-chan? And Rayre, too.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2154,8 +2154,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "レイアちゃんがね、これから#n戦いが始まるから、マスターに#n勇気を貰いたいんだってさ！",
-  "en": "",
-  "status": "todo",
+  "en": "Rayre-chan says we're gonna fight soon! She wants the Master to give her a pep talk!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2171,8 +2171,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]ちょっとピヨ！　#nな、なにを言ってるの！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Hey, Piyo! Wh-What are you saying!?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2188,8 +2188,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[0,14]私そんなことひとつも言って#nないわよ！　勝手なこと#n言わないでちょうだい！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[0,14]I never said anything like that! Don't go making things up!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2205,8 +2205,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]え？　ホント？　#nさっき言ってたモガ！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Huh? Really? But you just said-- Mmph!!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2222,8 +2222,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,10]ちょっ！　だまりなさい！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,10]Hey! Be quiet!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2239,8 +2239,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,0]モガモガ！ 　#n口ふさがな…モガ！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,0]Mmph, mmph! Don't cover my mou-- Mmph!!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2256,8 +2256,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,10]ま、マスター、#nこのコの言ってることは#n全部ウソだから！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,10]M-Master, everything this kid says is a lie, got it!?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2273,8 +2273,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[0,10]私、そんなこと一言も#n言ってないんだから！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[0,10]I never said one single word of that!!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2290,8 +2290,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2307,8 +2307,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "でも…がんばったら、その、#nちゃんと褒めて…#nいや、な、なんでもないわ！",
-  "en": "",
-  "status": "todo",
+  "en": "But... if I do well, um, you'll praise me... N-No, forget it!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2324,8 +2324,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2341,8 +2341,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、別にそうしてもらいたい#nとかそんなんじゃなくて、#nでも、ちょっとだけなら…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it's not like I want you to or anything! But, well, if it's just a little...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2358,8 +2358,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2375,8 +2375,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ちょっとレイア！　#nピヨちゃんが白目むいてるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Rayre! Piyo-chan's eyes have rolled back in her head!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2392,8 +2392,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "へっ？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2409,8 +2409,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ピヨちゃん！",
-  "en": "",
-  "status": "todo",
+  "en": "Piyo-chan!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2426,8 +2426,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]ちょっとピヨ！　#nしっかりしなさい！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Hey, Piyo! Pull yourself together!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2443,8 +2443,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]あ？ 　あううう？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]Ah? Awuuuh?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2460,8 +2460,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,4]よかったぁ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,4]Oh, thank goodness...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2477,8 +2477,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]なんかあたし今、宇宙（そら）#nが見えてたような…#n流星がぱぁ～っと",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]I think I was looking at outer space just now... All the shooting stars went fwoosh...",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2494,8 +2494,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いやあ～、何言ってるのよ#nこのコは！",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, come on~! What's this kid even talking about!?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2511,8 +2511,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "へ、夢見てたのかなぁ…",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Was I dreaming...?",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2528,8 +2528,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,10]そ、そうよ！　もう寝ぼけて#nないでさっさとマスターに#n挨拶しなさい！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,10]Th-That's right! Now wake up already and go say hello to the Master!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2545,8 +2545,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,4]マスター！　#nピヨもがんばって#n戦うからね～！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,4]Master! Piyo's gonna fight super hard, too!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2562,8 +2562,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,4]うんうん！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,4]Yes, yes, good!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2579,8 +2579,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,4]あ、そうだ、そういえばさっき#nレイアちゃんがマスターに#n勇気…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,4]Oh, yeah! Rayre-chan was just saying she wanted the Master to give her a pep ta--",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2596,8 +2596,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]なー！！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Gaaah!!",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2613,8 +2613,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "モガ！",
-  "en": "",
-  "status": "todo",
+  "en": "Mmph!",
+  "status": "done",
   "notes": "",
   "speaker": "ピヨ"
  },
@@ -2630,8 +2630,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ではマスター！　#n後ほど！　ははは",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, Master! See you later! Ahahaha...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -2647,8 +2647,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…",
-  "en": "",
-  "status": "todo",
+  "en": "...",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2664,8 +2664,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ではマスター、私も戦いの#n準備をして参ります",
-  "en": "",
-  "status": "todo",
+  "en": "Um, well then, Master, I'll go and get ready for battle, too.",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2681,8 +2681,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "かならずマスターの#nお役にたつようがんばります！",
-  "en": "",
-  "status": "todo",
+  "en": "I'll do my best to be useful to you, Master. I promise!",
+  "status": "done",
   "notes": "",
   "speaker": "マヤ"
  },
@@ -2698,8 +2698,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2714,8 +2714,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター、戦いの準備はほぼ#n整いました！",
-  "en": "",
-  "status": "todo",
+  "en": "Master, we're just about ready for battle!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -2731,8 +2731,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2747,8 +2747,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ま、マスター…こほこほ",
-  "en": "",
-  "status": "todo",
+  "en": "M-Master... Koff, koff.",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -2764,8 +2764,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2780,8 +2780,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]ムラサキ…だめよ！　#nあなたは部屋で寝てないと！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Murasaki... You can't be here! You should be in your room, in bed!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -2797,8 +2797,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]大丈夫です、#n体調もだいぶ良くなりました",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]I'm all right... I'm feeling much better now.",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -2814,8 +2814,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あの、私も戦いに参加して#nよろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "Um... would it be all right if I joined the battle, too?",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -2831,8 +2831,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "にゃ！　だ、ダメですよ！　#nそんな身体では！",
-  "en": "",
-  "status": "todo",
+  "en": "Nya! N-No, you can't! Not in your condition!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -2848,8 +2848,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2864,8 +2864,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あなたが良くても皆の#n足手まといになる可能性だって#nあるんですから！",
-  "en": "",
-  "status": "todo",
+  "en": "You might be fine with it, but there's a chance you'll just slow everyone else down!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -2881,8 +2881,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "大丈夫です！　#n自分のことは自分でなんとか#nします！",
-  "en": "",
-  "status": "todo",
+  "en": "I'll be all right! I can take care of myself!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -2898,8 +2898,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "だから…私も戦いに参加します",
-  "en": "",
-  "status": "todo",
+  "en": "So... I'm going to fight, too.",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -2915,8 +2915,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "もう、一人で部屋で寝ている#nのはイヤなんです…",
-  "en": "",
-  "status": "todo",
+  "en": "I can't stand lying in my room all alone anymore...",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -2932,8 +2932,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2948,8 +2948,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ムラサキ…そこまで…。#nマスターどうしましょうか？　#n参加を認めますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Murasaki... You feel that strongly about it... Master, what should we do? Will you let her join?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -2965,8 +2965,8 @@
   "op": 211,
   "box": "choice",
   "jp": "認める",
-  "en": "",
-  "status": "todo",
+  "en": "Let her join",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2981,8 +2981,8 @@
   "op": 211,
   "box": "choice",
   "jp": "認めない",
-  "en": "",
-  "status": "todo",
+  "en": "Don't let her join",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2997,8 +2997,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,2]ありがとうございます！　#n私…マスターの為、#nがんばります！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,2]Thank you so much! I'll... I'll do my best for you, Master!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -3014,8 +3014,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3030,8 +3030,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]ムラサキ…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Murasaki...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -3047,8 +3047,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そ、そんな…#nマスター、どうかお願いしま…#nごほごほ",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, n-no... Master, please, I'm begging y-- Koff, koff!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -3064,8 +3064,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "マスター、ここはムラサキの#n意思を尊重してあげませんか？",
-  "en": "",
-  "status": "todo",
+  "en": "Master, why don't we respect Murasaki's wishes on this one?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -3097,8 +3097,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "では、失礼いたします…っあ！",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, please excuse me... Eep!",
+  "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
  },
@@ -3114,8 +3114,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "このコの場合ドジっコなのか#n病弱でコケたのか微妙ね…",
-  "en": "",
-  "status": "todo",
+  "en": "With this girl, it's hard to tell if she tripped because she's a klutz or because she's sickly...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -3131,8 +3131,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3147,8 +3147,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "と、いった感じでマスター。#nご覧の通り皆の士気も#n上がっています！",
-  "en": "",
-  "status": "todo",
+  "en": "So, that's how things stand, Master. As you can see, everyone's morale is sky-high!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -3164,8 +3164,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "必ず戦いに勝利しましょう！　#nっとその前にあたしから#n提案ですが、",
-  "en": "",
-  "status": "todo",
+  "en": "We're going to win this battle for sure! Oh, but before that, I have a suggestion for you.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -3181,8 +3181,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ホワイトテールとの戦闘の前に#n他のエリアを攻めて力を#nつけるのも手ですよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Before you take on White Tail, you could always attack some other areas and build up your strength!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -3198,8 +3198,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ホワイトテールが強いと#n感じたら思い出して下さいね！",
-  "en": "",
-  "status": "todo",
+  "en": "If White Tail ever feels too tough for you, please remember that!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -3215,8 +3215,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3231,8 +3231,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ミナト区・レッドランスも#n動き出すか…",
-  "en": "",
-  "status": "todo",
+  "en": "So Minato Ward's Red Lance is on the move, too...",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3248,8 +3248,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "？？？",
-  "en": "",
-  "status": "todo",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3264,8 +3264,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いかがいたしましょうか？",
-  "en": "",
-  "status": "todo",
+  "en": "How shall we proceed?",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3281,8 +3281,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "しばらくは様子見かなぁ…。#nまぁ、この世界がどう動くか",
-  "en": "",
-  "status": "todo",
+  "en": "We'll just watch for a while, I guess... I mean, who knows which way this world will go?",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3298,8 +3298,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あっと、このことは王にはまだ#n報告しなくていいわよ。#nわかったわね",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, and you don't need to report this to the king just yet. You got that?",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3315,8 +3315,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はっ！",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, ma'am!",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  },
@@ -3332,8 +3332,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "これでこの世界の各マスターが#n立ち上がったわね…すべては#n計画通りってこと…ふふふ",
-  "en": "",
-  "status": "todo",
+  "en": "Now every Master in this world has risen up... Everything is going according to plan... Hee hee hee...",
+  "status": "done",
   "notes": "",
   "speaker": "？？？"
  }

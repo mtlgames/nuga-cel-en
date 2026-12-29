@@ -11,8 +11,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,0]わわッ！？　マスター！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,0]Waah!? Master!?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -28,8 +28,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]私凄いかも…占いやってたら#n待ち人すぐ来るって…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Wow, I'm good... I just told my fortune, and it said the one I'm waiting for would be here soon...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -45,8 +45,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、いや、なんでもない！　#nささ！　お菓子でも食べる！？",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, no, forget it! Come on, come on! How about some sweets!?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },

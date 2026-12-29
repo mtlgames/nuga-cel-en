@@ -11,8 +11,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -27,8 +27,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さて、会議はこのへんにして…#n本題に入りましょうか…",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, that's enough of the meeting... Let's get down to the real issue...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -44,8 +44,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はい？",
-  "en": "",
-  "status": "todo",
+  "en": "Yes?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -61,8 +61,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "セレナ…あなた最近マスターと#nベタベタし過ぎじゃない？",
-  "en": "",
-  "status": "todo",
+  "en": "Selena... Haven't you been getting a little too clingy with the Master lately?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -78,8 +78,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,6]え？　#nそ、そうでしょうか？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,6]Hm? H-Have I really?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -95,8 +95,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,8 +111,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]#Kn[1,14]そうよ！　マスターが断らない#nのを良い事に手をつないだり#n寄りかかったり！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]#Kn[1,14]You have! He never says no, so you take advantage! Holding his hand, leaning on him!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -128,8 +128,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]それは、その…つい",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]That was, um... It just happened.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -145,8 +145,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,14]ついじゃないわ！　#n今もあわよくば二人っきりに#nなろうとしてるでしょ！？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,14]Don't give me \"just happened\"! Even now you're hoping to get him all to yourself, aren't you!?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -162,8 +162,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[1,14]今日は追い出されたりしない#nからね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[1,14]Well, you're not chasing me out today!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -179,8 +179,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]そんな、追い出すだなんて…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]Chasing you out? I would never...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -196,8 +196,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,14]最初はマヤが一番の要注意人物#nだと思ってたけど、まさかの#nダークホースよね…ぐるるる",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,14]At first I thought Maya was the one to watch, but who'd have guessed you'd be the dark horse... Grrrr.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -213,8 +213,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]#Kn[0,6]ええと…その…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]#Kn[0,6]Well... You see...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -230,8 +230,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]今日からは何があっても#nマスターのそばから離れ#nませんからね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]From this day on, no matter what happens, I am not leaving the Master's side!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -247,8 +247,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "クレットいる～？",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette, you in here~?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -264,8 +264,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "えらくタイミングが良いわね…#nなんです？",
-  "en": "",
-  "status": "todo",
+  "en": "What wonderful timing you have... What is it?",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -297,8 +297,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "なんか三味線協会の人が大事な#n用があるって来てるけど？",
-  "en": "",
-  "status": "todo",
+  "en": "Someone from the Shamisen Association is here. They say they've got important business?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -314,8 +314,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,8 +330,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]ひっ！？　#nセレナ…！　#n貴方の仕業ね！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,0]Eek!? Selena...! This is your doing!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -347,8 +347,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,9999]いえ、これは本当に#n知りませんよ？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[1,9999]No, I honestly know nothing about this one.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -364,8 +364,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]レイア！　#n留守だって言って追い返して！",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,0]Rayre! Tell them I'm out and send them away!",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -397,8 +397,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]留守とかってそんな半端な#n追い返し方でいいの？",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[0,9999]You're out? Is a half-baked excuse like that really going to get rid of them?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -414,8 +414,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "そんなに嫌だったらハッキリ#n言わないと何度でも来るん#nじゃない？",
-  "en": "",
-  "status": "todo",
+  "en": "If you hate it that much, tell them straight, or they'll just keep coming back, won't they?",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -431,8 +431,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,8 +447,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "む、むむ…セレナ！　#n…に任せると、どうされるか#nわからないし…",
-  "en": "",
-  "status": "todo",
+  "en": "Mm, mrrgh... Selena! ...No, if I leave it to you, there's no telling what you'd do to me...",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -464,8 +464,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "酷い言われようです…",
-  "en": "",
-  "status": "todo",
+  "en": "What a dreadful thing to say...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -481,8 +481,8 @@
   "op": 209,
   "box": "speaker",
   "jp": "クレット",
-  "en": "",
-  "status": "todo",
+  "en": "Kurette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,8 +497,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "やむを得ないわ…ちょっと#n行ってくるけど妙な事したら#n駄目よ",
-  "en": "",
-  "status": "todo",
+  "en": "I've got no choice... I'll be right back, but don't you try anything funny.",
+  "status": "done",
   "notes": "",
   "speaker": "クレット"
  },
@@ -514,8 +514,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Understood.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -531,8 +531,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さて、釘も刺されてしまいまし#nたし、今日は何もしないで#nおきましょう",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I have been given a stern warning, so I shall refrain from doing anything today.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -548,8 +548,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "…残念ですか？",
-  "en": "",
-  "status": "todo",
+  "en": "...Are you disappointed?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -565,8 +565,8 @@
   "op": 211,
   "box": "choice",
   "jp": "残念",
-  "en": "",
-  "status": "todo",
+  "en": "I'm disappointed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -581,8 +581,8 @@
   "op": 211,
   "box": "choice",
   "jp": "そんなことはない",
-  "en": "",
-  "status": "todo",
+  "en": "Not at all",
+  "status": "done",
   "notes": ""
  },
  {
@@ -597,8 +597,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ…そんなに肯定されると何か#nしたくなってしまいますね…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... When you admit it so freely, it makes me want to do something after all...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -614,8 +614,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "でも…我慢しましょう？　#nほとぼりが冷めてからで、ね？",
-  "en": "",
-  "status": "todo",
+  "en": "But... shall we be patient? Once things have cooled down, all right?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -631,8 +631,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "では、失礼します…",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, please excuse me...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -664,8 +664,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,4]ふふ…なんだか可愛い",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,4]Hee hee... You're rather cute.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -681,8 +681,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[2,9999]では、また今度で…#n愛しのマスター…",
-  "en": "",
-  "status": "todo",
+  "en": "#Kn[2,9999]Until next time, then... my beloved Master...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -698,8 +698,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "あ、あの…私はいるんだけど…",
-  "en": "",
-  "status": "todo",
+  "en": "U-Um... I'm still here, you know...",
+  "status": "done",
   "notes": "",
   "speaker": "レイア"
  },
@@ -715,8 +715,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "ふう、緊張した…#nまだドキドキしてる…#n思ったより上手く話せたけど…",
-  "en": "",
-  "status": "todo",
+  "en": "Phew, I was so nervous... My heart's still pounding... It went better than I expected, but...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -732,8 +732,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "やり過ぎて、押し付けがましい#n女って思われてないかしら…",
-  "en": "",
-  "status": "todo",
+  "en": "I hope I didn't overdo it. What if he thinks I'm a pushy woman...?",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -749,8 +749,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "こっち方面は駄目だな…#n予想外の事があると頭が#n真っ白になっちゃって…",
-  "en": "",
-  "status": "todo",
+  "en": "I'm hopeless at this sort of thing... The moment something unexpected happens, my mind goes blank...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -766,8 +766,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "さっきは動揺して昔読んだ#n小説にあったセリフをそのまま#n話してしまったし…",
-  "en": "",
-  "status": "todo",
+  "en": "I was so flustered just now, I recited a line straight out of a novel I read years ago...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -783,8 +783,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "先の先まで考えるから良く#nないのかもしれませんね",
-  "en": "",
-  "status": "todo",
+  "en": "Perhaps my trouble is that I always think too many moves ahead.",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -800,8 +800,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "いつか自然な自分のままで#nマスターにちゃんと気持ちを#n伝えよう…",
-  "en": "",
-  "status": "todo",
+  "en": "Someday... I'll just be myself and tell the Master how I really feel...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },
@@ -817,8 +817,8 @@
   "op": 205,
   "box": "dialogue",
   "jp": "必ず…",
-  "en": "",
-  "status": "todo",
+  "en": "I swear it...",
+  "status": "done",
   "notes": "",
   "speaker": "セレナ"
  },

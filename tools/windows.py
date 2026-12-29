@@ -116,7 +116,7 @@ ARGUMENTS = {
 COMMAND = re.compile(r'##?[A-Za-z]+\[[^]]*\]|%[-.0-9]*[dsf]')
 
 
-def drawn(row, msg):
+def drawn(row, msg, fill='M'):
     """Return independent lines after cursor resets, including variable ink."""
     p = row['offset']
     args = iter(ARGUMENTS.get(p, ()))
@@ -125,14 +125,14 @@ def drawn(row, msg):
         if token.startswith('#Pos'):
             return '\n'
         if token.startswith('#Swap'):
-            return 'M'*12
+            return fill*12
         if token.startswith('#I['):
-            return 'MM'
+            return fill*2
         if token == '%s':
             if (0x390E60 <= p <= 0x390EC0 or 0x391490 <= p <= 0x3915B0):
                 return ''
             default = 4 if p in (0x383CD8, 0x383CE0, 0x383CE8) else 14
-            return 'M'*next(args, default)
+            return fill*next(args, default)
         if token.startswith('%'):
             return '999'
         return ''
