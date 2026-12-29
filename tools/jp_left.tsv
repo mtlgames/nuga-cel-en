@@ -1,0 +1,432 @@
+# key	run	reason   (Japanese left in the build; tools/ref_check.py fails on any run not listed)
+PH1	あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよ	Kana or Kanji page of the English name entry: typed characters stay Japanese by design
+PH1	らりるれろわをん	Kana or Kanji page of the English name entry: typed characters stay Japanese by design
+PH1	壱弐参肆伍陸漆捌玖拾佰阡萬零	Kana or Kanji page of the English name entry: typed characters stay Japanese by design
+PH1	奄鰍汲撃高獅盾垂曹窒唐狽浮魔翌�ｙｚ�	Kana or Kanji page of the English name entry: typed characters stay Japanese by design
+PH1	汲処泣	Kana or Kanji page of the English name entry: typed characters stay Japanese by design
+PH1	汲序	Kana or Kanji page of the English name entry: typed characters stay Japanese by design
+elf@37F5CA	眞痙	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@37F606	菽渉柄	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@37F61E	戝囮	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@37F680	痙戝	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@37F68C	痙戝	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@37F698	痙戝	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@380E58	囮劔劔	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@380E60	囮劔劔	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@381512	吏劔	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38158A	吏劔	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@381A74	芙攷	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@381CF2	疏膵瓩	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@381D49	華隆	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@381D60	恬狐	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@383E70	隠腺唯截	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@383E9C	気垢鼎	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@383EB0	瓩蹐	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@383ED8	ゥ愁	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@383F42	祈孝戳	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@383F7E	烏僭	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@383FB2	幽姨	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@383FE6	瓷薨蹣	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@384006	雨繍	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@384048	絳薔飫	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@384074	広鏑儉	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38407C	甅蹲	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@3840A0	ギ庚筆娥	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@3840D8	起鮮逼娟	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38413E	ケ撤蘖	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38416C	渦讐猷	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@3841A4	迭由抒	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@3841D8	輯百儡欖	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@384212	週禅抖	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38427C	シ鰻昂酬娵	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@3842DE	更郵	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@384312	浦兀欹	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@384322	綺餾	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38434C	瓢抻	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@384422	疑歐	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38444C	廟兩	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38445C	綫軅	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@3844A4	蟻疎殿拌	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@3844D2	ッ甲秒嫦歟	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38453A	硬電歸	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38456C	稿銃兎	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@38459E	映鞠蒜庸嫻	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf@389F58	劔劔劔	bytes of a binary table that happen to decode as kanji; not a string (no text pointer)
+elf_3824D0	リロ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_3824D0	読み込み失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382520	リロ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382520	読み込み失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382580	リロ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382580	読み込み失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382710	だぞ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382710	だな	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382710	スクリプトエラ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382710	番号	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382740	スクリプトの起動に失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382DE0	ドを初期化します	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_382DE0	メモリ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C320	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C350	ファイルを超えるリクエストがありました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C350	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C3A0	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C3D0	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C410	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C450	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C490	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C4C0	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C4F0	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C520	再チャレンジ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C520	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C558	再生不可	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C590	失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C5E0	ファイルキャッシュ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C5E0	最大	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C670	ちょっと引数おかしいから	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C670	に失敗しました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C670	勘弁してくり	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C6D0	に失敗しました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C6D0	登録最大数を増やしてください	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C720	です	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C720	に失敗しました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C720	未使用のメモリ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C770	です	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C770	に失敗しました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C770	サイズが	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C7C0	です	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C7C0	に失敗しました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C7C0	メモリ登録されていない	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C820	すでに登録されている名前でした	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C820	に失敗しました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C890	が大きすぎです	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C890	に失敗しました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C890	要求サイズ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C8E0	です	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C8E0	に失敗しました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C8E0	未使用のメモリ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C930	がないです	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C930	に失敗しました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C930	増やしてください	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C930	空き	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C990	です	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C990	に失敗しました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38C990	未使用のメモリ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38CCB0	メモリ確保失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38CD80	そんなポイントにゃぁい	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38CDC0	ファイルにないアニメ番号を発行されました	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38CE90	してない	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38CEC0	ベクトル指定エラ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38CEF0	範囲外	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38CF80	が呼び出されてもうた	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38D070	されてません	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38D0A0	ない	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38D0D0	ない	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38D100	されてません	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38D130	番号がおかしい	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38D1C0	の空き容量が足りませんでした	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38D230	が足りません	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38D230	を中止します	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38D230	作業用空き	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38D270	がニャい	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38DBF0	顔絵の位置に変な値が入力された	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38DC40	メモリ確保失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38DD90	ファイル	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38DD90	ファイルがない	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_38E130	埼玉	name inside the ward -fx resource table, not text on screen
+elf_3903C0	マヤ	lookup key of the ending table, compared by the code and not drawn
+elf_3903D0	レイア	lookup key of the ending table, compared by the code and not drawn
+elf_3903E0	ピヨ	lookup key of the ending table, compared by the code and not drawn
+elf_3903F0	セレナ	lookup key of the ending table, compared by the code and not drawn
+elf_390400	ムラサキ	lookup key of the ending table, compared by the code and not drawn
+elf_390420	弱肉強食	lookup key of the ending table, compared by the code and not drawn
+elf_390430	バッド	lookup key of the ending table, compared by the code and not drawn
+elf_390440	終端記号	lookup key of the ending table, compared by the code and not drawn
+elf_3904A0	だぞ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_3904A0	だな	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_3904A0	スクリプトエラ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_3904A0	番号	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_3904D0	スクリプトの起動に失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_391910	スクリプトな	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_391940	スクリプトの起動に失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_391970	不正な数値です	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_391A50	開始	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_391A80	スクリプトな	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_391AA0	キルエフェクト	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_391AC0	スクリプトの起動に失敗	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_391E10	味方	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_391E30	差分	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_391FF8	場所	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392010	支配力	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392020	支配力	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392030	侵略	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392030	防衛	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_3921A0	キャンセル	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_3921B0	キャンセル	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_3921C0	チェック	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_3921D0	チェック	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_3923A0	属性にその数値は使われていない	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392B50	エラ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392B50	修正します	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392B80	エラ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392B80	修正します	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392CB0	エクセルのデ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392CB0	キル対象人数	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392CB0	タが不正です	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392D20	人目	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392D60	ゲット	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392D60	番をタ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392D90	エクセルのデ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392D90	タが不正です	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392D90	属性	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392D90	藍衰	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392EF0	自分対象の技はタゲ移動なし	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392F10	アガレスト風ライン	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392F10	エクセルのデ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392F10	タが不正です	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392F10	タゲタイプ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392F50	エクセルのデ	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392F50	ガレスト風ライン	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392F50	タが不正です	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_392F50	単体複数	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_393370	たたかう	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_393370	強引に脱出	developer error message of the executable, not part of the translation (docs/re/marker.md)
+elf_393370	相手決め	developer error message of the executable, not part of the translation (docs/re/marker.md)
+event_001_0084D4	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_002_006148	トリアル開始	script log instruction (opcode 0C): the developers' trace, never drawn
+event_002_006148	編成画面でのチュ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_002_007FA0	トリアル開始	script log instruction (opcode 0C): the developers' trace, never drawn
+event_002_007FA0	戦闘画面でのチュ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_006_0038B0	マヤ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_006_003928	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_006_0039A0	ピヨ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_006_003A18	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_006_003A90	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_007_002CCC	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_015_002BB0	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_015_002C28	ル好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_015_003508	に加入	script log instruction (opcode 0C): the developers' trace, never drawn
+event_015_003508	ティ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_015_003508	ルがパ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_001A28	マヤが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_001AA8	レイアが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_001B2C	ピヨが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_001BAC	セレナが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_001C30	ムラサキが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_001CB4	ルが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_00247C	マヤが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_0024FC	レイアが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_00257C	ピヨが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_0025FC	セレナが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_00267C	ムラサキが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_034_002700	ルが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_001A6C	マヤが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_001AEC	レイアが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_001B70	ピヨが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_001BF0	セレナが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_001C74	ムラサキが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_001CF8	ルが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_0024C0	マヤが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_002540	レイアが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_0025C0	ピヨが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_002640	セレナが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_0026C0	ムラサキが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_039_002744	ルが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_001A40	マヤが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_001AC0	レイアが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_001B44	ピヨが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_001BC4	セレナが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_001C48	ムラサキが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_001CCC	ルが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_002494	マヤが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_002514	レイアが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_002594	ピヨが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_002614	セレナが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_002694	ムラサキが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_044_002718	ルが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_0023FC	マヤが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_00247C	レイアが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_002500	ピヨが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_002580	セレナが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_002604	ムラサキが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_002688	ルが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_002E28	マヤが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_002EA8	レイアが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_002F28	ピヨが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_002FA8	セレナが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_003028	ムラサキが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_049_0030AC	ルが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_001A2C	マヤが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_001AAC	レイアが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_001B30	ピヨが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_001BB0	セレナが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_001C34	ムラサキが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_001CB8	ルが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_002480	マヤが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_002500	レイアが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_002580	ピヨが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_002600	セレナが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_002680	ムラサキが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_054_002704	ルが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_001A5C	マヤが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_001ADC	レイアが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_001B60	ピヨが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_001BE0	セレナが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_001C64	ムラサキが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_001CE8	ルが加入されたよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_0024B0	マヤが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_002530	レイアが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_0025B0	ピヨが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_002630	セレナが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_0026B0	ムラサキが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_059_002734	ルが離脱したよ	script log instruction (opcode 0C): the developers' trace, never drawn
+event_062_00547C	ザンビ離脱	script log instruction (opcode 0C): the developers' trace, never drawn
+event_062_005548	ザンビ離脱	script log instruction (opcode 0C): the developers' trace, never drawn
+event_062_005614	ザンビ離脱	script log instruction (opcode 0C): the developers' trace, never drawn
+event_062_0056E0	ザンビ離脱	script log instruction (opcode 0C): the developers' trace, never drawn
+event_062_0057AC	ザンビ離脱	script log instruction (opcode 0C): the developers' trace, never drawn
+event_062_005878	ザンビ離脱	script log instruction (opcode 0C): the developers' trace, never drawn
+event_072_003438	マヤ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_073_002F5C	マヤ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_074_004430	マヤ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_075_004120	マヤ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_076_00334C	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_077_003394	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_078_0032F0	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_079_001C64	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_079_003A70	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_079_004B10	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_080_0017F0	ピヨ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_080_0022FC	ピヨ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_080_002360	マヤ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_080_0047BC	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_080_004D44	ピヨ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_081_0047B0	ピヨ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_082_00302C	ピヨ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_083_003A90	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_083_004324	ピヨ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_084_002F48	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_085_0028FC	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_085_003408	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_085_0037E0	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_086_002DC8	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_086_003C70	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_087_002BFC	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_087_003510	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_088_001924	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_088_001AEC	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_088_0027D4	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_088_0030B8	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_088_004260	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_089_002520	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_089_0026A0	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_089_003D2C	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_089_00401C	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_089_004980	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_090_003844	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_091_0038E8	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_091_0041C0	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_092_002D74	ル好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_093_002830	ル好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_094_001C10	ル好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_094_002D04	ル好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_094_004674	ル好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_095_004638	ル好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_096_001650	マヤ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_097_001614	マヤ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_098_001638	マヤ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_099_001690	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_100_001628	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_101_0016E8	レイア好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_102_001658	ピヨ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_103_001668	ピヨ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_104_0017BC	ピヨ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_105_001654	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_106_0016C8	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_107_00165C	セレナ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_108_0016A0	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_109_001818	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_110_001728	ムラサキ好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_111_001628	ル好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_112_00171C	ル好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+event_113_001700	ル好感度	script log instruction (opcode 0C): the developers' trace, never drawn
+keyboard_37D314	あぁアァ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D334	いぃイィゐヰ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D354	うぅウゥヴ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D374	えぇエェゑヱ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D394	おぉオォ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D3B4	かがカガヵ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D3D4	きぎキギ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D3F4	くぐクグ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D414	けげケゲヶ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D434	こごコゴ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D454	さざサザ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D474	しじシジ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D494	すずスズ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D4B4	せぜセゼ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D4D4	そぞソゾ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D4F4	ただタダ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D514	ちぢチヂ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D534	つづっツヅッ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D554	てでテデ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D574	とどトド	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D594	なナ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D5B4	にニ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D5D4	ぬヌ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D5F4	ねネ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D614	のノ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D634	はばぱハバパ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D654	ひびぴヒビピ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D674	ふぶぷフブプ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D694	へべぺヘベペ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D6B4	ほぼぽホボポ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D6D4	まマ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D6F4	みミ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D714	むム	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D734	めメ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D754	もモ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D774	やゃヤャ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D794	ゆゅユュ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D7B4	よょヨョ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D7D4	英字	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D7F4	数字	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D814	らラ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D834	りリ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D854	るル	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D874	れレ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D894	ろロ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D8B4	わゎワヮ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D8D4	をヲ	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D8F4	んン	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D934	第二水準	kana variants of one cell of the name entry: the Kana page stays so that kana names can be typed
+keyboard_37D950	あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよ英数らりるれろわをん記難	original grid of the name entry; the English pages are built in PH[1] (tools/keypad.py)
+keyboard_37D9C0	奄鰍汲撃高獅盾垂曹窒唐狽浮魔翌�ｙｚ�	original grid of the name entry; the English pages are built in PH[1] (tools/keypad.py)
+keyboard_37DA40	壱弐参肆伍陸漆捌玖拾佰阡萬零	original grid of the name entry; the English pages are built in PH[1] (tools/keypad.py)
+minku_502_001E44	クリプト	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_502_001E44	一日のはじまり	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_001204	クリプト	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_001204	ルドマップパ	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_00141C	メインメニュ	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_00141C	継続	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_0014F0	ばっくは	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_0014F0	カウント	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_0016D0	ト終了	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_001784	メインメニュ	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_001784	終了	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_001844	イベント発生	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_0018FC	戦闘発生	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_503_0019D8	ダンジョン探索発生	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_504_001204	クリプト	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_504_001204	日の終わりの処理	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_505_0011E4	よるイベント	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_505_0011E4	クリプト	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_548_0011E4	クリプト	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_548_0011E4	夜の侵略	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_549_0011E4	クリプト	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_549_0011E4	朝の侵略	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_550_0011E4	クリプト	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_550_0011E4	朝のイベント	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_551_001224	クリプト	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_551_001224	戦闘	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_552_001204	クリプト	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_552_001204	ダンジョン	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_553_029D04	クリプト	script log instruction (opcode 0C): the developers' trace, never drawn
+minku_553_029D04	ムオ	script log instruction (opcode 0C): the developers' trace, never drawn

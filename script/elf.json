@@ -2789,7 +2789,7 @@
   ],
   "box": "ui",
   "jp": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]%s と %s を %s に#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]合成して使用します。",
-  "en": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]Make %s and %s into %s#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]and use it.",
+  "en": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]Mix %s and %s into %s#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]to use.",
   "status": "done",
   "notes": ""
  },
@@ -3431,7 +3431,7 @@
   ],
   "box": "ui",
   "jp": "%sの",
-  "en": "%s's",
+  "en": "%s's ",
   "status": "done",
   "notes": ""
  },

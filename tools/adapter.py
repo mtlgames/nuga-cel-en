@@ -7,6 +7,7 @@ import json
 import re
 from pathlib import Path
 
+import fields
 import vwf
 import windows
 from marker import protected
@@ -79,19 +80,44 @@ def wrap(entry, text):
     sizes = [(px, factor) for group, px, rows, factor in boxes(entry) if group in WRAP and rows > 1]
     if not sizes or '#Pos' in text or not is_text(entry):
         return text
+
+    def over(line, before):
+        """`before` is the text ahead of the line: it has used up that many of the format's arguments."""
+        if fields.formatted(entry):
+            return any(fields.layout(line, factor, fields.values(entry, factor)[before.count('%s'):])[0][1] > px
+                       for px, factor in sizes)
+        return any(ink(''.join(shown(entry, line)), factor) > px for px, factor in sizes)
+
     out = []
     for part in text.split(NEWLINE):
         line = ''
         for word in part.split(' '):
             trial = f'{line} {word}' if line else word
-            flat = ''.join(shown(entry, trial))
-            if line and any(ink(flat, factor) > px for px, factor in sizes):
+            if line and over(trial, ''.join(out)):
                 out.append(line)
                 line = word
             else:
                 line = trial
         out.append(line)
     return NEWLINE.join(out)
+
+
+def format_problems(entry, group, px, rows, factor, text):
+    """A format string of the executable, filled with the widest strings the game has for each slot."""
+    base = 1.0 if '#Scale' in text else factor   # text ahead of the first #Scale is drawn at full size
+    if group == 'synthesis':   # one line that names two ingredients and the result: measure every recipe
+        filled = [(recipe, fields.layout(text, base, recipe)) for recipe in fields.recipes()]
+    else:
+        filled = [(None, fields.layout(text, base, fields.values(entry, factor)))]
+    bad = []
+    recipe, lines = max(filled, key=lambda f: max(px for _, px in f[1]))
+    line, wide = max(lines, key=lambda x: x[1])
+    if wide > px:
+        bad.append(f'{group}: {wide}px of {px}px: {line!r}')
+    tall = max(len(fields.layout(s, base)) for s in re.split(r'#Pos\[[^]]*\]', text))
+    if tall > rows:
+        bad.append(f'{group}: {tall} rows, room for {rows}')
+    return bad
 
 
 def width_problems(entry, en):
@@ -105,6 +131,11 @@ def width_problems(entry, en):
         if group == 'input':
             if len(en) > 6:
                 bad.append(f'name entry: {len(en)} letters, room for 6')
+            continue
+        if fields.formatted(entry):
+            # The year, month and day are joined into one line of the save slot: elf_383CF0 measures them there.
+            if group != 'date':
+                bad += format_problems(entry, group, px, rows, factor, text)
             continue
         widths = [re.sub(r' +/$', '', s) if group == 'stats' else s     # the slash between HP and maximum HP
                   for s in shown(entry, text)]

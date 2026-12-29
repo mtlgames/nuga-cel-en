@@ -95,10 +95,8 @@ def given_name_first(elf):
         elf[addr-BASE:addr-BASE+size] = new
 
 
-def patch_elf(data, pool):
-    out = bytearray(data)
-    pos, start = unpack_from('<II', out, PHDR+4)
-    require(start == SEGMENT and pos + unpack_from('<I', out, PHDR+16)[0] == len(out), 'PH[1]')
+def assemble():
+    """(code block of english.asm, {label: address})."""
     with TemporaryDirectory() as tmp:
         tools = ROOT/'tools'
         subprocess.run([tools/'armips/armips.exe', tools/'english.asm', '-sym', 'english.sym'], cwd=tmp, check=True)
@@ -108,6 +106,14 @@ def patch_elf(data, pool):
             addr, _, name = line.strip('\x1a').partition(' ')
             if name:
                 symbols[name.strip().lower()] = int(addr, 16)
+    return code, symbols
+
+
+def patch_elf(data, pool):
+    out = bytearray(data)
+    pos, start = unpack_from('<II', out, PHDR+4)
+    require(start == SEGMENT and pos + unpack_from('<I', out, PHDR+16)[0] == len(out), 'PH[1]')
+    code, symbols = assemble()
     at = symbols['advances'] - CODE
     code[at:at+1024] = pack('<256f', *vwf.advances())
     out.extend(bytes(-len(out) % 4))

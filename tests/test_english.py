@@ -2,7 +2,7 @@
 import json
 import sys
 from pathlib import Path
-from struct import pack, unpack_from
+from struct import pack, pack_into, unpack_from
 
 import numpy as np
 import pytest
@@ -13,12 +13,15 @@ import adapter  # noqa: E402
 import art2  # noqa: E402
 import disc_check  # noqa: E402
 import english  # noqa: E402
+import fields  # noqa: E402
 import findings  # noqa: E402
 import gfx  # noqa: E402
 import keypad  # noqa: E402
 import movies  # noqa: E402
 import phase6_check  # noqa: E402
+import ref_check  # noqa: E402
 import vwf  # noqa: E402
+from elf_text import END  # noqa: E402
 
 ROW = next(r for r in json.loads((ROOT/'script/event_003.json').read_text(encoding='utf8'))
            if r['box'] == 'dialogue' and r['en'])
@@ -27,11 +30,90 @@ LUT = bytes(range(256))
 
 def test_disc_check_finds_a_byte_outside_the_allowed_ranges():
     old = bytes(16)
-    new = bytearray(old + b'appended')
+    new = bytearray(old + b'more')
     new[2] = new[9] = 1
-    assert disc_check.stray(old, bytes(new), [(2, 1)]) == [9]
-    assert disc_check.stray(old, bytes(new), [(0, 16)]) == []
-    assert disc_check.stray(old, old[:8], [(0, 16)]) == [8]
+    assert disc_check.stray(old, bytes(new), [(2, 1), (16, 4)]) == [9]
+    assert disc_check.stray(old, bytes(new), [(0, 16)]) == [16, 17, 18, 19]     # growth has to be declared
+    assert disc_check.stray(old, old[:8], [(0, 8)]) == list(range(8, 16))
+    assert disc_check.overlaps([(0, 4), (8, 4), (3, 2), (8, 4)]) == [(3, 2)]
+
+
+def grown_elf():
+    """A blank executable and the same with a second segment of 32 bytes."""
+    old = bytes(0x3A0001 - english.BASE)
+    pos = -(-len(old) // 16)*16
+    new = bytearray(old.ljust(pos, b'\0') + bytes(32))
+    pack_into('<I', new, english.PHDR+4, pos)
+    pack_into('<II', new, english.PHDR+16, 32, 32)
+    return old, new
+
+
+def test_disc_check_rejects_a_byte_after_the_second_segment():
+    old, new = grown_elf()
+    assert disc_check.elf_problems(old, bytes(new), []) == []
+    assert disc_check.elf_problems(old, bytes(new) + b'\1', [])
+    new[len(old)] = 1                   # the padding up to 16 bytes
+    assert disc_check.elf_problems(old, bytes(new), [])
+
+
+def test_disc_check_allows_only_glyph_and_palette_changes_in_the_font():
+    font = b'ART2' + pack('<3I', 4, 256, 256) + bytes(16 + 256*128 + 64)
+    drawn = bytearray(font)
+    drawn[disc_check.FONT_PALETTE] = 1
+    drawn[32 + (ord('A')//16*28)*128 + ord('A') % 16*8] = 1
+    assert disc_check.font_problems(font, bytes(drawn), LUT) == []
+    assert disc_check.font_problems(font, b'X' + bytes(drawn[1:]), LUT)          # ART2 -> XRT2
+    drawn[32 + 100*128 + 100] = 1       # cell 0x3C is no glyph of the English font
+    assert disc_check.font_problems(font, bytes(drawn), bytes(256))
+
+
+def synthesis_images():
+    """The synthesis prompt's two instructions and string, before and after moving the string to PH[1]."""
+    row = next(r for r in json.loads((ROOT/'script/elf.json').read_text(encoding='utf8')) if r['id'] == 'elf_38EEB0')
+    old = bytearray(END - english.BASE)
+    (hi, lo), = row['ptr']
+    pack_into('<I', old, hi - english.BASE, 0x3C070039)     # lui a3, 0x39
+    pack_into('<I', old, lo - english.BASE, 0x24E5EEB0)     # addiu a1, a3, -0x1150
+    at = row['offset'] - english.BASE
+    jp = english.codec.encode(row['jp'])
+    old[at:at+len(jp)] = jp
+    pos = len(old)
+    new = old + ref_check.intended(row) + b'\0'
+    pack_into('<I', new, english.PHDR+4, pos)
+    pack_into('<I', new, hi - english.BASE, 0x3C070198)
+    pack_into('<I', new, lo - english.BASE, 0x24E55000)
+    return row, old, new
+
+
+def test_a_prompt_pointed_back_at_the_japanese_is_reported():
+    row, old, new = synthesis_images()
+    assert ref_check.follow_elf(old, new, [row]) == ([], 1)
+    assert ref_check.stale(new, [row]) == []
+    for p in row['ptr'][0]:                                 # the two original instructions again
+        new[p - english.BASE:p - english.BASE + 4] = old[p - english.BASE:p - english.BASE + 4]
+    assert ref_check.follow_elf(old, new, [row])[0]
+    assert ref_check.stale(new, [row])
+
+
+def test_every_recipe_fits_the_synthesis_line_at_its_real_width():
+    row = synthesis_images()[0]
+    assert len(fields.recipes()) == 90
+    assert not adapter.width_problems(row, row['en'])
+    long = row['en'].replace('to use.', 'and use it.')
+    assert any(p.startswith('synthesis') for p in adapter.width_problems(row, long))
+
+
+def test_substitutions_use_the_widest_string_the_game_has():
+    typed = fields.typed()
+    assert len(typed) == 6 and vwf.measure(typed) == vwf.measure('WWWWWW') == 90      # M is as wide as W
+    assert vwf.measure(fields.candidates('n3')[0]) == 72        # full-width digits, not 'M's
+    assert max(map(vwf.measure, fields.candidates('item'))) >= 130
+    prefix = fields.candidates('prefix')
+    name = fields.widest(fields.candidates('name'))
+    assert vwf.measure(name) > vwf.measure(typed)               # a listed name is wider still
+    assert any(p.startswith(f'{name}: ') for p in prefix) and f"{name}'s " in prefix    # with the space
+    for box in ('OriginChara_name', 'OriginRandName_name'):
+        assert not adapter.width_problems({'id': 'sd_00_000000', 'box': box, 'offset': 0, 'jp': '名', 'max': 31}, typed)
 
 
 def test_measure_rounds_each_letter_like_the_engine():

@@ -1,18 +1,25 @@
-"""Nothing on the English disc differs from the Japanese one outside the places the build is meant to write.
+"""The English disc holds exactly the writes the build declares, and the game reads the intended text through them.
 
     python -X utf8 tools/disc_check.py [BUILD]       # default build/nuga_cel_en.iso
 
-Both discs are unpacked (files move on the English disc, so the images cannot be compared directly). Allowed:
-- slpm_551.93: the pointer slots of script/elf.json, the hook and patch sites listed here, and data appended after it;
-- UNION archives: string fields, their pointer and length words and appended script text; the textures named in
-  gfx/*.tsv; the HalfFont (01_minku member 0);
-- every other file: nothing.
-Exit code 0 when that holds; else the first stray offsets of each file.
+Three discs are unpacked (files move on the English disc, so the images cannot be compared directly): the Japanese
+one, the build, and the Japanese one with the build's edits applied afresh.
+- The build equals the fresh edit byte for byte: every write has its expected new bytes, nothing else is on the disc.
+- The fresh edit differs from the Japanese disc only in declared ranges, which do not overlap:
+  - slpm_551.93: the pointer slots of script/elf.json, the hook and patch sites listed here, and the second segment,
+    exactly as long as its program header says;
+  - UNION archives: string fields, their pointer and length words, script text appended for the longer lines (the
+    member grows by those blocks and its sector padding, no more); the textures named in gfx/*.tsv; in the HalfFont
+    (01_minku member 0) the cells of the English glyphs and the palette;
+  - every other file: nothing.
+- tools/ref_check.py: every pointer leads to the intended text, nothing still reads the Japanese of a translated row,
+  and every Japanese run left has a reason.
+Exit code 0 when all hold.
 """
-import json
 import subprocess
 import sys
 from pathlib import Path
+from struct import unpack_from
 from tempfile import TemporaryDirectory
 
 import numpy as np
@@ -22,12 +29,16 @@ import english
 import gfx
 import insert
 import keypad
+import ref_check
+import vwf
 from stcm import require, subfiles, u32
-from uni import read_uni
+from uni import SECTOR, read_uni
 
 ROOT = Path(__file__).resolve().parents[1]
+ORIGINAL = ROOT/'rom/Nuga-Cel!.iso'
 BASE = english.BASE
-SCRIPT_ARCHIVES = {'01_minku.uni': 'minku', '02_sd.uni': 'sd', '05_event.uni': 'event'}
+SCRIPT_ARCHIVES = ref_check.ARCHIVES
+FONT_ROW, FONT_PALETTE = 128, 32 + 256*128
 # (address, bytes) of the code and data the build patches in place.
 SITES = [
     (0x250, 2), (0x54 + 4, 4), (0x54 + 16, 8),                  # file offsets: InitHeap, PH[1]
@@ -51,33 +62,41 @@ def unpack(image, folder):
     return Path(folder)/'files'
 
 
+def files(root):
+    """Relative paths in lower case: the inserter writes its own spelling of an archive's name."""
+    return {p.relative_to(root).as_posix().lower() for p in root.rglob('*') if p.is_file()}
+
+
+def padded(size):
+    return -(-size // SECTOR)*SECTOR
+
+
 def stray(old, new, allowed):
-    """Offsets of bytes that differ within len(old) and lie in no allowed (start, size)."""
+    """Offsets of bytes that differ, or that only one of the two has, and lie in no allowed (start, size)."""
     n = min(len(old), len(new))
-    changed = np.frombuffer(old, np.uint8, n) != np.frombuffer(new, np.uint8, n)
+    changed = np.ones(max(len(old), len(new)), bool)
+    changed[:n] = np.frombuffer(old, np.uint8, n) != np.frombuffer(new, np.uint8, n)
     for start, size in allowed:
         changed[start:start+size] = False
-    out = np.flatnonzero(changed).tolist()
-    if len(new) < len(old):
-        out.append(len(new))
+    return np.flatnonzero(changed).tolist()
+
+
+def overlaps(ranges):
+    """Declared writes that share a byte with the one before them."""
+    out, end = [], 0
+    for start, size in sorted(set(ranges)):
+        if start < end:
+            out.append((start, size))
+        end = max(end, start + size)
     return out
 
 
-def banks():
-    """{archive prefix: {member: rows}} and the ELF rows."""
-    members, elf = {}, []
-    for path in sorted((ROOT/'script').glob('*.json')):
-        rows = json.loads(path.read_text(encoding='utf-8'))
-        prefix = path.stem.split('_')[0]
-        if path.stem == 'elf':
-            elf = rows
-            continue
-        if path.stem != 'sd_18':    # the tooltip table is rebuilt whole; elsewhere only rows with English are written
-            rows = [row for row in rows if row['en'] and row['status'] != 'data']
-        if prefix in SCRIPT_ARCHIVES.values() and rows:
-            for member in rows[0].get('members', [int(path.stem.split('_')[1])]):
-                members.setdefault(prefix, {})[member] = rows
-    return members, elf
+def report(label, old, new, allowed):
+    bad = [f'{label}: declared writes overlap at {start:#x}' for start, _ in overlaps(allowed)]
+    at = stray(old, new, allowed)
+    if at:
+        bad.append(f'{label}: {len(at)} stray bytes, first at offsets {[hex(x) for x in at[:8]]}')
+    return bad
 
 
 def elf_allowed(rows):
@@ -90,25 +109,56 @@ def elf_allowed(rows):
     return out
 
 
-def script_allowed(data, rows):
-    """(ranges, end of the original script): anything after the end may be appended text."""
+def elf_problems(old, new, rows):
+    """The executable grows by its second segment only: padding to 16 bytes, then what the program header declares."""
+    pos, size = unpack_from('<I', new, english.PHDR+4)[0], unpack_from('<I', new, english.PHDR+16)[0]
+    bad = []
+    if pos != -(-len(old) // 16)*16 or not 0 < size <= english.LIMIT or len(new) != pos + size:
+        bad.append(f'executable: {len(new):#x} bytes, the second segment declares {size:#x} at {pos:#x}')
+    if any(new[len(old):pos]):
+        bad.append('executable: data in the padding before the second segment')
+    return bad + report('executable', old, new, elf_allowed(rows) + [(len(old), max(pos + size - len(old), 0))])
+
+
+def font_allowed(lut):
+    cells = {lut[code] for code in vwf.CHARS} | set(insert.CELLS.values()) | {vwf.SOLID}
+    out = [(FONT_PALETTE, 64)]
+    for cell in cells:
+        out += [(32 + (cell//16*28 + y)*FONT_ROW + cell % 16*8, 8) for y in range(28)]
+    return out
+
+
+def font_problems(old, new, lut):
+    bad = [] if len(old) == len(new) else ['HalfFont: size changed']
+    return bad + report('HalfFont', old, new, font_allowed(lut))
+
+
+def script_allowed(data, rows, raws):
+    """(ranges, length of the member) for a script whose longer lines are appended as new blocks."""
     head = rows[0]['base']
     parts = list(subfiles(data))
     end = head + parts[-1][1]
     out = []
+    grown = end
     for row in rows:
+        if row['id'] not in raws:
+            continue
         out += [(head + row['offset'], row['max'] + 1), (head + row['ptr'], 4)]
+        if len(raws[row['id']]) >= row['max'] + 1:
+            grown += 16 + ((len(raws[row['id']]) + 4) & ~3)
     if data[:4] == b'CLC2':
         out.append((16, 4))
     else:
         out += [(u32(data, 0x68) + (len(parts) - 1)*0x230 + 0x208, 4), (0x64, 4)]
-    return out, end
+    return out + [(end, grown - end)], max(len(data), padded(grown))
 
 
-def database_allowed(data, rows):
+def database_allowed(data, rows, raws):
+    """(ranges, length of the member). The tooltip table is rebuilt: pointers, then the strings back to back."""
     if data.startswith(b'TLL000'):
-        return [(row['ptr'], 4) for row in rows] + [(1600, len(data))]
-    return [(row['offset'], row['max'] + 1) for row in rows]
+        end = 1600 + sum(len(raws[row['id']]) + 1 for row in rows)
+        return [(row['ptr'], 4) for row in rows] + [(1600, end - 1600)], padded(end)
+    return [(row['offset'], row['max'] + 1) for row in rows if row['id'] in raws], len(data)
 
 
 def textures_allowed(data, redrawn):
@@ -116,69 +166,98 @@ def textures_allowed(data, redrawn):
             if art2.digest(data[offset:offset+size]) in redrawn]
 
 
-def archive(name, old, new, rows, redrawn):
-    """Problems in one UNION archive."""
+def member_problems(label, before, after, rows, raws, redrawn, sd):
+    """One archive member: what may change and how long it may get."""
+    allowed, length = textures_allowed(before, redrawn), len(before)
+    if rows:
+        ranges, length = (database_allowed if sd else script_allowed)(before, rows, raws)
+        allowed += ranges
     bad = []
-    with old.open('rb') as a, new.open('rb') as b:
-        pairs = zip(read_uni(a), read_uni(b), strict=True)
-        for (member, before), (other, after) in pairs:
-            require(member == other, f'{name}: member order')
-            if before == after or (name == '01_minku.uni' and member == 0 and len(before) == len(after)):
-                continue
-            allowed = textures_allowed(before, redrawn) if name in art2.ARCHIVES else []
-            grows = False
-            if member in rows:
-                if name == '02_sd.uni':
-                    ranges = database_allowed(before, rows[member])
-                    grows = before.startswith(b'TLL000')
-                    allowed += ranges
-                else:
-                    ranges, end = script_allowed(before, rows[member])
-                    allowed += ranges + [(end, len(before))]
-                    require(not any(before[end:]), f'{name}:{member}: data after the script')
-                    grows = True
-            at = stray(before, after, allowed)
-            if len(after) != len(before) and not grows:
-                at.append(min(len(after), len(before)))
-            if at:
-                bad.append(f'{name} member {member}: {len(at)} stray bytes, first at {at[0]:#x}')
-    return bad
+    if len(after) != length:
+        bad.append(f'{label}: {len(after)} bytes, the declared writes make {length}')
+    elif length > len(before):
+        end = max(start + size for start, size in ranges)       # of the declared blocks; zero padding follows
+        last = max(end, len(before))
+        allowed.append((last, length - last))
+        if any(after[end:]):
+            bad.append(f'{label}: data after the last declared block')
+    elif sd and before.startswith(b'TLL000'):
+        allowed.append((1600, len(before) - 1600))
+    return bad + report(label, before, after, allowed)
 
 
-def compare(old, new):
-    members, elf_rows = banks()
+def edits():
+    """({bank: [(row, raw)]}, {row id: raw}) as the build inserts them."""
+    banks = english.banks(english.Pool())
+    return banks, {row['id']: raw for bank in banks.values() for row, raw in bank}
+
+
+def boundary(old, new):
+    """Problems with what differs between the Japanese disc and the freshly edited one."""
+    banks, raws = edits()
+    members = {}
+    for bank, entries in banks.items():
+        name, _, number = bank.partition('_')
+        if entries and number:     # not the executable
+            rows = [row for row, _ in entries]
+            for member in rows[0].get('members') or [int(number)]:
+                members.setdefault(name, {})[member] = rows
     keys = {key for group in gfx.groups() for key in gfx.by_key(group)}
     index = [line.split('\t') for line in art2.INDEX.read_text(encoding='utf8').splitlines()]
     redrawn = {row[1] for row in index if row[0] in keys}
-    names = [{p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()} for root in (old, new)]
+    names = [files(root) for root in (old, new)]
     bad = [f'only on one disc: {name}' for name in sorted(names[0] ^ names[1])]
-    changed = 0
+    lut = (new/'slpm_551.93').read_bytes()[vwf.LUT - BASE:vwf.LUT - BASE + 256]
     for name in sorted(names[0] & names[1]):
         a, b = old/name, new/name
         if a.stat().st_size == b.stat().st_size and a.read_bytes() == b.read_bytes():
             continue
-        changed += 1
         if a.name.lower() == 'slpm_551.93':
-            at = stray(a.read_bytes(), b.read_bytes(), elf_allowed(elf_rows))
-            if at:
-                bad.append(f'{name}: {len(at)} stray bytes, first at offsets {[hex(x) for x in at[:8]]}')
+            bad += elf_problems(a.read_bytes(), b.read_bytes(), [row for row, _ in banks['elf']])
         elif a.parent.name.lower() == 'union':
             prefix = SCRIPT_ARCHIVES.get(a.name.lower())
-            bad += archive(a.name.lower(), a, b, members.get(prefix, {}), redrawn)
+            with a.open('rb') as x, b.open('rb') as y:
+                for (member, before), (other, after) in zip(read_uni(x), read_uni(y), strict=True):
+                    require(member == other, f'{name}: member order')
+                    if before == after:
+                        continue
+                    if a.name.lower() == '01_minku.uni' and member == 0:
+                        bad += font_problems(before, after, lut)
+                    else:
+                        bad += member_problems(f'{name} member {member}', before, after,
+                                               members.get(prefix, {}).get(member), raws, redrawn, prefix == 'sd')
         else:
             bad.append(f'{name}: changed')
-    return bad, changed, len(names[0])
+    return bad
+
+
+def differences(expected, built):
+    """Files of the build that are not the fresh edit, byte for byte."""
+    names = [files(root) for root in (expected, built)]
+    bad = [f'only on one disc: {name}' for name in sorted(names[0] ^ names[1])]
+    for name in sorted(names[0] & names[1]):
+        a, b = (expected/name).read_bytes(), (built/name).read_bytes()
+        if a != b:
+            at = stray(a, b, [])
+            bad.append(f'{name}: {len(at)} bytes are not what the build writes, first at {at[0]:#x}')
+    return bad
 
 
 def main():
     build = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT/'build/nuga_cel_en.iso'
     with TemporaryDirectory(dir=ROOT/'build') as tmp:
         folders = []
-        for label, image in (('jp', ROOT/'rom/Nuga-Cel!.iso'), ('en', build)):
+        for label, image in (('jp', ORIGINAL), ('en', build), ('expected', ORIGINAL)):
             (Path(tmp)/label).mkdir()
             folders.append(unpack(image, Path(tmp)/label))
-        bad, changed, total = compare(*folders)
-    print('\n'.join(bad) or f'{total} files, {changed} changed, every change in a declared place')
+        japanese, built, expected = folders
+        english.apply(expected)
+        bad = differences(expected, built)
+        bad += boundary(japanese, expected)
+        problems, lines, _ = ref_check.check(japanese, built)
+        bad += problems
+    print('\n'.join(lines))
+    print('\n'.join(bad[:40]) or 'the build is exactly the declared writes')
     return 1 if bad else 0
 
 

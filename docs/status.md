@@ -9,7 +9,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Text: `batches.py lint` 0 problems on 8,989 rows; every chapter has a current story-pass `ok` from codex (`work/qa/story/`).
     - Engine: proportional font, long strings in short records, English over the movies, one-byte typed names (six letters per half). One file: `tools/english.asm`; notes in `docs/re/font.md` and `docs/re/graphics.md` §6.
     - Graphics: every row of `gfx/todo.tsv` drawn at build time from `gfx/*.tsv` (generators of the large tables in `gfx/mk/`).
-  - Phase 7 (Insert, fit, check): `python -X utf8 tools/phase7_check.py` exits 0: build, tests and lint, phase 6, `tools/disc_check.py` (nothing written outside declared places), `docs/polish.md` fully ticked. `python -X utf8 tools/name_check.py` passes on this build.
+  - Phase 7 (Insert, fit, check): `python -X utf8 tools/phase7_check.py` exits 0: build, tests and lint, phase 6, `tools/fields.py`, `tools/disc_check.py`, `docs/polish.md` fully ticked. `tools/name_check.py` last passed on the build before the review fixes.
+  - Phase 7 review fixes (the three Important findings):
+    - `disc_check.py`: the build must equal a fresh application of the edits byte for byte; declared ranges, growth and font cells are checked and may not overlap.
+    - `tools/ref_check.py`: follows every pointer in the built files, looks for readers of the old Japanese, and runs `jp_left` over the executable and text members. Every run left has a reason in `tools/jp_left.tsv`.
+    - `tools/fields.py`: format strings are measured with the widest real names, full-width numbers, icons, scale changes and all 90 recipes (`tools/recipes.tsv`). This found and fixed an overflowing synthesis line (`elf_38EEB0`) and a missing space in "Name's HP restored" (`elf_38FB28`).
+  - The review's Minor finding is open: `batches.stub()` (orphaned word) runs before wrapping, so about 145 wrapped rows end on a lone word.
   - Seen in the emulator: 36 of 36 scenes (`work/qa/en/`, before the phase 7 text fixes) and all four movies (`work/qa/movies/`; 0003 re-shot after its subtitle fixes).
 - **Next (phase 8):**
   1. Set the phase 8 check in `docs/status.json` to the real command; make the manifest from a new tour of this build (`--jobs 3`, then `--resume`).
