@@ -18,6 +18,7 @@ import vwf
 ROOT = Path(__file__).resolve().parents[1]
 RECIPES = ROOT/'tools/recipes.tsv'     # result, ingredient, ingredient: sd_04 record numbers
 TYPED = 6                              # letters per half of a typed name (tools/english.asm)
+SINGLE = 10                            # letters of a single typed name (name entry mode 1, tools/english.asm)
 # What the name entry stores as one byte (docs/re/font.md). Everything else it offers takes two places for 24px.
 TYPEABLE = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?-.'"
 # Icon widths from the table at 0x29DBD0 (24-byte entries, +16). The cursor moves (width - 2) * scale.
@@ -44,7 +45,7 @@ SLOTS = {
     0x38F170: ('name',),
     0x38F690: ('name', 'weapon', 'costume', 'n3') + ('mark',)*6,
     0x38FBB0: ('item',), 0x38FC80: ('range', 'n2', 'target'),
-    0x390670: ('typed',), 0x3906C0: ('typed', 'typed'),
+    0x390670: ('single',), 0x3906C0: ('typed', 'typed'),
 }
 # %s that carries a whole screen built before (or a button label): no new ink in these fragments.
 CARRIED = {0x390E60, 0x390E80, 0x390EA0, 0x390EC0, 0x391490, 0x3914D0, 0x391510, 0x391560, 0x391580, 0x3915B0}
@@ -86,6 +87,8 @@ def candidates(kind):
         return ('９'*9,)
     if kind == 'typed':
         return (typed(),)
+    if kind == 'single':
+        return (widest(TYPEABLE)*SINGLE,)
     if kind == 'name':
         return (typed(), *names('sd_00', 'OriginChara_name'), *names('sd_09', 'OriginRandName_name'))
     if kind == 'item':
@@ -170,7 +173,20 @@ def layout(text, factor, args=()):
             continue
         lines[-1][0] += add
         lines[-1][1] += px
-    return [tuple(line) for line in lines if line[0]] or [('', 0)]
+    return [tuple(line) for line in lines]
+
+
+def height(text, factor, args):
+    """Rows the filled string takes. Each `#Pos` field starts again, so the tallest field counts."""
+    left, tall = list(args), 0
+    for field in re.split(r'##?Pos\[[^]]*\]', text):
+        n = field.count('%s')
+        lines = layout(field, factor, left[:n])
+        del left[:n]
+        while lines and not lines[-1][0]:       # a break at the end draws nothing
+            lines.pop()
+        tall = max(tall, len(lines))
+    return tall
 
 
 def disc_recipes():

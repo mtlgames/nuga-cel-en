@@ -14,7 +14,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `disc_check.py`: the build must equal a fresh application of the edits byte for byte; declared ranges, growth and font cells are checked and may not overlap.
     - `tools/ref_check.py`: follows every pointer in the built files, looks for readers of the old Japanese, and runs `jp_left` over the executable and text members. Every run left has a reason in `tools/jp_left.tsv`.
     - `tools/fields.py`: format strings are measured with the widest real names, full-width numbers, icons, scale changes and all 90 recipes (`tools/recipes.tsv`). This found and fixed an overflowing synthesis line (`elf_38EEB0`) and a missing space in "Name's HP restored" (`elf_38FB28`).
-  - The review's Minor finding is open: `batches.stub()` (orphaned word) runs before wrapping, so about 145 wrapped rows end on a lone word.
+  - Phase 7 second review fixes (its three Important findings; the ISO is byte-identical to the one before them):
+    - Every write goes through `tools/writes.py`; `disc_check.py` holds the log against the built files (still there, began from the Japanese bytes, no two overlap, nothing else differs). `ref_check.py` checks each installed jump and the assembled routines.
+    - A script pointer has to land on a string block with a sound header inside the script's declared size.
+    - The single-name prompt (`elf_390670`) is measured with ten letters; rows are counted on the filled layout, per `#Pos` field.
+  - Open Minor findings of the phase 7 reviews:
+    - `batches.stub()` (orphaned word) runs before wrapping, so about 145 wrapped rows end on a lone word.
+    - A line exactly at the box limit before `#n` is accepted (162 placements): watch in phase 8 for a skipped line.
+    - `phase7_check.py` runs neither `boxes.py` on English placements nor a branch-target check on the patched spans.
   - Seen in the emulator: 36 of 36 scenes (`work/qa/en/`, before the phase 7 text fixes) and all four movies (`work/qa/movies/`; 0003 re-shot after its subtitle fixes).
 - **Next (phase 8):**
   1. Set the phase 8 check in `docs/status.json` to the real command; make the manifest from a new tour of this build (`--jobs 3`, then `--resume`).

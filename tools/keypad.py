@@ -11,9 +11,10 @@ import json
 import re
 import sys
 from pathlib import Path
-from struct import pack, pack_into, unpack_from
+from struct import pack, unpack_from
 
 import vwf
+import writes
 from stcm import require
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -111,7 +112,7 @@ def patch(elf, base, grids, symbols):
     """Redirect the code that draws, picks and cancels. `base` is the EE address of file offset 0."""
     def word(addr, old, new):
         require(unpack_from('<I', elf, addr - base)[0] == old, f'name entry site {addr:#x}')
-        pack_into('<I', elf, addr - base, new)
+        writes.pack('<I', elf, addr - base, new)
 
     for page, (name, sites) in GRIDS.items():
         low = int(name.split('_')[1], 16) & 0xFFFF

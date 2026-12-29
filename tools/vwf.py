@@ -15,6 +15,7 @@ from struct import unpack_from
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+import writes
 from uni import read_uni, write_uni
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -91,20 +92,25 @@ def patch_font(data, lut):
             raise ValueError(f'no cell for {char!r}')
         for y, row in enumerate(cell_pixels(char)):
             start = 32 + (cell//16*28 + y)*128 + cell % 16*8
-            out[start:start+8] = bytes(a | b << 4 for a, b in zip(row[::2], row[1::2]))
+            writes.put(out, start, bytes(a | b << 4 for a, b in zip(row[::2], row[1::2])))
     # tools/movies.py draws with the texture's own palette (after the pixels), without the halo.
-    out[32 + 256*128:32 + 256*128 + 64] = b''.join(bytes((255, 255, 255, a)) for a in (0, 0, 0x50, *[0x80]*13))
+    writes.put(out, 32 + 256*128, b''.join(bytes((255, 255, 255, a)) for a in (0, 0, 0x50, *[0x80]*13)))
     for y in range(28):
         start = 32 + (SOLID//16*28 + y)*128 + SOLID % 16*8
-        out[start:start+8] = bytes([0x33]*8)
+        writes.put(out, start, bytes([0x33]*8))
     return out
+
+
+def _font_member(data, lut):
+    with writes.to('union/01_minku.uni#0'):
+        return patch_font(data, lut)
 
 
 def patch_archive(path, lut):
     """HalfFont is member 0 of 01_minku.uni."""
     tmp = path.with_suffix('.new')
     with path.open('rb') as source, tmp.open('xb') as dest:
-        write_uni(dest, ((m, patch_font(d, lut) if m == 0 else d) for m, d in read_uni(source)))
+        write_uni(dest, ((m, _font_member(d, lut) if m == 0 else d) for m, d in read_uni(source)))
     tmp.replace(path)
 
 

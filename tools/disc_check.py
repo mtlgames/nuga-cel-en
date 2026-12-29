@@ -4,6 +4,8 @@
 
 Three discs are unpacked (files move on the English disc, so the images cannot be compared directly): the Japanese
 one, the build, and the Japanese one with the build's edits applied afresh.
+- The write log of that fresh edit (tools/writes.py) holds on the build: every write is still there, began from the
+  Japanese bytes and overlaps no other, and nothing else differs but zero padding.
 - The build equals the fresh edit byte for byte: every write has its expected new bytes, nothing else is on the disc.
 - The fresh edit differs from the Japanese disc only in declared ranges, which do not overlap:
   - slpm_551.93: the pointer slots of script/elf.json, the hook and patch sites listed here, and the second segment,
@@ -31,6 +33,7 @@ import insert
 import keypad
 import ref_check
 import vwf
+import writes
 from stcm import require, subfiles, u32
 from uni import SECTOR, read_uni
 
@@ -82,9 +85,9 @@ def stray(old, new, allowed):
 
 
 def overlaps(ranges):
-    """Declared writes that share a byte with the one before them."""
+    """Declared writes that share a byte with the one before them; the same range twice counts."""
     out, end = [], 0
-    for start, size in sorted(set(ranges)):
+    for start, size in sorted(ranges):
         if start < end:
             out.append((start, size))
         end = max(end, start + size)
@@ -97,6 +100,43 @@ def report(label, old, new, allowed):
     if at:
         bad.append(f'{label}: {len(at)} stray bytes, first at offsets {[hex(x) for x in at[:8]]}')
     return bad
+
+
+def log_problems(label, old, new, records, zero_from):
+    """The build's write log against the finished file (or member): every write still holds its bytes, started from the
+    bytes of the Japanese disc and overlaps no other; anything else that differs is zero padding from `zero_from` on."""
+    bad = [f'{label}: two writes at {start:#x}' for start, _ in overlaps([(at, len(b)) for at, _, b in records])]
+    for at, before, after in records:
+        had = old[at:at+len(before)]        # past the original's end the build writes over its own zero padding
+        if before[:len(had)] != had or any(before[len(had):]):
+            bad.append(f'{label}: the write at {at:#x} did not start from the original bytes')
+        if new[at:at+len(after)] != after:
+            bad.append(f'{label}: the write at {at:#x} is not in the finished file')
+    stray_at = stray(old, new, [(at, len(after)) for at, _, after in records])
+    unlogged = [x for x in stray_at if x < zero_from or x < len(new) and new[x]]
+    if unlogged:
+        bad.append(f'{label}: {len(unlogged)} bytes changed by no logged write, first at {unlogged[0]:#x}')
+    return bad
+
+
+def written(japanese, built, log):
+    """log_problems over every file and UNION member that differs or has logged writes."""
+    bad, log = [], dict(log)
+    for name in sorted(files(japanese) & files(built)):
+        a, b = japanese/name, built/name
+        if name.startswith('union/'):
+            with a.open('rb') as x, b.open('rb') as y:
+                for (member, before), (_, after) in zip(read_uni(x), read_uni(y), strict=True):
+                    records = log.pop(f'{name}#{member}', [])
+                    if records or before != after:
+                        tail = 1600 if before.startswith(b'TLL000') else len(before)
+                        bad += log_problems(f'{name} member {member}', before, after, records, tail)
+        else:
+            before, after = a.read_bytes(), b.read_bytes()
+            records = log.pop(name, [])
+            if records or before != after:
+                bad += log_problems(name, before, after, records, len(before))
+    return bad + [f'{target}: written, but not on the disc' for target in sorted(log)]
 
 
 def elf_allowed(rows):
@@ -252,7 +292,8 @@ def main():
             folders.append(unpack(image, Path(tmp)/label))
         japanese, built, expected = folders
         english.apply(expected)
-        bad = differences(expected, built)
+        bad = written(japanese, built, writes.LOG)
+        bad += differences(expected, built)
         bad += boundary(japanese, expected)
         problems, lines, _ = ref_check.check(japanese, built)
         bad += problems

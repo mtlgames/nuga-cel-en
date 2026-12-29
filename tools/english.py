@@ -3,13 +3,14 @@ import json
 import re
 import subprocess
 from pathlib import Path
-from struct import pack, pack_into, unpack_from
+from struct import pack, unpack_from
 from tempfile import TemporaryDirectory
 
 import gfx
 import keypad
 import movies
 import vwf
+import writes
 from adapter import wrap
 from extract import JP, GameTable
 from insert import insert
@@ -92,7 +93,7 @@ def given_name_first(elf):
     for addr, old, new in NAME_ORDER:
         size = len(old)
         require(elf[addr-BASE:addr-BASE+size] == old and len(new) == size, f'hero name site {addr:#x}')
-        elf[addr-BASE:addr-BASE+size] = new
+        writes.put(elf, addr-BASE, new)
 
 
 def assemble():
@@ -118,50 +119,52 @@ def patch_elf(data, pool):
     code[at:at+1024] = pack('<256f', *vwf.advances())
     out.extend(bytes(-len(out) % 4))
     blob, pointers = movies.build().pack(start + len(out) - pos, out[vwf.LUT-BASE:vwf.LUT-BASE+256])
-    out += blob
+    writes.append(out, blob)
     at = symbols['movies'] - CODE
     code[at:at+24] = pack('<6I', *pointers)
     blob, grids, table, targets = keypad.build(start + len(out) - pos)
-    out += blob
+    writes.append(out, blob)
     at = symbols['key_labels'] - CODE
     require(symbols['key_targets'] == symbols['key_labels'] + len(table), 'KEY_COUNT in english.asm')
     code[at:at+len(table)+len(targets)] = table + targets
     require(symbols['strings'] == CODE + len(code), 'string table must end the code')
     for raw in pool.strings:
         code += pack('<I', start + len(out) - pos)
-        out += raw + b'\0'
+        writes.append(out, raw + b'\0')
     out.extend(bytes(-len(out) % 16))
     require(CODE + len(code) <= CODE_END, 'too many long strings for the gap')
     gap = pos + CODE - start
     require(not any(out[gap:gap+len(code)]), 'gap in PH[1] is in use')
-    out[gap:gap+len(code)] = code
+    writes.put(out, gap, code)
     size = len(out) - pos
     require(size <= LIMIT, f'PH[1] is {size:#x} bytes')
-    pack_into('<II', out, PHDR+16, size, size)
+    writes.revise(out, PHDR+16, pack('<II', size, size))
 
     require(unpack_from('<II', out, ADVANCE-BASE) == (0x3C064160, 0x44860800), 'advance site')
-    pack_into('<II', out, ADVANCE-BASE, 0x0C000000 | symbols['advance'] >> 2, 0)
+    writes.pack('<II', out, ADVANCE-BASE, 0x0C000000 | symbols['advance'] >> 2, 0)
     require(unpack_from('<II', out, COPY-BASE) == (0x8F828BA8, 0x90420000), 'copy site')
     # jal copy; nop; b 2040F4; nop
-    pack_into('<4I', out, COPY-BASE, 0x0C000000 | symbols['copy'] >> 2, 0,
-              0x10000000 | (0x2040F4 - COPY - 12) >> 2, 0)
+    writes.pack('<4I', out, COPY-BASE, 0x0C000000 | symbols['copy'] >> 2, 0,
+                0x10000000 | (0x2040F4 - COPY - 12) >> 2, 0)
     require(unpack_from('<II', out, PLAYER_END-BASE) == (0x03E00008, 0), 'movie player site')
-    pack_into('<I', out, PLAYER_END-BASE, 0x08000000 | symbols['movie'] >> 2)
+    writes.pack('<I', out, PLAYER_END-BASE, 0x08000000 | symbols['movie'] >> 2)
     keypad.patch(out, BASE, grids, symbols)
     given_name_first(out)
     at = EXPERIENCE - BASE
     require(unpack_from('<10I', out, at+4) == (9999, 68, 56, 62, 28, 175, 316, 490, 62, 28), 'experience label')
-    pack_into('<I', out, at+16, 70)
-    pack_into('<I', out, at+36, 70)
+    writes.pack('<I', out, at+16, 70)
+    writes.pack('<I', out, at+36, 70)
     print(f"PH[1]: {size:,} of {LIMIT:,} bytes, {len(pool.strings)} long strings", flush=True)
     return out
 
 
 def apply(tree):
+    writes.LOG.clear()
     pool = Pool()
-    insert(tree, banks(pool))
+    insert(tree, banks(pool), font=False)
     elf = tree/'slpm_551.93'
-    data = patch_elf(elf.read_bytes(), pool)
+    with writes.to('slpm_551.93'):
+        data = patch_elf(elf.read_bytes(), pool)
     elf.write_bytes(data)
     vwf.patch_archive(tree/'union/01_minku.uni', data[vwf.LUT-BASE:vwf.LUT-BASE+256])
     gfx.apply(tree/'union')

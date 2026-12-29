@@ -106,15 +106,14 @@ def format_problems(entry, group, px, rows, factor, text):
     """A format string of the executable, filled with the widest strings the game has for each slot."""
     base = 1.0 if '#Scale' in text else factor   # text ahead of the first #Scale is drawn at full size
     if group == 'synthesis':   # one line that names two ingredients and the result: measure every recipe
-        filled = [(recipe, fields.layout(text, base, recipe)) for recipe in fields.recipes()]
+        filled = fields.recipes()
     else:
-        filled = [(None, fields.layout(text, base, fields.values(entry, factor)))]
+        filled = [fields.values(entry, factor)]
     bad = []
-    recipe, lines = max(filled, key=lambda f: max(px for _, px in f[1]))
-    line, wide = max(lines, key=lambda x: x[1])
+    line, wide = max((x for args in filled for x in fields.layout(text, base, args)), key=lambda x: x[1])
     if wide > px:
         bad.append(f'{group}: {wide}px of {px}px: {line!r}')
-    tall = max(len(fields.layout(s, base)) for s in re.split(r'#Pos\[[^]]*\]', text))
+    tall = max(fields.height(text, base, args) for args in filled)
     if tall > rows:
         bad.append(f'{group}: {tall} rows, room for {rows}')
     return bad

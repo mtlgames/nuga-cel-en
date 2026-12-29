@@ -2,7 +2,9 @@
 
 Run by tools/disc_check.py on the two unpacked discs.
 - Every reference of every extracted row is followed: a translated row must lead to its English, any other row to its
-  original Japanese. Rows followed are counted per table.
+  original Japanese. Rows followed are counted per table. A script pointer has to land on a string block with a sound
+  header, inside the declared script.
+- The hooks the text depends on (long strings, font, movies, name entry) jump to the assembled routines.
 - No code or pointer word of the executable may still lead to the Japanese of a translated row.
 - jp_left.py's scan over the executable's text ranges, its second segment and the text members: every Japanese run
   left must have a reason in tools/jp_left.tsv (the old literal of a moved row needs none: the check above covers it).
@@ -10,10 +12,11 @@ Run by tools/disc_check.py on the two unpacked discs.
 import json
 import sys
 from collections import Counter
-from struct import unpack_from
+from struct import pack, unpack_from
 
 import english
 from elf_text import END, references
+from insert import VERTICAL_CALLS
 from marker import protected
 from skill import SCRIPTS
 from stcm import blocks, require, subfiles, u32
@@ -72,6 +75,41 @@ def expander(built):
     return expand
 
 
+def hooks(symbols):
+    """[(address, words)] the built executable has to hold for the game to reach the code of english.asm and
+    vertical.asm. Written down here apart from the patchers, so the two have to agree."""
+    def jal(name):
+        return 0x0C000000 | symbols[name] >> 2
+
+    def jump(name):
+        return 0x08000000 | symbols[name] >> 2
+
+    skip = 0x10000000 | (0x2040F4 - english.COPY - 12) >> 2     # b past the loop the call replaces
+    return [(english.ADVANCE, [jal('advance'), 0]), (english.COPY, [jal('copy'), 0, skip, 0]),
+            (english.PLAYER_END, [jump('movie'), 0]),
+            (0x2245E4, [jal('key_label')]), (0x224774, [jal('key_label')]),
+            (0x223ACC, [jump('key_pick'), 0]), (0x223B28, [jump('key_cancel')]),
+            *[(addr, [jump(name), 0]) for addr, name in (
+                (0x2220C0, 'name_put'), (0x222530, 'name_load'), (0x2223C0, 'name_get'), (0x2224C0, 'name_clear'),
+                (0x223260, 'name_next'), (0x222F00, 'name_draw'), (0x222DC0, 'name_cursor'))],
+            (0x222344, [jal('name_back'), 0, 0, 0, 0]),
+            *[(addr, [0x0C000000 | english.SEGMENT >> 2]) for addr in VERTICAL_CALLS]]
+
+
+def hook_problems(built, code, symbols):
+    """Jumps that do not lead to their routine, and routines that are not the assembled ones."""
+    bad = []
+    for addr, words in hooks(symbols):
+        at = addr - english.BASE
+        if built[at:at+4*len(words)] != pack(f'<{len(words)}I', *words):
+            bad.append(f'hook at {addr:#x}: not the jump to its routine')
+    size = symbols['advances'] - english.CODE       # the tables behind the code are filled in by the build
+    at = offset_of(built, english.CODE)
+    if built[at:at+size] != code[:size]:
+        bad.append('the hook routines are not the assembled english.asm')
+    return bad
+
+
 def follow_elf(original, built, rows, want=intended):
     """(problems, rows followed) for the executable's table."""
     bad, followed = [], 0
@@ -101,17 +139,49 @@ def stale(built, rows, want=intended):
     return bad
 
 
-def script_text(data, row, expand, sd):
-    """The string the game reaches for a row of an archive member."""
-    if sd:
-        return expand(cstr(data, u32(data, row['ptr']) if data.startswith(b'TLL000') else row['offset']))
-    head = row['base']
-    return cstr(data, head + u32(data, head + row['ptr']) + 16)
+def block_header(data, at, size):
+    """Byte length of the string block at `at` if it is well formed and ends inside `size`, else None."""
+    if at + 16 > size:
+        return None
+    kind, words, flag, length = unpack_from('<4I', data, at)
+    return length if kind == 0 and flag == 1 and 0 < length == 4*words and at + 16 + length <= size else None
 
 
-def follow_member(data, rows, expand, sd, want=intended):
-    bad = [f"{row['id']}: the built file does not lead to the intended text"
-           for row in rows if script_text(data, row, expand, sd) != want(row)]
+def block_starts(original, data, head, characters):
+    """(where a text pointer may lead, offsets from the script's start; declared end of the script): the inline blocks
+    of the original code and the chain of blocks appended behind the original script."""
+    length = u32(original, head + 32) + 40*u32(original, head + 36)     # through the export table
+    starts = {body - 16 for _, _, body, _, _ in blocks(original[head:head + length], characters)}
+    at, end = (dict(subfiles(x))[head] for x in (original, data))       # the script's own entry, not always the last
+    while at < end and (n := block_header(data, head + at, head + end)):
+        starts.add(at)
+        at += 16 + n
+    require(at >= end, f'appended block at {at:#x} has a bad header')
+    return starts, end
+
+
+def follow_member(original, data, rows, expand, sd, characters=(), want=intended):
+    bad = []
+    if not sd:
+        head = rows[0]['base']
+        try:
+            starts, end = block_starts(original, data, head, characters)
+        except ValueError as error:
+            return [f"{rows[0]['id']}: {error}"], len(rows)
+    for row in rows:
+        if sd:
+            at = u32(data, row['ptr']) if data.startswith(b'TLL000') else row['offset']
+            found = expand(cstr(data, at))
+        else:
+            v = u32(data, head + row['ptr'])
+            n = block_header(data, head + v, head + end) if v in starts else None
+            body = bytes(data[head+v+16:head+v+16+n]) if n else b''
+            if b'\0' not in body:
+                bad.append(f"{row['id']}: the pointer does not lead to a string block with a sound header")
+                continue
+            found = body[:body.index(0)]
+        if found != want(row):
+            bad.append(f"{row['id']}: the built file does not lead to the intended text")
     return bad, len(rows)
 
 
@@ -180,7 +250,9 @@ def check(old, new):
     tables = banks()
     original, built = ((root/'slpm_551.93').read_bytes() for root in (old, new))
     expand = expander(built)
-    bad, followed = follow_elf(original, built, tables['elf'])
+    bad = hook_problems(built, *english.assemble())
+    problems, followed = follow_elf(original, built, tables['elf'])
+    bad += problems
     counts = Counter(elf=followed)
     bad += stale(built, tables['elf'])
     left = elf_runs(built, tables)
@@ -200,7 +272,7 @@ def check(old, new):
                     continue
                 seen.add(member)
                 rows = wanted[member]
-                problems, n = follow_member(data, rows, expand, prefix == 'sd')
+                problems, n = follow_member(before, data, rows, expand, prefix == 'sd', characters)
                 bad += [f'{name} member {member}: {p}' for p in problems]
                 counts[prefix] += n
                 left |= member_runs(before, data, rows, f'{prefix}_{member:03d}', characters)

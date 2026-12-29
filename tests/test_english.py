@@ -16,6 +16,7 @@ import english  # noqa: E402
 import fields  # noqa: E402
 import findings  # noqa: E402
 import gfx  # noqa: E402
+import insert  # noqa: E402
 import keypad  # noqa: E402
 import movies  # noqa: E402
 import phase6_check  # noqa: E402
@@ -35,7 +36,7 @@ def test_disc_check_finds_a_byte_outside_the_allowed_ranges():
     assert disc_check.stray(old, bytes(new), [(2, 1), (16, 4)]) == [9]
     assert disc_check.stray(old, bytes(new), [(0, 16)]) == [16, 17, 18, 19]     # growth has to be declared
     assert disc_check.stray(old, old[:8], [(0, 8)]) == list(range(8, 16))
-    assert disc_check.overlaps([(0, 4), (8, 4), (3, 2), (8, 4)]) == [(3, 2)]
+    assert disc_check.overlaps([(0, 4), (8, 4), (3, 2), (8, 4)]) == [(3, 2), (8, 4)]   # the same range twice too
 
 
 def grown_elf():
@@ -245,3 +246,75 @@ def test_findings_reads_level_reason_and_suggestion(tmp_path):
     report.write_text('## Important\n- event_001_000001 - what - why it matters - "New text!"\n## Verdict\n'
                       '- event_001_000002 - not - a - finding\n', encoding='utf8')
     assert list(findings.findings(report)) == [('important', 'event_001_000001', 'what - why it matters', 'New text!')]
+
+
+def test_a_write_that_a_later_step_undoes_is_reported():
+    old, records = bytes(16), [[4, bytes(2), b'ab']]
+    done = bytes(4) + b'ab' + bytes(10)
+    assert disc_check.log_problems('file', old, done, records, len(old)) == []
+    assert disc_check.log_problems('file', old, old, records, len(old))                  # the original bytes again
+    assert disc_check.log_problems('file', old, done, records*2, len(old))               # written twice
+    assert disc_check.log_problems('file', old, done[:-1] + b'x', records, len(old))     # a write nobody logged
+
+
+def test_an_overwritten_hook_is_reported():
+    """The verifier undoes byte 01 itself, so it has to see that the game still does."""
+    names = ('advance copy movie key_label key_pick key_cancel name_put name_load name_get name_clear name_next '
+             'name_draw name_cursor name_back').split()
+    symbols = {name: english.CODE + 16*n for n, name in enumerate(names)}
+    symbols['advances'] = english.CODE + 16*len(names)
+    code = bytes(range(1, 16*len(names) + 1))
+    built = bytearray(0x3A0000)
+    pack_into('<I', built, english.PHDR+4, len(built))
+    built += bytes(english.CODE - english.SEGMENT) + code
+    for addr, words in ref_check.hooks(symbols):
+        pack_into(f'<{len(words)}I', built, addr - english.BASE, *words)
+    assert ref_check.hook_problems(built, code, symbols) == []
+    built[english.COPY - english.BASE:english.COPY - english.BASE + 16] = bytes(16)
+    assert ref_check.hook_problems(built, code, symbols)
+
+
+def small_script():
+    """A CLC2 member with one instruction and its inline string 'old', and the row for it."""
+    start = 40 + 12                                             # after CODE_START_
+    header = start + 16 + 12
+    body = (pack('<4I', 0, 0xCD, 1, 48) + pack('<3I', header, 0xFF000000, 0xFF000000)
+            + pack('<4I', 0, 1, 1, 4) + b'old\0')
+    head = bytearray(start)
+    pack_into('<II', head, 32, start + len(body) + 12, 0)       # export table, no entries
+    head[40:] = b'CODE_START_\0'
+    script = bytes(head) + body + b'EXPORT_DATA\0'
+    data = bytearray(2048)
+    data[:4] = b'CLC2'
+    pack_into('<4I', data, 4, 1, 0, 32, len(script))
+    data[32:32+len(script)] = script
+    return data, dict(id='test', base=32, ptr=start + 16, max=3, offset=header + 16)
+
+
+@pytest.mark.parametrize('raw', [b'new', b'a longer line'])      # in place, and appended
+def test_a_script_pointer_has_to_land_on_a_sound_block_header(raw):
+    data, row = small_script()
+    out = insert.script(data, [(row, raw)])
+
+    def follow():
+        return ref_check.follow_member(data, out, [row], None, False, want=lambda _: raw)[0]
+
+    assert follow() == []
+    block = 32 + unpack_from('<I', out, 32 + row['ptr'])[0]
+    out[block:block+16] = bytes(16)
+    assert follow()
+
+
+def test_the_single_name_prompt_reserves_ten_letters():
+    assert vwf.measure(fields.candidates('single')[0]) == 150
+    row = next(r for r in json.loads((ROOT/'script/elf.json').read_text(encoding='utf8')) if r['id'] == 'elf_390670')
+    assert not adapter.width_problems(row, row['en'])
+    # 464px on one line with ten letters: the build has to break before the name.
+    long = "#Style[1]#Scale[1.0]This character's new name will be %s"
+    assert adapter.wrap(row, long).endswith('#n%s')
+
+
+def test_a_line_holding_only_the_variable_counts_as_a_row():
+    row = next(r for r in json.loads((ROOT/'script/elf.json').read_text(encoding='utf8')) if r['id'] == 'elf_390670')
+    taller = row['en'].replace('Is that okay?', 'Is that#nall right?')
+    assert any('4 rows' in p for p in adapter.width_problems(row, taller))

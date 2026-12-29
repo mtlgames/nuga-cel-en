@@ -14,6 +14,7 @@ from struct import unpack_from
 import numpy as np
 from PIL import Image
 
+import writes
 from stcm import require, subfiles
 from uni import ENTRY, HEADER_SIZE, SECTOR
 
@@ -164,11 +165,13 @@ def apply(folder, blobs):
     used, count = set(), 0
     for name, wanted in ARCHIVES.items():
         with (folder/name).open('r+b') as archive:
-            for _, start, data in members(archive, wanted):
+            for member, start, data in members(archive, wanted):
                 for offset, size, _ in textures(data):
                     key = keys.get(digest(data[offset:offset+size]))
                     if key in blobs:
                         require(len(blobs[key]) == size, f'{key} changed size')
+                        with writes.to(f'union/{name.lower()}#{member}'):
+                            writes.record(offset, data[offset:offset+size], blobs[key])
                         archive.seek(start+offset)
                         archive.write(blobs[key])
                         used.add(key)

@@ -1,11 +1,14 @@
 """Insertion for the verified SLPM-55193 disc tree."""
 import subprocess
 from pathlib import Path
-from struct import pack, pack_into
+from struct import pack
 from tempfile import TemporaryDirectory
 
+import writes
 from stcm import require, subfiles, u32
 from uni import read_uni, write_uni
+
+VERTICAL_CALLS = (0x1F92D4, 0x2108B4, 0x212258, 0x24D198, 0x258C28, 0x25A340, 0x25B430, 0x25BD04)
 
 # Each row is five bits. Double pixels, using the original outline palette.
 # Literal '#' uses B1 (unused kana), since 23 starts a command.
@@ -52,25 +55,24 @@ def executable(data, edits):
     require(u32(out, ph+8) == start and u32(out, ph+16) == 0, "unexpected PH[1]")
     require(u32(out, 0x250) == 0x3C040198 and u32(out, 0x258) == 0x24845000, "InitHeap")
     for code, cell in CELLS.items():
-        out[0x29FB20 - base + code] = cell
+        writes.put(out, 0x29FB20 - base + code, bytes((cell,)))
     out.extend(bytes(-len(out) % 16))
     pos = len(out)
     # libc sbrk has its own initial break, independent of the InitHeap syscall.
     require(u32(out, 0x273294-base) == start, "libc sbrk")
-    pack_into('<I', out, 0x273294-base, start+0x10000)
+    writes.pack('<I', out, 0x273294-base, start+0x10000)
     tools = Path(__file__).resolve().parent
     with TemporaryDirectory() as tmp:
         subprocess.run([tools/'armips/armips.exe', tools/'vertical.asm'], cwd=tmp, check=True)
-        out.extend((Path(tmp)/'vertical.bin').read_bytes())
-    for site in (0x1F92D4, 0x2108B4, 0x212258, 0x24D198, 0x258C28, 0x25A340,
-                 0x25B430, 0x25BD04):
+        writes.append(out, (Path(tmp)/'vertical.bin').read_bytes())
+    for site in VERTICAL_CALLS:
         require(u32(out, site-base) == 0x0C074268, 'vertical text call')
-        pack_into('<I', out, site-base, 0x0C000000 | (start >> 2))
+        writes.pack('<I', out, site-base, 0x0C000000 | (start >> 2))
     for addr in (0x3920D0, 0x392AC0):
         p = addr - base
         fmt = b'#Speed[0]#Color[7]#Scale[0.62]#LineH[15]%s'
         require(out[p:p+len(fmt)] == fmt, 'vertical name format')
-        out[p:p+len(fmt)] = b'#Speed[0]#Color[7]#Scale[0.58]#LineH[12]%s'
+        writes.put(out, p, b'#Speed[0]#Color[7]#Scale[0.58]#LineH[12]%s')
     # Exercise signed low halves of relocated pointers on every build.
     out.extend(bytes(0x3000 - (len(out)-pos)))
     for row, raw in edits:
@@ -80,21 +82,21 @@ def executable(data, edits):
             if len(ref) == 1:
                 p = ref[0] - base
                 require(u32(out, p) == row["offset"], row["id"])
-                pack_into("<I", out, p, target)
+                writes.pack("<I", out, p, target)
             else:
                 hi, lo = (p - base for p in ref)
                 bias = 0 if u32(out, lo) >> 26 == 13 else 0x8000
-                pack_into('<H', out, hi, (target + bias) >> 16)
-                pack_into('<H', out, lo, target & 65535)
+                writes.pack('<H', out, hi, (target + bias) >> 16)
+                writes.pack('<H', out, lo, target & 65535)
                 high = (u32(out, hi) & 65535) << 16
                 low = ((u32(out, lo) + bias) & 65535) - bias
                 require(high + low == target, row["id"])
-        out.extend(raw + bytes(16 - len(raw) % 16))
+        writes.append(out, raw + bytes(16 - len(raw) % 16))
     size = len(out) - pos
     require(0 < size <= 0x10000, "second segment size")
-    pack_into('<I', out, ph+4, pos)
-    pack_into('<II', out, ph+16, size, size)
-    pack_into('<H', out, 0x250, (start + 0x10000) >> 16)
+    writes.pack('<I', out, ph+4, pos)
+    writes.pack('<II', out, ph+16, size, size)
+    writes.pack('<H', out, 0x250, (start + 0x10000) >> 16)
     return out
 
 
@@ -111,22 +113,21 @@ def script(data, edits):
         size = row["max"] + 1
         p = head + row["offset"]
         require(u32(out, ptr) == p - head - 16, row["id"])
-        out[p:p+size] = bytes(size)
         if len(raw) >= size:
+            writes.put(out, p, bytes(size))
             size = (len(raw) + 4) & ~3
-            pack_into('<I', out, ptr, len(out) - head)
-            out.extend(pack('<4I', 0, size // 4, 1, size))
-            p = len(out)
-            out.extend(bytes(size))
-        out[p:p+len(raw)] = raw
+            writes.pack('<I', out, ptr, len(out) - head)
+            writes.append(out, pack('<4I', 0, size // 4, 1, size) + raw.ljust(size, b'\0'))
+        else:
+            writes.put(out, p, raw.ljust(size, b'\0'))
         q = head + u32(out, ptr) + 16
         require(out[q:q+len(raw)+1] == raw+b'\0', row["id"])
     if data[:4] == b'CLC2':
-        pack_into('<I', out, 16, len(out) - head)
+        writes.pack('<I', out, 16, len(out) - head)
     else:
         table = u32(data, 0x68)
-        pack_into('<I', out, table + (len(parts)-1)*0x230 + 0x208, len(out) - head)
-        pack_into('<I', out, 0x64, ((len(out)+63) & ~63) - table)
+        writes.pack('<I', out, table + (len(parts)-1)*0x230 + 0x208, len(out) - head)
+        writes.pack('<I', out, 0x64, ((len(out)+63) & ~63) - table)
     return out
 
 
@@ -135,21 +136,22 @@ def database(data, edits):
         out = bytearray(data[:1600])
         require(len(edits) == 379, "all tooltip slots required")
         for row, raw in edits:
-            pack_into('<I', out, row['ptr'], len(out))
-            out.extend(raw + b'\0')
+            writes.pack('<I', out, row['ptr'], len(out))
+            writes.append(out, raw + b'\0')
     else:
         out = bytearray(data)
         for row, raw in edits:
             size = row['max'] + 1
             require(len(raw) < size, f"{row['id']} exceeds {size-1} bytes")
-            p = row['offset']
-            out[p:p+size] = raw.ljust(size, b'\0')
+            writes.put(out, row['offset'], raw.ljust(size, b'\0'))
     return out
 
 
-def insert(tree, banks):
+def insert(tree, banks, font=True):
+    """`font`: draw the missing punctuation into HalfFont; the English build redraws the whole font afterwards."""
     elf = tree / 'slpm_551.93'
-    elf.write_bytes(executable(elf.read_bytes(), banks['elf']))
+    with writes.to('slpm_551.93'):
+        elf.write_bytes(executable(elf.read_bytes(), banks['elf']))
     for name, prefix in [('minku', '01'), ('sd', '02'), ('event', '05')]:
         path = tree / 'union' / f'{prefix}_{name}.uni'
         pending = {}
@@ -162,10 +164,11 @@ def insert(tree, banks):
         def changed(source):
             for member, data in read_uni(source):
                 if name == 'minku' and member == 0:
-                    data = half_font(data)
+                    data = half_font(data) if font else data
                 elif member in pending:
                     func = database if name == 'sd' else script
-                    data = func(data, pending.pop(member))
+                    with writes.to(f'union/{prefix}_{name}.uni#{member}'):
+                        data = func(data, pending.pop(member))
                 yield member, data
 
         tmp = path.with_suffix('.new')
