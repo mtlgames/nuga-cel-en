@@ -17,8 +17,8 @@
     {
       "phase": 2,
       "name": "Debug tool",
-      "check": "python -X utf8 \"$SKILL/scripts/scene_states.py\" regen tools/debug/scenes.tsv <args>",
-      "passes": false
+      "check": "python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom \"rom/Nuga-Cel!.iso\" --warp tools/debug/warp.lua --out work/states --jobs 3 --resume --sav-cases \"work/saves/*.ps2\" --sav-route \"600 -;4 start;200 -;4 start;200 -;4 start;200 -;4 start;200 -;4 start;200 -;4 start;300 -;6 circle;260 -;6 circle;60 -;6 left;30 -;6 circle;260 -;6 circle;550 -\" --sav-flag 00394218=00217EC0",
+      "passes": true
     },
     {
       "phase": 3,
