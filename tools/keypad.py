@@ -128,6 +128,19 @@ def patch(elf, base, grids, symbols):
     # First page: letters. $at still holds 01980000 from the store before.
     word(0x223520, 0xA4203F7C, 0x24030000 | LETTERS)            # li v1,2
     word(0x223524, 0x3C010198, 0xA4233F7C)                      # sh v1,3F7C(at)
+    # The typed name keeps one byte per letter: these functions are replaced whole.
+    for addr, first, name in ((0x2220C0, 0x27BDFFE0, 'name_put'), (0x222530, 0x27BDFFA0, 'name_load'),
+                              (0x2223C0, 0x27BDFFC0, 'name_get'), (0x2224C0, 0x27BDFFF0, 'name_clear'),
+                              (0x223260, 0x3C010198, 'name_next'), (0x222F00, 0x27BDFED0, 'name_draw')):
+        second = unpack_from('<I', elf, addr + 4 - base)[0]
+        word(addr, first, J | symbols[name] >> 2)
+        word(addr + 4, second, 0)
+    # L1: jal name_back in place of the one-place step, and the cursor's position.
+    word(0x222344, 0x3C010198, JAL | symbols['name_back'] >> 2)
+    for addr in (0x222348, 0x22234C, 0x222350, 0x222354):
+        word(addr, unpack_from('<I', elf, addr - base)[0], 0)
+    word(0x222DC0, 0x3C010198, J | symbols['name_cursor'] >> 2)
+    word(0x222DC4, 0x8C223F44, 0)
 
 
 if __name__ == '__main__':
