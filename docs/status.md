@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build (not started; phase 2 is done). No build yet.
+- **Phase:** 4. Extract (not started). The current build is the unedited Japanese game.
 - **Done:**
   - Phase 0: emulator (`pcsx2-headless` qa-2), BIOS and patch tools fetched; `tools/doctor_check.py` green; boot route reaches the title menu.
   - Phase 1 (Research and recon): complete and verified in `docs/re/` (`disc.md`, `containers.md`, `text.md`, `font.md`, `graphics.md`).
@@ -15,7 +15,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/warp.lua` + `tools/debug/scenes.tsv`: hooks `MainScript` load (`0x0012771C`), `g_SaveData` (`0x00393AB0` -> `0x003B1C80`), World Map state ptr (`0x00394218`), Name Entry (`0x00394208`), Gallery MC bypass (`0x00213A04`), Battle actors (`0x00712610`, stride `0x540`), and `GOD`/`NOENC`/`FAST` cheats; covers all 36 screens (boot/title/name-entry/gallery/load/debug-menu, World Map + all 15 submenus incl. shop/try-on/sell/item-synth/costume-synth/status/equip/recruit/dismiss/heal/info/options/save, formation, battle/skills/victory-result, dungeon, prologue/tutorial/dialogue/choice/synth-tutorial, good/bad endings, and both game overs).
     - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tests/test_debug_save.py`: edits `BISLPM-55193FILE01/dat01.dat` (`0x13C5C` bytes, no in-file checksum) inside 8 MB `.ps2` memory cards with full PS2 16-byte page ECC recomputation; verified against `work/saves/{base,rich,late_day}.ps2` cold-booting through Title → Continue to World Map.
     - `tools/debug/viewer.lua` + `tools/debug/viewer.py`: hooks `OP 0x00CD` (`0x001CCA00` / `0x001CCD44 -> 0x002032D0`) to display any string IDs through the game's own dialogue box (cold boot or `--state-in work/states/ev_dialogue.p2s`), logging `TEXT <id>` and saving shots/sheets.
-- **Next:** Phase 3 (Identity build): unpack `rom/Nuga-Cel!.iso` (via `dumps2iso` / `tools/mkps2iso/`) and repack with zero edits, verifying byte-identical (or structurally verified UDF 1.02 + ISO9660) output as a test in `tests/`.
+  - Phase 3 (Identity build) passed. `python -X utf8 tools/build.py --identity` rebuilds all 38 files, including 6,481 members of 11 UNI archives, and compares every byte before saving `build/identity.iso`. Keep this path independent of translation edits. See `docs/re/disc.md` for the ISO9660 short name fix.
+    - `python -X utf8 tools/check.py --slow` passed all 11 tests including the independent SHA-1 comparison. The default `build/nuga_cel_en.iso` matched `rom.sha1` and cold-booted to the title menu (`work/qa/smoke/final.png`).
+- **Next:** Phase 4 (Extract). Use `tools/uni.py` and `docs/re/{containers,text}.md` to extract all four text sources into `script/`. Test byte-exact decode/encode and full text range coverage. Phase 3 kept the contents of each UNI member intact.
 - **Not tested:** typing on a real keyboard in the emulator window (`humanqa.py play`): unattended run, only scripted input was checked.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

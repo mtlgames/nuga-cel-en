@@ -34,17 +34,17 @@ Known issues: see [Issues](../../issues).
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched ROM
+## Verify the unedited disc build
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+The current build reproduces the Japanese disc byte for byte. Use Python 3.12+ on Windows and your own dump. Extract the [mkps2iso 1.1.1 Windows archive](https://github.com/N4gtan/mkps2iso/releases/download/v1.1.1/mkps2iso-1.1.1-win64.zip) under `tools/mkps2iso/` so both executables are in `tools/mkps2iso/mkps2iso-1.1.1-win64/`.
 
 ```sh
 git clone https://github.com/mtlgames/nuga-cel-en
 cd nuga-cel-en
 # copy your dump to: rom/Nuga-Cel!.iso
 #   (2140930048 bytes, SHA-1 469819af70a4fec79c1b21872824f5fa6aa00071; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/nuga_cel_en.iso
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/build.py --identity               # -> build/identity.iso after byte comparison
+python -X utf8 tools/check.py --slow                   # pytest suite including a full rebuild
 ```
 
 ## Support

@@ -35,6 +35,11 @@ Addresses are for the dump in `rom.sha1` (`rom/Nuga-Cel!.iso`, PS2 DVD-5, `SLPM-
 | `UNION/MEMORY.UNI` | 1019302..1019502 | 409,600 | Save/load UI `ART2`s (`obj`, `3401..3406`) |
 | `DUMMY.DAT` | 1019502..1035127 | 32,000,000 | Padding at disc tail |
 
+## Identity rebuild
+
+- **Verified** with `python -X utf8 tools/build.py --identity` and `tests/test_identity.py`. The tool checks the source SHA-1, extracts all 38 files and the XML project with `dumps2iso`, rebuilds all 11 UNI archives with `tools/uni.py`, then runs `mkps2iso` 1.1.1. The XML order alone reproduces every original LBA. Omitting `dumps2iso -l` allows file sizes to change in future builds.
+- **Verified** by sector comparison. The raw rebuild differs in 17 bytes across two sectors. UDF correctly uses `soundmod_hd.irx`, but the original ISO9660 directory uses `SOUNDM~1.IRX;1` instead of the generated `SOUNDMOD_HD.IRX;1`. The last record at LBA 263 + 696 bytes shrinks from 64 to 62 bytes. The directory length drops from 760 to 758 in both byte orders in the root's MODULES entry (LBA 261 + 322 bytes) and MODULES' own dot entry (LBA 263). `restore_module_alias` checks those records before editing them. Keep the fix for translated builds, and revisit the offsets if the directory tree changes.
+
 ## ELF (`SLPM_551.93`) layout and EE memory map
 
 - **verified** (ELF headers, `.reginfo`, CRT0 disassembly `0x00100008..0x0010020C`):
