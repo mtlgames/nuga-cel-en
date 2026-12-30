@@ -92,7 +92,7 @@ def battle_skills():
 
     def panel(i, text):
         at = iter((b'64', b'2', b'10', b'72', b'117', b'72', b'14', b'98'))
-        words = iter((ranges[i % len(ranges)], wide(99, 2), text))
+        words = iter((ranges[i % len(ranges)], wide(4, 1), text))       # no skill costs more than 4 (sd_11 +0x9C)
         return textcov.FORMAT.sub(lambda m: next(words if m[0] == b'%s' else at), frame)
 
     return [{'WinBtItemTxt': panel(i, t),

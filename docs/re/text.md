@@ -43,7 +43,7 @@ All player-visible text lives in **four** uncompressed locations (100% of `.UNI`
 | 3 | `OriginSkillAuto` | 60 | `0x16C` | `0x00` (16B: name), `0x10` (128B: description) |
 | 4 | `OriginItem` | 104 | `0xF0` | `0x00` (16B: name), `0x10` (64B: desc), `0xB0` (64B: battle effect) |
 | 5 | `OriginWeapon` | 36 | `0x30` | `0x00` (32B: name) |
-| 6 | `OriginClassified` | 81 | `0x44` | `0x00` (64B: category/effect label) |
+| 6 | `OriginClassified` | 81 | `0x44` | `0x00` (64B: category/effect label; never shown: its only reader, `0x1DF540`, takes the number at +0x40) |
 | 7 | `OriginArea` | 25 | `0x80` | `0x00` (32B: ward name) |
 | 8 | `OriginFacilities` | 39 | `0x78` | `0x00` (32B: name), `0x20` (64B: description) |
 | 9 | `OriginRandName` | 129 | `0x20` | `0x00` (32B: random recruit name) |
@@ -55,6 +55,7 @@ All player-visible text lives in **four** uncompressed locations (100% of `.UNI`
 | 19 | `OriginRoulette` | 7 | `0x70` | `0x00` (16B: character name) |
 
 ### 4. `SLPM_551.93` (ELF `.rodata` UI, system, battle, memory card, and name-entry strings)
+- Effect messages (`0x38E5F0`..`0x38E650`, written by `0x1DF860`) begin with a text of the caller: "Name: Skill " (`0x38E5E0`), nothing (`0x38FEA8`), or "Name's " (`0x38FB28`, only for an item used on a girl; no such item is about money). The tables' counts and pointers are pairs from `gp-0x7994`/`-0x7990` (table 4), 8 bytes per table.
 - **verified** (scan of `0x003824C0..0x003934FF` and `0x0037D950..0x0037DA9C`):
   - **~358 Shift-JIS strings** in `0x003824C0..0x003934FF` (includes memory-card messages, shop/synthesis/dungeon/battle prompts, `はい`/`いいえ`, sort labels, plus internal debug error strings like `MEM_Entry` / `スクリプトエラーだぞ` to mark non-player/data).
   - The isolated `なし` at `0x0029C790` has 11 references in the memory manager. At `0x18CD00` the caller loads it alongside the `MEM_Entry` diagnostic at `0x38C670`.

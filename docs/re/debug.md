@@ -4,7 +4,7 @@ All **verified** in the emulator on the build of phase 8 (the runs in `work/qa/r
 
 ## State
 - Save data: pointer at `0x393AB0` (0 early in a cold boot). Script global `var[k]` = save+0x10F10+4k; flags are a bit field at save+0x11F10. Character records: save+0x64, stride 0x124, HP +0xC4, fatigue +0x118 is the *used* part of the gauge the clinic reads through +0xCC (see `TIRED` in `tools/flows.py`).
-- Battle: context pointer at `0x394254`; six actors from +0x2510, stride 0x540, the skill list at +0xF4 of each. Ours are the first three. Piyo ("Scatterbrain") ignores the order she gets, so test skills on the other two.
+- Battle: context pointer at `0x394254`; six actors from +0x2510, stride 0x540, the skill list at +0xF4 of each. Current HP during a fight is +0x17C (+0xC4 is only the value it starts from, +0xC8 the maximum). Ours are the first three. Piyo ("Scatterbrain") ignores the order she gets, so test skills on the other two.
 - gp = `0x39B470`.
 
 ## Archives
@@ -21,5 +21,5 @@ All **verified** in the emulator on the build of phase 8 (the runs in `work/qa/r
 - Name entry: phase function at `0x394208` (`0x21CEB0`). Bit 0 of `0x394204` and of `0x1983F44` choose one name instead of two (picture 7:116). No script that sets them is known.
 - Skill name over a battle (`0x23DC48`): `#Pos[10,0]` in the format string `0x391AE0` puts the full-width Japanese in the middle of its plate; our proportional letters came out 4.5 px to the right of it. The build writes `#Pos[04,0]` (1.5 px to the left of it).
 - Speaker's name plate (`0x1C9A94`): the original centres the name by its byte count (12 px further left per two bytes), right for full-width letters only. The build calls `plate` in `tools/english.asm` there, which adds up the letters' real widths.
-- Yes/No of the formation prompt (`0x20E5AC`, `0x20E5BC`): fixed x for full-width はい/いいえ, moved in `FORMATION` of `tools/english.py`.
+- Yes/No of the formation prompt: x 104 and 192 (`0x20E5AC`, `0x20E5BC`) place both the text and the bar behind it, so moving them centres nothing. The bar's own offset is at `0x20E78C` (`FORMATION` in `tools/english.py`).
 - Script instructions: 0xCE portrait, 0xD1 name plate, 0xCD line, 0xD3 option, 0xD4 shows the choice. A jump into a script has to start after the line before, or the name plate belongs to somebody else.

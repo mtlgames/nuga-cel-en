@@ -61,7 +61,7 @@ end:
 
 ; Called at 1C9A94 in place of strlen. a0 = name on the gold plate of the speaker. The original starts it 12 pixels
 ; further to the left for every two bytes, right for full-width letters. Returns that distance: half the width of the
-; name at the plate's scale 0.77, and 6 pixels because the plate's middle is that far from the point it counts from.
+; name at the plate's scale 0.77, and 9 pixels because the plate's middle is that far from the point it counts from.
 .align 16
 plate:
     lui a2,hi(advances)
@@ -85,7 +85,7 @@ plate_end:
     mfc1 v0,f1
     nop
     jr ra
-    addiu v0,v0,6
+    addiu v0,v0,9
 
 ; Text over the movies. The movie player 18AE00 jumps here in place of its `jr ra` (18B8DC), every frame.
 ; Its work area: +0 flags, +8 state (1E = playing), +38 "DATA\MOVIE\0000\0003.SFD", +5504 picture, +5524 frame.

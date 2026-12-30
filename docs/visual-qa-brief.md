@@ -43,6 +43,10 @@ Standing non-bugs, `ok`:
   issue;
 - `ev002/frames_*`: the test script jumps from line to line, so a tutorial caption can show over the schoolroom, with
   Kurette's "Nyaaaaaah!!" still in the bubble behind it;
+- two lines the test script jumps to before the portrait changes, so the plate still names the speaker before (checked in
+  the script: the game sets the right one): `ev001/lines_09` "I'm begging y--" (Murasaki, shown as Selena) and
+  `ev022/lines_02` "One smoke screen." (Wel, shown as Palette);
+- "会" (student council) on the armband of Maya's school costume: part of the painted character, which stays as it is;
 - `ev213`: the choice window lies over the "???" name plate (a leftover test script, the same in Japanese);
 - a red arrow of the tutorial that touches the last letter of the row it points at;
 - white entries over a pale picture in `flow_debug_*`: the developers' own menu, no player sees it;
@@ -62,6 +66,22 @@ Standing non-bugs, `ok`:
   `flow_hit_*` and `flow_effect_*`: the test script swaps in one picture after the other (place names, armies, banners,
   backgrounds, tutorial pages). The picture need not match the rest of the screen or the fight. A tutorial page shown in
   place of a background may be cut at the edges and dimmed;
+- `view_item_effects`: the texts are swapped into the skill window, which is one line shorter than the item window they
+  belong to, so a third line ("& Attack Up") hangs below it. The real window (`flow_items_some`) has room for it;
+- "1 Turns" and other counts in `flow_debug_*`: the developers' hidden menu glues any number to one fixed label;
+- the red fretwork (square spirals) around the "Synthesis Workshop" sign is the sign's own ornament, not lettering;
+- `view_map_help`: on every second tile the panel is closed and only its text is swapped in, straight onto the map;
+- `view_names`, last sheets: names of effect types ("Costume Attack +/- (Upgrade Item)"), a developers' list no player's
+  menu shows; the test puts them into the character list, which is narrower;
+- `view_notices`: the test puts the longest name of the game in front of every message. Messages about money ("Gained",
+  "Spent") have no name in the game, and a number alone on the second line comes from that name;
+- "Gaem Ovar" is a deliberate misspelling: the Japanese title is the joke spelling ガメオベラ;
+- "Master..." alone on the last line of a tip is a line of its own in the Japanese;
+- tutorial pages (`flow_tutorial_39NN`): the empty bubble is part of the picture, the script writes into it later; labels
+  cut off by the wooden bar at the top or bottom are cut in the original too;
+- company logos in the credits (`movie_0004`, `movie_0005`) and the armband 脱 in `movie_0003`, which has an English
+  caption: painted pictures, left as they are by a ruling;
+- fighters with 999 HP or Attack on `evNNN` sheets: the test script's cheat to win the fight;
 - unreadable scribbles meant as decoration (tiny lines on departure boards, chalk doodles, runes on stones).
 
 ## Verdicts

@@ -88,8 +88,10 @@ def grey_tab(k, text, box):
     grey = '#%02x%02x%02x' % tuple(int(v) for v in np.median(img[108:122, 34:41, :3].reshape(-1, 3), 0))
     for x in range(44, 122):
         edge = round(100 + 0.11 * (x - 100))
-        end = round(108 - 0.1 * (x - 104)) - 1 if x >= 104 else 124
+        end = round(109.5 - 0.11 * (x - 105)) if x >= 105 else 124      # down to the border of the orange tab
         top = max(edge, 98) if x < 46 else edge
+        if x >= 106:        # the Japanese stuck out over the edge: paper from six rows above
+            out.append('\t'.join([f'cg_{k}_{k}', f'{x},{edge - 5},1,5', f'copy:{x},{edge - 11}', '-', '-', 'c', '-']))
         for y0, y1, colour in ((top, top + 2, '#3a3430'), (top + 2, end, grey)):
             out.append('\t'.join([f'cg_{k}_{k}', f'{x},{y0},1,{y1 - y0}', f'fill:{colour}', '-', '-', 'c', '-']))
     out.append('\t'.join([f'cg_{k}_{k}', '-', 'keep', box, 't_tab_off', 'c', text]))
@@ -260,12 +262,15 @@ for k in (3929, 3935):
 
 # ---- costume synthesis
 def stats(k):
-    for y, w, text, style in ((56, 17, 'Atk', 't_atk'), (78, 17, 'Def', 't_def'), (101, 17, 'Mag', 't_mag'),
-                              (124, 32, 'Res', 't_res'), (146, 17, 'Spd', 't_spd')):
-        top = round((y - 9) * 8 / 7)
-        columns(k, 262, 291, top, top + 21, range(350, 380))
-        columns(k, 291, 299, top, top + 19, range(301, 309))
+    # The whole column at once: the old labels cast shadows above and below their own rows. The clean columns are the
+    # empty paper right of the numbers, and the bars two dashes (16 pixels) further right.
+    columns(k, 262, 291, 50, 182, range(381, 392))
+    columns(k, 291, 302, 50, 182, range(307, 318))
+    for y, text, style in ((56, 'Atk', 't_atk'), (78, 'Def', 't_def'), (101, 'Mag', 't_mag'), (124, 'Res', 't_res'),
+                           (146, 'Spd', 't_spd')):
         label(k, '-', 'keep', style, text, f'264,{y - 9},30,18')
+    for y in (73, 99, 125, 151, 177):                    # the dashed line under each row, five dashes on
+        out.append('\t'.join([f'cg_{k}_{k}', f'262,{y},29,2', f'copy:302,{y}', '-', '-', 'c', '-']))
     label(k, '298,17,160,20', 'rows', 't_status', 'Costume Status', '296,18,164,18')
     tab(k, 'Auto Skills', 't_tab_off', 266, 345, 221, (346, 199, 0.157), range(344, 349), '265,199,84,22')
     tab(k, 'Battle Skills', 't_tab', 410, 492, 223, (450, 192, -0.146), range(400, 410), '410,198,82,23')

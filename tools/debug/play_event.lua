@@ -2,13 +2,14 @@
 -- Run through tools/tour.py, together with textlog.lua (which must come first).
 --   EVENT   archive member to play          SLOT  5 = 05_EVENT (default), 1 = 01_MINKU
 --   PICK    option taken at each choice (0 = first); a choice met again takes the next one
---   SETTLE  frames between a new text and its shot (default 26: the bubble may still be opening)
+--   SETTLE  frames between a new text and its shot (default 40: at 26 a girl was still walking in, with no bubble yet)
 --   SCRIPT_VARS  "k=v,k=v" script variables set before the start
 --   JUMPS   "start:line,.." script offsets: after each text the script goes on at the next `start` whose `line` was
 --           not shown yet. For lines that need a flag, a relationship or an earlier choice.
+--   JUMP_FROM  no jump before this script offset, for a script that begins on a dark screen
 -- Shots: t<script offset>_<n>.png, n counts the texts one instruction draws. Log: SHOT <offset> <file>, and
 -- ENDED when the script is over, STUCK or LOOP when it goes nowhere.
-local slot, settle = SLOT or 5, SETTLE or 26
+local slot, settle = SLOT or 5, SETTLE or 40
 local booted, started = false, 0
 local due, quiet, menu = nil, 0, nil
 local visits, count = {}, {}
@@ -103,10 +104,14 @@ local function cheat()
     local hp, top = pcsx2.read32(a + 0xC4), pcsx2.read32(a + 0xC8)
     if top > 0 and top < 10000 and hp > 0 and hp < 10000 then
       if i < 3 then
-        pcsx2.write32(a + 0xC4, top)
+        pcsx2.write32(a + 0xC8, 999)       -- one blow of a boss is more than a new girl's own HP
+        pcsx2.write32(a + 0xC4, 999)
         pcsx2.write32(a + 0xD4, 999)
-      elseif hp > 1 then
+        pcsx2.write32(a + 0xE4, 999)       -- speed: a fast boss dodged every blow
+        if pcsx2.read32(a + 0x17C) > 0 then pcsx2.write32(a + 0x17C, 999) end     -- HP during the fight
+      else
         pcsx2.write32(a + 0xC4, 1)
+        if pcsx2.read32(a + 0x17C) > 1 then pcsx2.write32(a + 0x17C, 1) end
       end
     end
   end
@@ -138,7 +143,8 @@ L.on_frame(function(n)
       L.shot(string.format("loop_%d.png", n))
       return finish("LOOP")
     end
-    armed = talked or n - started > 3000     -- before the first dialogue a jump lands in a window not opened yet
+    -- before the first dialogue a jump lands in a window not opened yet
+    armed = (talked or n - started > 3000) and current >= (JUMP_FROM or 0)
     if menu then
       for _ = 1, menu.pick do L.press("down", 4); L.press("-", 14) end
       menu = nil
@@ -159,10 +165,12 @@ L.on_frame(function(n)
   end
   if not due and L.route_done() then
     quiet = quiet + 1
-    if quiet % 16 == 0 then L.press("circle", 4) end
+    -- Not in the first second: when a new girl walks in, the press closed her line before its shot. After that often:
+    -- the way into a fight waits for the button.
+    if quiet >= 60 and quiet % 16 == 0 then L.press("circle", 2) end
     if quiet == 600 or quiet == 1200 then L.press("start", 4) end   -- a movie
     local p = pcsx2.read32(0x0039360C) & 0x1FFFFFF
-    if quiet > 240 and p > 0x100000 and pcsx2.read32(p) == 0 and pcsx2.read32(p + 4) == 0 then
+    if quiet > 900 and p > 0x100000 and pcsx2.read32(p) == 0 and pcsx2.read32(p + 4) == 0 then
       finish("ENDED return")               -- the script's last instruction: nothing was set to follow it
     elseif quiet > (QUIET or 1500) then
       L.shot(string.format("stuck_%d.png", n))

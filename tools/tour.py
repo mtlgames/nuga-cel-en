@@ -32,7 +32,11 @@ QA = ROOT/'work/qa'
 ISO = {'': ROOT/'build/nuga_cel_en.iso', '_jp': ROOT/'rom/Nuga-Cel!.iso'}
 LUA = [ROOT/'tools/debug/textlog.lua', ROOT/'tools/debug/loads.lua', ROOT/'tools/debug/play_event.lua']
 # What draws an event besides its own text: engine code and font. The text counts as wrapped and encoded for the disc.
-ENGINE = ['tools/english.asm', 'tools/vertical.asm', 'tools/vwf.py']
+ENGINE = ['tools/english.asm', 'tools/vertical.asm', 'tools/vwf.py', 'tools/debug/play_event.lua']
+# Scripts in which a line's bubble opens later than usual (two girls walk in, the picture fades), found by their shots
+# without a name plate; and one that begins on a dark screen, where a jump would stay in the dark.
+SPECIAL = {event: ['SETTLE=110'] for event in (2, 22, 31, 36, 41, 46, 62, 63, 90, 94, 95, 146)}
+SPECIAL[89] = [f'JUMP_FROM={0x2924}']
 BOX_CROP = '0,310,640,165'
 JOBS = 7
 JUMPS = {}      # run name: the lines it has to jump to
@@ -92,8 +96,9 @@ def jumps(event):
             line = next((s for s in starts[i:] if ops[s] == 0xCD), None)
             if line and not any(j.endswith(f':{line}') for j in out):
                 out.append(f'{off}:{line}')
-    choices = {s for s in starts if ops[s] == 0xD4}       # last: an answer can lead into a fight or a lesson
-    return ','.join(sorted(out, key=lambda pair: int(pair.split(':')[1]) in choices))
+    last = {s for s in starts if ops[s] == 0xD4}          # an answer can lead into a fight or a lesson,
+    last.add(next((s for s in starts if ops[s] == 0xCD), None))      # and the start of the script to nowhere
+    return ','.join(sorted(out, key=lambda pair: int(pair.split(':')[1]) in last))
 
 
 def play(name, side=''):
@@ -104,12 +109,13 @@ def play(name, side=''):
         old.unlink()
     cmd = [sys.executable, '-X', 'utf8', str(Path(SCRIPTS)/'emu.py'), str(ISO[side]), '--out', str(out),
            '--var', f'EVENT={event}', '--var', f'PICK={pick if pick != "j" else 0}', '--frames', '45000',
-           '--timeout', '600']
+           '--timeout', '1200']      # with other work on the machine a long script runs at a tenth of its usual speed
+    cmd += [x for var in SPECIAL.get(event, ()) for x in ('--var', var)]
     if pick == 'j':
         cmd += ['--var', f"JUMPS='{JUMPS[name]}'"]
     for path in LUA:
         cmd += ['--script', str(path)]
-    code = run_cmd(cmd, out/'emu.log', 700)
+    code = run_cmd(cmd, out/'emu.log', 1300)
     log = (out/'log.txt').read_text(encoding='utf8', errors='replace') if (out/'log.txt').exists() else ''
     if code == 0 and not re.search(r'^(ENDED|STUCK|LOOP) ', log, re.M):
         code = 5          # the emulator stopped early; a script that is stuck shows in the list of missing lines
@@ -124,7 +130,7 @@ def recipe(name, side=''):
         for row, raw in textcov.rows()[0]:
             if row['id'].startswith((f'event_{name[2:5]}_', 'sd_00_')):
                 h.update(textcov.norm(raw) + b'\0')
-    h.update(JUMPS.get(name, '').encode())
+    h.update((JUMPS.get(name, '') + ' '.join(SPECIAL.get(int(name[2:5]), ()))).encode())
     return h.hexdigest()
 
 
@@ -191,8 +197,9 @@ def main():
         run([f'ev{e:03d}_p{k}' for e in chosen for k in range(picks(events()[e]))])
         for e in chosen if not side else ():
             old = run_dir(f'ev{e:03d}_pj')
-            if (old/'log.txt').exists() and not all((r/'done').stat().st_mtime < (old/'done').stat().st_mtime
-                                                    for r in QA.glob(f'run/ev{e:03d}_p[0-9]') if (old/'done').exists()):
+            plain = [r/'done' for r in QA.glob(f'run/ev{e:03d}_p[0-9]')]
+            if (old/'log.txt').exists() and not ((old/'done').exists() and all(
+                    p.exists() and p.stat().st_mtime < (old/'done').stat().st_mtime for p in plain)):
                 (old/'log.txt').unlink()          # its list of lines came from older runs
                 (old/'done').unlink(missing_ok=True)
             if not (old/'done').exists() and (todo := jumps(e)):

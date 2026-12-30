@@ -7,3 +7,7 @@ flow_name_single	s02.png	293,321,54,16	0,0,0	name prompt: No
 flow_effect_1	s15.png	246,10,148,24	0,0,0	battle: name of a skill on its plate
 flow_heal_hp	s01.png	62,254,120,18	0,0,0	clinic: Heal Up!
 flow_heal_hp	s01.png	196,254,104,18	0,0,0	clinic: Never Mind!
+ev052_p0	t00001298_1.png	26,326,112,20	0,0,0	name plate, left, upper: long name
+ev011_p0	t00001430_1.png	26,437,112,20	0,0,0	name plate, left: short name
+ev011_p0	t000014C4_1.png	503,437,112,20	0,0,0	name plate, right
+flow_open_formation	s01.png	147,148,80,22	0,0,0	formation prompt: No in its bar

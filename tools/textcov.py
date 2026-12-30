@@ -24,6 +24,7 @@ import stcm
 
 ROOT = Path(__file__).resolve().parents[1]
 COVER = ROOT/'work/qa/cover'
+DIALOGUE = 0x1CCD44             # caller of the text routine for a line in a bubble
 CODES = re.compile(rb'#[A-Za-z]+\[[^]]*\]')
 SPEED = re.compile(rb'#Speed\[[^]]*\]')
 SPLIT = re.compile(rb'#[A-Za-z]+\[[^]]*\]|#n')
@@ -192,7 +193,12 @@ def script_rows(where, off, text, english_text=True):
 def ids(run):
     found = {}
     lost = []
+    # The story tour (play_event.lua) names its shots by instruction: a line closed before its shot was not seen.
+    shots = {int(off, 16) for off in re.findall(r'^SHOT ([0-9A-F]{8}) t', (Path(run)/'log.txt').read_text(
+        encoding='utf-8', errors='replace'), re.M)}
     for where, caller, off, frame, text in draws(run):
+        if caller == DIALOGUE and shots and off not in shots:
+            continue
         hit = [r['id'] for r in script_rows(where, off, text)]
         hit += by_content(norm(text))
         if not hit and re.search(rb'[A-Za-z\x81-\xfc]', CODES.sub(b'', text).replace(b'#n', b'')):

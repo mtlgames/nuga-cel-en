@@ -38,3 +38,9 @@ One line each: the reference file it belongs in, then the fact.
 - `pipeline.md` (centred names): a box can centre its text by byte count, which only fits full-width letters. Look at one short and one long name with narrow letters (Lily, Murasaki) before calling a plate done.
 - `pipeline.md` (automatic wrap): a position code at the start of a line (`#X[-20]`) holds for that line only. A wrapper that adds breaks has to repeat it, or the second line starts elsewhere.
 - `graphics.md` (Edit and re-import): after the redraws, scan for strokes of the original just outside each cleared rectangle (`rectcover.py` against original and result). Reviewers saw the specks on 2 of 9 pages.
+- `emulator-qa.md` (story tours): a script that mashes the button while nothing is drawn closes the next line a few frames after it opens. The line counts as drawn, but no shot shows it (90 of 4,900 lines here). Count a line as covered only when its own shot exists.
+- `emulator-qa.md` (centred highlight): the x of an option can place both its text and its highlight bar. Moving it centres nothing; look for the bar's own offset, and measure ink against the bar, not against a guess.
+- `qa_gate.py`: run `init` after the last text change and before the review. Verdicts written before `init` count as older than the sheet and are dropped.
+- `emulator-qa.md` (story tours): a script that jumps between lines can stay on a black screen (fade-in skipped) or lose its fights and take the defeat branch, and still log every line as drawn. Look for shots without the name plate or bubble, and check the fights end in a victory.
+- `emulator-qa.md` (cheats): refill the HP the fight uses, not the character sheet's; compare the number on the screen with the one written.
+- `graphics.md` (Edit and re-import): when a cleared label is filled with columns from elsewhere, make sure those columns are empty in every variant of the picture: the same panel on another page had numbers there.

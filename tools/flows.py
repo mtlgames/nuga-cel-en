@@ -74,7 +74,10 @@ CASES = {
     'synth_roulette': ('synth_costume', 'O:90 O:120 O:150 ! w100 ! w100 ! O:60 ! w200 ! O:200 ! O:200 !', '194A34C=99'),
     'synth_recipe': ('shop_menu', 'D D D O:400 D:60 O:200 ! O:120 ! O:150 ! O:200 !', '',
                      's+E050=6;s+D0B4=75;s+D0B8=101;s+D0BC=75;s+D0C0=101;s+D0C4=75;s+D0C8=101'),
-    'synth_item': ('synth_item', 'O:90 ! R1:70 ! O:60 ! D:40 O:90 ! L:30 O:200 ! w200 !'),
+    # Nothing made yet, only the materials: the line under the list names the two that are mixed first.
+    'synth_mix': ('shop_menu', 'D D D O:400 O:200 ! O:120 ! w60 ! D:60 !', '',
+                  's+E050=6;s+D0B4=75;s+D0B8=101;s+D0BC=75;s+D0C0=101;s+D0C4=75;s+D0C8=101'),
+    'synth_item': ('synth_item','O:90 ! R1:70 ! O:60 ! D:40 O:90 ! L:30 O:200 ! w200 !'),
     # party
     'status': ('party_status', 'T:80 ! X:40 R2:70 ! S:60 ! R2:70 !'),
     'equip': ('party_equip', 'T:80 ! X:40 D:40 O:80 ! R1:60 ! SELECT:180 !'),
@@ -133,7 +136,7 @@ CASES = {
     'stress_costume': ('stress_full', 'D O:240 D D D O:200 O:150 ! O:90 ! O:90 ! O:90 ! O:200 !'),
     'stress_party': ('stress_full', 'R O:60 O:180 ! D D D D D D ! O:150 ! S:60 !'),
     'stress_equip': ('stress_full', 'R O:60 R O:180 ! O:150 ! D D D D D D ! T:80 !'),
-    'stress_dismiss': ('stress_full', 'R O:60 D R O:180 ! D D D D D:60 ! O:240 !'),
+    'stress_dismiss': ('stress_full', 'R O:60 D R O:180 ! D D D D D:300 ! O:90 !'),
     'stress_info': ('stress_full', 'D R O:120 !'),
     'stress_save': ('stress_full', 'D D O:60 O:300 ! O:200 !'),
     'narrow_map': ('stress_narrow', '! D O:400 ! O:150 ! O:90 !'),
@@ -152,9 +155,11 @@ CASES.update({f'effect_{n}': ('battle', 'O:50 O:50 D:18 O:60 O:50 O:50 D:18 O:60
 # These four ask for a target the plan does not give: skill 21 plays with their archive in place of its own.
 CASES.update({f'effect_{n}': (*CASES['effect_21'][:4], FILM | {'GIVE': f'11:21-21={n}'}) for n in (2, 19, 23, 28)})
 # Frames after the scene's proof shot until the English line is typed out and its choices are up.
-TYPING = {'ev_dialogue': 150, 'ev_ending_bad': 150, 'ev_prologue': 150, 'ev_choice': 200, 'party_heal': 200}
+TYPING = {'ev_dialogue': 550, 'ev_ending_bad': 150, 'ev_prologue': 150, 'party_heal': 200}
 CASES.update({f'open_{name}': (f'@{name}', f'@{int(row[1] or 1800) + TYPING.get(name, 0)} !')
               for name, row in SCENES.items()})
+CASES['open_ev_choice'] = ('@ev_choice', '@1450 O:90 !')
+CASES['typing_skip'] = ('@ev_dialogue', '@1160 O:20 !')      # a press shows the rest of the line at once
 # Drawn text that depends on the place, the army or the outcome: the game is handed one entry after the other of the
 # same kind (GIVE, tools/debug/loads.lua). Last field: variables for the scripts, "crop", "cols", "hold" for the sheets.
 PLATE = {'crop': '0,0,640,120', 'cols': 2, 'hold': 14}
@@ -171,7 +176,7 @@ CASES.update({f'result_{n}': ('@battle_result', '@3000 ! @3200 !', '', '', {'GIV
 CASES.update({f'hit_{n}': ('battle', 'O:50 O:50 O:50 O:50 O:50 O:50 w200' + ' w8 !'*60, '', '',
                            FILM | {'GIVE': f'11:100-107={n}'}) for n in (100, 104, 105, 106)})
 CASES.update({f'dungeon_{n}': ('@dungeon', '@800 !', f's+10F28={n};s+11F34/440=-1') for n in (1, 2, 3, 4, 5, 6, 7, 15)})
-CASES.update({f'scenery_{n}': ('@ev_dialogue', '@1010 ! @1300 !', '', '', {'GIVE': f'3:3001-3899={n}'})
+CASES.update({f'scenery_{n}': ('@ev_dialogue', '@1010 ! @1700 !', '', '', {'GIVE': f'3:3001-3899={n}'})
               for n in (3203, 3301, 3308, 3314, 3315, 3319, 3329, 3340)})
 # Pages with screenshots of the menus. No script that shows them was found: they stand in for a background.
 CASES.update({f'tutorial_{n}': ('@ev_dialogue', '@1000 ! @1010 !', '', '', {'GIVE': f'3:3001-3899={n}'})

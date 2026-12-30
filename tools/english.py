@@ -37,10 +37,9 @@ NAME_ORDER = [
 PLATE = '#Pos[10,0]', '#Pos[04,0]'
 PLATES = [(addr, *(f'#Scale[0.8]#Style[3]{p}'.encode() for p in PLATE)) for addr in (0x391AE0, 0x391B80)]
 PLATE_ROW = 'elf_391C00'
-# "Yes" and "No" under "Head out in this formation?": li a3,104 and li a0,192, the middles of the full-width はい and
-# いいえ. Proportional letters are in the middle of their bars 7 to the left.
-FORMATION = [(0x20E5AC, pack('<I', 0x24070068), pack('<I', 0x24070061)),
-             (0x20E5BC, pack('<I', 0x240400C0), pack('<I', 0x240400B9))]
+# "Yes" and "No" under "Head out in this formation?": the bar behind the chosen one starts at the x of its text - 12 -
+# half its width (addiu t0,a3,-12), right for full-width letters. Proportional ones are 7 pixels further right.
+FORMATION = [(0x20E78C, pack('<I', 0x24E8FFF4), pack('<I', 0x24E8FFFB))]
 # Label "Experience" on the cards after a battle: the sprite record (texture, id, u, v, w, h, x, y, layer, drawn w, h)
 # cuts 62 pixels out of general_font01, made for the shorter 経験値. The texture has 70 there and the card has room.
 EXPERIENCE = 0x37E34C
@@ -117,7 +116,7 @@ def banks(pool):
 
 def replace_sites(elf, sites):
     """NAME_ORDER swaps the two name arguments of each sprintf that shows the hero's whole name; the record keeps its
-    order. PLATES moves the names on the battle's plate, FORMATION the answers of a prompt."""
+    order. PLATES moves the names on the battle's plate, FORMATION the bar behind the answers of a prompt."""
     for addr, old, new in sites:
         size = len(old)
         require(elf[addr-BASE:addr-BASE+size] == old and len(new) == size, f'site {addr:#x}')
