@@ -32,7 +32,7 @@ QA = ROOT/'work/qa'
 ISO = {'': ROOT/'build/nuga_cel_en.iso', '_jp': ROOT/'rom/Nuga-Cel!.iso'}
 LUA = [ROOT/'tools/debug/textlog.lua', ROOT/'tools/debug/loads.lua', ROOT/'tools/debug/play_event.lua']
 # What draws an event besides its own text: engine code and font. The text counts as wrapped and encoded for the disc.
-ENGINE = ['tools/english.asm', 'tools/vertical.asm', 'tools/vwf.py', 'tools/debug/play_event.lua']
+ENGINE = ['tools/english.py', 'tools/english.asm', 'tools/vertical.asm', 'tools/vwf.py', 'tools/debug/play_event.lua']
 # Scripts in which a line's bubble opens later than usual (two girls walk in, the picture fades), found by their shots
 # without a name plate; and one that begins on a dark screen, where a jump would stay in the dark.
 SPECIAL = {event: ['SETTLE=110'] for event in (2, 22, 31, 36, 41, 46, 62, 63, 90, 94, 95, 146)}

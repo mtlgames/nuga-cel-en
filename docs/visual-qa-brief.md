@@ -78,6 +78,9 @@ Standing non-bugs, `ok`:
 - `view_notices`: the test puts the longest name of the game in front of every message. Messages about money ("Gained",
   "Spent") have no name in the game, and a number alone on the second line comes from that name;
 - "Gaem Ovar" is a deliberate misspelling: the Japanese title is the joke spelling ガメオベラ;
+- `flow_effect_*`: the tiles are small; the skill's name in the bar at the top ("Devoted Love Blade")
+  is read at full size by the text check, and tiles that end above the command window cut it off;
+- "Buy" and "Cancel" under the shop list stand a few pixels right of the middle of their bar; the Japanese labels do too;
 - "Master..." alone on the last line of a tip is a line of its own in the Japanese;
 - tutorial pages (`flow_tutorial_39NN`): the empty bubble is part of the picture, the script writes into it later; labels
   cut off by the wooden bar at the top or bottom are cut in the original too;

@@ -11,3 +11,10 @@ ev052_p0	t00001298_1.png	26,326,112,20	0,0,0	name plate, left, upper: long name
 ev011_p0	t00001430_1.png	26,437,112,20	0,0,0	name plate, left: short name
 ev011_p0	t000014C4_1.png	503,437,112,20	0,0,0	name plate, right
 flow_open_formation	s01.png	147,148,80,22	0,0,0	formation prompt: No in its bar
+flow_items	s01.png	251,258,140,20	0,0,0	battle window: Item
+flow_items	s01.png	275,286,92,18	0,0,0	battle window: Recovery
+flow_items_none	s01.png	275,286,92,18	0,0,0	battle window: Battle
+flow_items_none	s02.png	275,286,92,18	0,0,0	battle window: All
+flow_details	s03.png	241,286,160,16	0,0,0	battle window: Full List
+flow_open_battle_skill	s01.png	241,259,160,22	0,0,0	battle window: Skills
+flow_runaway	s01.png	241,259,160,22	0,0,0	battle window: Run Away

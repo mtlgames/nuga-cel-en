@@ -73,8 +73,24 @@ class Pool:
 
 # Layout codes the Japanese doesn't have, for places made for its shorter or longer words: (after this text, add this).
 LAYOUT = {
-    'elf_392FF0': [('', '#X[-17]')],                # titles of the battle windows, centred
-    'elf_38FBB0': [('#Scale[0.8]', '#X[72]')],
+    # titles of the battle windows, centred: #X is counted from the window's left edge, also after a #Pos
+    'elf_392D50': [('', '#X[21]')],                 # Fight
+    'elf_392E30': [('', '#X[19]')],                 # Skills
+    'elf_392FF0': [('', '#X[-17]')],                # Change Clothes
+    'elf_3930A0': [('#Color[7]', '#X[20]')],        # Items
+    'elf_3932D0': [('#Color[7]', '#X[7]')],         # Run Away
+    'elf_38FBB0': [('#Scale[0.8]', '#X[78]')],      # Item, and its three pages
+    'elf_38FB58': [('', '#X[62]')],
+    'elf_38FB60': [('', '#X[72]')],
+    'elf_38FB68': [('', '#X[83]')],
+    'elf_392F88': [('', '#X[19]')],                 # orders of the wardrobe: Full List, By Durability, ..
+    'elf_392F90': [('', '#X[8]')],
+    'elf_392FA0': [('', '#X[-3]')],
+    'elf_392FB0': [('', '#X[19]')],
+    'elf_392FC0': [('', '#X[15]')],
+    'elf_392FD0': [('', '#X[20]')],
+    'elf_392FD8': [('', '#X[7]')],
+    'elf_392FE8': [('', '#X[20]')],
     'elf_38FC80': [('#Scale[0.75]', '#X[77]'),      # and the fatigue in its 59 px cell
                    ('%s#Pos[%d,%d]', '#Width[0.8]'), ('Fatigue %s', '#Width[1.0]')],
 }
