@@ -76,7 +76,8 @@ Standing non-bugs, `ok`:
 - `view_names`, last sheets: names of effect types ("Costume Attack +/- (Upgrade Item)"), a developers' list no player's
   menu shows; the test puts them into the character list, which is narrower;
 - `view_notices`: the test puts the longest name of the game in front of every message. Messages about money ("Gained",
-  "Spent") have no name in the game, and a number alone on the second line comes from that name;
+  "Spent") have no name in the game, and a number or word alone on the second line ("restored") comes from that name;
+- a greyed special move at the bottom of the battle's skill list ("★ Big Ol' Revolution"): not ready yet, pale on purpose;
 - "Gaem Ovar" is a deliberate misspelling: the Japanese title is the joke spelling ガメオベラ;
 - `flow_effect_*`: the tiles are small; the skill's name in the bar at the top ("Devoted Love Blade")
   is read at full size by the text check, and tiles that end above the command window cut it off;
