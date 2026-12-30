@@ -219,7 +219,7 @@
   "op": 188,
   "box": "debug_label",
   "jp": "ターン",
-  "en": "Turn",
+  "en": "Turns",
   "status": "done",
   "notes": ""
  },
@@ -731,7 +731,7 @@
   "op": 188,
   "box": "debug_label",
   "jp": " Byte",
-  "en": " Byte",
+  "en": " Bytes",
   "status": "done",
   "notes": ""
  }

@@ -352,7 +352,7 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）に空き容量がないため#n新規データを作成することができません。#n新規データを作成するには１３１ＫＢ以上の空き容量が必要です。",
-  "en": "New data cannot be created because there is no free space on the memory card (PS2).#nAt least 131 KB of free space is required to create new data.",
+  "en": "New data cannot be created because there is no free space on the memory card (PS2).#nAt least 131 KB of free space is required.",
   "status": "done",
   "notes": ""
  },
@@ -367,7 +367,7 @@
   ],
   "box": "memory_card",
   "jp": "メモリーカード（ＰＳ２）の空き容量不足のため#n新規データを作成することができません。#n新規データを作成するには１３１ＫＢ以上の空き容量が必要です。",
-  "en": "New data cannot be created because there is not enough free space on the memory card (PS2).#nAt least 131 KB of free space is required to create new data.",
+  "en": "New data cannot be created because there is not enough free space on the memory card (PS2).#nAt least 131 KB of free space is required.",
   "status": "done",
   "notes": ""
  },
@@ -3507,7 +3507,7 @@
   ],
   "box": "ui",
   "jp": "近距離",
-  "en": "Close Range",
+  "en": "Near",
   "status": "done",
   "notes": ""
  },
@@ -3522,7 +3522,7 @@
   ],
   "box": "ui",
   "jp": "中距離",
-  "en": "Mid Range",
+  "en": "Mid",
   "status": "done",
   "notes": ""
  },
@@ -3537,7 +3537,7 @@
   ],
   "box": "ui",
   "jp": "遠距離",
-  "en": "Long Range",
+  "en": "Far",
   "status": "done",
   "notes": ""
  },

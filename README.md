@@ -13,10 +13,13 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, items, skills, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Movies, credits | Not started |
+| Dialogue / story | Done, seen in the emulator |
+| Menus, items, skills, system messages | Done, seen in the emulator |
+| Title screen, logos, graphics with text | Done, seen in the emulator |
+| Movies, credits | Done: English text over the original movies |
+
+Saves from the Japanese game load, but names already stored in them (yours and those of the girls you recruited) stay
+Japanese: the game copies a name into the save when it first appears.
 
 Known issues: see [Issues](../../issues).
 

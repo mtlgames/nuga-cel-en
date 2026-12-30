@@ -456,7 +456,7 @@ minku_110_101_formationbar	53,223,14,1	fill:#5a2694ce	-	-	c	-
 minku_110_101_formationbar	67,223,1,1	fill:#5f2a97aa	-	-	c	-
 minku_110_101_formationbar	72,223,1,1	fill:#672f9d85	-	-	c	-
 minku_110_101_formationbar	75,223,1,1	fill:#7439a861	-	-	c	-
-minku_110_101_formationbar	-	keep	4,9,122,44	bar_green	c	Explore!
+minku_110_101_formationbar	-	keep	13,9,94,44	bar_green	c	Explore!
 minku_110_101_formationbar	-	keep	4,65,122,44	bar_red	c	Invade!
 minku_110_101_formationbar	-	keep	4,121,122,44	bar_blue	c	Defend!
 minku_110_101_formationbar	-	keep	4,177,122,44	bar_purple	c	Showdown!

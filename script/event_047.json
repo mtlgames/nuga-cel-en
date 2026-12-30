@@ -619,7 +619,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "っ！？　マスター！？　#n脈はある…お目覚め下さい！",
-  "en": "!? Master!? He has a pulse... Please wake up!",
+  "en": "Ngh!? Master!? He has a pulse... Please wake up!",
   "status": "done",
   "notes": "",
   "speaker": "セレナ"
@@ -736,7 +736,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "！　お怪我をさせてしまい#n申し訳ありません…",
-  "en": "! I am terribly sorry I let you get hurt...",
+  "en": "Oh! I am terribly sorry I let you get hurt...",
   "status": "done",
   "notes": "",
   "speaker": "セレナ"

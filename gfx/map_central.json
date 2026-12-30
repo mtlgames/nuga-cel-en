@@ -1,0 +1,10 @@
+{
+  "mc_plate": {"size": 27, "min": 16, "wdth": 100, "xmin": 0.75, "weight": 700, "fill": "#000000", "shadow": [1, 1.1, "#4c4030e0", 0.2]},
+  "mc_lamp": {"size": 17, "min": 11, "wdth": 100, "xmin": 0.75, "weight": 700, "fill": "#000000", "shadow": [0.8, 1, "#4c4830c0", 0.2]},
+  "mc_life": {"size": 21, "min": 12, "wdth": 100, "xmin": 0.75, "weight": 700, "fill": "#000000", "shadow": [0.9, 1, "#403838c0", 0.2]},
+  "mc_vert": {"size": 14, "min": 9, "wdth": 95, "xmin": 0.75, "weight": 700, "tracking": 0.3, "fill": "#000000", "shadow": [0.7, 0.8, "#50404090", 0.2]},
+  "mc_post": {"size": 14, "min": 10, "wdth": 95, "xmin": 0.75, "weight": 600, "tracking": 0.7, "fill": "#000000"},
+  "mc_corp": {"size": 19, "min": 11, "wdth": 100, "xmin": 0.75, "weight": 700, "fill": "#000000", "shadow": [0.7, 0.8, "#50584890", 0.2]},
+  "mc_awning": {"size": 14, "min": 9, "wdth": 95, "xmin": 0.75, "weight": 600, "tracking": 0.3, "fill": "#000000"},
+  "mc_board": {"size": 12, "min": 8, "wdth": 90, "xmin": 0.75, "weight": 700, "fill": "#000000"}
+}

@@ -77,15 +77,19 @@ TEXT = {
     '8_114_hitmoji04': fire('flame_edge', True),
     '9_109_hitmoji': word('SLASH!', 'navy_edge', True, line=-40, turn=-16, shear=0.3, sizes=(1.25, 0.85),
                           box=(8, 8, 112, 108)),
-    '12_105': word('BAM', 'navy', line=-20, turn=-8, sizes=(1.1, 1.0), box=(27, 34, 76, 62)),
-    '12_106': word('POW', 'navy', line=26, turn=14, sizes=(1.0, 1.1), box=(26, 30, 80, 66)),
-    '12_107': word('THUD', 'navy', line=-18, turn=-8, sizes=(1.1, 0.95), box=(22, 28, 84, 60)),
-    '12_108': word('WHAM', 'navy', line=20, turn=10, sizes=(0.95, 1.1), box=(20, 34, 86, 62)),
+    # Skill 12 throws one ズ and five バ along a line (ズバババババ), drawn three times as large and 32 px of the
+    # texture apart: WHA and five M. ガ and ド were not seen; they are as small, and M can follow them too.
+    '12_105': word('BAM', 'navy', line=8, turn=6, sizes=(1.0, 1.05), box=(28, 40, 54, 48)),
+    '12_106': word('WHA', 'navy', line=8, turn=6, sizes=(1.0, 1.05), box=(26, 40, 56, 48)),
+    '12_107': word('BOOM', 'navy', line=8, turn=6, sizes=(1.0, 1.05), box=(26, 40, 56, 48)),
+    '12_108': word('M', 'navy', line=0, turn=6, sizes=(1.0, 1.0), box=(48, 47, 32, 34)),
     '14_106': word('RRR', 'gogo', False, line=14, turn=-10, shear=0.1, sizes=(1.15, 0.95), box=(3, 9, 58, 46)),
     '16_103_onomatopoeia': word('SLASH!', 'navy_edge', line=-43, turn=-18, shear=0.3, sizes=(1.25, 0.85)),
     '17_102_onomatopoeia': fire('flame_edge', False),
     '18_105_hitmoji': smash('navy_edge', True),
     '19_111_hitmoji': fire('flame_edge', True),
+    '20_102_onomatopoeia01': word('SLASH!', 'navy_edge', line=-36, turn=-18, shear=0.3, sizes=(1.25, 0.85),
+                                  box=(4, 6, 120, 116)),
     '21_104_onomatopoeia': zap('volt', False),
     '21_105_onomatopoeia02': word('STAB!', 'navy_edge', line=-45, turn=-20, shear=0.3, sizes=(1.2, 0.9)),
     '22_103_onomatopoeia': fire('flame_edge', False),
@@ -192,13 +196,10 @@ def main():
                 return round(x)-48, round(centre[1])-48, 96, 96
             emit(key, size, letters, box_of, name, True)
 
-    # the three pieces of one SLASH!, one common size, each centred on its piece
-    st = style('piece', 'navy_edge', -18, 0.3, False)
-    for key, text, centre, size in (('11effect_20_102_onomatopoeia01', 'SL', (66, 58), (128, 128)),
-                                    ('11effect_20_103_onomatopoeia02', 'A', (64, 33), (128, 64)),
-                                    ('11effect_20_104_onomatopoeia03', 'SH!', (68, 33), (128, 64))):
-        rows.append([key, f'0,0,{size[0]},{size[1]}', 'clear', f'{centre[0]-60},{centre[1]-48},120,96',
-                     'piece*1.2', 'c', text])
+    # Skill 20 throws three pieces, from the upper right to the lower left, and turns the two small ones by a quarter:
+    # no way to read a split English word. The first and largest one holds all of it, the others are empty.
+    for key in ('11effect_20_103_onomatopoeia02', '11effect_20_104_onomatopoeia03'):
+        rows.append([key, '0,0,128,64', 'clear', '0,0,128,64', '-', 'c', '-'])
 
     # SU KA (a miss): stored turned a quarter to the left, so the English is too
     # the game draws the halves about 34 px apart along y: each is condensed to 36 px there, outline included

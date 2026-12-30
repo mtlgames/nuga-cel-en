@@ -22,14 +22,14 @@ minku_271_formationfont2	0,0,256,64	clear	4,8,248,48	formation	c	Nakano
 minku_272_formationfont2	0,0,256,64	clear	4,8,248,48	formation	c	Meguro
 minku_273_formationfont2	0,0,256,64	clear	4,8,248,48	formation	c	Shinagawa
 minku_274_formationfont2	0,0,256,64	clear	4,8,248,48	formation_lost	c	Lost Village
-minku_275_formationfont2	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Minato Tower Storage
-minku_276_formationfont2	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Central Street
-minku_277_formationfont2	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Sun Building Mall
-minku_278_formationfont2	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Great Windmill Bunker
-minku_279_formationfont2	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Royal Shelter
-minku_280_formationfont3	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Grand Ginza
-minku_281_formationfont3	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Shinjuku Station
-minku_282_formationfont3	0,0,256,64	clear	4,8,248,48	formation_dungeon	c	Ancient Labyrinth
+minku_275_formationfont2	0,0,256,64	clear	14,8,228,48	formation_dungeon	c	Minato Tower Storage
+minku_276_formationfont2	0,0,256,64	clear	14,8,228,48	formation_dungeon	c	Central Street
+minku_277_formationfont2	0,0,256,64	clear	14,8,228,48	formation_dungeon	c	Sun Building Mall
+minku_278_formationfont2	0,0,256,64	clear	14,8,228,48	formation_dungeon	c	Great Windmill Bunker
+minku_279_formationfont2	0,0,256,64	clear	14,8,228,48	formation_dungeon	c	Royal Shelter
+minku_280_formationfont3	0,0,256,64	clear	14,8,228,48	formation_dungeon	c	Grand Ginza
+minku_281_formationfont3	0,0,256,64	clear	14,8,228,48	formation_dungeon	c	Shinjuku Station
+minku_282_formationfont3	0,0,256,64	clear	14,8,228,48	formation_dungeon	c	Ancient Labyrinth
 cg_3601_3601	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Minato
 cg_3602_3602	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Shibuya
 cg_3603_3603	108,20,196,45	shared:cg_36[01]?_*	106,21,190,43	ward	c	Toshima

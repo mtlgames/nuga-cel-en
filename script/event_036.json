@@ -145,7 +145,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,6]？　何をいってるの？",
-  "en": "#Kn[1,6]? What are you talking about?",
+  "en": "#Kn[1,6]Huh? What are you talking about?",
   "status": "done",
   "notes": "",
   "speaker": "マヤ"
@@ -179,7 +179,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[1,0]っ！？　クレットあなた何を！？",
-  "en": "#Kn[1,0]!? Kurette, what are you saying!?",
+  "en": "#Kn[1,0]Ngh!? Kurette, what are you saying!?",
   "status": "done",
   "notes": "",
   "speaker": "マヤ"

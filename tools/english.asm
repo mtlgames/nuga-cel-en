@@ -59,6 +59,34 @@ end:
     jr ra
     sw v1,-0x7478(gp)
 
+; Called at 1C9A94 in place of strlen. a0 = name on the gold plate of the speaker. The original starts it 12 pixels
+; further to the left for every two bytes, right for full-width letters. Returns that distance: half the width of the
+; name at the plate's scale 0.77, and 6 pixels because the plate's middle is that far from the point it counts from.
+.align 16
+plate:
+    lui a2,hi(advances)
+    addiu a2,a2,lo(advances)
+    mtc1 zero,f1
+plate_next:
+    lbu v0,0(a0)
+    beqz v0,plate_end
+    addiu a0,a0,1
+    sll v0,v0,2
+    addu v0,v0,a2
+    lwc1 f2,0(v0)
+    b plate_next
+    add.s f1,f1,f2
+plate_end:
+    li v0,0x3EC51EB8                    ; 0.385
+    mtc1 v0,f2
+    nop
+    mul.s f1,f1,f2
+    cvt.w.s f1,f1
+    mfc1 v0,f1
+    nop
+    jr ra
+    addiu v0,v0,6
+
 ; Text over the movies. The movie player 18AE00 jumps here in place of its `jr ra` (18B8DC), every frame.
 ; Its work area: +0 flags, +8 state (1E = playing), +38 "DATA\MOVIE\0000\0003.SFD", +5504 picture, +5524 frame.
 ; tools/movies.py builds the lists: 20-byte items, first word 7FFF ends one.

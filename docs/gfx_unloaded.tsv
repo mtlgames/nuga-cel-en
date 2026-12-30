@@ -1,0 +1,4 @@
+# Redrawn textures no run of the tour loads (tools/texcov.py): id prefix, reason
+memory_1_100	save and load screen: its overlay reads the memory-card archive itself, past the loader that loads.lua hooks. Seen: "Save" in flow_stress_save, "Load" in flow_open_load_menu
+fuzzy_102	never requested in over 400 runs: the map menu draws its items from the twin minku_128_103. English in the file all the same
+fuzzy_104	never requested in over 400 runs: army names come from the pictures fuzzy_201 to fuzzy_225 (flow_armies). English in the file all the same

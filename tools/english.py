@@ -23,6 +23,7 @@ PHDR = 0x54
 SEGMENT, CODE, CODE_END = 0x1985000, 0x1986000, 0x1988000
 LIMIT = 0x10000                 # insert.py moves the heap this far
 ADVANCE, COPY, PLAYER_END = 0x2045D8, 0x204098, 0x18B8DC
+NAME_PLATE = 0x1C9A94           # jal strlen; nop; li v1,2; four shifts and adds that make v0 = length/2*12
 # Hero's name, surname first in the save record and in the original arguments: (address, original bytes, new bytes).
 NAME_ORDER = [
     (0x21D1DC, pack('<2I', 0x27A60010, 0x27A70020), pack('<2I', 0x27A60020, 0x27A70010)),   # confirmation, sp+10 / 20
@@ -31,6 +32,15 @@ NAME_ORDER = [
     # The ruler's format has only ASCII and so no row in script/. Its slot is 48 bytes long.
     (0x3916F0, b'#Speed[0]#Scale[0.9]#Style[1]%s%s\0\0', b'#Speed[0]#Scale[0.9]#Style[1]%s %s\0'),
 ]
+# Name of a skill and of an item on the plate at the top of a battle: "#Pos[10,0]" makes up for the width the engine
+# takes a full-width letter to have. Proportional letters are in the middle with 4. "Defend" on it has a row in script/.
+PLATE = '#Pos[10,0]', '#Pos[04,0]'
+PLATES = [(addr, *(f'#Scale[0.8]#Style[3]{p}'.encode() for p in PLATE)) for addr in (0x391AE0, 0x391B80)]
+PLATE_ROW = 'elf_391C00'
+# "Yes" and "No" under "Head out in this formation?": li a3,104 and li a0,192, the middles of the full-width はい and
+# いいえ. Proportional letters are in the middle of their bars 7 to the left.
+FORMATION = [(0x20E5AC, pack('<I', 0x24070068), pack('<I', 0x24070061)),
+             (0x20E5BC, pack('<I', 0x240400C0), pack('<I', 0x240400B9))]
 # Label "Experience" on the cards after a battle: the sprite record (texture, id, u, v, w, h, x, y, layer, drawn w, h)
 # cuts 62 pixels out of general_font01, made for the shorter 経験値. The texture has 70 there and the card has room.
 EXPERIENCE = 0x37E34C
@@ -62,8 +72,25 @@ class Pool:
         return b''.join(parts)
 
 
+# Layout codes the Japanese doesn't have, for places made for its shorter or longer words: (after this text, add this).
+LAYOUT = {
+    'elf_392FF0': [('', '#X[-17]')],                # titles of the battle windows, centred
+    'elf_38FBB0': [('#Scale[0.8]', '#X[72]')],
+    'elf_38FC80': [('#Scale[0.75]', '#X[77]'),      # and the fatigue in its 59 px cell
+                   ('%s#Pos[%d,%d]', '#Width[0.8]'), ('Fatigue %s', '#Width[1.0]')],
+}
+
+
 def encode(row):
-    raw = codec.encode(wrap(row, row['en']))
+    text = wrap(row, row['en'])
+    for before, code in LAYOUT.get(row['id'], ()):
+        require(before in text, f"{row['id']}: {before!r} is gone, look at LAYOUT")
+        at = text.index(before) + len(before)
+        text = text[:at] + code + text[at:]
+    if row['id'] == PLATE_ROW:
+        require(PLATE[0] in text, 'position of "Defend"')
+        text = text.replace(*PLATE)
+    raw = codec.encode(text)
     require(b'\0' not in raw and not re.search(rb'[\x01-\x1f]', raw), f"{row['id']}: control byte")
     return raw
 
@@ -88,11 +115,12 @@ def banks(pool):
     return edits
 
 
-def given_name_first(elf):
-    """Swap the two name arguments of each sprintf that shows the hero's whole name. The record keeps its order."""
-    for addr, old, new in NAME_ORDER:
+def replace_sites(elf, sites):
+    """NAME_ORDER swaps the two name arguments of each sprintf that shows the hero's whole name; the record keeps its
+    order. PLATES moves the names on the battle's plate, FORMATION the answers of a prompt."""
+    for addr, old, new in sites:
         size = len(old)
-        require(elf[addr-BASE:addr-BASE+size] == old and len(new) == size, f'hero name site {addr:#x}')
+        require(elf[addr-BASE:addr-BASE+size] == old and len(new) == size, f'site {addr:#x}')
         writes.put(elf, addr-BASE, new)
 
 
@@ -148,8 +176,11 @@ def patch_elf(data, pool):
                 0x10000000 | (0x2040F4 - COPY - 12) >> 2, 0)
     require(unpack_from('<II', out, PLAYER_END-BASE) == (0x03E00008, 0), 'movie player site')
     writes.pack('<I', out, PLAYER_END-BASE, 0x08000000 | symbols['movie'] >> 2)
+    require(unpack_from('<7I', out, NAME_PLATE-BASE) ==
+            (0x0C048A5C, 0, 0x24030002, 0x00021042, 0x00022040, 0x00822821, 0x00051080), 'name plate site')
+    writes.pack('<7I', out, NAME_PLATE-BASE, 0x0C000000 | symbols['plate'] >> 2, 0, 0x24030002, 0, 0, 0, 0)
     keypad.patch(out, BASE, grids, symbols)
-    given_name_first(out)
+    replace_sites(out, NAME_ORDER + PLATES + FORMATION)
     at = EXPERIENCE - BASE
     require(unpack_from('<10I', out, at+4) == (9999, 68, 56, 62, 28, 175, 316, 490, 62, 28), 'experience label')
     writes.pack('<I', out, at+16, 70)

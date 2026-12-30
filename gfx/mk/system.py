@@ -135,7 +135,9 @@ def formationbar():
         over(t, ellipse(t.shape, 60, y+46, 41, 7.2), light)
     emit(k, src, t)
     for n, (name, light, dark, text) in enumerate(BARS):
-        row(k, box=f'4,{56*n+9},122,44', style=f'bar_{name}', align='c', text=text)
+        # a dungeon's name starts 104 px into the bar; a ward's name is short and starts later
+        x, w = (13, 94) if name == 'green' else (4, 122)
+        row(k, box=f'{x},{56*n+9},{w},44', style=f'bar_{name}', align='c', text=text)
 
 
 # ---------------------------------------------------------------- roulette

@@ -134,7 +134,8 @@ def tabs(shift_left, shift_right, selected, end=39, end_on=41):
 # party status
 key = 'minku_105_100_l12'
 row(rect(106, 101, 39, 25), 'copy:207,101')
-row(rect(102, 101, 4, 25), 'copy:102,189')   # the white border the Japanese outline ran into
+row(rect(102, 106, 4, 20), 'copy:102,189')   # the white border the Japanese outline ran into, below the round corner
+row(rect(104, 103, 2, 3), 'copy:104,189')
 row(rect(104, 133, 2, 24), 'copy:104,189')
 row('-', box=rect(107, 103, 40, 21), style='stat', align='l', text='HP')
 gauge(249, 102)

@@ -87,6 +87,7 @@ def hooks(symbols):
     skip = 0x10000000 | (0x2040F4 - english.COPY - 12) >> 2     # b past the loop the call replaces
     return [(english.ADVANCE, [jal('advance'), 0]), (english.COPY, [jal('copy'), 0, skip, 0]),
             (english.PLAYER_END, [jump('movie'), 0]),
+            (0x1C9A94, [jal('plate'), 0, 0x24030002, 0, 0, 0, 0]),
             (0x2245E4, [jal('key_label')]), (0x224774, [jal('key_label')]),
             (0x223ACC, [jump('key_pick'), 0]), (0x223B28, [jump('key_cancel')]),
             *[(addr, [jump(name), 0]) for addr, name in (

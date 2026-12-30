@@ -1,0 +1,9 @@
+# Centred text outside the story choices (tools/centre.py): run, shot, x,y,w,h around the middle, letter colour, what
+flow_dungeon_1	s01.png	100,352,440,22	0,0,0	question over the starting points
+flow_dungeon_1	s01.png	217,380,206,20	0,0,0	starting point 1
+flow_dungeon_1	s01.png	217,411,206,20	0,0,0	starting point 2
+flow_name_single	s02.png	289,296,62,16	0,0,0	name prompt: Yes
+flow_name_single	s02.png	293,321,54,16	0,0,0	name prompt: No
+flow_effect_1	s15.png	246,10,148,24	0,0,0	battle: name of a skill on its plate
+flow_heal_hp	s01.png	62,254,120,18	0,0,0	clinic: Heal Up!
+flow_heal_hp	s01.png	196,254,104,18	0,0,0	clinic: Never Mind!

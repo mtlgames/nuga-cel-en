@@ -228,8 +228,22 @@ def shots(out, image, only=None):
         code = job.wait()
         found = len(list((out/movie).glob('mov_*.png')))
         print(f'{movie}: exit {code}, {found} of {len(SHOTS[movie])} shots')
-        failed += bool(code) or found != len(SHOTS[movie])
+        wrong = bool(code) or found != len(SHOTS[movie])
+        failed += wrong
+        if not wrong:
+            sheets(movie, [out/movie/f'mov_{int(movie)}_{frame:05d}.png' for frame in SHOTS[movie]])
     return failed
+
+
+def sheets(movie, paths):
+    """Whole screens, three to a sheet, beside those of the QA tour, so the reviewer's gate covers them."""
+    import tour
+    dest = tour.QA/f'tour/movie_{movie}'
+    dest.mkdir(parents=True, exist_ok=True)
+    for old in dest.glob('*.png'):
+        old.unlink()
+    for i in range(0, len(paths), 3):
+        tour.sheet(paths[i:i+3], dest/f'sheet_{i//3 + 1:02d}.png', '--div', '1', '--cols', '1')
 
 
 if __name__ == '__main__':

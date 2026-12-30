@@ -159,9 +159,9 @@ Puns, parodies and running gags with their agreed English: `docs/phrases.tsv`.
 | コスチューム | Costume / costume / outfit | | | |
 | メモリーカード（ＰＳ２） | memory card (PS2) / Memory card (PS2) | | Sony's wording | |
 | 合成所 / 合成場 | Synthesis Workshop | | | Synthesis Shop |
-| 近距離 | Close Range / close range / close-range | | range icon 近: Near | |
-| 中距離 | Mid Range / mid range / mid-range | | range icon 中: Mid | |
-| 遠距離 | Long Range / long range / long-range | | range icon 遠: Far | |
+| 近距離 | Close Range / close range / close-range / Near | | range icon 近 and the 58 px cell of the battle skill window: Near | |
+| 中距離 | Mid Range / mid range / mid-range / Mid | | range icon 中 and that cell: Mid | |
+| 遠距離 | Long Range / long range / long-range / Far | | range icon 遠 and that cell: Far | |
 
 General words (free in dialogue): アイテム item, エリア area, ステータス Status, ダメージ damage, スキル skill, ターン turn,
 ダンジョン dungeon, トラップ trap, レシピ recipe, モンスター monster, セーブ save, ロード load, チュートリアル tutorial.

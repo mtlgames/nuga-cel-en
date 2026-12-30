@@ -129,7 +129,7 @@ local SCENES = {
                      steps = { {560, "-"}, {6, "down"}, {24, "-"}, {6, "circle"} } },
   battle_result  = { slot = 1, id = 551, vars = { [22] = 1, [50] = 1, [51] = 1, [52] = 1, [53] = 5 },
                      one_hit = true, mash_battle = true },
-  dungeon        = { slot = 1, id = 552, vars = { [22] = 1, [25] = 0 },
+  dungeon        = { slot = 1, id = 552, vars = { [6] = 1, [22] = 1, [25] = 0 },   -- 6: the ward (1 Minato), whose dungeon opens
                      wait_addr = MAIN_STATE, wait_val = 0x208,
                      steps = { {360, "-"}, {6, "circle"}, {180, "-"}, {6, "triangle"} } },
 

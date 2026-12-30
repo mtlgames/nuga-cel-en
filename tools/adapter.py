@@ -91,13 +91,22 @@ def wrap(entry, text):
     out = []
     for part in text.split(NEWLINE):
         line = ''
+        shift = re.match(r'(?:#X\[-?\d+\])?', part)[0]       # holds for one line only: every new line repeats it
         for word in part.split(' '):
             trial = f'{line} {word}' if line else word
             if line and over(trial, ''.join(out)):
                 out.append(line)
-                line = word
+                line = shift + word
             else:
                 line = trial
+        # No line with a single word at the end of a part: it takes one from the line above when that keeps two.
+        # A name or number put in for "%s" may stand alone.
+        if (out and ' ' not in line.strip() and '%' not in line and part.count(' ') > 2
+                and not part.startswith(line) and ' ' in out[-1]):
+            head, _, word = out[-1].rpartition(' ')
+            joined = f'{shift}{word} {line.removeprefix(shift)}'
+            if (' ' in head or len(head) > 20) and not over(joined, ''.join(out[:-1]) + head):
+                out[-1], line = head, joined
         out.append(line)
     return NEWLINE.join(out)
 

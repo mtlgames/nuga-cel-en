@@ -1,0 +1,11 @@
+{
+  "sign": {"size": 15, "min": 9, "wdth": 95, "xmin": 0.75, "weight": 600, "fill": "#c0c4cc", "shadow": [0.7, 0.8, "#28242c90", 0.3]},
+  "info": {"like": "sign", "size": 16, "weight": 700},
+  "tiny": {"like": "sign", "size": 11, "min": 8, "wdth": 85},
+  "flag": {"size": 13.5, "min": 10, "wdth": 95, "xmin": 0.8, "weight": 700, "fill": "#7ca884"},
+  "sun_s": {"size": 25, "min": 20, "weight": 700, "fill": ["#ecdc60", "#ecdc60", "#e89858", "#d85868"], "strokes": [[2, "#36323c"]]},
+  "sun_u": {"like": "sun_s", "fill": ["#ecdc64", "#ecd464", "#e8a85c"]},
+  "sun_n": {"like": "sun_s", "fill": ["#ecec74", "#e8d864"]},
+  "aqua": {"size": 37, "min": 24, "wdth": 100, "xmin": 0.75, "weight": 600, "tracking": 1.2, "fill": "#a884e0", "shadow": [1.1, 1.1, "#6c6880b0", 0.3]},
+  "aqua_side": {"size": 15, "min": 9, "wdth": 90, "xmin": 0.75, "weight": 600, "fill": "#686c74"}
+}

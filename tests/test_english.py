@@ -133,6 +133,13 @@ def test_wrap_breaks_between_words_only():
         assert all(adapter.ink(line, factor) <= px for line in lines)
 
 
+def test_wrap_repeats_the_shift_at_the_start_of_a_caption():
+    row = next(r for r in json.loads((ROOT/'script/event_002.json').read_text(encoding='utf8'))
+               if r['id'] == 'event_002_0074E0')
+    lines = adapter.wrap(row, '#X[-20]This time, please put Murasaki in the bottom lane, back row.').split('#n')
+    assert len(lines) == 2 and all(line.startswith('#X[-20]') for line in lines)
+
+
 def test_escape_keeps_commands_and_arguments():
     pool = english.Pool()
     raw = b'#Color[2]a long description that will not fit#n%s more words here'
@@ -222,14 +229,21 @@ def test_a_lost_character_or_a_japanese_selector_is_reported(monkeypatch):
     assert any('differ from the original' in p for p in keypad.check())
 
 
-def test_given_name_goes_first_and_the_original_code_is_required():
+def test_replaced_sites_require_the_original_bytes():
+    sites = english.NAME_ORDER + english.PLATES + english.FORMATION
     elf = bytearray(0x3A0000 - english.BASE)
-    with pytest.raises(ValueError, match='hero name site'):
-        english.given_name_first(elf)
-    for addr, old, _ in english.NAME_ORDER:
+    with pytest.raises(ValueError, match='site 0x'):
+        english.replace_sites(elf, sites)
+    for addr, old, _ in sites:
         elf[addr-english.BASE:addr-english.BASE+len(old)] = old
-    english.given_name_first(elf)
-    assert all(elf[addr-english.BASE:].startswith(new) for addr, _, new in english.NAME_ORDER)
+    english.replace_sites(elf, sites)
+    assert all(elf[addr-english.BASE:].startswith(new) for addr, _, new in sites)
+
+
+def test_defend_stands_in_the_middle_of_its_plate():
+    row = next(r for r in json.loads((ROOT/'script/elf.json').read_text(encoding='utf8'))
+               if r['id'] == english.PLATE_ROW)
+    assert english.encode(row) == b'#Scale[0.8]#Style[3]#Pos[04,0]#Speed[0]#Color[7]Defend'
 
 
 def test_story_verdicts_go_stale_with_the_script(tmp_path):
@@ -260,7 +274,7 @@ def test_a_write_that_a_later_step_undoes_is_reported():
 def test_an_overwritten_hook_is_reported():
     """The verifier undoes byte 01 itself, so it has to see that the game still does."""
     names = ('advance copy movie key_label key_pick key_cancel name_put name_load name_get name_clear name_next '
-             'name_draw name_cursor name_back').split()
+             'name_draw name_cursor name_back plate').split()
     symbols = {name: english.CODE + 16*n for n, name in enumerate(names)}
     symbols['advances'] = english.CODE + 16*len(names)
     code = bytes(range(1, 16*len(names) + 1))

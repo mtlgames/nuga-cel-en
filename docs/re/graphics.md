@@ -139,4 +139,18 @@ Found by looking at the built game: the first survey had cleared these archives 
 | `04_MODEL` 1, 5, 7, 8, 9, 13 | ミナトタワー sign, 萌 crest, motorway signs, rusty signs | `scenery` |
 | `11EFFECT` `hit_moji`, `onomatopoeia*`, `gogogo`, ド, ガ, ズ, バ, ゴ, `su_moji`, `ka_moji` | 36 hit sounds (ズバッ, ザシュッ, ボッ, スカ); some are stored mirrored because the game shows them mirrored | `effects` |
 
+Two hits are thrown as separate pieces, seen by filming them every 4 frames in phase 8: skill 12 draws `12_106` (ズ) once and `12_108` (バ) four or five times in a row, now WHA + M M M M; skill 20 draws `20_102` upright and turns `20_103` and `20_104` by 90° and more, so `20_102` holds all of SLASH! and the other two are empty.
+
+Third survey (phase 8): every dumped texture of `MINKU`, `TAKA`, `FUZZY`, `MEMORY` and `CG` that `gfx/todo.tsv` did not list was viewed once more. Only the dungeon maps had been missed. Each is one 1024×1024 picture in two halves (`100`/`101`, cut at y = 512):
+
+| `01_MINKU` | Map | Japanese | Group |
+|---|---|---|---|
+| 202 | Central Street | shop signs, both gate posts | `map_central` |
+| 203 | Sun Building Mall | mall signs, vertical banner of the aquarium | `map_sun` |
+| 207 | Shinjuku Station | station plates, direction signs, departure boards | `map_station` |
+| 206 | Grand Ginza | a blurred 壱万円 on bank notes | kept |
+| 201, 204, 205, 208 | the others | none (208: runes on stones, decoration) | |
+
+`tools/texcov.py` lists which run of the QA tour loaded each redrawn texture.
+
 These archives hold `ART2` blocks between other data, not in the `CLC2` list: `art2.textures()` falls back to a scan.

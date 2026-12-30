@@ -130,7 +130,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "？　そうなの？　#nん、ごちそうさま～",
-  "en": "? You will? Mm, all gone! That was yummy~!",
+  "en": "Huh? You will? Mm, all gone! That was yummy~!",
   "status": "done",
   "notes": "",
   "speaker": "ピヨ"
@@ -1092,7 +1092,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]？　えらく返事がいいわね…#nあ、ところでさ",
-  "en": "#Kn[0,9999]? You're awfully agreeable today... Oh, by the way.",
+  "en": "#Kn[0,9999]Hm? You're awfully agreeable today... Oh, by the way.",
   "status": "done",
   "notes": "",
   "speaker": "レイア"

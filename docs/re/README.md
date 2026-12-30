@@ -14,4 +14,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `text.md` | Shift-JIS + native 1-byte ASCII, all 4 text sources, exact `SDL ` field capacities, pointers, 14 control codes, name entry, debug menu | verified |
 | `font.md` | `HalfFont` (`01_MINKU:0`) + `0x0029FB20` map, embedded 904 KB SJIS font (`0x0029FCA0`), glyph nodes, alignment, VWF plan | verified |
 | `marker.md` | Insertion, PH[1], sbrk, vertical names, box measurements and coverage limits | verified on marker routes |
+| `debug.md` | How to reach any screen: save and battle fields, archive requests, ward panels, dungeons, name entry | verified |
 | `graphics.md` | Full static survey of all Japanese `ART2` UI/battle/banner/tutorial textures, duplicate copies, and all 5 `.SFD` movies | verified |

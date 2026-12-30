@@ -48,8 +48,8 @@ SITES = [
     (0x273294, 4),                                              # libc sbrk
     (0x1F92D4, 4), (0x2108B4, 4), (0x212258, 4), (0x24D198, 4), (0x258C28, 4), (0x25A340, 4), (0x25B430, 4),
     (0x25BD04, 4), (0x3920D0, 44), (0x392AC0, 44),              # vertical names
-    (english.ADVANCE, 8), (english.COPY, 16), (english.PLAYER_END, 4),
-    *[(addr, len(old)) for addr, old, _ in english.NAME_ORDER],
+    (english.ADVANCE, 8), (english.COPY, 16), (english.PLAYER_END, 4), (english.NAME_PLATE, 28),
+    *[(addr, len(old)) for addr, old, _ in english.NAME_ORDER + english.PLATES + english.FORMATION],
     (english.EXPERIENCE + 16, 4), (english.EXPERIENCE + 36, 4),
     *[(addr, 8) for _, sites in keypad.GRIDS.values() for addr in sites],
     (0x2245E4, 4), (0x224774, 4), (0x223ACC, 8), (0x223B28, 4), (0x223520, 8),        # name entry pages

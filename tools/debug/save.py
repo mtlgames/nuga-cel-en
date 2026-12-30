@@ -12,6 +12,7 @@ Examples:
     python -X utf8 tools/debug/save.py work/saves/base.ps2 -o work/saves/stress_long.ps2 --surname WWWWWWWW --given WWWWWWWW --money 999999 --date 3000-12-31 --all-items
 """
 import argparse
+import json
 import struct
 import sys
 from pathlib import Path
@@ -208,6 +209,10 @@ def dump_summary(save: bytes) -> str:
 
 
 def edit_save(save: bytearray, args: argparse.Namespace) -> None:
+    if args.english:
+        in_english(save)
+    if args.stress:
+        stress(save, *(int(n) for n in args.stress.split(",")))
     if args.money is not None:
         struct.pack_into("<I", save, 0x10, args.money)
         struct.pack_into("<I", save, 0x50, args.money)
@@ -250,6 +255,61 @@ def edit_save(save: bytearray, args: argparse.Namespace) -> None:
         struct.pack_into("<2i", save, 0x10F14, int(slot_s), int(id_s))
 
 
+CHAR, CHAR_SIZE = 0x64, 0x124
+COSTUME, COSTUME_SIZE = 0xE054, 0x68
+WORN = 0x58  # a girl's record holds a copy of the costume she wears, name first
+
+
+def english(table: str, field: str) -> list[tuple[str, str]]:
+    """(Japanese, English) of one name column of script/<table>.json, in table order."""
+    path = Path(__file__).resolve().parents[2] / "script" / f"{table}.json"
+    return [(r["jp"], r["en"]) for r in json.loads(path.read_text(encoding="utf8")) if r["box"] == field and r["en"]]
+
+
+def in_english(save: bytearray) -> None:
+    """The base card was written by the Japanese disc, which copies names into the save: give them in English."""
+    names = dict(english("sd_00", "OriginChara_name"))
+    wear = dict(english("sd_01", "OriginCostume_name"))
+
+    def swap(off: int, words: dict[str, str]) -> None:
+        jp = bytes(save[off : off + 32]).split(b"\0", 1)[0].decode("cp932")
+        save[off : off + 32] = encode_fixed(words.get(jp, jp), 32)
+
+    for i in range(30):
+        cid = struct.unpack_from("<i", save, 0xC250 + 4 * i)[0]
+        if cid >= 0:
+            swap(CHAR + cid * CHAR_SIZE + 4, names)
+            swap(CHAR + cid * CHAR_SIZE + WORN, wear)
+    for i in range(99):
+        idx = struct.unpack_from("<i", save, 0x1088C + 4 * i)[0]
+        if idx >= 0:
+            swap(COSTUME + idx * COSTUME_SIZE, wear)
+
+
+def stress(save: bytearray, girls: int, costumes: int) -> None:
+    """Fill the roster and the wardrobe with the longest names the game can put there, and the bag with every item."""
+    recruits = sorted({en for _, en in english("sd_09", "OriginRandName_name")}, key=len)[::-1]
+    wear = sorted({en for _, en in english("sd_01", "OriginCostume_name")}, key=len)[::-1]
+    for cid in range(5, girls):
+        off = CHAR + cid * CHAR_SIZE
+        save[off : off + CHAR_SIZE] = save[CHAR + CHAR_SIZE * (cid % 5) : CHAR + CHAR_SIZE * (cid % 5 + 1)]
+        save[off + 4 : off + 36] = encode_fixed(recruits[cid - 5], 32)
+        struct.pack_into("<I", save, off + 0x2C, cid)
+        struct.pack_into("<i", save, 0xC250 + 4 * cid, cid)
+    struct.pack_into("<I", save, 0xC24C, girls)
+    for idx in range(5, costumes):
+        off = COSTUME + idx * COSTUME_SIZE
+        save[off : off + COSTUME_SIZE] = save[COSTUME + COSTUME_SIZE * (idx % 5) : COSTUME + COSTUME_SIZE * (idx % 5 + 1)]
+        save[off : off + 32] = encode_fixed(wear[(idx - 5) % len(wear)], 32)
+        struct.pack_into("<i", save, 0x1088C + 4 * idx, idx)
+    struct.pack_into("<I", save, 0x10A18, costumes)
+    for cid in range(girls):
+        save[CHAR + cid * CHAR_SIZE + WORN : CHAR + cid * CHAR_SIZE + WORN + 32] = encode_fixed(wear[cid], 32)
+    bag = [i for i in range(1, 104) for _ in range(9)]
+    struct.pack_into(f"<{len(bag)}i", save, 0xD0B4, *bag)
+    struct.pack_into("<I", save, 0xE050, len(bag))
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("card", help="input PS2 memory card (.ps2), e.g. work/saves/base.ps2")
@@ -266,6 +326,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--all-items", action="store_true", help="populate all 103 OriginItem entries")
     ap.add_argument("--unlock-gallery", action="store_true", help="unlock all gallery costumes/CGs/endings")
     ap.add_argument("--script", help="saved script SLOT:ID (e.g. 1:503)")
+    ap.add_argument("--english", action="store_true", help="names of the girls and costumes as the English disc writes them")
+    ap.add_argument("--stress", metavar="GIRLS,COSTUMES", help="e.g. 30,99: that many, with the longest names; every item x9")
     args = ap.parse_args(argv)
 
     mc = PS2MemCard(Path(args.card).read_bytes())

@@ -35,12 +35,12 @@ minku_128_104_menutitle	340,2,136,24	rows	300,1,206,25	bar	c	System
 minku_128_104_menutitle	84,37,136,24	rows	44,36,206,25	bar	c	Move
 minku_128_104_menutitle	340,37,136,24	rows	300,36,206,25	bar	c	Shop
 minku_128_104_menutitle	84,72,136,24	rows	44,71,206,25	bar	c	Build
-minku_128_104_menutitle	340,72,136,24	rows	300,71,206,25	bar	c	Synthesis Workshop
-minku_128_104_menutitle	84,107,136,24	rows	44,106,206,25	bar	c	Demolish Building
+minku_128_104_menutitle	340,72,136,24	rows	321,71,164,25	bar	c	Synthesis Workshop
+minku_128_104_menutitle	84,107,136,24	rows	65,106,164,25	bar	c	Demolish Building
 minku_128_104_menutitle	340,107,136,24	rows	300,106,206,25	bar	c	Party
 minku_128_104_menutitle	84,142,136,24	rows	44,141,206,25	bar	c	Invest
 minku_128_104_menutitle	340,142,136,24	rows	300,141,206,25	bar	c	Heal
-minku_128_104_menutitle	84,177,136,24	rows	44,176,206,25	bar	c	Restore Control
+minku_128_104_menutitle	84,177,136,24	rows	65,176,164,25	bar	c	Restore Control
 minku_128_104_menutitle	340,177,136,24	rows	300,176,206,25	bar	c	Recruit
 minku_128_104_menutitle	84,212,136,24	rows	44,211,206,25	bar	c	Defend
 minku_128_104_menutitle	340,212,136,24	rows	300,211,206,25	bar	c	Info
@@ -75,7 +75,7 @@ minku_102_100_startnumber	0,106,256,150	clear	-	-	c	-
 minku_102_100_startnumber	-	keep	2,108,46,50	start	c	/
 minku_102_100_startnumber	-	keep	108,108,106,50	start	c	Start
 minku_102_100_startnumber	-	keep	216,108,28,50	start	c	!
-minku_102_100_startnumber	-	keep	108,164,106,50	start	c	End
+minku_102_100_startnumber	-	keep	108,164,106,50	start	r	End
 minku_102_100_startnumber	-	keep	216,164,28,50	start	c	!
 minku_103_101_title	0,46,130,170	clear	-	-	c	-
 minku_103_101_title	-	keep	0,48,120,24	header	c	Item Synthesis
@@ -99,9 +99,9 @@ minku_108_100_sort	-	keep	0,60,76,20	sort_purple	l	Magic
 minku_108_100_sort	-	keep	0,80,76,20	sort_green	l	Resistance
 minku_108_100_sort	-	keep	0,100,76,20	sort_blue	l	Speed
 minku_115_102_recruitfont	0,120,256,74	clear	-	-	c	-
-minku_115_102_recruitfont	-	keep	4,120,232,23	headline	c	Must Work 6 Days a Week!!
-minku_115_102_recruitfont	-	keep	4,144,232,23	headline	c	Got Stamina? Join Us!!
-minku_115_102_recruitfont	-	keep	4,168,232,23	headline	c	No Experience Needed!!
+minku_115_102_recruitfont	-	keep	20,120,200,23	headline	c	Must Work 6 Days a Week!!
+minku_115_102_recruitfont	-	keep	20,144,200,23	headline	c	Got Stamina? Join Us!!
+minku_115_102_recruitfont	-	keep	20,168,200,23	headline	c	No Experience Needed!!
 minku_128_100_menucalendar02	210,0,20,60	clear	-	-	c	-
 minku_128_100_menucalendar02	-	keep	210,0,20,20	calendar	c	Yr
 minku_128_100_menucalendar02	-	keep	210,20,20,20	calendar	c	Mo

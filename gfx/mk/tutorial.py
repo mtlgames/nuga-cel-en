@@ -30,8 +30,22 @@ def row(k, clear, how, box, style, text, align='c'):
     out.append('\t'.join([f'cg_{k}_{k}', clear, how, box, style, align, text]))
 
 
+def higher(rect, by=2):
+    """The view is 7/8 as high as the texture: boxes read off it can miss the top pixels of the letters."""
+    x, y, w, h = map(int, rect.split(','))
+    return f'{x},{y - by},{w},{h + by}'
+
+
 def label(k, clear, how, style, text, box=None, align='c'):
     row(k, clear, how, box or clear.split(';')[0], style, text, align)
+    if style in ('-', 't_title', 't_faint') or ';' in clear or not how.startswith(('rows', 'copy:')):
+        return      # t_title: the plate's curved edge is right above; t_faint: the message band is
+    cells = out[-1].split('\t')
+    cells[1] = higher(cells[1])
+    if how.startswith('copy:'):
+        x, y = map(int, how[5:].split(','))
+        cells[2] = f'copy:{x},{y - 2}'
+    out[-1] = '\t'.join(cells)
 
 
 def columns(k, x0, x1, y0, y1, ref, slope=0.0):
@@ -44,20 +58,24 @@ def columns(k, x0, x1, y0, y1, ref, slope=0.0):
         out.append('\t'.join([f'cg_{k}_{k}', f'{x},{y0},1,{y1 - y0}', f'copy:{r},{y0 + dy}', '-', '-', 'c', '-']))
 
 
-def tab(k, text, style, x0, x1, bottom, edge, ref, box, stop=None):
+def tab(k, text, style, x0, x1, bottom, edge, ref, box, stop=None, above=0):
     """Erase a tab's lettering: each column is a clean column of the same tab, shifted along the slanted top edge
-    (edge = x, y of one point on it and its slope). stop=(x, y): from x on another tab covers the rows below y."""
+    (edge = x, y of one point on it and its slope). stop=(x, y): from x on another tab covers the rows below y.
+    above: pixels the Japanese stuck out over the edge."""
     ax, ay, slope = edge
     refs = list(ref)
     for x in range(x0, x1):
         r = refs[(x - x0) % len(refs)]
         dy = round(slope * (r - x))
         top = round(ay + slope * (x - ax)) - 1
-        if x < 46 or 216 <= x < 240:    # the L1 and R1 plates sit just above the tab
+        plate = bottom > 100 and (x < 46 or 216 <= x < 240)      # L1 and R1 sit just above the tab
+        if plate:
             top = max(top, 98)
         end = stop[1] if stop and x >= stop[0] else bottom
         # only the upper part follows the slant; lower down the tab's level bottom edge must stay level
         mid = min(max(top + 9, round(ay + slope * (r - ax)) + 3), end)
+        if not plate:
+            top -= above
         for y0, y1, sy in ((top, mid, top + dy), (mid, end, mid)):
             if y1 > y0:
                 out.append('\t'.join([f'cg_{k}_{k}', f'{x},{y0},1,{y1 - y0}', f'copy:{r},{sy}', '-', '-', 'c', '-']))
@@ -180,34 +198,39 @@ for n, (w, text) in {0: (76, 'Get Ready, Get Ready!'), 1: (170, 'Minato Tower St
                      3: (124, 'Invest in This Ward'), 4: (186, 'Restore Control of This Ward'),
                      5: (139, "Demolish This Ward's Building")}.items():
     y = (223, 249, 275, 302, 328, 354)[n]
-    label(3920, f'64,{y},{w},17', 'rows', 't_line', text, f'65,{y},191,17', 'l')
+    if n:
+        label(3920, f'64,{y},{w},17', 'rows', 't_line', text, f'65,{y},191,17', 'l')
+    else:       # the bar of the cursor ends in a dark curve on the left: no edge to blend from
+        columns(3920, 65, 138, 253, 274, range(138, 142))
+        label(3920, '-', 'keep', 't_line', text, f'65,{y},191,17', 'l')
 label(3921, '64,249,141,17', 'rows', 't_line_off', 'Central Street: Explore', '65,249,191,17', 'l')
 label(3921, '64,275,125,17', 'rows', 't_line', 'Attack This Ward', '65,275,191,17', 'l')
 
 # ---- synthesis menu (3929, 3935)
 for k in (3929, 3935):
-    label(k, '104,94,88,23', 'rows', 't_choice', 'Costume Synthesis', '70,97,156,20')
-    label(k, '74,122,148,22', 'rows', 't_choice', 'Item Synthesis', '70,123,156,21')
+    # further left than the Japanese: the cat's ear covers the window from x = 212
+    label(k, '104,94,88,23', 'rows', 't_choice', 'Costume Synthesis', '49,97,156,20')
+    label(k, '74,122,148,22', 'rows', 't_choice', 'Item Synthesis', '49,123,156,21')
 
 
 # ---- item synthesis (3930-3934)
 def item(k, x, y, w, text, style='t_line', wide=130, align='l'):
     # the left list: a blank stretch of the same row (the frame beside it is no clean edge to blend from)
-    how = f'copy:{x + 99},{round((y - 9) * 8 / 7)}' if x == 32 else 'rows'
-    label(k, f'{x - 1},{y - 9},{w},19', how, style, text, f'{x},{y - 8},{wide},17', align)
+    how = f'copy:{x + 98},{round((y - 9) * 8 / 7)}' if x == 32 else 'rows'
+    label(k, f'{x - 2 if x == 32 else x - 1},{y - 9},{w + 1},19', how, style, text, f'{x},{y - 8},{wide},17', align)
 
 
 for k in range(3930, 3935):
     label(k, '210,30,98,19', 'rows', 't_title', 'Item Synthesis', '190,32,138,16')
     if k < 3932:
-        tab(k, 'Recipe|Synthesis', 't_tab', 42, 123, 124, (122, 103, 0.14), range(122, 129), '46,99,74,27')
+        tab(k, 'Recipe|Synthesis', 't_tab', 42, 123, 124, (122, 103, 0.14), range(122, 129), '46,99,74,27', above=4)
         tab(k, 'Manual|Synthesis', 't_tab_off', 167, 234, 124, (163, 102, -0.116), range(161, 167), '168,99,68,26')
-        tab(k, 'Materials', 't_tab_pink', 275, 314, 125, (325, 108, 0.27), range(315, 327), '272,103,58,20')
+        tab(k, 'Materials', 't_tab_pink', 275, 314, 126, (325, 108, 0.27), range(315, 327), '272,103,58,20', above=5)
     else:
         grey_tab(k, 'Recipe|Synthesis', '45,99,60,26')
         tab(k, 'Manual|Synthesis', 't_tab', 167, 236, 124, (232, 93, -0.147), range(150, 165), '168,99,68,26')
     if k > 3932:
-        tab(k, 'Result', 't_tab_pink', 383, 453, 125, (455, 108, 0.19), range(453, 459), '386,105,68,19')
+        tab(k, 'Result', 't_tab_pink', 383, 453, 127, (455, 108, 0.19), range(453, 459), '386,105,68,19', above=7)
 
 for k in (3930, 3931):
     item(k, 32, 124, 45, 'Milk', 't_line_off')
@@ -225,7 +248,7 @@ for k in (3933, 3934):
         item(k, 32, 204, 50, 'Pomegranate Fruit', wide=170)
         item(k, 271, 204, 50, 'Bad Bacteria')
     else:    # the rows under the message band show through it
-        label(k, '31,171,66,9', 'rows', 't_faint', 'Ordinary Cloth', '32,170,170,17', 'l')
+        label(k, '31,168,66,12', 'rows', 't_faint', 'Ordinary Cloth', '32,170,170,17', 'l')
         label(k, '31,196,50,16', 'rows', 't_faint', 'Pomegranate Fruit', '32,196,170,17', 'l')
         label(k, '270,196,50,16', 'rows', 't_faint', 'Bad Bacteria', '271,196,130,17', 'l')
 label(3934, '175,187,161,18', 'rows', 't_line', 'Made Aid-Band!', '100,187,312,18')
@@ -257,7 +280,7 @@ for k in (3936, 3938):
     label(k, '94,19,69,19', 'rows', 't_title', 'Costume Synthesis', '60,21,138,17')
     stats(k)
 
-tab(3936, 'Costume', 't_tab', 57, 148, 93, (140, 71, 0.14), range(51, 58), '62,70,84,21')
+tab(3936, 'Costume', 't_tab', 57, 148, 93, (140, 71, 0.14), range(51, 58), '62,70,84,21', above=4)
 for y, w, text in ((95, 57, 'Blazer'), (121, 87, 'Ironclad Sailor'), (146, 73, 'Tunic'), (172, 59, 'Ao Dai'),
                    (197, 59, 'Pajamas')):
     item(3936, 75, y, w, text, 't_costume', wide=132)
@@ -270,8 +293,8 @@ prompt(3936, 436, 357, 58, 'Skill Info', 59)
 
 for k in (3937, 3939):
     label(k, '226,29,65,19', 'rows', 't_title', 'Costume Synthesis', '190,31,138,17')
-    tab(k, 'Materials', 't_tab', 187, 224, 95, (226, 73, 0.27), range(224, 237), '184,73,56,20')
-    tab(k, 'Result', 't_tab_pink', 395, 462, 95, (465, 76, 0.19), range(462, 476), '394,73,70,20')
+    tab(k, 'Materials', 't_tab', 187, 224, 96, (226, 73, 0.27), range(224, 237), '184,73,56,20', above=5)
+    tab(k, 'Result', 't_tab_pink', 395, 462, 95, (465, 76, 0.19), range(462, 476), '394,73,70,20', above=7)
     label(k, '16,144,134,33', 'lift:#3a2410,#ffffff+1', 't_big', 'Costume', '14,143,138,34')
     label(k, '21,184,62,17', 'rows', 't_costume', 'Blazer', '23,184,120,17', 'l')
     item(k, 200, 99, 61, 'Red Cloth Scrap', wide=108)
@@ -279,7 +302,7 @@ for k in (3937, 3939):
     prompt(k, 416, 33, 23, 'OK', 24)
     prompt(k, 462, 33, 24, 'Back', 25)
 
-tab(3938, 'Confirm Synthesis', 't_tab_pink', 69, 138, 96, (138, 76, 0.18), range(138, 148), '66,75,84,19')
+tab(3938, 'Confirm Synthesis', 't_tab_pink', 69, 138, 96, (138, 76, 0.18), range(138, 148), '66,75,84,19', above=7)
 for y, w, text in ((92, 61, 'Blazer'), (162, 61, 'Red Cloth Scrap'), (232, 61, 'Blazer')):
     label(3938, f'99,{y},{w},17', 'rows', 't_line', text, '66,%d,126,17' % y)
 label(3938, '90,315,78,18', 'rows', 't_allset', 'All Set!', '88,314,82,20')

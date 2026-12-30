@@ -1,0 +1,10 @@
+# Strings no run draws (tools/textcov.py, textcover.py --waive): id, reason
+elf_382E20	title of the save file, written to the memory card and shown only by the console's own browser
+elf_382EB0	title of the save file, written to the memory card and shown only by the console's own browser
+elf_383CE0	month of the date in a save slot: seen ("Year 3000, 12/28", stress_full), but a digit and a slash are too short for the coverage rule
+elf_390758	entry of a word table at 0x37D260 that no code reads
+elf_390770	entry of a word table at 0x37D260 that no code reads
+event_213_018B78	fifth option of a debug menu whose list has room for four: the Japanese disc does not draw it either
+minku_001_003EA0	debug label that the script glues to a number: seen as "Clothes 1" in flow_debug_sprite
+minku_001_003F14	debug label that the script glues to a number: seen as "Expression 1" in flow_debug_sprite
+minku_001_004AA4	debug label that the script glues to a number: seen as "34816 Bytes" in flow_debug_script

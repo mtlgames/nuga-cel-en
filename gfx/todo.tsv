@@ -202,6 +202,14 @@ model_8_104_opm	keep	ornament like 普, cut out of the metal as part of the shap
 model_8_106_g	keep	shop window already says Fancy Shop; the poster is scribbles
 model_8_109_d	draw	scenery: ジュエル over the door
 model_9_103_bh1jq	draw	scenery: rusty sign あなたとふれあう？ / ブンキョウ商店街？ (partly hidden), road sign 100m
+minku_202_100_dungeonmap02a	draw	map_central: shop signs of Central Street (セントラル, 金融, 保険人生, つばさや, ラーメン ..), upper half
+minku_202_101_dungeonmap02b	draw	map_central: lower half (カフェ, 100均, セントラルガイ on both gate posts, PC社 ..)
+minku_203_100_dungeonmap03a	draw	map_sun: shop signs of the Sun Building Mall (太陽CITY, 太陽水族館5F, 1番街 ..), upper half
+minku_203_101_dungeonmap03b	draw	map_sun: lower half (3番街, 団子, 洋服の三連SAY, ごあんない ..)
+minku_207_100_dungeonmap07a	draw	map_station: signs of Shinjuku Station (シンジュク駅, ハツダイ, 改札, 連絡 ..), upper half
+minku_207_101_dungeonmap07b	draw	map_station: lower half (ササヅカ, 東口, ヤマノテ, direction boards ..)
+minku_206_100_dungeonmap06a	keep	bank notes with a blurred 壱万円, about 20 pixels wide: money, not a text to read
+minku_206_101_dungeonmap06b	keep	bank notes as in the upper half
 11effect_1_115_hitmoji	draw	effects: sound effect
 11effect_2_116_hitmoji	draw	effects: sound effect
 11effect_3_110_hitmoji	draw	effects: sound effect

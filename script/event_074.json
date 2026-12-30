@@ -707,7 +707,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,0]！！　心停止です！",
-  "en": "#Kn[0,0]!! Her heart's stopped!",
+  "en": "#Kn[0,0]Ah!! Her heart's stopped!",
   "status": "done",
   "notes": "",
   "speaker": "ムラサキ"
@@ -724,7 +724,7 @@
   "op": 205,
   "box": "dialogue",
   "jp": "#Kn[0,9999]ッ！！　#nカウンターショックを使うわ！　#nみんな離れて！",
-  "en": "#Kn[0,9999]!! I'm using the defibrillator! Everyone, stand clear!",
+  "en": "#Kn[0,9999]Tch!! I'm using the defibrillator! Everyone, stand clear!",
   "status": "done",
   "notes": "",
   "speaker": "セレナ"

@@ -1,0 +1,12 @@
+# Rectangles tools/gfx_left.py reports although nothing Japanese is left: texture, x,y,w,h, what the pixels are (looked at)
+minku_105_100_l12	106,101,39,25	the panel's own border
+minku_110_102_formationwindo	123,76,40,123	the button drawn under the last line
+minku_116_100_l07	179,117,8,13	slanted edge of the tab
+minku_122_101_s10	375,127,8,14	slanted edge of the tab
+cg_3930_3930	210,34,98,22	arc over the title plate
+cg_3931_3931	210,34,98,22	arc over the title plate
+cg_3932_3932	210,34,98,22	arc over the title plate
+cg_3933_3933	210,34,98,22	arc over the title plate
+cg_3934_3934	210,34,98,22	arc over the title plate
+cg_3937_3937	226,33,65,22	arc over the title plate
+cg_3939_3939	226,33,65,22	arc over the title plate

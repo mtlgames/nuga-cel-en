@@ -52,6 +52,7 @@ heal	px	266	work/qa/marker/states/party_heal.png	1	14	52..318 inside clinic list
 recruit	px	220	work/qa/marker/states/party_recruit.png	1	11.2	54..274 highlighted headline
 tooltip	px	308	work/qa/marker/states/world_map.png	2	14	44..352 before speech tail
 map_help	px	252	work/qa/marker/ward/final.png	4	10.5	349..601 four-line tooltip
+map_confirm	px	288	work/qa/marker/ward/final.png	1	10.5	344..632 one-line band over Yes / No (the shot is of the tooltip beside it)
 map_value	px	185	work/qa/marker/states/map_move.png	1	12	132..317 after row icon
 map_action	px	234	work/qa/marker/states/map_move.png	1	10	82..316 inside dashed list
 map_destination	px	174	work/qa/marker/states/map_move.png	1	10	82..256 reserves suffix

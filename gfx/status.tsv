@@ -1,7 +1,8 @@
 # status panels; written by gfx/mk/status.py
 key	clear	how	box	style	align	text
 minku_105_100_l12	106,101,39,25	copy:207,101	-	-	c	-
-minku_105_100_l12	102,101,4,25	copy:102,189	-	-	c	-
+minku_105_100_l12	102,106,4,20	copy:102,189	-	-	c	-
+minku_105_100_l12	104,103,2,3	copy:104,189	-	-	c	-
 minku_105_100_l12	104,133,2,24	copy:104,189	-	-	c	-
 minku_105_100_l12	-	keep	107,103,40,21	stat	l	HP
 minku_105_100_l12	249,102,54,21	fill:#0a0a0a	251,102,50,21	gauge	c	Fatigue

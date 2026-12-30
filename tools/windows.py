@@ -42,7 +42,9 @@ def groups(row):
     if box in SHARED:
         return SHARED[box]
     if box == 'tooltip':
-        return ('map_help' if '#Scale[0.75]' in row['jp'] else 'tooltip',)
+        if '#Scale[0.75]' not in row['jp']:
+            return ('tooltip',)
+        return ('map_help' if '#n' in row['jp'] else 'map_confirm',)
     if box == 'narration':
         return ('caption' if row['id'].startswith('minku') else 'tutorial',)
     if box == 'memory_card':
