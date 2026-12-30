@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (passed — v1.0 release zip built and verified; not published). `build/nuga_cel_en.iso` (SHA-1 `d6c9896f84916db374675bc86b8d393b9a3a291b`, CRC32 `027A3A5F`) and `release/Nuga_Cel_EN_v1.0.zip` are built and verified.
+- **Phase:** 9. Release (passed). v1.0 published 2026-12-31: https://github.com/mtlgames/nuga-cel-en/releases/tag/v1.0, repo public. Patched ISO SHA-1 `d6c9896f84916db374675bc86b8d393b9a3a291b`, CRC32 `027A3A5F`; `release/Nuga_Cel_EN_v1.0.zip` stays local too.
+- **Cleaned 2026-12-31** with `clean.py --yes`: `build/`, emulator runs, `tools/armips/`, `tools/pcsx2-headless/` and `tools/xdelta3/` are gone. Before building or testing: `python -X utf8 tools/skill.py fetch_emu.py pcsx2-headless` (also `armips`, `xdelta3`), then `tools/build.py`. Dump, BIOS, saves, scene states and QA verdicts were kept.
 - **Done:**
   - Phases 0–5: setup, notes in `docs/re/`, debug tool (`tools/debug/`), identity build, extraction (8,989 rows in `script/`), marker build with measured boxes (`docs/boxes.tsv`). Details: git history of this file, `docs/re/README.md`.
   - Phase 6 (Translate): `python -X utf8 tools/phase6_check.py` exits 0.
@@ -18,7 +19,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Release gates: build, `check.py`, cold-boot smoke, `disc_check.py` (431 kept Japanese runs with reasons), `qa_gate.py` (910 tour sheets + 22 story chapters, 0 stale), 4 page screenshots committed in `docs/screenshots/` (`01-title.png`, `02-dialogue.png`, `03-battle.png`, `04-menu.png`), `textcover.py` (8,475/8,491 shown, 16 waived), `tools/windows.py --check` (19,960 placements across 63 measured boxes, 0 problems), `docs/polish.md` and `docs/bugs.md` all ticked, `README.md` / `docs/README.md` placeholder-free with verified base disc hashes, `tools/debug_off.py` clean.
     - Agent playtest: 17 `play.py` sessions across cold boot, name entry, prologue, all World Map/Shop/Party/System menus, full battle, dungeon, Chapters 2–10, Good & Bad Endings + Credits + Clear Data save, Gallery, and Game Over; all 7 reported items triaged and ruled in `docs/bugs.md` (zero unfixed translation bugs).
 - **Open Minor findings of the reviews:** `phase7_check.py` runs neither `boxes.py` on English placements (now gated in Phase 9 via `tools/windows.py --check`) nor a branch-target check on the patched spans. "Buy" and "Cancel" under the shop list stand 4 px further right than the Japanese labels.
-- **Next:** Ready for user playtest and publishing whenever the owner decides (`gh release create` not run; repo visibility untouched).
+- **Next:** Player bug reports (`gh issue list --label bug`). No person has played the game from start to finish yet.
 - **Coverage limits:** the tour jumps between lines and gives itself items, and the 17 chapter playtests cover every chapter and system flow interactively; the save title in the console's own memory-card browser was not looked at. Strings and textures no run shows, each with its reason: `docs/text_unshown.tsv`, `docs/gfx_unloaded.tsv`.
 - **Not tested:** typing on a real keyboard in the emulator window (`humanqa.py play`): unattended run, only scripted input was checked.
 - **Open bugs:** none known in the English. The seven trap messages ("The trap reduced HP.") never show: the script draws them after closing its window, on the Japanese disc too. A cold boot sometimes ends without a message, on the original disc as often as on the build, so it is the emulator (`docs/skill-gotchas.md`). The runners retry.
