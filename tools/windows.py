@@ -185,3 +185,42 @@ def export(edits, output: Path):
     require(not failures, f'{len(failures)} overflows: {failures[:10]}')
     output.write_text('\n'.join(lines)+'\n', encoding='utf8')
     print(f'{len(lines)} placements checked against {len(used)} measured boxes', flush=True)
+
+
+def export_english(output: Path):
+    """Export every translated English placement mapped to its measured docs/boxes.tsv group."""
+    import adapter
+    import english
+    windows = limits()
+    used = set()
+    lines = []
+    for bank in english.banks(english.Pool()).values():
+        for row, _ in bank:
+            if not row['en'] or english.protected(row):
+                continue
+            en = drawn(row, adapter.wrap(row, row['en']))
+            jp = drawn(row, row['jp'])
+            for i, group in enumerate(groups(row)):
+                key = row['id'] + (f'#{i+1}' if i else '')
+                used.add(group)
+                parts = en.split('\n')
+                if group in ('turn_strip', 'formation_strip'):
+                    n = 2 if len(en) > 5 else 1
+                    parts = [en[j:j+n] for j in range(0, len(en), n)]
+                lines.append('\t'.join((key, group, jp.replace('\n', r'\n'), r'\n'.join(parts))))
+    require(used == windows.keys(), f'unused measurements: {windows.keys()-used}')
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text('\n'.join(lines) + '\n', encoding='utf8')
+    print(f'{len(lines)} English placements exported for {len(used)} measured boxes', flush=True)
+
+
+if __name__ == '__main__':
+    import subprocess
+    import sys
+    from skill import SCRIPTS
+    if '--check' not in sys.argv:
+        sys.exit('usage: python -X utf8 tools/windows.py --check')
+    out = ROOT/'build/boxes_text.tsv'
+    export_english(out)
+    sys.exit(subprocess.run([sys.executable, '-X', 'utf8', str(Path(SCRIPTS)/'boxes.py'),
+                             str(out), str(ROOT/'docs/boxes.tsv')], cwd=ROOT).returncode)
