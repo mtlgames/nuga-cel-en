@@ -165,9 +165,9 @@ L.on_frame(function(n)
   end
   if not due and L.route_done() then
     quiet = quiet + 1
-    -- Not in the first second: when a new girl walks in, the press closed her line before its shot. After that often:
-    -- the way into a fight waits for the button.
-    if quiet >= 60 and quiet % 16 == 0 then L.press("circle", 2) end
+    -- Late: scenes change for up to 400 frames between two lines, and a press just as the next line opened closed it
+    -- before its shot. After that often: the way into a fight waits for the button.
+    if quiet >= 420 and quiet % 16 == 0 then L.press("circle", 2) end
     if quiet == 600 or quiet == 1200 then L.press("start", 4) end   -- a movie
     local p = pcsx2.read32(0x0039360C) & 0x1FFFFFF
     if quiet > 900 and p > 0x100000 and pcsx2.read32(p) == 0 and pcsx2.read32(p + 4) == 0 then

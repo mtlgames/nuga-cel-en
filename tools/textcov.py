@@ -220,7 +220,9 @@ def cover(scene, runs):
         found.update({r['id']: seen[r['en']] for r in tags if r['id'] not in found and r['en'] in seen})
     out = COVER/scene
     out.mkdir(parents=True, exist_ok=True)
-    (out/'log.txt').write_text(''.join(f'TEXT {key(i)}\n' for i in sorted(found)), encoding='utf-8')
+    # Drawn is not seen: the lines listed as never visible stay out of the log, though the scene has played them.
+    unseen = {line.split('\t')[0] for line in (ROOT/'docs/text_unshown.tsv').read_text(encoding='utf-8').splitlines()}
+    (out/'log.txt').write_text(''.join(f'TEXT {key(i)}\n' for i in sorted(found) if i not in unseen), encoding='utf-8')
     return found
 
 

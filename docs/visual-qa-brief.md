@@ -70,6 +70,8 @@ Standing non-bugs, `ok`:
   belong to, so a third line ("& Attack Up") hangs below it. The real window (`flow_items_some`) has room for it;
 - "1 Turns" and other counts in `flow_debug_*`: the developers' hidden menu glues any number to one fixed label;
 - the red fretwork (square spirals) around the "Synthesis Workshop" sign is the sign's own ornament, not lettering;
+- trap events (`ev146`, `ev149`, `ev150`, `ev154`, `ev158`, `ev162`, `ev166`): the second shot has no text, only the
+  cursor; the Japanese game draws that message after its window has closed too;
 - `view_map_help`: on every second tile the panel is closed and only its text is swapped in, straight onto the map;
 - `view_names`, last sheets: names of effect types ("Costume Attack +/- (Upgrade Item)"), a developers' list no player's
   menu shows; the test puts them into the character list, which is narrower;

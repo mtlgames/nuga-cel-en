@@ -36,7 +36,7 @@ ENGINE = ['tools/english.asm', 'tools/vertical.asm', 'tools/vwf.py', 'tools/debu
 # Scripts in which a line's bubble opens later than usual (two girls walk in, the picture fades), found by their shots
 # without a name plate; and one that begins on a dark screen, where a jump would stay in the dark.
 SPECIAL = {event: ['SETTLE=110'] for event in (2, 22, 31, 36, 41, 46, 62, 63, 90, 94, 95, 146)}
-SPECIAL[89] = [f'JUMP_FROM={0x2924}']
+SPECIAL |= {57: [f'JUMP_FROM={0x1600}'], 79: [f'JUMP_FROM={0x169C}'], 89: [f'JUMP_FROM={0x2924}']}
 BOX_CROP = '0,310,640,165'
 JOBS = 7
 JUMPS = {}      # run name: the lines it has to jump to
@@ -87,7 +87,7 @@ def jumps(event):
         if ops[off] == 0xD3:      # the options are set one by one and shown by the next instruction, D4
             line = next(s for s in starts[i:] if ops[s] == 0xD4)
         k = i                     # portraits, name tag, calls since the line before: one empties a choice's list
-        while k and ops[starts[k-1]] not in (0xCD, 0xF9, 0xD4, 0x06, 0x07) and ops[starts[k-1]] < 0x10000:
+        while k and ops[starts[k-1]] not in (0, 0xCD, 0xF9, 0xD4, 0x06, 0x07) and ops[starts[k-1]] < 0x10000:
             k -= 1
         if (pair := f'{starts[k]}:{line}') not in out:
             out.append(pair)
